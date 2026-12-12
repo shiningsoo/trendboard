@@ -1282,17 +1282,6 @@
      "score": 18.0
     },
     {
-     "key": "donaldtrump",
-     "match": "donaldtrump",
-     "keyword": "Donald Trump",
-     "subtitle": null,
-     "metric": 42015,
-     "url": "https://en.wikipedia.org/wiki/Donald_Trump",
-     "metricText": "조회 42,015회",
-     "rank": 43,
-     "score": 16.0
-    },
-    {
      "key": "hakeemjeffries",
      "match": "hakeemjeffries",
      "keyword": "Hakeem Jeffries",
@@ -1300,8 +1289,8 @@
      "metric": 41462,
      "url": "https://en.wikipedia.org/wiki/Hakeem_Jeffries",
      "metricText": "조회 41,462회",
-     "rank": 44,
-     "score": 14.0
+     "rank": 43,
+     "score": 16.0
     },
     {
      "key": "bobboone",
@@ -1311,8 +1300,8 @@
      "metric": 40606,
      "url": "https://en.wikipedia.org/wiki/Bob_Boone",
      "metricText": "조회 40,606회",
-     "rank": 45,
-     "score": 12.0
+     "rank": 44,
+     "score": 14.0
     },
     {
      "key": "regulus~turner",
@@ -1322,8 +1311,8 @@
      "metric": 40268,
      "url": "https://en.wikipedia.org/wiki/Regulus_(Turner)",
      "metricText": "조회 40,268회",
-     "rank": 46,
-     "score": 10.0
+     "rank": 45,
+     "score": 12.0
     },
     {
      "key": "aliceshuang",
@@ -1333,8 +1322,8 @@
      "metric": 39880,
      "url": "https://en.wikipedia.org/wiki/Alice_S._Huang",
      "metricText": "조회 39,880회",
-     "rank": 47,
-     "score": 8.0
+     "rank": 46,
+     "score": 10.0
     },
     {
      "key": "privacypolicy",
@@ -1344,8 +1333,8 @@
      "metric": 39627,
      "url": "https://en.wikipedia.org/wiki/Privacy_policy",
      "metricText": "조회 39,627회",
-     "rank": 48,
-     "score": 6.0
+     "rank": 47,
+     "score": 8.0
     },
     {
      "key": "2026unitedstatessenateelectioninmississippi",
@@ -1355,8 +1344,8 @@
      "metric": 39326,
      "url": "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Mississippi",
      "metricText": "조회 39,326회",
-     "rank": 49,
-     "score": 4.0
+     "rank": 48,
+     "score": 6.0
     },
     {
      "key": "xxx~2002film",
@@ -1366,6 +1355,17 @@
      "metric": 39039,
      "url": "https://en.wikipedia.org/wiki/XXX_(2002_film)",
      "metricText": "조회 39,039회",
+     "rank": 49,
+     "score": 4.0
+    },
+    {
+     "key": "mattlucas",
+     "match": "mattlucas",
+     "keyword": "Matt Lucas",
+     "subtitle": null,
+     "metric": 38815,
+     "url": "https://en.wikipedia.org/wiki/Matt_Lucas",
+     "metricText": "조회 38,815회",
      "rank": 50,
      "score": 2.0
     }
@@ -1389,11 +1389,12 @@
     "Jeff Bezos",
     "The Odyssey",
     "XXXX",
+    "Donald Trump",
     "Anna's Archive",
     "YouTube",
     "Ebenezer"
    ],
-   "note": "최근 14일 중 60% 이상 상위권이던 상시 인기 문서 21건 제외"
+   "note": "최근 14일 중 60% 이상 상위권이던 상시 인기 문서 22건 제외"
   }
  ],
  "start": "2026-11-10",
@@ -1434,7 +1435,7 @@
     }
    ],
    "rank": 2,
-   "prevRank": 40
+   "prevRank": 39
   },
   {
    "key": "thomasmassie",
@@ -1740,7 +1741,7 @@
     }
    ],
    "rank": 20,
-   "prevRank": 34
+   "prevRank": 33
   },
   {
    "key": "joranvandersloot",
@@ -1978,7 +1979,7 @@
     }
    ],
    "rank": 34,
-   "prevRank": 31
+   "prevRank": 30
   },
   {
    "key": "shajikumar",
@@ -2097,7 +2098,7 @@
     }
    ],
    "rank": 41,
-   "prevRank": 29
+   "prevRank": 28
   },
   {
    "key": "maxbrosmer",
@@ -2117,8 +2118,8 @@
    "prevRank": null
   },
   {
-   "key": "donaldtrump",
-   "keyword": "Donald Trump",
+   "key": "hakeemjeffries",
+   "keyword": "Hakeem Jeffries",
    "score": 8.0,
    "days": 1,
    "image": null,
@@ -2131,11 +2132,11 @@
     }
    ],
    "rank": 43,
-   "prevRank": 28
+   "prevRank": 36
   },
   {
-   "key": "hakeemjeffries",
-   "keyword": "Hakeem Jeffries",
+   "key": "bobboone",
+   "keyword": "Bob Boone",
    "score": 7.0,
    "days": 1,
    "image": null,
@@ -2148,11 +2149,11 @@
     }
    ],
    "rank": 44,
-   "prevRank": 37
+   "prevRank": null
   },
   {
-   "key": "bobboone",
-   "keyword": "Bob Boone",
+   "key": "regulus",
+   "keyword": "Regulus",
    "score": 6.0,
    "days": 1,
    "image": null,
@@ -2168,8 +2169,8 @@
    "prevRank": null
   },
   {
-   "key": "regulus",
-   "keyword": "Regulus",
+   "key": "aliceshuang",
+   "keyword": "Alice S. Huang",
    "score": 5.0,
    "days": 1,
    "image": null,
@@ -2182,11 +2183,11 @@
     }
    ],
    "rank": 46,
-   "prevRank": null
+   "prevRank": 14
   },
   {
-   "key": "aliceshuang",
-   "keyword": "Alice S. Huang",
+   "key": "privacypolicy",
+   "keyword": "Privacy policy",
    "score": 4.0,
    "days": 1,
    "image": null,
@@ -2199,11 +2200,11 @@
     }
    ],
    "rank": 47,
-   "prevRank": 14
+   "prevRank": null
   },
   {
-   "key": "privacypolicy",
-   "keyword": "Privacy policy",
+   "key": "2026unitedstatessenateelectioninmississippi",
+   "keyword": "2026 United States Senate election in Mississippi",
    "score": 3.0,
    "days": 1,
    "image": null,
@@ -2216,27 +2217,27 @@
     }
    ],
    "rank": 48,
-   "prevRank": null
+   "prevRank": 29
   },
   {
-   "key": "2026unitedstatessenateelectioninmississippi",
-   "keyword": "2026 United States Senate election in Mississippi",
-   "score": 2.0,
+   "key": "mattlucas",
+   "keyword": "Matt Lucas",
+   "score": 1.0,
    "days": 1,
    "image": null,
    "sources": [
     {
      "id": "wikipedia",
-     "rank": 49,
-     "score": 4.0,
-     "contribution": 2.0
+     "rank": 50,
+     "score": 2.0,
+     "contribution": 1.0
     }
    ],
    "rank": 49,
-   "prevRank": 30
+   "prevRank": null
   }
  ],
  "hasPrevious": true,
  "isPartial": false,
- "generatedAt": "2026-12-12T01:52:15Z"
+ "generatedAt": "2026-12-12T01:56:19Z"
 }

@@ -13,8 +13,8 @@
   },
   {
    "id": "wikipedia",
-   "status": "pending",
-   "message": "UTC 기준 하루가 끝난 뒤 집계돼요",
+   "status": "error",
+   "message": "수집 실패: 위키미디어 응답 없음(404) — 다음 실행 때 다시 시도",
    "updatedAt": "2026-12-12T01:52:15Z",
    "items": []
   }
@@ -26,6 +26,6 @@
  ],
  "combined": [],
  "hasPrevious": true,
- "isPartial": true,
- "generatedAt": "2026-12-12T01:52:15Z"
+ "isPartial": false,
+ "generatedAt": "2026-12-12T01:56:19Z"
 }
