@@ -1,0 +1,2280 @@
+{
+ "schemaVersion": 1,
+ "region": "KR",
+ "period": "daily",
+ "key": "2026-12-06",
+ "sources": [
+  {
+   "id": "google_trends",
+   "status": "missing",
+   "message": null,
+   "updatedAt": null,
+   "items": []
+  },
+  {
+   "id": "wikipedia",
+   "status": "ok",
+   "message": null,
+   "updatedAt": "2026-12-12T01:52:15Z",
+   "candidates": [
+    {
+     "key": "문화방송",
+     "match": "문화방송",
+     "keyword": "문화방송",
+     "subtitle": null,
+     "metric": 14865,
+     "url": "https://ko.wikipedia.org/wiki/%EB%AC%B8%ED%99%94%EB%B0%A9%EC%86%A1"
+    },
+    {
+     "key": "한국방송공사",
+     "match": "한국방송공사",
+     "keyword": "한국방송공사",
+     "subtitle": null,
+     "metric": 9437,
+     "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EB%B0%A9%EC%86%A1%EA%B3%B5%EC%82%AC"
+    },
+    {
+     "key": "이호재~배우",
+     "match": "이호재",
+     "keyword": "이호재",
+     "subtitle": "배우",
+     "metric": 7686,
+     "url": "https://ko.wikipedia.org/wiki/%EC%9D%B4%ED%98%B8%EC%9E%AC_(%EB%B0%B0%EC%9A%B0)"
+    },
+    {
+     "key": "한준호~정치인",
+     "match": "한준호",
+     "keyword": "한준호",
+     "subtitle": "정치인",
+     "metric": 7538,
+     "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EC%A4%80%ED%98%B8_(%EC%A0%95%EC%B9%98%EC%9D%B8)"
+    },
+    {
+     "key": "한국교육방송공사",
+     "match": "한국교육방송공사",
+     "keyword": "한국교육방송공사",
+     "subtitle": null,
+     "metric": 6663,
+     "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EA%B5%90%EC%9C%A1%EB%B0%A9%EC%86%A1%EA%B3%B5%EC%82%AC"
+    },
+    {
+     "key": "비담",
+     "match": "비담",
+     "keyword": "비담",
+     "subtitle": null,
+     "metric": 6076,
+     "url": "https://ko.wikipedia.org/wiki/%EB%B9%84%EB%8B%B4"
+    },
+    {
+     "key": "오세훈",
+     "match": "오세훈",
+     "keyword": "오세훈",
+     "subtitle": null,
+     "metric": 4925,
+     "url": "https://ko.wikipedia.org/wiki/%EC%98%A4%EC%84%B8%ED%9B%88"
+    },
+    {
+     "key": "알천",
+     "match": "알천",
+     "keyword": "알천",
+     "subtitle": null,
+     "metric": 4200,
+     "url": "https://ko.wikipedia.org/wiki/%EC%95%8C%EC%B2%9C"
+    },
+    {
+     "key": "문무왕",
+     "match": "문무왕",
+     "keyword": "문무왕",
+     "subtitle": null,
+     "metric": 3880,
+     "url": "https://ko.wikipedia.org/wiki/%EB%AC%B8%EB%AC%B4%EC%99%95"
+    },
+    {
+     "key": "태종무열왕",
+     "match": "태종무열왕",
+     "keyword": "태종무열왕",
+     "subtitle": null,
+     "metric": 3644,
+     "url": "https://ko.wikipedia.org/wiki/%ED%83%9C%EC%A2%85%EB%AC%B4%EC%97%B4%EC%99%95"
+    },
+    {
+     "key": "수현~배우",
+     "match": "수현",
+     "keyword": "수현",
+     "subtitle": "배우",
+     "metric": 3282,
+     "url": "https://ko.wikipedia.org/wiki/%EC%88%98%ED%98%84_(%EB%B0%B0%EC%9A%B0)"
+    },
+    {
+     "key": "설인귀",
+     "match": "설인귀",
+     "keyword": "설인귀",
+     "subtitle": null,
+     "metric": 3141,
+     "url": "https://ko.wikipedia.org/wiki/%EC%84%A4%EC%9D%B8%EA%B7%80"
+    },
+    {
+     "key": "홀로코스트",
+     "match": "홀로코스트",
+     "keyword": "홀로코스트",
+     "subtitle": null,
+     "metric": 2759,
+     "url": "https://ko.wikipedia.org/wiki/%ED%99%80%EB%A1%9C%EC%BD%94%EC%8A%A4%ED%8A%B8"
+    },
+    {
+     "key": "사랑이온다~드라마",
+     "match": "사랑이온다",
+     "keyword": "사랑이 온다",
+     "subtitle": "드라마",
+     "metric": 2719,
+     "url": "https://ko.wikipedia.org/wiki/%EC%82%AC%EB%9E%91%EC%9D%B4_%EC%98%A8%EB%8B%A4_(%EB%93%9C%EB%9D%BC%EB%A7%88)"
+    },
+    {
+     "key": "박진영~1994년",
+     "match": "박진영",
+     "keyword": "박진영",
+     "subtitle": "1994년",
+     "metric": 2536,
+     "url": "https://ko.wikipedia.org/wiki/%EB%B0%95%EC%A7%84%EC%98%81_(1994%EB%85%84)"
+    },
+    {
+     "key": "연개소문",
+     "match": "연개소문",
+     "keyword": "연개소문",
+     "subtitle": null,
+     "metric": 2325,
+     "url": "https://ko.wikipedia.org/wiki/%EC%97%B0%EA%B0%9C%EC%86%8C%EB%AC%B8"
+    },
+    {
+     "key": "당태종",
+     "match": "당태종",
+     "keyword": "당 태종",
+     "subtitle": null,
+     "metric": 1721,
+     "url": "https://ko.wikipedia.org/wiki/%EB%8B%B9_%ED%83%9C%EC%A2%85"
+    },
+    {
+     "key": "신의구슬",
+     "match": "신의구슬",
+     "keyword": "신의 구슬",
+     "subtitle": null,
+     "metric": 1684,
+     "url": "https://ko.wikipedia.org/wiki/%EC%8B%A0%EC%9D%98_%EA%B5%AC%EC%8A%AC"
+    },
+    {
+     "key": "문무",
+     "match": "문무",
+     "keyword": "문무",
+     "subtitle": null,
+     "metric": 1588,
+     "url": "https://ko.wikipedia.org/wiki/%EB%AC%B8%EB%AC%B4"
+    },
+    {
+     "key": "대한민국",
+     "match": "대한민국",
+     "keyword": "대한민국",
+     "subtitle": null,
+     "metric": 1548,
+     "url": "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD"
+    },
+    {
+     "key": "인스타그램",
+     "match": "인스타그램",
+     "keyword": "인스타그램",
+     "subtitle": null,
+     "metric": 1398,
+     "url": "https://ko.wikipedia.org/wiki/%EC%9D%B8%EC%8A%A4%ED%83%80%EA%B7%B8%EB%9E%A8"
+    },
+    {
+     "key": "김소은",
+     "match": "김소은",
+     "keyword": "김소은",
+     "subtitle": null,
+     "metric": 1397,
+     "url": "https://ko.wikipedia.org/wiki/%EA%B9%80%EC%86%8C%EC%9D%80"
+    },
+    {
+     "key": "서은수",
+     "match": "서은수",
+     "keyword": "서은수",
+     "subtitle": null,
+     "metric": 1295,
+     "url": "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9D%80%EC%88%98"
+    },
+    {
+     "key": "김장훈",
+     "match": "김장훈",
+     "keyword": "김장훈",
+     "subtitle": null,
+     "metric": 1260,
+     "url": "https://ko.wikipedia.org/wiki/%EA%B9%80%EC%9E%A5%ED%9B%88"
+    },
+    {
+     "key": "강혜연",
+     "match": "강혜연",
+     "keyword": "강혜연",
+     "subtitle": null,
+     "metric": 1231,
+     "url": "https://ko.wikipedia.org/wiki/%EA%B0%95%ED%98%9C%EC%97%B0"
+    },
+    {
+     "key": "고연무",
+     "match": "고연무",
+     "keyword": "고연무",
+     "subtitle": null,
+     "metric": 1210,
+     "url": "https://ko.wikipedia.org/wiki/%EA%B3%A0%EC%97%B0%EB%AC%B4"
+    },
+    {
+     "key": "배현진",
+     "match": "배현진",
+     "keyword": "배현진",
+     "subtitle": null,
+     "metric": 1192,
+     "url": "https://ko.wikipedia.org/wiki/%EB%B0%B0%ED%98%84%EC%A7%84"
+    },
+    {
+     "key": "강금실",
+     "match": "강금실",
+     "keyword": "강금실",
+     "subtitle": null,
+     "metric": 1170,
+     "url": "https://ko.wikipedia.org/wiki/%EA%B0%95%EA%B8%88%EC%8B%A4"
+    },
+    {
+     "key": "김유정~배우",
+     "match": "김유정",
+     "keyword": "김유정",
+     "subtitle": "배우",
+     "metric": 1157,
+     "url": "https://ko.wikipedia.org/wiki/%EA%B9%80%EC%9C%A0%EC%A0%95_(%EB%B0%B0%EC%9A%B0)"
+    },
+    {
+     "key": "김유신",
+     "match": "김유신",
+     "keyword": "김유신",
+     "subtitle": null,
+     "metric": 1141,
+     "url": "https://ko.wikipedia.org/wiki/%EA%B9%80%EC%9C%A0%EC%8B%A0"
+    },
+    {
+     "key": "기프트~드라마",
+     "match": "기프트",
+     "keyword": "기프트",
+     "subtitle": "드라마",
+     "metric": 1115,
+     "url": "https://ko.wikipedia.org/wiki/%EA%B8%B0%ED%94%84%ED%8A%B8_(%EB%93%9C%EB%9D%BC%EB%A7%88)"
+    },
+    {
+     "key": "518광주민주화운동",
+     "match": "518광주민주화운동",
+     "keyword": "5·18 광주 민주화 운동",
+     "subtitle": null,
+     "metric": 1114,
+     "url": "https://ko.wikipedia.org/wiki/5%C2%B718_%EA%B4%91%EC%A3%BC_%EB%AF%BC%EC%A3%BC%ED%99%94_%EC%9A%B4%EB%8F%99"
+    },
+    {
+     "key": "성교",
+     "match": "성교",
+     "keyword": "성교",
+     "subtitle": null,
+     "metric": 1107,
+     "url": "https://ko.wikipedia.org/wiki/%EC%84%B1%EA%B5%90"
+    },
+    {
+     "key": "100일의거짓말",
+     "match": "100일의거짓말",
+     "keyword": "100일의 거짓말",
+     "subtitle": null,
+     "metric": 1099,
+     "url": "https://ko.wikipedia.org/wiki/100%EC%9D%BC%EC%9D%98_%EA%B1%B0%EC%A7%93%EB%A7%90"
+    },
+    {
+     "key": "김현주~1977년",
+     "match": "김현주",
+     "keyword": "김현주",
+     "subtitle": "1977년",
+     "metric": 1085,
+     "url": "https://ko.wikipedia.org/wiki/%EA%B9%80%ED%98%84%EC%A3%BC_(1977%EB%85%84)"
+    },
+    {
+     "key": "구자욱",
+     "match": "구자욱",
+     "keyword": "구자욱",
+     "subtitle": null,
+     "metric": 1075,
+     "url": "https://ko.wikipedia.org/wiki/%EA%B5%AC%EC%9E%90%EC%9A%B1"
+    },
+    {
+     "key": "여성사정",
+     "match": "여성사정",
+     "keyword": "여성 사정",
+     "subtitle": null,
+     "metric": 1047,
+     "url": "https://ko.wikipedia.org/wiki/%EC%97%AC%EC%84%B1_%EC%82%AC%EC%A0%95"
+    },
+    {
+     "key": "굿파트너2",
+     "match": "굿파트너2",
+     "keyword": "굿파트너 2",
+     "subtitle": null,
+     "metric": 1030,
+     "url": "https://ko.wikipedia.org/wiki/%EA%B5%BF%ED%8C%8C%ED%8A%B8%EB%84%88_2"
+    },
+    {
+     "key": "김진주~신라",
+     "match": "김진주",
+     "keyword": "김진주",
+     "subtitle": "신라",
+     "metric": 1020,
+     "url": "https://ko.wikipedia.org/wiki/%EA%B9%80%EC%A7%84%EC%A3%BC_(%EC%8B%A0%EB%9D%BC)"
+    },
+    {
+     "key": "성교체위",
+     "match": "성교체위",
+     "keyword": "성교 체위",
+     "subtitle": null,
+     "metric": 1012,
+     "url": "https://ko.wikipedia.org/wiki/%EC%84%B1%EA%B5%90_%EC%B2%B4%EC%9C%84"
+    },
+    {
+     "key": "젠슨황",
+     "match": "젠슨황",
+     "keyword": "젠슨 황",
+     "subtitle": null,
+     "metric": 997,
+     "url": "https://ko.wikipedia.org/wiki/%EC%A0%A0%EC%8A%A8_%ED%99%A9"
+    },
+    {
+     "key": "연합뉴스",
+     "match": "연합뉴스",
+     "keyword": "연합뉴스",
+     "subtitle": null,
+     "metric": 976,
+     "url": "https://ko.wikipedia.org/wiki/%EC%97%B0%ED%95%A9%EB%89%B4%EC%8A%A4"
+    },
+    {
+     "key": "양만춘",
+     "match": "양만춘",
+     "keyword": "양만춘",
+     "subtitle": null,
+     "metric": 959,
+     "url": "https://ko.wikipedia.org/wiki/%EC%96%91%EB%A7%8C%EC%B6%98"
+    },
+    {
+     "key": "한지민",
+     "match": "한지민",
+     "keyword": "한지민",
+     "subtitle": null,
+     "metric": 926,
+     "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EC%A7%80%EB%AF%BC"
+    },
+    {
+     "key": "자위행위",
+     "match": "자위행위",
+     "keyword": "자위행위",
+     "subtitle": null,
+     "metric": 919,
+     "url": "https://ko.wikipedia.org/wiki/%EC%9E%90%EC%9C%84%ED%96%89%EC%9C%84"
+    },
+    {
+     "key": "원태인",
+     "match": "원태인",
+     "keyword": "원태인",
+     "subtitle": null,
+     "metric": 913,
+     "url": "https://ko.wikipedia.org/wiki/%EC%9B%90%ED%83%9C%EC%9D%B8"
+    },
+    {
+     "key": "자의왕후",
+     "match": "자의왕후",
+     "keyword": "자의왕후",
+     "subtitle": null,
+     "metric": 906,
+     "url": "https://ko.wikipedia.org/wiki/%EC%9E%90%EC%9D%98%EC%99%95%ED%9B%84"
+    },
+    {
+     "key": "음문",
+     "match": "음문",
+     "keyword": "음문",
+     "subtitle": null,
+     "metric": 869,
+     "url": "https://ko.wikipedia.org/wiki/%EC%9D%8C%EB%AC%B8"
+    },
+    {
+     "key": "dlsite",
+     "match": "dlsite",
+     "keyword": "DLsite",
+     "subtitle": null,
+     "metric": 863,
+     "url": "https://ko.wikipedia.org/wiki/DLsite"
+    },
+    {
+     "key": "전무송",
+     "match": "전무송",
+     "keyword": "전무송",
+     "subtitle": null,
+     "metric": 853,
+     "url": "https://ko.wikipedia.org/wiki/%EC%A0%84%EB%AC%B4%EC%86%A1"
+    },
+    {
+     "key": "비담의난",
+     "match": "비담의난",
+     "keyword": "비담의 난",
+     "subtitle": null,
+     "metric": 842,
+     "url": "https://ko.wikipedia.org/wiki/%EB%B9%84%EB%8B%B4%EC%9D%98_%EB%82%9C"
+    },
+    {
+     "key": "학교다녀왔습니다~드라마",
+     "match": "학교다녀왔습니다",
+     "keyword": "학교 다녀왔습니다",
+     "subtitle": "드라마",
+     "metric": 805,
+     "url": "https://ko.wikipedia.org/wiki/%ED%95%99%EA%B5%90_%EB%8B%A4%EB%85%80%EC%99%94%EC%8A%B5%EB%8B%88%EB%8B%A4_(%EB%93%9C%EB%9D%BC%EB%A7%88)"
+    },
+    {
+     "key": "김인문",
+     "match": "김인문",
+     "keyword": "김인문",
+     "subtitle": null,
+     "metric": 798,
+     "url": "https://ko.wikipedia.org/wiki/%EA%B9%80%EC%9D%B8%EB%AC%B8"
+    },
+    {
+     "key": "김서연~배우",
+     "match": "김서연",
+     "keyword": "김서연",
+     "subtitle": "배우",
+     "metric": 791,
+     "url": "https://ko.wikipedia.org/wiki/%EA%B9%80%EC%84%9C%EC%97%B0_(%EB%B0%B0%EC%9A%B0)"
+    },
+    {
+     "key": "선품공",
+     "match": "선품공",
+     "keyword": "선품공",
+     "subtitle": null,
+     "metric": 731,
+     "url": "https://ko.wikipedia.org/wiki/%EC%84%A0%ED%92%88%EA%B3%B5"
+    },
+    {
+     "key": "장동민",
+     "match": "장동민",
+     "keyword": "장동민",
+     "subtitle": null,
+     "metric": 723,
+     "url": "https://ko.wikipedia.org/wiki/%EC%9E%A5%EB%8F%99%EB%AF%BC"
+    },
+    {
+     "key": "이해욱~1968년",
+     "match": "이해욱",
+     "keyword": "이해욱",
+     "subtitle": "1968년",
+     "metric": 723,
+     "url": "https://ko.wikipedia.org/wiki/%EC%9D%B4%ED%95%B4%EC%9A%B1_(1968%EB%85%84)"
+    },
+    {
+     "key": "안시성",
+     "match": "안시성",
+     "keyword": "안시성",
+     "subtitle": null,
+     "metric": 707,
+     "url": "https://ko.wikipedia.org/wiki/%EC%95%88%EC%8B%9C%EC%84%B1"
+    },
+    {
+     "key": "구강성교",
+     "match": "구강성교",
+     "keyword": "구강성교",
+     "subtitle": null,
+     "metric": 698,
+     "url": "https://ko.wikipedia.org/wiki/%EA%B5%AC%EA%B0%95%EC%84%B1%EA%B5%90"
+    },
+    {
+     "key": "인간의음경",
+     "match": "인간의음경",
+     "keyword": "인간의 음경",
+     "subtitle": null,
+     "metric": 683,
+     "url": "https://ko.wikipedia.org/wiki/%EC%9D%B8%EA%B0%84%EC%9D%98_%EC%9D%8C%EA%B2%BD"
+    },
+    {
+     "key": "금지된여자",
+     "match": "금지된여자",
+     "keyword": "금지된 여자",
+     "subtitle": null,
+     "metric": 669,
+     "url": "https://ko.wikipedia.org/wiki/%EA%B8%88%EC%A7%80%EB%90%9C_%EC%97%AC%EC%9E%90"
+    },
+    {
+     "key": "사정~생리학",
+     "match": "사정",
+     "keyword": "사정",
+     "subtitle": "생리학",
+     "metric": 653,
+     "url": "https://ko.wikipedia.org/wiki/%EC%82%AC%EC%A0%95_(%EC%83%9D%EB%A6%AC%ED%95%99)"
+    },
+    {
+     "key": "고려몽골전쟁",
+     "match": "고려몽골전쟁",
+     "keyword": "고려-몽골 전쟁",
+     "subtitle": null,
+     "metric": 634,
+     "url": "https://ko.wikipedia.org/wiki/%EA%B3%A0%EB%A0%A4-%EB%AA%BD%EA%B3%A8_%EC%A0%84%EC%9F%81"
+    },
+    {
+     "key": "김연경",
+     "match": "김연경",
+     "keyword": "김연경",
+     "subtitle": null,
+     "metric": 626,
+     "url": "https://ko.wikipedia.org/wiki/%EA%B9%80%EC%97%B0%EA%B2%BD"
+    },
+    {
+     "key": "인공지능",
+     "match": "인공지능",
+     "keyword": "인공지능",
+     "subtitle": null,
+     "metric": 625,
+     "url": "https://ko.wikipedia.org/wiki/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5"
+    },
+    {
+     "key": "한병기",
+     "match": "한병기",
+     "keyword": "한병기",
+     "subtitle": null,
+     "metric": 623,
+     "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EB%B3%91%EA%B8%B0"
+    },
+    {
+     "key": "커닐링구스",
+     "match": "커닐링구스",
+     "keyword": "커닐링구스",
+     "subtitle": null,
+     "metric": 622,
+     "url": "https://ko.wikipedia.org/wiki/%EC%BB%A4%EB%8B%90%EB%A7%81%EA%B5%AC%EC%8A%A4"
+    },
+    {
+     "key": "장원영",
+     "match": "장원영",
+     "keyword": "장원영",
+     "subtitle": null,
+     "metric": 617,
+     "url": "https://ko.wikipedia.org/wiki/%EC%9E%A5%EC%9B%90%EC%98%81"
+    },
+    {
+     "key": "조희대",
+     "match": "조희대",
+     "keyword": "조희대",
+     "subtitle": null,
+     "metric": 613,
+     "url": "https://ko.wikipedia.org/wiki/%EC%A1%B0%ED%9D%AC%EB%8C%80"
+    },
+    {
+     "key": "김법민",
+     "match": "김법민",
+     "keyword": "김법민",
+     "subtitle": null,
+     "metric": 606,
+     "url": "https://ko.wikipedia.org/wiki/%EA%B9%80%EB%B2%95%EB%AF%BC"
+    },
+    {
+     "key": "원희~가수",
+     "match": "원희",
+     "keyword": "원희",
+     "subtitle": "가수",
+     "metric": 604,
+     "url": "https://ko.wikipedia.org/wiki/%EC%9B%90%ED%9D%AC_(%EA%B0%80%EC%88%98)"
+    },
+    {
+     "key": "하지원",
+     "match": "하지원",
+     "keyword": "하지원",
+     "subtitle": null,
+     "metric": 595,
+     "url": "https://ko.wikipedia.org/wiki/%ED%95%98%EC%A7%80%EC%9B%90"
+    },
+    {
+     "key": "서울특별시",
+     "match": "서울특별시",
+     "keyword": "서울특별시",
+     "subtitle": null,
+     "metric": 592,
+     "url": "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C"
+    },
+    {
+     "key": "엘니뇨",
+     "match": "엘니뇨",
+     "keyword": "엘니뇨",
+     "subtitle": null,
+     "metric": 590,
+     "url": "https://ko.wikipedia.org/wiki/%EC%97%98%EB%8B%88%EB%87%A8"
+    },
+    {
+     "key": "고려",
+     "match": "고려",
+     "keyword": "고려",
+     "subtitle": null,
+     "metric": 588,
+     "url": "https://ko.wikipedia.org/wiki/%EA%B3%A0%EB%A0%A4"
+    },
+    {
+     "key": "진선규",
+     "match": "진선규",
+     "keyword": "진선규",
+     "subtitle": null,
+     "metric": 585,
+     "url": "https://ko.wikipedia.org/wiki/%EC%A7%84%EC%84%A0%EA%B7%9C"
+    },
+    {
+     "key": "권해효",
+     "match": "권해효",
+     "keyword": "권해효",
+     "subtitle": null,
+     "metric": 579,
+     "url": "https://ko.wikipedia.org/wiki/%EA%B6%8C%ED%95%B4%ED%9A%A8"
+    },
+    {
+     "key": "남경필",
+     "match": "남경필",
+     "keyword": "남경필",
+     "subtitle": null,
+     "metric": 564,
+     "url": "https://ko.wikipedia.org/wiki/%EB%82%A8%EA%B2%BD%ED%95%84"
+    },
+    {
+     "key": "여성의생식기관",
+     "match": "여성의생식기관",
+     "keyword": "여성의 생식 기관",
+     "subtitle": null,
+     "metric": 564,
+     "url": "https://ko.wikipedia.org/wiki/%EC%97%AC%EC%84%B1%EC%9D%98_%EC%83%9D%EC%8B%9D_%EA%B8%B0%EA%B4%80"
+    },
+    {
+     "key": "ynb엔터테인먼트",
+     "match": "ynb엔터테인먼트",
+     "keyword": "YNB 엔터테인먼트",
+     "subtitle": null,
+     "metric": 563,
+     "url": "https://ko.wikipedia.org/wiki/YNB_%EC%97%94%ED%84%B0%ED%85%8C%EC%9D%B8%EB%A8%BC%ED%8A%B8"
+    },
+    {
+     "key": "제암리학살사건",
+     "match": "제암리학살사건",
+     "keyword": "제암리 학살 사건",
+     "subtitle": null,
+     "metric": 563,
+     "url": "https://ko.wikipedia.org/wiki/%EC%A0%9C%EC%95%94%EB%A6%AC_%ED%95%99%EC%82%B4_%EC%82%AC%EA%B1%B4"
+    },
+    {
+     "key": "안시성전투",
+     "match": "안시성전투",
+     "keyword": "안시성 전투",
+     "subtitle": null,
+     "metric": 554,
+     "url": "https://ko.wikipedia.org/wiki/%EC%95%88%EC%8B%9C%EC%84%B1_%EC%A0%84%ED%88%AC"
+    },
+    {
+     "key": "홍창기",
+     "match": "홍창기",
+     "keyword": "홍창기",
+     "subtitle": null,
+     "metric": 546,
+     "url": "https://ko.wikipedia.org/wiki/%ED%99%8D%EC%B0%BD%EA%B8%B0"
+    },
+    {
+     "key": "대음순",
+     "match": "대음순",
+     "keyword": "대음순",
+     "subtitle": null,
+     "metric": 544,
+     "url": "https://ko.wikipedia.org/wiki/%EB%8C%80%EC%9D%8C%EC%88%9C"
+    },
+    {
+     "key": "신문왕",
+     "match": "신문왕",
+     "keyword": "신문왕",
+     "subtitle": null,
+     "metric": 540,
+     "url": "https://ko.wikipedia.org/wiki/%EC%8B%A0%EB%AC%B8%EC%99%95"
+    },
+    {
+     "key": "도끼~가수",
+     "match": "도끼",
+     "keyword": "도끼",
+     "subtitle": "가수",
+     "metric": 526,
+     "url": "https://ko.wikipedia.org/wiki/%EB%8F%84%EB%81%BC_(%EA%B0%80%EC%88%98)"
+    },
+    {
+     "key": "펠라티오",
+     "match": "펠라티오",
+     "keyword": "펠라티오",
+     "subtitle": null,
+     "metric": 526,
+     "url": "https://ko.wikipedia.org/wiki/%ED%8E%A0%EB%9D%BC%ED%8B%B0%EC%98%A4"
+    },
+    {
+     "key": "욕망의덫",
+     "match": "욕망의덫",
+     "keyword": "욕망의 덫",
+     "subtitle": null,
+     "metric": 520,
+     "url": "https://ko.wikipedia.org/wiki/%EC%9A%95%EB%A7%9D%EC%9D%98_%EB%8D%AB"
+    },
+    {
+     "key": "911테러",
+     "match": "911테러",
+     "keyword": "9·11 테러",
+     "subtitle": null,
+     "metric": 519,
+     "url": "https://ko.wikipedia.org/wiki/9%C2%B711_%ED%85%8C%EB%9F%AC"
+    },
+    {
+     "key": "채령~가수",
+     "match": "채령",
+     "keyword": "채령",
+     "subtitle": "가수",
+     "metric": 516,
+     "url": "https://ko.wikipedia.org/wiki/%EC%B1%84%EB%A0%B9_(%EA%B0%80%EC%88%98)"
+    },
+    {
+     "key": "리센느",
+     "match": "리센느",
+     "keyword": "리센느",
+     "subtitle": null,
+     "metric": 512,
+     "url": "https://ko.wikipedia.org/wiki/%EB%A6%AC%EC%84%BC%EB%8A%90"
+    },
+    {
+     "key": "나혜석",
+     "match": "나혜석",
+     "keyword": "나혜석",
+     "subtitle": null,
+     "metric": 510,
+     "url": "https://ko.wikipedia.org/wiki/%EB%82%98%ED%98%9C%EC%84%9D"
+    },
+    {
+     "key": "베스티",
+     "match": "베스티",
+     "keyword": "베스티",
+     "subtitle": null,
+     "metric": 503,
+     "url": "https://ko.wikipedia.org/wiki/%EB%B2%A0%EC%8A%A4%ED%8B%B0"
+    },
+    {
+     "key": "정우연~배우",
+     "match": "정우연",
+     "keyword": "정우연",
+     "subtitle": "배우",
+     "metric": 498,
+     "url": "https://ko.wikipedia.org/wiki/%EC%A0%95%EC%9A%B0%EC%97%B0_(%EB%B0%B0%EC%9A%B0)"
+    },
+    {
+     "key": "조진웅",
+     "match": "조진웅",
+     "keyword": "조진웅",
+     "subtitle": null,
+     "metric": 495,
+     "url": "https://ko.wikipedia.org/wiki/%EC%A1%B0%EC%A7%84%EC%9B%85"
+    },
+    {
+     "key": "배유나",
+     "match": "배유나",
+     "keyword": "배유나",
+     "subtitle": null,
+     "metric": 494,
+     "url": "https://ko.wikipedia.org/wiki/%EB%B0%B0%EC%9C%A0%EB%82%98"
+    },
+    {
+     "key": "박보영",
+     "match": "박보영",
+     "keyword": "박보영",
+     "subtitle": null,
+     "metric": 493,
+     "url": "https://ko.wikipedia.org/wiki/%EB%B0%95%EB%B3%B4%EC%98%81"
+    },
+    {
+     "key": "박보검",
+     "match": "박보검",
+     "keyword": "박보검",
+     "subtitle": null,
+     "metric": 490,
+     "url": "https://ko.wikipedia.org/wiki/%EB%B0%95%EB%B3%B4%EA%B2%80"
+    },
+    {
+     "key": "정청래",
+     "match": "정청래",
+     "keyword": "정청래",
+     "subtitle": null,
+     "metric": 487,
+     "url": "https://ko.wikipedia.org/wiki/%EC%A0%95%EC%B2%AD%EB%9E%98"
+    },
+    {
+     "key": "안중근",
+     "match": "안중근",
+     "keyword": "안중근",
+     "subtitle": null,
+     "metric": 484,
+     "url": "https://ko.wikipedia.org/wiki/%EC%95%88%EC%A4%91%EA%B7%BC"
+    }
+   ],
+   "items": [
+    {
+     "key": "이호재~배우",
+     "match": "이호재",
+     "keyword": "이호재",
+     "subtitle": "배우",
+     "metric": 7686,
+     "url": "https://ko.wikipedia.org/wiki/%EC%9D%B4%ED%98%B8%EC%9E%AC_(%EB%B0%B0%EC%9A%B0)",
+     "metricText": "조회 7,686회",
+     "rank": 1,
+     "score": 100.0
+    },
+    {
+     "key": "오세훈",
+     "match": "오세훈",
+     "keyword": "오세훈",
+     "subtitle": null,
+     "metric": 4925,
+     "url": "https://ko.wikipedia.org/wiki/%EC%98%A4%EC%84%B8%ED%9B%88",
+     "metricText": "조회 4,925회",
+     "rank": 2,
+     "score": 98.0
+    },
+    {
+     "key": "알천",
+     "match": "알천",
+     "keyword": "알천",
+     "subtitle": null,
+     "metric": 4200,
+     "url": "https://ko.wikipedia.org/wiki/%EC%95%8C%EC%B2%9C",
+     "metricText": "조회 4,200회",
+     "rank": 3,
+     "score": 96.0
+    },
+    {
+     "key": "수현~배우",
+     "match": "수현",
+     "keyword": "수현",
+     "subtitle": "배우",
+     "metric": 3282,
+     "url": "https://ko.wikipedia.org/wiki/%EC%88%98%ED%98%84_(%EB%B0%B0%EC%9A%B0)",
+     "metricText": "조회 3,282회",
+     "rank": 4,
+     "score": 94.0
+    },
+    {
+     "key": "설인귀",
+     "match": "설인귀",
+     "keyword": "설인귀",
+     "subtitle": null,
+     "metric": 3141,
+     "url": "https://ko.wikipedia.org/wiki/%EC%84%A4%EC%9D%B8%EA%B7%80",
+     "metricText": "조회 3,141회",
+     "rank": 5,
+     "score": 92.0
+    },
+    {
+     "key": "홀로코스트",
+     "match": "홀로코스트",
+     "keyword": "홀로코스트",
+     "subtitle": null,
+     "metric": 2759,
+     "url": "https://ko.wikipedia.org/wiki/%ED%99%80%EB%A1%9C%EC%BD%94%EC%8A%A4%ED%8A%B8",
+     "metricText": "조회 2,759회",
+     "rank": 6,
+     "score": 90.0
+    },
+    {
+     "key": "당태종",
+     "match": "당태종",
+     "keyword": "당 태종",
+     "subtitle": null,
+     "metric": 1721,
+     "url": "https://ko.wikipedia.org/wiki/%EB%8B%B9_%ED%83%9C%EC%A2%85",
+     "metricText": "조회 1,721회",
+     "rank": 7,
+     "score": 88.0
+    },
+    {
+     "key": "신의구슬",
+     "match": "신의구슬",
+     "keyword": "신의 구슬",
+     "subtitle": null,
+     "metric": 1684,
+     "url": "https://ko.wikipedia.org/wiki/%EC%8B%A0%EC%9D%98_%EA%B5%AC%EC%8A%AC",
+     "metricText": "조회 1,684회",
+     "rank": 8,
+     "score": 86.0
+    },
+    {
+     "key": "김소은",
+     "match": "김소은",
+     "keyword": "김소은",
+     "subtitle": null,
+     "metric": 1397,
+     "url": "https://ko.wikipedia.org/wiki/%EA%B9%80%EC%86%8C%EC%9D%80",
+     "metricText": "조회 1,397회",
+     "rank": 9,
+     "score": 84.0
+    },
+    {
+     "key": "서은수",
+     "match": "서은수",
+     "keyword": "서은수",
+     "subtitle": null,
+     "metric": 1295,
+     "url": "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9D%80%EC%88%98",
+     "metricText": "조회 1,295회",
+     "rank": 10,
+     "score": 82.0
+    },
+    {
+     "key": "김장훈",
+     "match": "김장훈",
+     "keyword": "김장훈",
+     "subtitle": null,
+     "metric": 1260,
+     "url": "https://ko.wikipedia.org/wiki/%EA%B9%80%EC%9E%A5%ED%9B%88",
+     "metricText": "조회 1,260회",
+     "rank": 11,
+     "score": 80.0
+    },
+    {
+     "key": "고연무",
+     "match": "고연무",
+     "keyword": "고연무",
+     "subtitle": null,
+     "metric": 1210,
+     "url": "https://ko.wikipedia.org/wiki/%EA%B3%A0%EC%97%B0%EB%AC%B4",
+     "metricText": "조회 1,210회",
+     "rank": 12,
+     "score": 78.0
+    },
+    {
+     "key": "배현진",
+     "match": "배현진",
+     "keyword": "배현진",
+     "subtitle": null,
+     "metric": 1192,
+     "url": "https://ko.wikipedia.org/wiki/%EB%B0%B0%ED%98%84%EC%A7%84",
+     "metricText": "조회 1,192회",
+     "rank": 13,
+     "score": 76.0
+    },
+    {
+     "key": "기프트~드라마",
+     "match": "기프트",
+     "keyword": "기프트",
+     "subtitle": "드라마",
+     "metric": 1115,
+     "url": "https://ko.wikipedia.org/wiki/%EA%B8%B0%ED%94%84%ED%8A%B8_(%EB%93%9C%EB%9D%BC%EB%A7%88)",
+     "metricText": "조회 1,115회",
+     "rank": 14,
+     "score": 74.0
+    },
+    {
+     "key": "구자욱",
+     "match": "구자욱",
+     "keyword": "구자욱",
+     "subtitle": null,
+     "metric": 1075,
+     "url": "https://ko.wikipedia.org/wiki/%EA%B5%AC%EC%9E%90%EC%9A%B1",
+     "metricText": "조회 1,075회",
+     "rank": 15,
+     "score": 72.0
+    },
+    {
+     "key": "굿파트너2",
+     "match": "굿파트너2",
+     "keyword": "굿파트너 2",
+     "subtitle": null,
+     "metric": 1030,
+     "url": "https://ko.wikipedia.org/wiki/%EA%B5%BF%ED%8C%8C%ED%8A%B8%EB%84%88_2",
+     "metricText": "조회 1,030회",
+     "rank": 16,
+     "score": 70.0
+    },
+    {
+     "key": "김진주~신라",
+     "match": "김진주",
+     "keyword": "김진주",
+     "subtitle": "신라",
+     "metric": 1020,
+     "url": "https://ko.wikipedia.org/wiki/%EA%B9%80%EC%A7%84%EC%A3%BC_(%EC%8B%A0%EB%9D%BC)",
+     "metricText": "조회 1,020회",
+     "rank": 17,
+     "score": 68.0
+    },
+    {
+     "key": "양만춘",
+     "match": "양만춘",
+     "keyword": "양만춘",
+     "subtitle": null,
+     "metric": 959,
+     "url": "https://ko.wikipedia.org/wiki/%EC%96%91%EB%A7%8C%EC%B6%98",
+     "metricText": "조회 959회",
+     "rank": 18,
+     "score": 66.0
+    },
+    {
+     "key": "한지민",
+     "match": "한지민",
+     "keyword": "한지민",
+     "subtitle": null,
+     "metric": 926,
+     "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EC%A7%80%EB%AF%BC",
+     "metricText": "조회 926회",
+     "rank": 19,
+     "score": 64.0
+    },
+    {
+     "key": "원태인",
+     "match": "원태인",
+     "keyword": "원태인",
+     "subtitle": null,
+     "metric": 913,
+     "url": "https://ko.wikipedia.org/wiki/%EC%9B%90%ED%83%9C%EC%9D%B8",
+     "metricText": "조회 913회",
+     "rank": 20,
+     "score": 62.0
+    },
+    {
+     "key": "자의왕후",
+     "match": "자의왕후",
+     "keyword": "자의왕후",
+     "subtitle": null,
+     "metric": 906,
+     "url": "https://ko.wikipedia.org/wiki/%EC%9E%90%EC%9D%98%EC%99%95%ED%9B%84",
+     "metricText": "조회 906회",
+     "rank": 21,
+     "score": 60.0
+    },
+    {
+     "key": "전무송",
+     "match": "전무송",
+     "keyword": "전무송",
+     "subtitle": null,
+     "metric": 853,
+     "url": "https://ko.wikipedia.org/wiki/%EC%A0%84%EB%AC%B4%EC%86%A1",
+     "metricText": "조회 853회",
+     "rank": 22,
+     "score": 58.0
+    },
+    {
+     "key": "비담의난",
+     "match": "비담의난",
+     "keyword": "비담의 난",
+     "subtitle": null,
+     "metric": 842,
+     "url": "https://ko.wikipedia.org/wiki/%EB%B9%84%EB%8B%B4%EC%9D%98_%EB%82%9C",
+     "metricText": "조회 842회",
+     "rank": 23,
+     "score": 56.0
+    },
+    {
+     "key": "학교다녀왔습니다~드라마",
+     "match": "학교다녀왔습니다",
+     "keyword": "학교 다녀왔습니다",
+     "subtitle": "드라마",
+     "metric": 805,
+     "url": "https://ko.wikipedia.org/wiki/%ED%95%99%EA%B5%90_%EB%8B%A4%EB%85%80%EC%99%94%EC%8A%B5%EB%8B%88%EB%8B%A4_(%EB%93%9C%EB%9D%BC%EB%A7%88)",
+     "metricText": "조회 805회",
+     "rank": 24,
+     "score": 54.0
+    },
+    {
+     "key": "김인문",
+     "match": "김인문",
+     "keyword": "김인문",
+     "subtitle": null,
+     "metric": 798,
+     "url": "https://ko.wikipedia.org/wiki/%EA%B9%80%EC%9D%B8%EB%AC%B8",
+     "metricText": "조회 798회",
+     "rank": 25,
+     "score": 52.0
+    },
+    {
+     "key": "김서연~배우",
+     "match": "김서연",
+     "keyword": "김서연",
+     "subtitle": "배우",
+     "metric": 791,
+     "url": "https://ko.wikipedia.org/wiki/%EA%B9%80%EC%84%9C%EC%97%B0_(%EB%B0%B0%EC%9A%B0)",
+     "metricText": "조회 791회",
+     "rank": 26,
+     "score": 50.0
+    },
+    {
+     "key": "선품공",
+     "match": "선품공",
+     "keyword": "선품공",
+     "subtitle": null,
+     "metric": 731,
+     "url": "https://ko.wikipedia.org/wiki/%EC%84%A0%ED%92%88%EA%B3%B5",
+     "metricText": "조회 731회",
+     "rank": 27,
+     "score": 48.0
+    },
+    {
+     "key": "장동민",
+     "match": "장동민",
+     "keyword": "장동민",
+     "subtitle": null,
+     "metric": 723,
+     "url": "https://ko.wikipedia.org/wiki/%EC%9E%A5%EB%8F%99%EB%AF%BC",
+     "metricText": "조회 723회",
+     "rank": 28,
+     "score": 46.0
+    },
+    {
+     "key": "안시성",
+     "match": "안시성",
+     "keyword": "안시성",
+     "subtitle": null,
+     "metric": 707,
+     "url": "https://ko.wikipedia.org/wiki/%EC%95%88%EC%8B%9C%EC%84%B1",
+     "metricText": "조회 707회",
+     "rank": 29,
+     "score": 44.0
+    },
+    {
+     "key": "고려몽골전쟁",
+     "match": "고려몽골전쟁",
+     "keyword": "고려-몽골 전쟁",
+     "subtitle": null,
+     "metric": 634,
+     "url": "https://ko.wikipedia.org/wiki/%EA%B3%A0%EB%A0%A4-%EB%AA%BD%EA%B3%A8_%EC%A0%84%EC%9F%81",
+     "metricText": "조회 634회",
+     "rank": 30,
+     "score": 42.0
+    },
+    {
+     "key": "김연경",
+     "match": "김연경",
+     "keyword": "김연경",
+     "subtitle": null,
+     "metric": 626,
+     "url": "https://ko.wikipedia.org/wiki/%EA%B9%80%EC%97%B0%EA%B2%BD",
+     "metricText": "조회 626회",
+     "rank": 31,
+     "score": 40.0
+    },
+    {
+     "key": "한병기",
+     "match": "한병기",
+     "keyword": "한병기",
+     "subtitle": null,
+     "metric": 623,
+     "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EB%B3%91%EA%B8%B0",
+     "metricText": "조회 623회",
+     "rank": 32,
+     "score": 38.0
+    },
+    {
+     "key": "커닐링구스",
+     "match": "커닐링구스",
+     "keyword": "커닐링구스",
+     "subtitle": null,
+     "metric": 622,
+     "url": "https://ko.wikipedia.org/wiki/%EC%BB%A4%EB%8B%90%EB%A7%81%EA%B5%AC%EC%8A%A4",
+     "metricText": "조회 622회",
+     "rank": 33,
+     "score": 36.0
+    },
+    {
+     "key": "장원영",
+     "match": "장원영",
+     "keyword": "장원영",
+     "subtitle": null,
+     "metric": 617,
+     "url": "https://ko.wikipedia.org/wiki/%EC%9E%A5%EC%9B%90%EC%98%81",
+     "metricText": "조회 617회",
+     "rank": 34,
+     "score": 34.0
+    },
+    {
+     "key": "김법민",
+     "match": "김법민",
+     "keyword": "김법민",
+     "subtitle": null,
+     "metric": 606,
+     "url": "https://ko.wikipedia.org/wiki/%EA%B9%80%EB%B2%95%EB%AF%BC",
+     "metricText": "조회 606회",
+     "rank": 35,
+     "score": 32.0
+    },
+    {
+     "key": "원희~가수",
+     "match": "원희",
+     "keyword": "원희",
+     "subtitle": "가수",
+     "metric": 604,
+     "url": "https://ko.wikipedia.org/wiki/%EC%9B%90%ED%9D%AC_(%EA%B0%80%EC%88%98)",
+     "metricText": "조회 604회",
+     "rank": 36,
+     "score": 30.0
+    },
+    {
+     "key": "하지원",
+     "match": "하지원",
+     "keyword": "하지원",
+     "subtitle": null,
+     "metric": 595,
+     "url": "https://ko.wikipedia.org/wiki/%ED%95%98%EC%A7%80%EC%9B%90",
+     "metricText": "조회 595회",
+     "rank": 37,
+     "score": 28.0
+    },
+    {
+     "key": "엘니뇨",
+     "match": "엘니뇨",
+     "keyword": "엘니뇨",
+     "subtitle": null,
+     "metric": 590,
+     "url": "https://ko.wikipedia.org/wiki/%EC%97%98%EB%8B%88%EB%87%A8",
+     "metricText": "조회 590회",
+     "rank": 38,
+     "score": 26.0
+    },
+    {
+     "key": "고려",
+     "match": "고려",
+     "keyword": "고려",
+     "subtitle": null,
+     "metric": 588,
+     "url": "https://ko.wikipedia.org/wiki/%EA%B3%A0%EB%A0%A4",
+     "metricText": "조회 588회",
+     "rank": 39,
+     "score": 24.0
+    },
+    {
+     "key": "진선규",
+     "match": "진선규",
+     "keyword": "진선규",
+     "subtitle": null,
+     "metric": 585,
+     "url": "https://ko.wikipedia.org/wiki/%EC%A7%84%EC%84%A0%EA%B7%9C",
+     "metricText": "조회 585회",
+     "rank": 40,
+     "score": 22.0
+    },
+    {
+     "key": "권해효",
+     "match": "권해효",
+     "keyword": "권해효",
+     "subtitle": null,
+     "metric": 579,
+     "url": "https://ko.wikipedia.org/wiki/%EA%B6%8C%ED%95%B4%ED%9A%A8",
+     "metricText": "조회 579회",
+     "rank": 41,
+     "score": 20.0
+    },
+    {
+     "key": "남경필",
+     "match": "남경필",
+     "keyword": "남경필",
+     "subtitle": null,
+     "metric": 564,
+     "url": "https://ko.wikipedia.org/wiki/%EB%82%A8%EA%B2%BD%ED%95%84",
+     "metricText": "조회 564회",
+     "rank": 42,
+     "score": 18.0
+    },
+    {
+     "key": "ynb엔터테인먼트",
+     "match": "ynb엔터테인먼트",
+     "keyword": "YNB 엔터테인먼트",
+     "subtitle": null,
+     "metric": 563,
+     "url": "https://ko.wikipedia.org/wiki/YNB_%EC%97%94%ED%84%B0%ED%85%8C%EC%9D%B8%EB%A8%BC%ED%8A%B8",
+     "metricText": "조회 563회",
+     "rank": 43,
+     "score": 16.0
+    },
+    {
+     "key": "제암리학살사건",
+     "match": "제암리학살사건",
+     "keyword": "제암리 학살 사건",
+     "subtitle": null,
+     "metric": 563,
+     "url": "https://ko.wikipedia.org/wiki/%EC%A0%9C%EC%95%94%EB%A6%AC_%ED%95%99%EC%82%B4_%EC%82%AC%EA%B1%B4",
+     "metricText": "조회 563회",
+     "rank": 44,
+     "score": 14.0
+    },
+    {
+     "key": "안시성전투",
+     "match": "안시성전투",
+     "keyword": "안시성 전투",
+     "subtitle": null,
+     "metric": 554,
+     "url": "https://ko.wikipedia.org/wiki/%EC%95%88%EC%8B%9C%EC%84%B1_%EC%A0%84%ED%88%AC",
+     "metricText": "조회 554회",
+     "rank": 45,
+     "score": 12.0
+    },
+    {
+     "key": "홍창기",
+     "match": "홍창기",
+     "keyword": "홍창기",
+     "subtitle": null,
+     "metric": 546,
+     "url": "https://ko.wikipedia.org/wiki/%ED%99%8D%EC%B0%BD%EA%B8%B0",
+     "metricText": "조회 546회",
+     "rank": 46,
+     "score": 10.0
+    },
+    {
+     "key": "신문왕",
+     "match": "신문왕",
+     "keyword": "신문왕",
+     "subtitle": null,
+     "metric": 540,
+     "url": "https://ko.wikipedia.org/wiki/%EC%8B%A0%EB%AC%B8%EC%99%95",
+     "metricText": "조회 540회",
+     "rank": 47,
+     "score": 8.0
+    },
+    {
+     "key": "도끼~가수",
+     "match": "도끼",
+     "keyword": "도끼",
+     "subtitle": "가수",
+     "metric": 526,
+     "url": "https://ko.wikipedia.org/wiki/%EB%8F%84%EB%81%BC_(%EA%B0%80%EC%88%98)",
+     "metricText": "조회 526회",
+     "rank": 48,
+     "score": 6.0
+    },
+    {
+     "key": "펠라티오",
+     "match": "펠라티오",
+     "keyword": "펠라티오",
+     "subtitle": null,
+     "metric": 526,
+     "url": "https://ko.wikipedia.org/wiki/%ED%8E%A0%EB%9D%BC%ED%8B%B0%EC%98%A4",
+     "metricText": "조회 526회",
+     "rank": 49,
+     "score": 4.0
+    },
+    {
+     "key": "채령~가수",
+     "match": "채령",
+     "keyword": "채령",
+     "subtitle": "가수",
+     "metric": 516,
+     "url": "https://ko.wikipedia.org/wiki/%EC%B1%84%EB%A0%B9_(%EA%B0%80%EC%88%98)",
+     "metricText": "조회 516회",
+     "rank": 50,
+     "score": 2.0
+    }
+   ],
+   "excluded": [
+    "문화방송",
+    "한국방송공사",
+    "한준호",
+    "한국교육방송공사",
+    "비담",
+    "문무왕",
+    "태종무열왕",
+    "사랑이 온다",
+    "박진영",
+    "연개소문",
+    "문무",
+    "대한민국",
+    "인스타그램",
+    "강혜연",
+    "강금실",
+    "김유정",
+    "김유신",
+    "5·18 광주 민주화 운동",
+    "성교",
+    "100일의 거짓말",
+    "김현주",
+    "여성 사정",
+    "성교 체위",
+    "젠슨 황",
+    "연합뉴스",
+    "자위행위",
+    "음문",
+    "DLsite",
+    "이해욱",
+    "구강성교",
+    "인간의 음경",
+    "금지된 여자",
+    "사정",
+    "인공지능",
+    "조희대",
+    "서울특별시",
+    "여성의 생식 기관",
+    "대음순",
+    "욕망의 덫",
+    "9·11 테러",
+    "리센느",
+    "안중근"
+   ],
+   "note": "최근 14일 중 60% 이상 상위권이던 상시 인기 문서 42건 제외"
+  }
+ ],
+ "start": "2026-12-06",
+ "end": "2026-12-06",
+ "days": [
+  "2026-12-06"
+ ],
+ "combined": [
+  {
+   "key": "이호재",
+   "keyword": "이호재",
+   "score": 50.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 1,
+     "score": 100.0,
+     "contribution": 50.0
+    }
+   ],
+   "rank": 1,
+   "prevRank": 3
+  },
+  {
+   "key": "오세훈",
+   "keyword": "오세훈",
+   "score": 49.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 2,
+     "score": 98.0,
+     "contribution": 49.0
+    }
+   ],
+   "rank": 2,
+   "prevRank": 20
+  },
+  {
+   "key": "알천",
+   "keyword": "알천",
+   "score": 48.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 3,
+     "score": 96.0,
+     "contribution": 48.0
+    }
+   ],
+   "rank": 3,
+   "prevRank": null
+  },
+  {
+   "key": "수현",
+   "keyword": "수현",
+   "score": 47.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 4,
+     "score": 94.0,
+     "contribution": 47.0
+    }
+   ],
+   "rank": 4,
+   "prevRank": 7
+  },
+  {
+   "key": "설인귀",
+   "keyword": "설인귀",
+   "score": 46.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 5,
+     "score": 92.0,
+     "contribution": 46.0
+    }
+   ],
+   "rank": 5,
+   "prevRank": null
+  },
+  {
+   "key": "홀로코스트",
+   "keyword": "홀로코스트",
+   "score": 45.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 6,
+     "score": 90.0,
+     "contribution": 45.0
+    }
+   ],
+   "rank": 6,
+   "prevRank": 2
+  },
+  {
+   "key": "당태종",
+   "keyword": "당 태종",
+   "score": 44.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 7,
+     "score": 88.0,
+     "contribution": 44.0
+    }
+   ],
+   "rank": 7,
+   "prevRank": 9
+  },
+  {
+   "key": "신의구슬",
+   "keyword": "신의 구슬",
+   "score": 43.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 8,
+     "score": 86.0,
+     "contribution": 43.0
+    }
+   ],
+   "rank": 8,
+   "prevRank": 6
+  },
+  {
+   "key": "김소은",
+   "keyword": "김소은",
+   "score": 42.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 9,
+     "score": 84.0,
+     "contribution": 42.0
+    }
+   ],
+   "rank": 9,
+   "prevRank": 4
+  },
+  {
+   "key": "서은수",
+   "keyword": "서은수",
+   "score": 41.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 10,
+     "score": 82.0,
+     "contribution": 41.0
+    }
+   ],
+   "rank": 10,
+   "prevRank": null
+  },
+  {
+   "key": "김장훈",
+   "keyword": "김장훈",
+   "score": 40.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 11,
+     "score": 80.0,
+     "contribution": 40.0
+    }
+   ],
+   "rank": 11,
+   "prevRank": null
+  },
+  {
+   "key": "고연무",
+   "keyword": "고연무",
+   "score": 39.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 12,
+     "score": 78.0,
+     "contribution": 39.0
+    }
+   ],
+   "rank": 12,
+   "prevRank": null
+  },
+  {
+   "key": "배현진",
+   "keyword": "배현진",
+   "score": 38.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 13,
+     "score": 76.0,
+     "contribution": 38.0
+    }
+   ],
+   "rank": 13,
+   "prevRank": null
+  },
+  {
+   "key": "기프트",
+   "keyword": "기프트",
+   "score": 37.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 14,
+     "score": 74.0,
+     "contribution": 37.0
+    }
+   ],
+   "rank": 14,
+   "prevRank": 21
+  },
+  {
+   "key": "구자욱",
+   "keyword": "구자욱",
+   "score": 36.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 15,
+     "score": 72.0,
+     "contribution": 36.0
+    }
+   ],
+   "rank": 15,
+   "prevRank": 19
+  },
+  {
+   "key": "굿파트너2",
+   "keyword": "굿파트너 2",
+   "score": 35.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 16,
+     "score": 70.0,
+     "contribution": 35.0
+    }
+   ],
+   "rank": 16,
+   "prevRank": 11
+  },
+  {
+   "key": "김진주",
+   "keyword": "김진주",
+   "score": 34.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 17,
+     "score": 68.0,
+     "contribution": 34.0
+    }
+   ],
+   "rank": 17,
+   "prevRank": 42
+  },
+  {
+   "key": "양만춘",
+   "keyword": "양만춘",
+   "score": 33.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 18,
+     "score": 66.0,
+     "contribution": 33.0
+    }
+   ],
+   "rank": 18,
+   "prevRank": null
+  },
+  {
+   "key": "한지민",
+   "keyword": "한지민",
+   "score": 32.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 19,
+     "score": 64.0,
+     "contribution": 32.0
+    }
+   ],
+   "rank": 19,
+   "prevRank": 8
+  },
+  {
+   "key": "원태인",
+   "keyword": "원태인",
+   "score": 31.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 20,
+     "score": 62.0,
+     "contribution": 31.0
+    }
+   ],
+   "rank": 20,
+   "prevRank": 16
+  },
+  {
+   "key": "자의왕후",
+   "keyword": "자의왕후",
+   "score": 30.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 21,
+     "score": 60.0,
+     "contribution": 30.0
+    }
+   ],
+   "rank": 21,
+   "prevRank": null
+  },
+  {
+   "key": "전무송",
+   "keyword": "전무송",
+   "score": 29.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 22,
+     "score": 58.0,
+     "contribution": 29.0
+    }
+   ],
+   "rank": 22,
+   "prevRank": null
+  },
+  {
+   "key": "비담의난",
+   "keyword": "비담의 난",
+   "score": 28.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 23,
+     "score": 56.0,
+     "contribution": 28.0
+    }
+   ],
+   "rank": 23,
+   "prevRank": null
+  },
+  {
+   "key": "학교다녀왔습니다",
+   "keyword": "학교 다녀왔습니다",
+   "score": 27.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 24,
+     "score": 54.0,
+     "contribution": 27.0
+    }
+   ],
+   "rank": 24,
+   "prevRank": 23
+  },
+  {
+   "key": "김인문",
+   "keyword": "김인문",
+   "score": 26.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 25,
+     "score": 52.0,
+     "contribution": 26.0
+    }
+   ],
+   "rank": 25,
+   "prevRank": null
+  },
+  {
+   "key": "김서연",
+   "keyword": "김서연",
+   "score": 25.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 26,
+     "score": 50.0,
+     "contribution": 25.0
+    }
+   ],
+   "rank": 26,
+   "prevRank": null
+  },
+  {
+   "key": "선품공",
+   "keyword": "선품공",
+   "score": 24.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 27,
+     "score": 48.0,
+     "contribution": 24.0
+    }
+   ],
+   "rank": 27,
+   "prevRank": null
+  },
+  {
+   "key": "장동민",
+   "keyword": "장동민",
+   "score": 23.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 28,
+     "score": 46.0,
+     "contribution": 23.0
+    }
+   ],
+   "rank": 28,
+   "prevRank": null
+  },
+  {
+   "key": "안시성",
+   "keyword": "안시성",
+   "score": 22.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 29,
+     "score": 44.0,
+     "contribution": 22.0
+    }
+   ],
+   "rank": 29,
+   "prevRank": null
+  },
+  {
+   "key": "고려몽골전쟁",
+   "keyword": "고려-몽골 전쟁",
+   "score": 21.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 30,
+     "score": 42.0,
+     "contribution": 21.0
+    }
+   ],
+   "rank": 30,
+   "prevRank": null
+  },
+  {
+   "key": "김연경",
+   "keyword": "김연경",
+   "score": 20.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 31,
+     "score": 40.0,
+     "contribution": 20.0
+    }
+   ],
+   "rank": 31,
+   "prevRank": null
+  },
+  {
+   "key": "한병기",
+   "keyword": "한병기",
+   "score": 19.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 32,
+     "score": 38.0,
+     "contribution": 19.0
+    }
+   ],
+   "rank": 32,
+   "prevRank": null
+  },
+  {
+   "key": "커닐링구스",
+   "keyword": "커닐링구스",
+   "score": 18.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 33,
+     "score": 36.0,
+     "contribution": 18.0
+    }
+   ],
+   "rank": 33,
+   "prevRank": 22
+  },
+  {
+   "key": "장원영",
+   "keyword": "장원영",
+   "score": 17.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 34,
+     "score": 34.0,
+     "contribution": 17.0
+    }
+   ],
+   "rank": 34,
+   "prevRank": 46
+  },
+  {
+   "key": "김법민",
+   "keyword": "김법민",
+   "score": 16.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 35,
+     "score": 32.0,
+     "contribution": 16.0
+    }
+   ],
+   "rank": 35,
+   "prevRank": null
+  },
+  {
+   "key": "원희",
+   "keyword": "원희",
+   "score": 15.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 36,
+     "score": 30.0,
+     "contribution": 15.0
+    }
+   ],
+   "rank": 36,
+   "prevRank": null
+  },
+  {
+   "key": "하지원",
+   "keyword": "하지원",
+   "score": 14.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 37,
+     "score": 28.0,
+     "contribution": 14.0
+    }
+   ],
+   "rank": 37,
+   "prevRank": null
+  },
+  {
+   "key": "엘니뇨",
+   "keyword": "엘니뇨",
+   "score": 13.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 38,
+     "score": 26.0,
+     "contribution": 13.0
+    }
+   ],
+   "rank": 38,
+   "prevRank": null
+  },
+  {
+   "key": "고려",
+   "keyword": "고려",
+   "score": 12.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 39,
+     "score": 24.0,
+     "contribution": 12.0
+    }
+   ],
+   "rank": 39,
+   "prevRank": null
+  },
+  {
+   "key": "진선규",
+   "keyword": "진선규",
+   "score": 11.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 40,
+     "score": 22.0,
+     "contribution": 11.0
+    }
+   ],
+   "rank": 40,
+   "prevRank": 25
+  },
+  {
+   "key": "권해효",
+   "keyword": "권해효",
+   "score": 10.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 41,
+     "score": 20.0,
+     "contribution": 10.0
+    }
+   ],
+   "rank": 41,
+   "prevRank": null
+  },
+  {
+   "key": "남경필",
+   "keyword": "남경필",
+   "score": 9.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 42,
+     "score": 18.0,
+     "contribution": 9.0
+    }
+   ],
+   "rank": 42,
+   "prevRank": null
+  },
+  {
+   "key": "ynb엔터테인먼트",
+   "keyword": "YNB 엔터테인먼트",
+   "score": 8.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 43,
+     "score": 16.0,
+     "contribution": 8.0
+    }
+   ],
+   "rank": 43,
+   "prevRank": null
+  },
+  {
+   "key": "제암리학살사건",
+   "keyword": "제암리 학살 사건",
+   "score": 7.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 44,
+     "score": 14.0,
+     "contribution": 7.0
+    }
+   ],
+   "rank": 44,
+   "prevRank": 33
+  },
+  {
+   "key": "안시성전투",
+   "keyword": "안시성 전투",
+   "score": 6.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 45,
+     "score": 12.0,
+     "contribution": 6.0
+    }
+   ],
+   "rank": 45,
+   "prevRank": 30
+  },
+  {
+   "key": "홍창기",
+   "keyword": "홍창기",
+   "score": 5.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 46,
+     "score": 10.0,
+     "contribution": 5.0
+    }
+   ],
+   "rank": 46,
+   "prevRank": 43
+  },
+  {
+   "key": "신문왕",
+   "keyword": "신문왕",
+   "score": 4.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 47,
+     "score": 8.0,
+     "contribution": 4.0
+    }
+   ],
+   "rank": 47,
+   "prevRank": null
+  },
+  {
+   "key": "도끼",
+   "keyword": "도끼",
+   "score": 3.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 48,
+     "score": 6.0,
+     "contribution": 3.0
+    }
+   ],
+   "rank": 48,
+   "prevRank": null
+  },
+  {
+   "key": "펠라티오",
+   "keyword": "펠라티오",
+   "score": 2.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 49,
+     "score": 4.0,
+     "contribution": 2.0
+    }
+   ],
+   "rank": 49,
+   "prevRank": 32
+  },
+  {
+   "key": "채령",
+   "keyword": "채령",
+   "score": 1.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 50,
+     "score": 2.0,
+     "contribution": 1.0
+    }
+   ],
+   "rank": 50,
+   "prevRank": null
+  }
+ ],
+ "hasPrevious": true,
+ "isPartial": false,
+ "generatedAt": "2026-12-12T01:52:15Z"
+}

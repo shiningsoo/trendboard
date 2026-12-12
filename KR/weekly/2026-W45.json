@@ -1,0 +1,2323 @@
+{
+ "schemaVersion": 1,
+ "region": "KR",
+ "period": "weekly",
+ "key": "2026-W45",
+ "start": "2026-11-02",
+ "end": "2026-11-08",
+ "isPartial": false,
+ "generatedAt": "2026-12-12T01:52:15Z",
+ "days": [
+  "2026-11-07",
+  "2026-11-08"
+ ],
+ "partialDays": [],
+ "sources": [
+  {
+   "id": "google_trends",
+   "status": "missing",
+   "message": "2일 중 0일 수집",
+   "updatedAt": null,
+   "items": []
+  },
+  {
+   "id": "wikipedia",
+   "status": "ok",
+   "message": null,
+   "updatedAt": "2026-12-12T01:52:15Z",
+   "items": [
+    {
+     "key": "삼성라이온즈",
+     "match": "삼성라이온즈",
+     "keyword": "삼성 라이온즈",
+     "url": "https://ko.wikipedia.org/wiki/%EC%82%BC%EC%84%B1_%EB%9D%BC%EC%9D%B4%EC%98%A8%EC%A6%88",
+     "score": 97.0,
+     "bestRank": 1,
+     "days": 2,
+     "metric": 6709,
+     "metricText": "조회 누적 6,709회",
+     "rank": 1
+    },
+    {
+     "key": "이태성",
+     "match": "이태성",
+     "keyword": "이태성",
+     "url": "https://ko.wikipedia.org/wiki/%EC%9D%B4%ED%83%9C%EC%84%B1",
+     "score": 93.0,
+     "bestRank": 1,
+     "days": 2,
+     "metric": 3754,
+     "metricText": "조회 누적 3,754회",
+     "rank": 2
+    },
+    {
+     "key": "박진만",
+     "match": "박진만",
+     "keyword": "박진만",
+     "url": "https://ko.wikipedia.org/wiki/%EB%B0%95%EC%A7%84%EB%A7%8C",
+     "score": 89.0,
+     "bestRank": 3,
+     "days": 2,
+     "metric": 4584,
+     "metricText": "조회 누적 4,584회",
+     "rank": 3
+    },
+    {
+     "key": "사랑이온다~드라마",
+     "match": "사랑이온다",
+     "keyword": "사랑이 온다",
+     "subtitle": "드라마",
+     "url": "https://ko.wikipedia.org/wiki/%EC%82%AC%EB%9E%91%EC%9D%B4_%EC%98%A8%EB%8B%A4_(%EB%93%9C%EB%9D%BC%EB%A7%88)",
+     "score": 86.0,
+     "bestRank": 6,
+     "days": 2,
+     "metric": 2336,
+     "metricText": "조회 누적 2,336회",
+     "rank": 4
+    },
+    {
+     "key": "황우석",
+     "match": "황우석",
+     "keyword": "황우석",
+     "url": "https://ko.wikipedia.org/wiki/%ED%99%A9%EC%9A%B0%EC%84%9D",
+     "score": 83.0,
+     "bestRank": 7,
+     "days": 2,
+     "metric": 2660,
+     "metricText": "조회 누적 2,660회",
+     "rank": 5
+    },
+    {
+     "key": "kbo한국시리즈",
+     "match": "kbo한국시리즈",
+     "keyword": "KBO 한국시리즈",
+     "url": "https://ko.wikipedia.org/wiki/KBO_%ED%95%9C%EA%B5%AD%EC%8B%9C%EB%A6%AC%EC%A6%88",
+     "score": 80.0,
+     "bestRank": 9,
+     "days": 2,
+     "metric": 2323,
+     "metricText": "조회 누적 2,323회",
+     "rank": 6
+    },
+    {
+     "key": "강민호",
+     "match": "강민호",
+     "keyword": "강민호",
+     "url": "https://ko.wikipedia.org/wiki/%EA%B0%95%EB%AF%BC%ED%98%B8",
+     "score": 75.0,
+     "bestRank": 4,
+     "days": 2,
+     "metric": 4030,
+     "metricText": "조회 누적 4,030회",
+     "rank": 7
+    },
+    {
+     "key": "엘니뇨",
+     "match": "엘니뇨",
+     "keyword": "엘니뇨",
+     "url": "https://ko.wikipedia.org/wiki/%EC%97%98%EB%8B%88%EB%87%A8",
+     "score": 71.0,
+     "bestRank": 8,
+     "days": 2,
+     "metric": 1686,
+     "metricText": "조회 누적 1,686회",
+     "rank": 8
+    },
+    {
+     "key": "닥터x하얀마피아의시대",
+     "match": "닥터x하얀마피아의시대",
+     "keyword": "닥터X: 하얀 마피아의 시대",
+     "url": "https://ko.wikipedia.org/wiki/%EB%8B%A5%ED%84%B0X:_%ED%95%98%EC%96%80_%EB%A7%88%ED%94%BC%EC%95%84%EC%9D%98_%EC%8B%9C%EB%8C%80",
+     "score": 71.0,
+     "bestRank": 11,
+     "days": 2,
+     "metric": 1660,
+     "metricText": "조회 누적 1,660회",
+     "rank": 9
+    },
+    {
+     "key": "정우연~배우",
+     "match": "정우연",
+     "keyword": "정우연",
+     "subtitle": "배우",
+     "url": "https://ko.wikipedia.org/wiki/%EC%A0%95%EC%9A%B0%EC%97%B0_(%EB%B0%B0%EC%9A%B0)",
+     "score": 65.0,
+     "bestRank": 5,
+     "days": 2,
+     "metric": 1776,
+     "metricText": "조회 누적 1,776회",
+     "rank": 10
+    },
+    {
+     "key": "2026년한국시리즈",
+     "match": "2026년한국시리즈",
+     "keyword": "2026년 한국시리즈",
+     "url": "https://ko.wikipedia.org/wiki/2026%EB%85%84_%ED%95%9C%EA%B5%AD%EC%8B%9C%EB%A6%AC%EC%A6%88",
+     "score": 64.0,
+     "bestRank": 11,
+     "days": 2,
+     "metric": 1615,
+     "metricText": "조회 누적 1,615회",
+     "rank": 11
+    },
+    {
+     "key": "미나미~일본의가수",
+     "match": "미나미",
+     "keyword": "미나미",
+     "subtitle": "일본의 가수",
+     "url": "https://ko.wikipedia.org/wiki/%EB%AF%B8%EB%82%98%EB%AF%B8_(%EC%9D%BC%EB%B3%B8%EC%9D%98_%EA%B0%80%EC%88%98)",
+     "score": 63.0,
+     "bestRank": 19,
+     "days": 2,
+     "metric": 1414,
+     "metricText": "조회 누적 1,414회",
+     "rank": 12
+    },
+    {
+     "key": "구자욱",
+     "match": "구자욱",
+     "keyword": "구자욱",
+     "url": "https://ko.wikipedia.org/wiki/%EA%B5%AC%EC%9E%90%EC%9A%B1",
+     "score": 61.0,
+     "bestRank": 5,
+     "days": 2,
+     "metric": 3077,
+     "metricText": "조회 누적 3,077회",
+     "rank": 13
+    },
+    {
+     "key": "최형우~야구선수",
+     "match": "최형우",
+     "keyword": "최형우",
+     "subtitle": "야구 선수",
+     "url": "https://ko.wikipedia.org/wiki/%EC%B5%9C%ED%98%95%EC%9A%B0_(%EC%95%BC%EA%B5%AC_%EC%84%A0%EC%88%98)",
+     "score": 61.0,
+     "bestRank": 6,
+     "days": 2,
+     "metric": 2521,
+     "metricText": "조회 누적 2,521회",
+     "rank": 14
+    },
+    {
+     "key": "차예련",
+     "match": "차예련",
+     "keyword": "차예련",
+     "url": "https://ko.wikipedia.org/wiki/%EC%B0%A8%EC%98%88%EB%A0%A8",
+     "score": 61.0,
+     "bestRank": 17,
+     "days": 2,
+     "metric": 1496,
+     "metricText": "조회 누적 1,496회",
+     "rank": 15
+    },
+    {
+     "key": "b2b",
+     "match": "b2b",
+     "keyword": "B2B",
+     "url": "https://ko.wikipedia.org/wiki/B2B",
+     "score": 53.0,
+     "bestRank": 15,
+     "days": 2,
+     "metric": 1419,
+     "metricText": "조회 누적 1,419회",
+     "rank": 16
+    },
+    {
+     "key": "김태연~배우",
+     "match": "김태연",
+     "keyword": "김태연",
+     "subtitle": "배우",
+     "url": "https://ko.wikipedia.org/wiki/%EA%B9%80%ED%83%9C%EC%97%B0_(%EB%B0%B0%EC%9A%B0)",
+     "score": 49.0,
+     "bestRank": 2,
+     "days": 1,
+     "metric": 4547,
+     "metricText": "조회 누적 4,547회",
+     "rank": 17
+    },
+    {
+     "key": "이재희~야구선수",
+     "match": "이재희",
+     "keyword": "이재희",
+     "subtitle": "야구 선수",
+     "url": "https://ko.wikipedia.org/wiki/%EC%9D%B4%EC%9E%AC%ED%9D%AC_(%EC%95%BC%EA%B5%AC_%EC%84%A0%EC%88%98)",
+     "score": 49.0,
+     "bestRank": 2,
+     "days": 1,
+     "metric": 2051,
+     "metricText": "조회 누적 2,051회",
+     "rank": 18
+    },
+    {
+     "key": "라이어~2026년드라마",
+     "match": "라이어",
+     "keyword": "라이어",
+     "subtitle": "2026년 드라마",
+     "url": "https://ko.wikipedia.org/wiki/%EB%9D%BC%EC%9D%B4%EC%96%B4_(2026%EB%85%84_%EB%93%9C%EB%9D%BC%EB%A7%88)",
+     "score": 48.0,
+     "bestRank": 3,
+     "days": 1,
+     "metric": 1684,
+     "metricText": "조회 누적 1,684회",
+     "rank": 19
+    },
+    {
+     "key": "최불암",
+     "match": "최불암",
+     "keyword": "최불암",
+     "url": "https://ko.wikipedia.org/wiki/%EC%B5%9C%EB%B6%88%EC%95%94",
+     "score": 47.0,
+     "bestRank": 24,
+     "days": 2,
+     "metric": 1141,
+     "metricText": "조회 누적 1,141회",
+     "rank": 20
+    },
+    {
+     "key": "조진웅",
+     "match": "조진웅",
+     "keyword": "조진웅",
+     "url": "https://ko.wikipedia.org/wiki/%EC%A1%B0%EC%A7%84%EC%9B%85",
+     "score": 44.0,
+     "bestRank": 7,
+     "days": 1,
+     "metric": 1121,
+     "metricText": "조회 누적 1,121회",
+     "rank": 21
+    },
+    {
+     "key": "장찬희",
+     "match": "장찬희",
+     "keyword": "장찬희",
+     "url": "https://ko.wikipedia.org/wiki/%EC%9E%A5%EC%B0%AC%ED%9D%AC",
+     "score": 42.0,
+     "bestRank": 9,
+     "days": 1,
+     "metric": 1079,
+     "metricText": "조회 누적 1,079회",
+     "rank": 22
+    },
+    {
+     "key": "신소연",
+     "match": "신소연",
+     "keyword": "신소연",
+     "url": "https://ko.wikipedia.org/wiki/%EC%8B%A0%EC%86%8C%EC%97%B0",
+     "score": 39.0,
+     "bestRank": 12,
+     "days": 1,
+     "metric": 878,
+     "metricText": "조회 누적 878회",
+     "rank": 23
+    },
+    {
+     "key": "이이담",
+     "match": "이이담",
+     "keyword": "이이담",
+     "url": "https://ko.wikipedia.org/wiki/%EC%9D%B4%EC%9D%B4%EB%8B%B4",
+     "score": 38.0,
+     "bestRank": 13,
+     "days": 1,
+     "metric": 856,
+     "metricText": "조회 누적 856회",
+     "rank": 24
+    },
+    {
+     "key": "김현주~1977년",
+     "match": "김현주",
+     "keyword": "김현주",
+     "subtitle": "1977년",
+     "url": "https://ko.wikipedia.org/wiki/%EA%B9%80%ED%98%84%EC%A3%BC_(1977%EB%85%84)",
+     "score": 37.0,
+     "bestRank": 14,
+     "days": 1,
+     "metric": 919,
+     "metricText": "조회 누적 919회",
+     "rank": 25
+    },
+    {
+     "key": "우규민",
+     "match": "우규민",
+     "keyword": "우규민",
+     "url": "https://ko.wikipedia.org/wiki/%EC%9A%B0%EA%B7%9C%EB%AF%BC",
+     "score": 37.0,
+     "bestRank": 14,
+     "days": 1,
+     "metric": 809,
+     "metricText": "조회 누적 809회",
+     "rank": 26
+    },
+    {
+     "key": "이창동",
+     "match": "이창동",
+     "keyword": "이창동",
+     "url": "https://ko.wikipedia.org/wiki/%EC%9D%B4%EC%B0%BD%EB%8F%99",
+     "score": 37.0,
+     "bestRank": 29,
+     "days": 2,
+     "metric": 1061,
+     "metricText": "조회 누적 1,061회",
+     "rank": 27
+    },
+    {
+     "key": "ktwiz",
+     "match": "ktwiz",
+     "keyword": "Kt wiz",
+     "url": "https://ko.wikipedia.org/wiki/Kt_wiz",
+     "score": 36.0,
+     "bestRank": 15,
+     "days": 1,
+     "metric": 801,
+     "metricText": "조회 누적 801회",
+     "rank": 28
+    },
+    {
+     "key": "김현수~1988년생야구선수",
+     "match": "김현수",
+     "keyword": "김현수",
+     "subtitle": "1988년생 야구 선수",
+     "url": "https://ko.wikipedia.org/wiki/%EA%B9%80%ED%98%84%EC%88%98_(1988%EB%85%84%EC%83%9D_%EC%95%BC%EA%B5%AC_%EC%84%A0%EC%88%98)",
+     "score": 35.0,
+     "bestRank": 16,
+     "days": 1,
+     "metric": 760,
+     "metricText": "조회 누적 760회",
+     "rank": 29
+    },
+    {
+     "key": "라이어~tv시리즈",
+     "match": "라이어",
+     "keyword": "라이어",
+     "subtitle": "TV 시리즈",
+     "url": "https://ko.wikipedia.org/wiki/%EB%9D%BC%EC%9D%B4%EC%96%B4_(TV_%EC%8B%9C%EB%A6%AC%EC%A6%88)",
+     "score": 35.0,
+     "bestRank": 16,
+     "days": 1,
+     "metric": 912,
+     "metricText": "조회 누적 912회",
+     "rank": 30
+    },
+    {
+     "key": "최수종",
+     "match": "최수종",
+     "keyword": "최수종",
+     "url": "https://ko.wikipedia.org/wiki/%EC%B5%9C%EC%88%98%EC%A2%85",
+     "score": 34.0,
+     "bestRank": 17,
+     "days": 1,
+     "metric": 668,
+     "metricText": "조회 누적 668회",
+     "rank": 31
+    },
+    {
+     "key": "섹스",
+     "match": "섹스",
+     "keyword": "섹스",
+     "url": "https://ko.wikipedia.org/wiki/%EC%84%B9%EC%8A%A4",
+     "score": 34.0,
+     "bestRank": 28,
+     "days": 2,
+     "metric": 1058,
+     "metricText": "조회 누적 1,058회",
+     "rank": 32
+    },
+    {
+     "key": "가능한사랑",
+     "match": "가능한사랑",
+     "keyword": "가능한 사랑",
+     "url": "https://ko.wikipedia.org/wiki/%EA%B0%80%EB%8A%A5%ED%95%9C_%EC%82%AC%EB%9E%91",
+     "score": 33.0,
+     "bestRank": 18,
+     "days": 1,
+     "metric": 661,
+     "metricText": "조회 누적 661회",
+     "rank": 33
+    },
+    {
+     "key": "칸나~프로게이머",
+     "match": "칸나",
+     "keyword": "칸나",
+     "subtitle": "프로게이머",
+     "url": "https://ko.wikipedia.org/wiki/%EC%B9%B8%EB%82%98_(%ED%94%84%EB%A1%9C%EA%B2%8C%EC%9D%B4%EB%A8%B8)",
+     "score": 33.0,
+     "bestRank": 18,
+     "days": 1,
+     "metric": 818,
+     "metricText": "조회 누적 818회",
+     "rank": 34
+    },
+    {
+     "key": "도널드트럼프",
+     "match": "도널드트럼프",
+     "keyword": "도널드 트럼프",
+     "url": "https://ko.wikipedia.org/wiki/%EB%8F%84%EB%84%90%EB%93%9C_%ED%8A%B8%EB%9F%BC%ED%94%84",
+     "score": 33.0,
+     "bestRank": 26,
+     "days": 2,
+     "metric": 1070,
+     "metricText": "조회 누적 1,070회",
+     "rank": 35
+    },
+    {
+     "key": "비비~대한민국의가수",
+     "match": "비비",
+     "keyword": "비비",
+     "subtitle": "대한민국의 가수",
+     "url": "https://ko.wikipedia.org/wiki/%EB%B9%84%EB%B9%84_(%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%EC%9D%98_%EA%B0%80%EC%88%98)",
+     "score": 33.0,
+     "bestRank": 29,
+     "days": 2,
+     "metric": 1017,
+     "metricText": "조회 누적 1,017회",
+     "rank": 36
+    },
+    {
+     "key": "아이비~가수",
+     "match": "아이비",
+     "keyword": "아이비",
+     "subtitle": "가수",
+     "url": "https://ko.wikipedia.org/wiki/%EC%95%84%EC%9D%B4%EB%B9%84_(%EA%B0%80%EC%88%98)",
+     "score": 32.0,
+     "bestRank": 19,
+     "days": 1,
+     "metric": 811,
+     "metricText": "조회 누적 811회",
+     "rank": 37
+    },
+    {
+     "key": "김자옥",
+     "match": "김자옥",
+     "keyword": "김자옥",
+     "url": "https://ko.wikipedia.org/wiki/%EA%B9%80%EC%9E%90%EC%98%A5",
+     "score": 30.0,
+     "bestRank": 21,
+     "days": 1,
+     "metric": 728,
+     "metricText": "조회 누적 728회",
+     "rank": 38
+    },
+    {
+     "key": "차정원",
+     "match": "차정원",
+     "keyword": "차정원",
+     "url": "https://ko.wikipedia.org/wiki/%EC%B0%A8%EC%A0%95%EC%9B%90",
+     "score": 30.0,
+     "bestRank": 21,
+     "days": 1,
+     "metric": 613,
+     "metricText": "조회 누적 613회",
+     "rank": 39
+    },
+    {
+     "key": "이용철~법조인",
+     "match": "이용철",
+     "keyword": "이용철",
+     "subtitle": "법조인",
+     "url": "https://ko.wikipedia.org/wiki/%EC%9D%B4%EC%9A%A9%EC%B2%A0_(%EB%B2%95%EC%A1%B0%EC%9D%B8)",
+     "score": 29.0,
+     "bestRank": 22,
+     "days": 1,
+     "metric": 676,
+     "metricText": "조회 누적 676회",
+     "rank": 40
+    },
+    {
+     "key": "하지원",
+     "match": "하지원",
+     "keyword": "하지원",
+     "url": "https://ko.wikipedia.org/wiki/%ED%95%98%EC%A7%80%EC%9B%90",
+     "score": 29.0,
+     "bestRank": 22,
+     "days": 1,
+     "metric": 601,
+     "metricText": "조회 누적 601회",
+     "rank": 41
+    },
+    {
+     "key": "베스티",
+     "match": "베스티",
+     "keyword": "베스티",
+     "url": "https://ko.wikipedia.org/wiki/%EB%B2%A0%EC%8A%A4%ED%8B%B0",
+     "score": 27.0,
+     "bestRank": 28,
+     "days": 2,
+     "metric": 972,
+     "metricText": "조회 누적 972회",
+     "rank": 42
+    },
+    {
+     "key": "박지영~아나운서",
+     "match": "박지영",
+     "keyword": "박지영",
+     "subtitle": "아나운서",
+     "url": "https://ko.wikipedia.org/wiki/%EB%B0%95%EC%A7%80%EC%98%81_(%EC%95%84%EB%82%98%EC%9A%B4%EC%84%9C)",
+     "score": 26.0,
+     "bestRank": 25,
+     "days": 1,
+     "metric": 548,
+     "metricText": "조회 누적 548회",
+     "rank": 43
+    },
+    {
+     "key": "아폴로11호",
+     "match": "아폴로11호",
+     "keyword": "아폴로 11호",
+     "url": "https://ko.wikipedia.org/wiki/%EC%95%84%ED%8F%B4%EB%A1%9C_11%ED%98%B8",
+     "score": 26.0,
+     "bestRank": 25,
+     "days": 1,
+     "metric": 606,
+     "metricText": "조회 누적 606회",
+     "rank": 44
+    },
+    {
+     "key": "롯데자이언츠",
+     "match": "롯데자이언츠",
+     "keyword": "롯데 자이언츠",
+     "url": "https://ko.wikipedia.org/wiki/%EB%A1%AF%EB%8D%B0_%EC%9E%90%EC%9D%B4%EC%96%B8%EC%B8%A0",
+     "score": 25.0,
+     "bestRank": 26,
+     "days": 1,
+     "metric": 538,
+     "metricText": "조회 누적 538회",
+     "rank": 45
+    },
+    {
+     "key": "안세영",
+     "match": "안세영",
+     "keyword": "안세영",
+     "url": "https://ko.wikipedia.org/wiki/%EC%95%88%EC%84%B8%EC%98%81",
+     "score": 24.0,
+     "bestRank": 27,
+     "days": 1,
+     "metric": 531,
+     "metricText": "조회 누적 531회",
+     "rank": 46
+    },
+    {
+     "key": "기송관",
+     "match": "기송관",
+     "keyword": "기송관",
+     "url": "https://ko.wikipedia.org/wiki/%EA%B8%B0%EC%86%A1%EA%B4%80",
+     "score": 21.0,
+     "bestRank": 30,
+     "days": 1,
+     "metric": 561,
+     "metricText": "조회 누적 561회",
+     "rank": 47
+    },
+    {
+     "key": "전혜진~1976년",
+     "match": "전혜진",
+     "keyword": "전혜진",
+     "subtitle": "1976년",
+     "url": "https://ko.wikipedia.org/wiki/%EC%A0%84%ED%98%9C%EC%A7%84_(1976%EB%85%84)",
+     "score": 21.0,
+     "bestRank": 30,
+     "days": 1,
+     "metric": 516,
+     "metricText": "조회 누적 516회",
+     "rank": 48
+    },
+    {
+     "key": "박영혜",
+     "match": "박영혜",
+     "keyword": "박영혜",
+     "url": "https://ko.wikipedia.org/wiki/%EB%B0%95%EC%98%81%ED%98%9C",
+     "score": 20.0,
+     "bestRank": 31,
+     "days": 1,
+     "metric": 561,
+     "metricText": "조회 누적 561회",
+     "rank": 49
+    },
+    {
+     "key": "펠라티오",
+     "match": "펠라티오",
+     "keyword": "펠라티오",
+     "url": "https://ko.wikipedia.org/wiki/%ED%8E%A0%EB%9D%BC%ED%8B%B0%EC%98%A4",
+     "score": 19.0,
+     "bestRank": 32,
+     "days": 1,
+     "metric": 533,
+     "metricText": "조회 누적 533회",
+     "rank": 50
+    }
+   ]
+  }
+ ],
+ "combined": [
+  {
+   "key": "삼성라이온즈",
+   "keyword": "삼성 라이온즈",
+   "score": 48.5,
+   "days": 2,
+   "bestRank": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 1,
+     "score": 97.0,
+     "contribution": 48.5
+    }
+   ],
+   "series": [
+    47.0,
+    50.0
+   ],
+   "rank": 1,
+   "prevRank": null
+  },
+  {
+   "key": "이태성",
+   "keyword": "이태성",
+   "score": 46.5,
+   "days": 2,
+   "bestRank": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 2,
+     "score": 93.0,
+     "contribution": 46.5
+    }
+   ],
+   "series": [
+    50.0,
+    43.0
+   ],
+   "rank": 2,
+   "prevRank": null
+  },
+  {
+   "key": "박진만",
+   "keyword": "박진만",
+   "score": 44.5,
+   "days": 2,
+   "bestRank": 3,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 3,
+     "score": 89.0,
+     "contribution": 44.5
+    }
+   ],
+   "series": [
+    41.0,
+    48.0
+   ],
+   "rank": 3,
+   "prevRank": null
+  },
+  {
+   "key": "사랑이온다",
+   "keyword": "사랑이 온다",
+   "score": 43.0,
+   "days": 2,
+   "bestRank": 6,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 4,
+     "score": 86.0,
+     "contribution": 43.0
+    }
+   ],
+   "series": [
+    45.0,
+    41.0
+   ],
+   "rank": 4,
+   "prevRank": null
+  },
+  {
+   "key": "황우석",
+   "keyword": "황우석",
+   "score": 41.5,
+   "days": 2,
+   "bestRank": 7,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 5,
+     "score": 83.0,
+     "contribution": 41.5
+    }
+   ],
+   "series": [
+    39.0,
+    44.0
+   ],
+   "rank": 5,
+   "prevRank": null
+  },
+  {
+   "key": "kbo한국시리즈",
+   "keyword": "KBO 한국시리즈",
+   "score": 40.0,
+   "days": 2,
+   "bestRank": 9,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 6,
+     "score": 80.0,
+     "contribution": 40.0
+    }
+   ],
+   "series": [
+    38.0,
+    42.0
+   ],
+   "rank": 6,
+   "prevRank": null
+  },
+  {
+   "key": "강민호",
+   "keyword": "강민호",
+   "score": 37.5,
+   "days": 2,
+   "bestRank": 4,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 7,
+     "score": 75.0,
+     "contribution": 37.5
+    }
+   ],
+   "series": [
+    28.0,
+    47.0
+   ],
+   "rank": 7,
+   "prevRank": null
+  },
+  {
+   "key": "엘니뇨",
+   "keyword": "엘니뇨",
+   "score": 35.5,
+   "days": 2,
+   "bestRank": 8,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 8,
+     "score": 71.0,
+     "contribution": 35.5
+    }
+   ],
+   "series": [
+    43.0,
+    28.0
+   ],
+   "rank": 8,
+   "prevRank": null
+  },
+  {
+   "key": "닥터x하얀마피아의시대",
+   "keyword": "닥터X: 하얀 마피아의 시대",
+   "score": 35.5,
+   "days": 2,
+   "bestRank": 11,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 9,
+     "score": 71.0,
+     "contribution": 35.5
+    }
+   ],
+   "series": [
+    40.0,
+    31.0
+   ],
+   "rank": 9,
+   "prevRank": null
+  },
+  {
+   "key": "정우연",
+   "keyword": "정우연",
+   "score": 32.5,
+   "days": 2,
+   "bestRank": 5,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 10,
+     "score": 65.0,
+     "contribution": 32.5
+    }
+   ],
+   "series": [
+    46.0,
+    19.0
+   ],
+   "rank": 10,
+   "prevRank": null
+  },
+  {
+   "key": "2026년한국시리즈",
+   "keyword": "2026년 한국시리즈",
+   "score": 32.0,
+   "days": 2,
+   "bestRank": 11,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 11,
+     "score": 64.0,
+     "contribution": 32.0
+    }
+   ],
+   "series": [
+    24.0,
+    40.0
+   ],
+   "rank": 11,
+   "prevRank": null
+  },
+  {
+   "key": "미나미",
+   "keyword": "미나미",
+   "score": 31.5,
+   "days": 2,
+   "bestRank": 19,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 12,
+     "score": 63.0,
+     "contribution": 31.5
+    }
+   ],
+   "series": [
+    31.0,
+    32.0
+   ],
+   "rank": 12,
+   "prevRank": null
+  },
+  {
+   "key": "구자욱",
+   "keyword": "구자욱",
+   "score": 30.5,
+   "days": 2,
+   "bestRank": 5,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 13,
+     "score": 61.0,
+     "contribution": 30.5
+    }
+   ],
+   "series": [
+    15.0,
+    46.0
+   ],
+   "rank": 13,
+   "prevRank": null
+  },
+  {
+   "key": "최형우",
+   "keyword": "최형우",
+   "score": 30.5,
+   "days": 2,
+   "bestRank": 6,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 14,
+     "score": 61.0,
+     "contribution": 30.5
+    }
+   ],
+   "series": [
+    16.0,
+    45.0
+   ],
+   "rank": 14,
+   "prevRank": null
+  },
+  {
+   "key": "차예련",
+   "keyword": "차예련",
+   "score": 30.5,
+   "days": 2,
+   "bestRank": 16,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 15,
+     "score": 61.0,
+     "contribution": 30.5
+    }
+   ],
+   "series": [
+    34.0,
+    27.0
+   ],
+   "rank": 15,
+   "prevRank": null
+  },
+  {
+   "key": "b2b",
+   "keyword": "B2B",
+   "score": 26.5,
+   "days": 2,
+   "bestRank": 15,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 16,
+     "score": 53.0,
+     "contribution": 26.5
+    }
+   ],
+   "series": [
+    36.0,
+    17.0
+   ],
+   "rank": 16,
+   "prevRank": null
+  },
+  {
+   "key": "김태연",
+   "keyword": "김태연",
+   "score": 24.5,
+   "days": 1,
+   "bestRank": 2,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 17,
+     "score": 49.0,
+     "contribution": 24.5
+    }
+   ],
+   "series": [
+    0.0,
+    49.0
+   ],
+   "rank": 17,
+   "prevRank": null
+  },
+  {
+   "key": "이재희",
+   "keyword": "이재희",
+   "score": 24.5,
+   "days": 1,
+   "bestRank": 2,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 18,
+     "score": 49.0,
+     "contribution": 24.5
+    }
+   ],
+   "series": [
+    49.0,
+    0.0
+   ],
+   "rank": 18,
+   "prevRank": null
+  },
+  {
+   "key": "라이어",
+   "keyword": "라이어",
+   "score": 24.0,
+   "days": 1,
+   "bestRank": 3,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 19,
+     "score": 48.0,
+     "contribution": 24.0
+    }
+   ],
+   "series": [
+    48.0,
+    0.0
+   ],
+   "rank": 19,
+   "prevRank": null
+  },
+  {
+   "key": "최불암",
+   "keyword": "최불암",
+   "score": 23.5,
+   "days": 2,
+   "bestRank": 23,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 20,
+     "score": 47.0,
+     "contribution": 23.5
+    }
+   ],
+   "series": [
+    27.0,
+    20.0
+   ],
+   "rank": 20,
+   "prevRank": null
+  },
+  {
+   "key": "조진웅",
+   "keyword": "조진웅",
+   "score": 22.0,
+   "days": 1,
+   "bestRank": 7,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 21,
+     "score": 44.0,
+     "contribution": 22.0
+    }
+   ],
+   "series": [
+    44.0,
+    0.0
+   ],
+   "rank": 21,
+   "prevRank": null
+  },
+  {
+   "key": "장찬희",
+   "keyword": "장찬희",
+   "score": 21.0,
+   "days": 1,
+   "bestRank": 9,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 22,
+     "score": 42.0,
+     "contribution": 21.0
+    }
+   ],
+   "series": [
+    42.0,
+    0.0
+   ],
+   "rank": 22,
+   "prevRank": null
+  },
+  {
+   "key": "신소연",
+   "keyword": "신소연",
+   "score": 19.5,
+   "days": 1,
+   "bestRank": 12,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 23,
+     "score": 39.0,
+     "contribution": 19.5
+    }
+   ],
+   "series": [
+    0.0,
+    39.0
+   ],
+   "rank": 23,
+   "prevRank": null
+  },
+  {
+   "key": "이이담",
+   "keyword": "이이담",
+   "score": 19.0,
+   "days": 1,
+   "bestRank": 13,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 24,
+     "score": 38.0,
+     "contribution": 19.0
+    }
+   ],
+   "series": [
+    0.0,
+    38.0
+   ],
+   "rank": 24,
+   "prevRank": null
+  },
+  {
+   "key": "이창동",
+   "keyword": "이창동",
+   "score": 18.5,
+   "days": 2,
+   "bestRank": 28,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 27,
+     "score": 37.0,
+     "contribution": 18.5
+    }
+   ],
+   "series": [
+    22.0,
+    15.0
+   ],
+   "rank": 25,
+   "prevRank": null
+  },
+  {
+   "key": "김현주",
+   "keyword": "김현주",
+   "score": 18.5,
+   "days": 1,
+   "bestRank": 14,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 25,
+     "score": 37.0,
+     "contribution": 18.5
+    }
+   ],
+   "series": [
+    37.0,
+    0.0
+   ],
+   "rank": 26,
+   "prevRank": null
+  },
+  {
+   "key": "우규민",
+   "keyword": "우규민",
+   "score": 18.5,
+   "days": 1,
+   "bestRank": 14,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 26,
+     "score": 37.0,
+     "contribution": 18.5
+    }
+   ],
+   "series": [
+    0.0,
+    37.0
+   ],
+   "rank": 27,
+   "prevRank": null
+  },
+  {
+   "key": "ktwiz",
+   "keyword": "Kt wiz",
+   "score": 18.0,
+   "days": 1,
+   "bestRank": 15,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 28,
+     "score": 36.0,
+     "contribution": 18.0
+    }
+   ],
+   "series": [
+    0.0,
+    36.0
+   ],
+   "rank": 28,
+   "prevRank": null
+  },
+  {
+   "key": "김현수",
+   "keyword": "김현수",
+   "score": 17.5,
+   "days": 1,
+   "bestRank": 16,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 29,
+     "score": 35.0,
+     "contribution": 17.5
+    }
+   ],
+   "series": [
+    0.0,
+    35.0
+   ],
+   "rank": 29,
+   "prevRank": null
+  },
+  {
+   "key": "섹스",
+   "keyword": "섹스",
+   "score": 17.0,
+   "days": 2,
+   "bestRank": 27,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 32,
+     "score": 34.0,
+     "contribution": 17.0
+    }
+   ],
+   "series": [
+    23.0,
+    11.0
+   ],
+   "rank": 30,
+   "prevRank": null
+  },
+  {
+   "key": "최수종",
+   "keyword": "최수종",
+   "score": 17.0,
+   "days": 1,
+   "bestRank": 17,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 31,
+     "score": 34.0,
+     "contribution": 17.0
+    }
+   ],
+   "series": [
+    0.0,
+    34.0
+   ],
+   "rank": 31,
+   "prevRank": null
+  },
+  {
+   "key": "도널드트럼프",
+   "keyword": "도널드 트럼프",
+   "score": 16.5,
+   "days": 2,
+   "bestRank": 25,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 35,
+     "score": 33.0,
+     "contribution": 16.5
+    }
+   ],
+   "series": [
+    25.0,
+    8.0
+   ],
+   "rank": 32,
+   "prevRank": null
+  },
+  {
+   "key": "비비",
+   "keyword": "비비",
+   "score": 16.5,
+   "days": 2,
+   "bestRank": 29,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 36,
+     "score": 33.0,
+     "contribution": 16.5
+    }
+   ],
+   "series": [
+    11.0,
+    22.0
+   ],
+   "rank": 33,
+   "prevRank": null
+  },
+  {
+   "key": "칸나",
+   "keyword": "칸나",
+   "score": 16.5,
+   "days": 1,
+   "bestRank": 17,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 34,
+     "score": 33.0,
+     "contribution": 16.5
+    }
+   ],
+   "series": [
+    33.0,
+    0.0
+   ],
+   "rank": 34,
+   "prevRank": null
+  },
+  {
+   "key": "가능한사랑",
+   "keyword": "가능한 사랑",
+   "score": 16.5,
+   "days": 1,
+   "bestRank": 18,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 33,
+     "score": 33.0,
+     "contribution": 16.5
+    }
+   ],
+   "series": [
+    0.0,
+    33.0
+   ],
+   "rank": 35,
+   "prevRank": null
+  },
+  {
+   "key": "아이비",
+   "keyword": "아이비",
+   "score": 16.0,
+   "days": 1,
+   "bestRank": 18,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 37,
+     "score": 32.0,
+     "contribution": 16.0
+    }
+   ],
+   "series": [
+    32.0,
+    0.0
+   ],
+   "rank": 36,
+   "prevRank": null
+  },
+  {
+   "key": "김자옥",
+   "keyword": "김자옥",
+   "score": 15.0,
+   "days": 1,
+   "bestRank": 20,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 38,
+     "score": 30.0,
+     "contribution": 15.0
+    }
+   ],
+   "series": [
+    30.0,
+    0.0
+   ],
+   "rank": 37,
+   "prevRank": null
+  },
+  {
+   "key": "차정원",
+   "keyword": "차정원",
+   "score": 15.0,
+   "days": 1,
+   "bestRank": 21,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 39,
+     "score": 30.0,
+     "contribution": 15.0
+    }
+   ],
+   "series": [
+    0.0,
+    30.0
+   ],
+   "rank": 38,
+   "prevRank": null
+  },
+  {
+   "key": "이용철",
+   "keyword": "이용철",
+   "score": 14.5,
+   "days": 1,
+   "bestRank": 21,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 40,
+     "score": 29.0,
+     "contribution": 14.5
+    }
+   ],
+   "series": [
+    29.0,
+    0.0
+   ],
+   "rank": 39,
+   "prevRank": null
+  },
+  {
+   "key": "하지원",
+   "keyword": "하지원",
+   "score": 14.5,
+   "days": 1,
+   "bestRank": 22,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 41,
+     "score": 29.0,
+     "contribution": 14.5
+    }
+   ],
+   "series": [
+    0.0,
+    29.0
+   ],
+   "rank": 40,
+   "prevRank": null
+  },
+  {
+   "key": "베스티",
+   "keyword": "베스티",
+   "score": 13.5,
+   "days": 2,
+   "bestRank": 28,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 42,
+     "score": 27.0,
+     "contribution": 13.5
+    }
+   ],
+   "series": [
+    4.0,
+    23.0
+   ],
+   "rank": 41,
+   "prevRank": null
+  },
+  {
+   "key": "아폴로11호",
+   "keyword": "아폴로 11호",
+   "score": 13.0,
+   "days": 1,
+   "bestRank": 24,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 44,
+     "score": 26.0,
+     "contribution": 13.0
+    }
+   ],
+   "series": [
+    26.0,
+    0.0
+   ],
+   "rank": 42,
+   "prevRank": null
+  },
+  {
+   "key": "박지영",
+   "keyword": "박지영",
+   "score": 13.0,
+   "days": 1,
+   "bestRank": 25,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 43,
+     "score": 26.0,
+     "contribution": 13.0
+    }
+   ],
+   "series": [
+    0.0,
+    26.0
+   ],
+   "rank": 43,
+   "prevRank": null
+  },
+  {
+   "key": "롯데자이언츠",
+   "keyword": "롯데 자이언츠",
+   "score": 12.5,
+   "days": 1,
+   "bestRank": 26,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 45,
+     "score": 25.0,
+     "contribution": 12.5
+    }
+   ],
+   "series": [
+    0.0,
+    25.0
+   ],
+   "rank": 44,
+   "prevRank": null
+  },
+  {
+   "key": "안세영",
+   "keyword": "안세영",
+   "score": 12.0,
+   "days": 1,
+   "bestRank": 27,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 46,
+     "score": 24.0,
+     "contribution": 12.0
+    }
+   ],
+   "series": [
+    0.0,
+    24.0
+   ],
+   "rank": 45,
+   "prevRank": null
+  },
+  {
+   "key": "기송관",
+   "keyword": "기송관",
+   "score": 10.5,
+   "days": 1,
+   "bestRank": 29,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 47,
+     "score": 21.0,
+     "contribution": 10.5
+    }
+   ],
+   "series": [
+    21.0,
+    0.0
+   ],
+   "rank": 46,
+   "prevRank": null
+  },
+  {
+   "key": "전혜진",
+   "keyword": "전혜진",
+   "score": 10.5,
+   "days": 1,
+   "bestRank": 30,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 48,
+     "score": 21.0,
+     "contribution": 10.5
+    }
+   ],
+   "series": [
+    0.0,
+    21.0
+   ],
+   "rank": 47,
+   "prevRank": null
+  },
+  {
+   "key": "박영혜",
+   "keyword": "박영혜",
+   "score": 10.0,
+   "days": 1,
+   "bestRank": 30,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 49,
+     "score": 20.0,
+     "contribution": 10.0
+    }
+   ],
+   "series": [
+    20.0,
+    0.0
+   ],
+   "rank": 48,
+   "prevRank": null
+  },
+  {
+   "key": "펠라티오",
+   "keyword": "펠라티오",
+   "score": 9.5,
+   "days": 1,
+   "bestRank": 31,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 50,
+     "score": 19.0,
+     "contribution": 9.5
+    }
+   ],
+   "series": [
+    19.0,
+    0.0
+   ],
+   "rank": 49,
+   "prevRank": null
+  },
+  {
+   "key": "손정은",
+   "keyword": "손정은",
+   "score": 9.0,
+   "days": 1,
+   "bestRank": 32,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": null,
+     "score": 18.0,
+     "contribution": 9.0
+    }
+   ],
+   "series": [
+    18.0,
+    0.0
+   ],
+   "rank": 50,
+   "prevRank": null
+  },
+  {
+   "key": "김지찬",
+   "keyword": "김지찬",
+   "score": 9.0,
+   "days": 1,
+   "bestRank": 33,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": null,
+     "score": 18.0,
+     "contribution": 9.0
+    }
+   ],
+   "series": [
+    0.0,
+    18.0
+   ],
+   "rank": 51,
+   "prevRank": null
+  },
+  {
+   "key": "신구",
+   "keyword": "신구",
+   "score": 8.5,
+   "days": 1,
+   "bestRank": 33,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": null,
+     "score": 17.0,
+     "contribution": 8.5
+    }
+   ],
+   "series": [
+    17.0,
+    0.0
+   ],
+   "rank": 52,
+   "prevRank": null
+  },
+  {
+   "key": "바이퍼",
+   "keyword": "바이퍼",
+   "score": 8.0,
+   "days": 1,
+   "bestRank": 35,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": null,
+     "score": 16.0,
+     "contribution": 8.0
+    }
+   ],
+   "series": [
+    0.0,
+    16.0
+   ],
+   "rank": 53,
+   "prevRank": null
+  },
+  {
+   "key": "인간의성행위",
+   "keyword": "인간의 성행위",
+   "score": 7.5,
+   "days": 2,
+   "bestRank": 41,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": null,
+     "score": 15.0,
+     "contribution": 7.5
+    }
+   ],
+   "series": [
+    5.0,
+    10.0
+   ],
+   "rank": 54,
+   "prevRank": null
+  },
+  {
+   "key": "69",
+   "keyword": "69",
+   "score": 7.0,
+   "days": 1,
+   "bestRank": 36,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": null,
+     "score": 14.0,
+     "contribution": 7.0
+    }
+   ],
+   "series": [
+    14.0,
+    0.0
+   ],
+   "rank": 55,
+   "prevRank": null
+  },
+  {
+   "key": "일본",
+   "keyword": "일본",
+   "score": 7.0,
+   "days": 1,
+   "bestRank": 37,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": null,
+     "score": 14.0,
+     "contribution": 7.0
+    }
+   ],
+   "series": [
+    0.0,
+    14.0
+   ],
+   "rank": 56,
+   "prevRank": null
+  },
+  {
+   "key": "국민방송",
+   "keyword": "국민방송",
+   "score": 6.5,
+   "days": 1,
+   "bestRank": 37,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": null,
+     "score": 13.0,
+     "contribution": 6.5
+    }
+   ],
+   "series": [
+    13.0,
+    0.0
+   ],
+   "rank": 57,
+   "prevRank": null
+  },
+  {
+   "key": "시즈오카현",
+   "keyword": "시즈오카현",
+   "score": 6.5,
+   "days": 1,
+   "bestRank": 38,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": null,
+     "score": 13.0,
+     "contribution": 6.5
+    }
+   ],
+   "series": [
+    0.0,
+    13.0
+   ],
+   "rank": 58,
+   "prevRank": null
+  },
+  {
+   "key": "최일언",
+   "keyword": "최일언",
+   "score": 6.0,
+   "days": 1,
+   "bestRank": 38,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": null,
+     "score": 12.0,
+     "contribution": 6.0
+    }
+   ],
+   "series": [
+    12.0,
+    0.0
+   ],
+   "rank": 59,
+   "prevRank": null
+  },
+  {
+   "key": "태종무열왕",
+   "keyword": "태종무열왕",
+   "score": 6.0,
+   "days": 1,
+   "bestRank": 39,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": null,
+     "score": 12.0,
+     "contribution": 6.0
+    }
+   ],
+   "series": [
+    0.0,
+    12.0
+   ],
+   "rank": 60,
+   "prevRank": null
+  },
+  {
+   "key": "미국의중간선거",
+   "keyword": "미국의 중간선거",
+   "score": 5.0,
+   "days": 1,
+   "bestRank": 40,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": null,
+     "score": 10.0,
+     "contribution": 5.0
+    }
+   ],
+   "series": [
+    10.0,
+    0.0
+   ],
+   "rank": 61,
+   "prevRank": null
+  },
+  {
+   "key": "강지영",
+   "keyword": "강지영",
+   "score": 4.5,
+   "days": 1,
+   "bestRank": 41,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": null,
+     "score": 9.0,
+     "contribution": 4.5
+    }
+   ],
+   "series": [
+    9.0,
+    0.0
+   ],
+   "rank": 62,
+   "prevRank": null
+  },
+  {
+   "key": "이승엽",
+   "keyword": "이승엽",
+   "score": 4.5,
+   "days": 1,
+   "bestRank": 42,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": null,
+     "score": 9.0,
+     "contribution": 4.5
+    }
+   ],
+   "series": [
+    0.0,
+    9.0
+   ],
+   "rank": 63,
+   "prevRank": null
+  },
+  {
+   "key": "항문성교",
+   "keyword": "항문 성교",
+   "score": 4.0,
+   "days": 1,
+   "bestRank": 42,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": null,
+     "score": 8.0,
+     "contribution": 4.0
+    }
+   ],
+   "series": [
+    8.0,
+    0.0
+   ],
+   "rank": 64,
+   "prevRank": null
+  },
+  {
+   "key": "김세레나",
+   "keyword": "김세레나",
+   "score": 3.5,
+   "days": 1,
+   "bestRank": 43,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": null,
+     "score": 7.0,
+     "contribution": 3.5
+    }
+   ],
+   "series": [
+    7.0,
+    0.0
+   ],
+   "rank": 65,
+   "prevRank": null
+  },
+  {
+   "key": "김무성",
+   "keyword": "김무성",
+   "score": 3.5,
+   "days": 1,
+   "bestRank": 44,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": null,
+     "score": 7.0,
+     "contribution": 3.5
+    }
+   ],
+   "series": [
+    0.0,
+    7.0
+   ],
+   "rank": 66,
+   "prevRank": null
+  },
+  {
+   "key": "박승규",
+   "keyword": "박승규",
+   "score": 3.0,
+   "days": 1,
+   "bestRank": 44,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": null,
+     "score": 6.0,
+     "contribution": 3.0
+    }
+   ],
+   "series": [
+    6.0,
+    0.0
+   ],
+   "rank": 67,
+   "prevRank": null
+  },
+  {
+   "key": "보지",
+   "keyword": "보지",
+   "score": 3.0,
+   "days": 1,
+   "bestRank": 45,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": null,
+     "score": 6.0,
+     "contribution": 3.0
+    }
+   ],
+   "series": [
+    0.0,
+    6.0
+   ],
+   "rank": 68,
+   "prevRank": null
+  },
+  {
+   "key": "류보리",
+   "keyword": "류보리",
+   "score": 2.5,
+   "days": 1,
+   "bestRank": 46,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": null,
+     "score": 5.0,
+     "contribution": 2.5
+    }
+   ],
+   "series": [
+    0.0,
+    5.0
+   ],
+   "rank": 69,
+   "prevRank": null
+  },
+  {
+   "key": "괴물",
+   "keyword": "괴물",
+   "score": 2.0,
+   "days": 1,
+   "bestRank": 47,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": null,
+     "score": 4.0,
+     "contribution": 2.0
+    }
+   ],
+   "series": [
+    0.0,
+    4.0
+   ],
+   "rank": 70,
+   "prevRank": null
+  },
+  {
+   "key": "장인섭",
+   "keyword": "장인섭",
+   "score": 1.5,
+   "days": 1,
+   "bestRank": 47,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": null,
+     "score": 3.0,
+     "contribution": 1.5
+    }
+   ],
+   "series": [
+    3.0,
+    0.0
+   ],
+   "rank": 71,
+   "prevRank": null
+  },
+  {
+   "key": "더샤이",
+   "keyword": "더샤이",
+   "score": 1.5,
+   "days": 1,
+   "bestRank": 48,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": null,
+     "score": 3.0,
+     "contribution": 1.5
+    }
+   ],
+   "series": [
+    0.0,
+    3.0
+   ],
+   "rank": 72,
+   "prevRank": null
+  },
+  {
+   "key": "류화영",
+   "keyword": "류화영",
+   "score": 1.0,
+   "days": 1,
+   "bestRank": 48,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": null,
+     "score": 2.0,
+     "contribution": 1.0
+    }
+   ],
+   "series": [
+    2.0,
+    0.0
+   ],
+   "rank": 73,
+   "prevRank": null
+  },
+  {
+   "key": "발기",
+   "keyword": "발기",
+   "score": 1.0,
+   "days": 1,
+   "bestRank": 49,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": null,
+     "score": 2.0,
+     "contribution": 1.0
+    }
+   ],
+   "series": [
+    0.0,
+    2.0
+   ],
+   "rank": 74,
+   "prevRank": null
+  },
+  {
+   "key": "전두환",
+   "keyword": "전두환",
+   "score": 0.5,
+   "days": 1,
+   "bestRank": 49,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": null,
+     "score": 1.0,
+     "contribution": 0.5
+    }
+   ],
+   "series": [
+    1.0,
+    0.0
+   ],
+   "rank": 75,
+   "prevRank": null
+  },
+  {
+   "key": "김연경",
+   "keyword": "김연경",
+   "score": 0.5,
+   "days": 1,
+   "bestRank": 50,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": null,
+     "score": 1.0,
+     "contribution": 0.5
+    }
+   ],
+   "series": [
+    0.0,
+    1.0
+   ],
+   "rank": 76,
+   "prevRank": null
+  }
+ ],
+ "hasPrevious": false
+}

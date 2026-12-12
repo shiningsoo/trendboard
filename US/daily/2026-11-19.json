@@ -1,0 +1,2249 @@
+{
+ "schemaVersion": 1,
+ "region": "US",
+ "period": "daily",
+ "key": "2026-11-19",
+ "sources": [
+  {
+   "id": "google_trends",
+   "status": "missing",
+   "message": null,
+   "updatedAt": null,
+   "items": []
+  },
+  {
+   "id": "wikipedia",
+   "status": "ok",
+   "message": null,
+   "updatedAt": "2026-12-12T01:52:15Z",
+   "candidates": [
+    {
+     "key": "grandtheftautovi",
+     "match": "grandtheftautovi",
+     "keyword": "Grand Theft Auto VI",
+     "subtitle": null,
+     "metric": 750227,
+     "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI"
+    },
+    {
+     "key": "ramayanapart1",
+     "match": "ramayanapart1",
+     "keyword": "Ramayana: Part 1",
+     "subtitle": null,
+     "metric": 371581,
+     "url": "https://en.wikipedia.org/wiki/Ramayana:_Part_1"
+    },
+    {
+     "key": "stephenwilsonjr",
+     "match": "stephenwilsonjr",
+     "keyword": "Stephen Wilson Jr.",
+     "subtitle": null,
+     "metric": 327962,
+     "url": "https://en.wikipedia.org/wiki/Stephen_Wilson_Jr."
+    },
+    {
+     "key": "ellalangley",
+     "match": "ellalangley",
+     "keyword": "Ella Langley",
+     "subtitle": null,
+     "metric": 189264,
+     "url": "https://en.wikipedia.org/wiki/Ella_Langley"
+    },
+    {
+     "key": "kenmcelroy",
+     "match": "kenmcelroy",
+     "keyword": "Ken McElroy",
+     "subtitle": null,
+     "metric": 172820,
+     "url": "https://en.wikipedia.org/wiki/Ken_McElroy"
+    },
+    {
+     "key": "robertpattinson",
+     "match": "robertpattinson",
+     "keyword": "Robert Pattinson",
+     "subtitle": null,
+     "metric": 172742,
+     "url": "https://en.wikipedia.org/wiki/Robert_Pattinson"
+    },
+    {
+     "key": "grandtheftauto",
+     "match": "grandtheftauto",
+     "keyword": "Grand Theft Auto",
+     "subtitle": null,
+     "metric": 171292,
+     "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto"
+    },
+    {
+     "key": "darioamodei",
+     "match": "darioamodei",
+     "keyword": "Dario Amodei",
+     "subtitle": null,
+     "metric": 167998,
+     "url": "https://en.wikipedia.org/wiki/Dario_Amodei"
+    },
+    {
+     "key": "deathsin2026",
+     "match": "deathsin2026",
+     "keyword": "Deaths in 2026",
+     "subtitle": null,
+     "metric": 133759,
+     "url": "https://en.wikipedia.org/wiki/Deaths_in_2026"
+    },
+    {
+     "key": "larrypoindexter",
+     "match": "larrypoindexter",
+     "keyword": "Larry Poindexter",
+     "subtitle": null,
+     "metric": 124373,
+     "url": "https://en.wikipedia.org/wiki/Larry_Poindexter"
+    },
+    {
+     "key": "thehungergamessunriseonthereaping",
+     "match": "thehungergamessunriseonthereaping",
+     "keyword": "The Hunger Games: Sunrise on the Reaping",
+     "subtitle": null,
+     "metric": 121672,
+     "url": "https://en.wikipedia.org/wiki/The_Hunger_Games:_Sunrise_on_the_Reaping"
+    },
+    {
+     "key": "internationalmensday",
+     "match": "internationalmensday",
+     "keyword": "International Men's Day",
+     "subtitle": null,
+     "metric": 118074,
+     "url": "https://en.wikipedia.org/wiki/International_Men%27s_Day"
+    },
+    {
+     "key": "listofhighestgrossingindianfilms",
+     "match": "listofhighestgrossingindianfilms",
+     "keyword": "List of highest-grossing Indian films",
+     "subtitle": null,
+     "metric": 116217,
+     "url": "https://en.wikipedia.org/wiki/List_of_highest-grossing_Indian_films"
+    },
+    {
+     "key": "rockstargames",
+     "match": "rockstargames",
+     "keyword": "Rockstar Games",
+     "subtitle": null,
+     "metric": 112864,
+     "url": "https://en.wikipedia.org/wiki/Rockstar_Games"
+    },
+    {
+     "key": "anthropic",
+     "match": "anthropic",
+     "keyword": "Anthropic",
+     "subtitle": null,
+     "metric": 112202,
+     "url": "https://en.wikipedia.org/wiki/Anthropic"
+    },
+    {
+     "key": "thebody~tvseries",
+     "match": "thebody",
+     "keyword": "The Body",
+     "subtitle": "TV series",
+     "metric": 111521,
+     "url": "https://en.wikipedia.org/wiki/The_Body_(TV_series)"
+    },
+    {
+     "key": "grandtheftautov",
+     "match": "grandtheftautov",
+     "keyword": "Grand Theft Auto V",
+     "subtitle": null,
+     "metric": 108371,
+     "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto_V"
+    },
+    {
+     "key": "johnmadden",
+     "match": "johnmadden",
+     "keyword": "John Madden",
+     "subtitle": null,
+     "metric": 102039,
+     "url": "https://en.wikipedia.org/wiki/John_Madden"
+    },
+    {
+     "key": "leighnash",
+     "match": "leighnash",
+     "keyword": "Leigh Nash",
+     "subtitle": null,
+     "metric": 95384,
+     "url": "https://en.wikipedia.org/wiki/Leigh_Nash"
+    },
+    {
+     "key": "jeffbezos",
+     "match": "jeffbezos",
+     "keyword": "Jeff Bezos",
+     "subtitle": null,
+     "metric": 93836,
+     "url": "https://en.wikipedia.org/wiki/Jeff_Bezos"
+    },
+    {
+     "key": "danielaamodei",
+     "match": "danielaamodei",
+     "keyword": "Daniela Amodei",
+     "subtitle": null,
+     "metric": 92187,
+     "url": "https://en.wikipedia.org/wiki/Daniela_Amodei"
+    },
+    {
+     "key": "laineywilson",
+     "match": "laineywilson",
+     "keyword": "Lainey Wilson",
+     "subtitle": null,
+     "metric": 86763,
+     "url": "https://en.wikipedia.org/wiki/Lainey_Wilson"
+    },
+    {
+     "key": "fiona~hippopotamus",
+     "match": "fiona",
+     "keyword": "Fiona",
+     "subtitle": "hippopotamus",
+     "metric": 83965,
+     "url": "https://en.wikipedia.org/wiki/Fiona_(hippopotamus)"
+    },
+    {
+     "key": "susansmith",
+     "match": "susansmith",
+     "keyword": "Susan Smith",
+     "subtitle": null,
+     "metric": 81561,
+     "url": "https://en.wikipedia.org/wiki/Susan_Smith"
+    },
+    {
+     "key": "hakeemjeffries",
+     "match": "hakeemjeffries",
+     "keyword": "Hakeem Jeffries",
+     "subtitle": null,
+     "metric": 76486,
+     "url": "https://en.wikipedia.org/wiki/Hakeem_Jeffries"
+    },
+    {
+     "key": "sukiwaterhouse",
+     "match": "sukiwaterhouse",
+     "keyword": "Suki Waterhouse",
+     "subtitle": null,
+     "metric": 75449,
+     "url": "https://en.wikipedia.org/wiki/Suki_Waterhouse"
+    },
+    {
+     "key": "anseladams",
+     "match": "anseladams",
+     "keyword": "Ansel Adams",
+     "subtitle": null,
+     "metric": 74494,
+     "url": "https://en.wikipedia.org/wiki/Ansel_Adams"
+    },
+    {
+     "key": "mannilperez",
+     "match": "mannilperez",
+     "keyword": "Manni L. Perez",
+     "subtitle": null,
+     "metric": 69951,
+     "url": "https://en.wikipedia.org/wiki/Manni_L._Perez"
+    },
+    {
+     "key": "irongate~antioch",
+     "match": "irongate",
+     "keyword": "Iron Gate",
+     "subtitle": "Antioch",
+     "metric": 69354,
+     "url": "https://en.wikipedia.org/wiki/Iron_Gate_(Antioch)"
+    },
+    {
+     "key": "luciacaminos",
+     "match": "luciacaminos",
+     "keyword": "Lucia Caminos",
+     "subtitle": null,
+     "metric": 65359,
+     "url": "https://en.wikipedia.org/wiki/Lucia_Caminos"
+    },
+    {
+     "key": "brooksdunn",
+     "match": "brooksdunn",
+     "keyword": "Brooks & Dunn",
+     "subtitle": null,
+     "metric": 63225,
+     "url": "https://en.wikipedia.org/wiki/Brooks_%26_Dunn"
+    },
+    {
+     "key": "ananyabirla",
+     "match": "ananyabirla",
+     "keyword": "Ananya Birla",
+     "subtitle": null,
+     "metric": 63029,
+     "url": "https://en.wikipedia.org/wiki/Ananya_Birla"
+    },
+    {
+     "key": "theodyssey~2026film",
+     "match": "theodyssey",
+     "keyword": "The Odyssey",
+     "subtitle": "2026 film",
+     "metric": 60629,
+     "url": "https://en.wikipedia.org/wiki/The_Odyssey_(2026_film)"
+    },
+    {
+     "key": "jensenhuang",
+     "match": "jensenhuang",
+     "keyword": "Jensen Huang",
+     "subtitle": null,
+     "metric": 59651,
+     "url": "https://en.wikipedia.org/wiki/Jensen_Huang"
+    },
+    {
+     "key": "russellbrand",
+     "match": "russellbrand",
+     "keyword": "Russell Brand",
+     "subtitle": null,
+     "metric": 57818,
+     "url": "https://en.wikipedia.org/wiki/Russell_Brand"
+    },
+    {
+     "key": "elizabethholmes",
+     "match": "elizabethholmes",
+     "keyword": "Elizabeth Holmes",
+     "subtitle": null,
+     "metric": 56470,
+     "url": "https://en.wikipedia.org/wiki/Elizabeth_Holmes"
+    },
+    {
+     "key": "hunterschafer",
+     "match": "hunterschafer",
+     "keyword": "Hunter Schafer",
+     "subtitle": null,
+     "metric": 56290,
+     "url": "https://en.wikipedia.org/wiki/Hunter_Schafer"
+    },
+    {
+     "key": "devlinhodges",
+     "match": "devlinhodges",
+     "keyword": "Devlin Hodges",
+     "subtitle": null,
+     "metric": 55407,
+     "url": "https://en.wikipedia.org/wiki/Devlin_Hodges"
+    },
+    {
+     "key": "listofjamesbondfilms",
+     "match": "listofjamesbondfilms",
+     "keyword": "List of James Bond films",
+     "subtitle": null,
+     "metric": 53294,
+     "url": "https://en.wikipedia.org/wiki/List_of_James_Bond_films"
+    },
+    {
+     "key": "saraboustany",
+     "match": "saraboustany",
+     "keyword": "Sara Boustany",
+     "subtitle": null,
+     "metric": 52487,
+     "url": "https://en.wikipedia.org/wiki/Sara_Boustany"
+    },
+    {
+     "key": "grandtheftauto~videogame",
+     "match": "grandtheftauto",
+     "keyword": "Grand Theft Auto",
+     "subtitle": "video game",
+     "metric": 52109,
+     "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto_(video_game)"
+    },
+    {
+     "key": "timmcgraw",
+     "match": "timmcgraw",
+     "keyword": "Tim McGraw",
+     "subtitle": null,
+     "metric": 51134,
+     "url": "https://en.wikipedia.org/wiki/Tim_McGraw"
+    },
+    {
+     "key": "theredclaystrays",
+     "match": "theredclaystrays",
+     "keyword": "The Red Clay Strays",
+     "subtitle": null,
+     "metric": 50905,
+     "url": "https://en.wikipedia.org/wiki/The_Red_Clay_Strays"
+    },
+    {
+     "key": "madden~film",
+     "match": "madden",
+     "keyword": "Madden",
+     "subtitle": "film",
+     "metric": 50802,
+     "url": "https://en.wikipedia.org/wiki/Madden_(film)"
+    },
+    {
+     "key": "grandtheftautoiv",
+     "match": "grandtheftautoiv",
+     "keyword": "Grand Theft Auto IV",
+     "subtitle": null,
+     "metric": 49198,
+     "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto_IV"
+    },
+    {
+     "key": "florencepugh",
+     "match": "florencepugh",
+     "keyword": "Florence Pugh",
+     "subtitle": null,
+     "metric": 49066,
+     "url": "https://en.wikipedia.org/wiki/Florence_Pugh"
+    },
+    {
+     "key": "hollywoodfreewaychickens",
+     "match": "hollywoodfreewaychickens",
+     "keyword": "Hollywood Freeway chickens",
+     "subtitle": null,
+     "metric": 48323,
+     "url": "https://en.wikipedia.org/wiki/Hollywood_Freeway_chickens"
+    },
+    {
+     "key": "chatgpt",
+     "match": "chatgpt",
+     "keyword": "ChatGPT",
+     "subtitle": null,
+     "metric": 48215,
+     "url": "https://en.wikipedia.org/wiki/ChatGPT"
+    },
+    {
+     "key": "thenightingale~hannahnovel",
+     "match": "thenightingale",
+     "keyword": "The Nightingale",
+     "subtitle": "Hannah novel",
+     "metric": 46898,
+     "url": "https://en.wikipedia.org/wiki/The_Nightingale_(Hannah_novel)"
+    },
+    {
+     "key": "mirandalambert",
+     "match": "mirandalambert",
+     "keyword": "Miranda Lambert",
+     "subtitle": null,
+     "metric": 46833,
+     "url": "https://en.wikipedia.org/wiki/Miranda_Lambert"
+    },
+    {
+     "key": "ronniedunn",
+     "match": "ronniedunn",
+     "keyword": "Ronnie Dunn",
+     "subtitle": null,
+     "metric": 46178,
+     "url": "https://en.wikipedia.org/wiki/Ronnie_Dunn"
+    },
+    {
+     "key": "grandtheftautovicecity",
+     "match": "grandtheftautovicecity",
+     "keyword": "Grand Theft Auto: Vice City",
+     "subtitle": null,
+     "metric": 46068,
+     "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto:_Vice_City"
+    },
+    {
+     "key": "youcanseeeverything",
+     "match": "youcanseeeverything",
+     "keyword": "You Can See Everything",
+     "subtitle": null,
+     "metric": 45912,
+     "url": "https://en.wikipedia.org/wiki/You_Can_See_Everything"
+    },
+    {
+     "key": "aldavis",
+     "match": "aldavis",
+     "keyword": "Al Davis",
+     "subtitle": null,
+     "metric": 45158,
+     "url": "https://en.wikipedia.org/wiki/Al_Davis"
+    },
+    {
+     "key": "xxx~kendricklamarsong",
+     "match": "xxx",
+     "keyword": "XXX",
+     "subtitle": "Kendrick Lamar song",
+     "metric": 45060,
+     "url": "https://en.wikipedia.org/wiki/XXX_(Kendrick_Lamar_song)"
+    },
+    {
+     "key": "avengersdoomsday",
+     "match": "avengersdoomsday",
+     "keyword": "Avengers: Doomsday",
+     "subtitle": null,
+     "metric": 44516,
+     "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
+    },
+    {
+     "key": "marlonhumphrey",
+     "match": "marlonhumphrey",
+     "keyword": "Marlon Humphrey",
+     "subtitle": null,
+     "metric": 43326,
+     "url": "https://en.wikipedia.org/wiki/Marlon_Humphrey"
+    },
+    {
+     "key": "leighfrancis",
+     "match": "leighfrancis",
+     "keyword": "Leigh Francis",
+     "subtitle": null,
+     "metric": 43149,
+     "url": "https://en.wikipedia.org/wiki/Leigh_Francis"
+    },
+    {
+     "key": "leightonmeester",
+     "match": "leightonmeester",
+     "keyword": "Leighton Meester",
+     "subtitle": null,
+     "metric": 42796,
+     "url": "https://en.wikipedia.org/wiki/Leighton_Meester"
+    },
+    {
+     "key": "xxxx~beer",
+     "match": "xxxx",
+     "keyword": "XXXX",
+     "subtitle": "beer",
+     "metric": 42791,
+     "url": "https://en.wikipedia.org/wiki/XXXX_(beer)"
+    },
+    {
+     "key": "sunriseonthereaping",
+     "match": "sunriseonthereaping",
+     "keyword": "Sunrise on the Reaping",
+     "subtitle": null,
+     "metric": 42694,
+     "url": "https://en.wikipedia.org/wiki/Sunrise_on_the_Reaping"
+    },
+    {
+     "key": "guardingstars",
+     "match": "guardingstars",
+     "keyword": "Guarding Stars",
+     "subtitle": null,
+     "metric": 41945,
+     "url": "https://en.wikipedia.org/wiki/Guarding_Stars"
+    },
+    {
+     "key": "vsbabu",
+     "match": "vsbabu",
+     "keyword": "V. S. Babu",
+     "subtitle": null,
+     "metric": 41711,
+     "url": "https://en.wikipedia.org/wiki/V._S._Babu"
+    },
+    {
+     "key": "grandtheftautoiii",
+     "match": "grandtheftautoiii",
+     "keyword": "Grand Theft Auto III",
+     "subtitle": null,
+     "metric": 41455,
+     "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto_III"
+    },
+    {
+     "key": "empresselisabethofaustria",
+     "match": "empresselisabethofaustria",
+     "keyword": "Empress Elisabeth of Austria",
+     "subtitle": null,
+     "metric": 41426,
+     "url": "https://en.wikipedia.org/wiki/Empress_Elisabeth_of_Austria"
+    },
+    {
+     "key": "grandtheftautosanandreas",
+     "match": "grandtheftautosanandreas",
+     "keyword": "Grand Theft Auto: San Andreas",
+     "subtitle": null,
+     "metric": 41292,
+     "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto:_San_Andreas"
+    },
+    {
+     "key": "mobland",
+     "match": "mobland",
+     "keyword": "MobLand",
+     "subtitle": null,
+     "metric": 41028,
+     "url": "https://en.wikipedia.org/wiki/MobLand"
+    },
+    {
+     "key": "mckennagrace",
+     "match": "mckennagrace",
+     "keyword": "Mckenna Grace",
+     "subtitle": null,
+     "metric": 40678,
+     "url": "https://en.wikipedia.org/wiki/Mckenna_Grace"
+    },
+    {
+     "key": "kixbrooks",
+     "match": "kixbrooks",
+     "keyword": "Kix Brooks",
+     "subtitle": null,
+     "metric": 40386,
+     "url": "https://en.wikipedia.org/wiki/Kix_Brooks"
+    },
+    {
+     "key": "xxxreturnofxandercage",
+     "match": "xxxreturnofxandercage",
+     "keyword": "XXX: Return of Xander Cage",
+     "subtitle": null,
+     "metric": 40344,
+     "url": "https://en.wikipedia.org/wiki/XXX:_Return_of_Xander_Cage"
+    },
+    {
+     "key": "2026unitedstateselections",
+     "match": "2026unitedstateselections",
+     "keyword": "2026 United States elections",
+     "subtitle": null,
+     "metric": 40303,
+     "url": "https://en.wikipedia.org/wiki/2026_United_States_elections"
+    },
+    {
+     "key": "xijinping",
+     "match": "xijinping",
+     "keyword": "Xi Jinping",
+     "subtitle": null,
+     "metric": 39951,
+     "url": "https://en.wikipedia.org/wiki/Xi_Jinping"
+    },
+    {
+     "key": "thelordoftheringstheringsofpowerseason3",
+     "match": "thelordoftheringstheringsofpowerseason3",
+     "keyword": "The Lord of the Rings: The Rings of Power season 3",
+     "subtitle": null,
+     "metric": 39163,
+     "url": "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Rings_of_Power_season_3"
+    },
+    {
+     "key": "listofbestsellingvideogames",
+     "match": "listofbestsellingvideogames",
+     "keyword": "List of best-selling video games",
+     "subtitle": null,
+     "metric": 39051,
+     "url": "https://en.wikipedia.org/wiki/List_of_best-selling_video_games"
+    },
+    {
+     "key": "thehungergamestheballadofsongbirdssnakes",
+     "match": "thehungergamestheballadofsongbirdssnakes",
+     "keyword": "The Hunger Games: The Ballad of Songbirds & Snakes",
+     "subtitle": null,
+     "metric": 38998,
+     "url": "https://en.wikipedia.org/wiki/The_Hunger_Games:_The_Ballad_of_Songbirds_%26_Snakes"
+    },
+    {
+     "key": "mariellafrostrup",
+     "match": "mariellafrostrup",
+     "keyword": "Mariella Frostrup",
+     "subtitle": null,
+     "metric": 38994,
+     "url": "https://en.wikipedia.org/wiki/Mariella_Frostrup"
+    },
+    {
+     "key": "scene~2026film",
+     "match": "scene",
+     "keyword": "Scene",
+     "subtitle": "2026 film",
+     "metric": 38785,
+     "url": "https://en.wikipedia.org/wiki/Scene_(2026_film)"
+    },
+    {
+     "key": "galangal",
+     "match": "galangal",
+     "keyword": "Galangal",
+     "subtitle": null,
+     "metric": 37091,
+     "url": "https://en.wikipedia.org/wiki/Galangal"
+    },
+    {
+     "key": "josephzada",
+     "match": "josephzada",
+     "keyword": "Joseph Zada",
+     "subtitle": null,
+     "metric": 36994,
+     "url": "https://en.wikipedia.org/wiki/Joseph_Zada"
+    },
+    {
+     "key": "wikipedia",
+     "match": "wikipedia",
+     "keyword": "Wikipedia",
+     "subtitle": null,
+     "metric": 36678,
+     "url": "https://en.wikipedia.org/wiki/Wikipedia"
+    },
+    {
+     "key": "thelordoftheringstheringsofpower",
+     "match": "thelordoftheringstheringsofpower",
+     "keyword": "The Lord of the Rings: The Rings of Power",
+     "subtitle": null,
+     "metric": 36389,
+     "url": "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Rings_of_Power"
+    },
+    {
+     "key": "sammykershaw",
+     "match": "sammykershaw",
+     "keyword": "Sammy Kershaw",
+     "subtitle": null,
+     "metric": 36325,
+     "url": "https://en.wikipedia.org/wiki/Sammy_Kershaw"
+    },
+    {
+     "key": "donaldtrump",
+     "match": "donaldtrump",
+     "keyword": "Donald Trump",
+     "subtitle": null,
+     "metric": 35924,
+     "url": "https://en.wikipedia.org/wiki/Donald_Trump"
+    },
+    {
+     "key": "youtube",
+     "match": "youtube",
+     "keyword": "YouTube",
+     "subtitle": null,
+     "metric": 35782,
+     "url": "https://en.wikipedia.org/wiki/YouTube"
+    },
+    {
+     "key": "kristinabogic",
+     "match": "kristinabogic",
+     "keyword": "Kristina Bogic",
+     "subtitle": null,
+     "metric": 35638,
+     "url": "https://en.wikipedia.org/wiki/Kristina_Bogic"
+    },
+    {
+     "key": "survivor51",
+     "match": "survivor51",
+     "keyword": "Survivor 51",
+     "subtitle": null,
+     "metric": 35359,
+     "url": "https://en.wikipedia.org/wiki/Survivor_51"
+    },
+    {
+     "key": "jaredpadalecki",
+     "match": "jaredpadalecki",
+     "keyword": "Jared Padalecki",
+     "subtitle": null,
+     "metric": 34764,
+     "url": "https://en.wikipedia.org/wiki/Jared_Padalecki"
+    },
+    {
+     "key": "tuckerwetmore",
+     "match": "tuckerwetmore",
+     "keyword": "Tucker Wetmore",
+     "subtitle": null,
+     "metric": 34735,
+     "url": "https://en.wikipedia.org/wiki/Tucker_Wetmore"
+    },
+    {
+     "key": "annasarchive",
+     "match": "annasarchive",
+     "keyword": "Anna's Archive",
+     "subtitle": null,
+     "metric": 34520,
+     "url": "https://en.wikipedia.org/wiki/Anna%27s_Archive"
+    },
+    {
+     "key": "kumarmangalambirla",
+     "match": "kumarmangalambirla",
+     "keyword": "Kumar Mangalam Birla",
+     "subtitle": null,
+     "metric": 34312,
+     "url": "https://en.wikipedia.org/wiki/Kumar_Mangalam_Birla"
+    },
+    {
+     "key": "jailer2",
+     "match": "jailer2",
+     "keyword": "Jailer 2",
+     "subtitle": null,
+     "metric": 34178,
+     "url": "https://en.wikipedia.org/wiki/Jailer_2"
+    },
+    {
+     "key": "samhouser",
+     "match": "samhouser",
+     "keyword": "Sam Houser",
+     "subtitle": null,
+     "metric": 34140,
+     "url": "https://en.wikipedia.org/wiki/Sam_Houser"
+    },
+    {
+     "key": "asiapacificeconomiccooperation",
+     "match": "asiapacificeconomiccooperation",
+     "keyword": "Asia-Pacific Economic Cooperation",
+     "subtitle": null,
+     "metric": 34032,
+     "url": "https://en.wikipedia.org/wiki/Asia-Pacific_Economic_Cooperation"
+    },
+    {
+     "key": "unitedstates",
+     "match": "unitedstates",
+     "keyword": "United States",
+     "subtitle": null,
+     "metric": 32352,
+     "url": "https://en.wikipedia.org/wiki/United_States"
+    },
+    {
+     "key": "danielcraig",
+     "match": "danielcraig",
+     "keyword": "Daniel Craig",
+     "subtitle": null,
+     "metric": 32293,
+     "url": "https://en.wikipedia.org/wiki/Daniel_Craig"
+    },
+    {
+     "key": "2026unitedstateshouseofrepresentativeselections",
+     "match": "2026unitedstateshouseofrepresentativeselections",
+     "keyword": "2026 United States House of Representatives elections",
+     "subtitle": null,
+     "metric": 32228,
+     "url": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections"
+    },
+    {
+     "key": "murderofsarahpayne",
+     "match": "murderofsarahpayne",
+     "keyword": "Murder of Sarah Payne",
+     "subtitle": null,
+     "metric": 32210,
+     "url": "https://en.wikipedia.org/wiki/Murder_of_Sarah_Payne"
+    },
+    {
+     "key": "danhouser",
+     "match": "danhouser",
+     "keyword": "Dan Houser",
+     "subtitle": null,
+     "metric": 32052,
+     "url": "https://en.wikipedia.org/wiki/Dan_Houser"
+    },
+    {
+     "key": "obsession~2025film",
+     "match": "obsession",
+     "keyword": "Obsession",
+     "subtitle": "2025 film",
+     "metric": 32001,
+     "url": "https://en.wikipedia.org/wiki/Obsession_(2025_film)"
+    },
+    {
+     "key": "markwaynemullin",
+     "match": "markwaynemullin",
+     "keyword": "Markwayne Mullin",
+     "subtitle": null,
+     "metric": 31940,
+     "url": "https://en.wikipedia.org/wiki/Markwayne_Mullin"
+    }
+   ],
+   "items": [
+    {
+     "key": "stephenwilsonjr",
+     "match": "stephenwilsonjr",
+     "keyword": "Stephen Wilson Jr.",
+     "subtitle": null,
+     "metric": 327962,
+     "url": "https://en.wikipedia.org/wiki/Stephen_Wilson_Jr.",
+     "metricText": "조회 327,962회",
+     "rank": 1,
+     "score": 100.0
+    },
+    {
+     "key": "ellalangley",
+     "match": "ellalangley",
+     "keyword": "Ella Langley",
+     "subtitle": null,
+     "metric": 189264,
+     "url": "https://en.wikipedia.org/wiki/Ella_Langley",
+     "metricText": "조회 189,264회",
+     "rank": 2,
+     "score": 98.0
+    },
+    {
+     "key": "kenmcelroy",
+     "match": "kenmcelroy",
+     "keyword": "Ken McElroy",
+     "subtitle": null,
+     "metric": 172820,
+     "url": "https://en.wikipedia.org/wiki/Ken_McElroy",
+     "metricText": "조회 172,820회",
+     "rank": 3,
+     "score": 96.0
+    },
+    {
+     "key": "robertpattinson",
+     "match": "robertpattinson",
+     "keyword": "Robert Pattinson",
+     "subtitle": null,
+     "metric": 172742,
+     "url": "https://en.wikipedia.org/wiki/Robert_Pattinson",
+     "metricText": "조회 172,742회",
+     "rank": 4,
+     "score": 94.0
+    },
+    {
+     "key": "grandtheftauto",
+     "match": "grandtheftauto",
+     "keyword": "Grand Theft Auto",
+     "subtitle": null,
+     "metric": 171292,
+     "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto",
+     "metricText": "조회 171,292회",
+     "rank": 5,
+     "score": 92.0
+    },
+    {
+     "key": "darioamodei",
+     "match": "darioamodei",
+     "keyword": "Dario Amodei",
+     "subtitle": null,
+     "metric": 167998,
+     "url": "https://en.wikipedia.org/wiki/Dario_Amodei",
+     "metricText": "조회 167,998회",
+     "rank": 6,
+     "score": 90.0
+    },
+    {
+     "key": "larrypoindexter",
+     "match": "larrypoindexter",
+     "keyword": "Larry Poindexter",
+     "subtitle": null,
+     "metric": 124373,
+     "url": "https://en.wikipedia.org/wiki/Larry_Poindexter",
+     "metricText": "조회 124,373회",
+     "rank": 7,
+     "score": 88.0
+    },
+    {
+     "key": "thehungergamessunriseonthereaping",
+     "match": "thehungergamessunriseonthereaping",
+     "keyword": "The Hunger Games: Sunrise on the Reaping",
+     "subtitle": null,
+     "metric": 121672,
+     "url": "https://en.wikipedia.org/wiki/The_Hunger_Games:_Sunrise_on_the_Reaping",
+     "metricText": "조회 121,672회",
+     "rank": 8,
+     "score": 86.0
+    },
+    {
+     "key": "internationalmensday",
+     "match": "internationalmensday",
+     "keyword": "International Men's Day",
+     "subtitle": null,
+     "metric": 118074,
+     "url": "https://en.wikipedia.org/wiki/International_Men%27s_Day",
+     "metricText": "조회 118,074회",
+     "rank": 9,
+     "score": 84.0
+    },
+    {
+     "key": "rockstargames",
+     "match": "rockstargames",
+     "keyword": "Rockstar Games",
+     "subtitle": null,
+     "metric": 112864,
+     "url": "https://en.wikipedia.org/wiki/Rockstar_Games",
+     "metricText": "조회 112,864회",
+     "rank": 10,
+     "score": 82.0
+    },
+    {
+     "key": "anthropic",
+     "match": "anthropic",
+     "keyword": "Anthropic",
+     "subtitle": null,
+     "metric": 112202,
+     "url": "https://en.wikipedia.org/wiki/Anthropic",
+     "metricText": "조회 112,202회",
+     "rank": 11,
+     "score": 80.0
+    },
+    {
+     "key": "grandtheftautov",
+     "match": "grandtheftautov",
+     "keyword": "Grand Theft Auto V",
+     "subtitle": null,
+     "metric": 108371,
+     "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto_V",
+     "metricText": "조회 108,371회",
+     "rank": 12,
+     "score": 78.0
+    },
+    {
+     "key": "johnmadden",
+     "match": "johnmadden",
+     "keyword": "John Madden",
+     "subtitle": null,
+     "metric": 102039,
+     "url": "https://en.wikipedia.org/wiki/John_Madden",
+     "metricText": "조회 102,039회",
+     "rank": 13,
+     "score": 76.0
+    },
+    {
+     "key": "leighnash",
+     "match": "leighnash",
+     "keyword": "Leigh Nash",
+     "subtitle": null,
+     "metric": 95384,
+     "url": "https://en.wikipedia.org/wiki/Leigh_Nash",
+     "metricText": "조회 95,384회",
+     "rank": 14,
+     "score": 74.0
+    },
+    {
+     "key": "danielaamodei",
+     "match": "danielaamodei",
+     "keyword": "Daniela Amodei",
+     "subtitle": null,
+     "metric": 92187,
+     "url": "https://en.wikipedia.org/wiki/Daniela_Amodei",
+     "metricText": "조회 92,187회",
+     "rank": 15,
+     "score": 72.0
+    },
+    {
+     "key": "laineywilson",
+     "match": "laineywilson",
+     "keyword": "Lainey Wilson",
+     "subtitle": null,
+     "metric": 86763,
+     "url": "https://en.wikipedia.org/wiki/Lainey_Wilson",
+     "metricText": "조회 86,763회",
+     "rank": 16,
+     "score": 70.0
+    },
+    {
+     "key": "fiona~hippopotamus",
+     "match": "fiona",
+     "keyword": "Fiona",
+     "subtitle": "hippopotamus",
+     "metric": 83965,
+     "url": "https://en.wikipedia.org/wiki/Fiona_(hippopotamus)",
+     "metricText": "조회 83,965회",
+     "rank": 17,
+     "score": 68.0
+    },
+    {
+     "key": "susansmith",
+     "match": "susansmith",
+     "keyword": "Susan Smith",
+     "subtitle": null,
+     "metric": 81561,
+     "url": "https://en.wikipedia.org/wiki/Susan_Smith",
+     "metricText": "조회 81,561회",
+     "rank": 18,
+     "score": 66.0
+    },
+    {
+     "key": "hakeemjeffries",
+     "match": "hakeemjeffries",
+     "keyword": "Hakeem Jeffries",
+     "subtitle": null,
+     "metric": 76486,
+     "url": "https://en.wikipedia.org/wiki/Hakeem_Jeffries",
+     "metricText": "조회 76,486회",
+     "rank": 19,
+     "score": 64.0
+    },
+    {
+     "key": "sukiwaterhouse",
+     "match": "sukiwaterhouse",
+     "keyword": "Suki Waterhouse",
+     "subtitle": null,
+     "metric": 75449,
+     "url": "https://en.wikipedia.org/wiki/Suki_Waterhouse",
+     "metricText": "조회 75,449회",
+     "rank": 20,
+     "score": 62.0
+    },
+    {
+     "key": "mannilperez",
+     "match": "mannilperez",
+     "keyword": "Manni L. Perez",
+     "subtitle": null,
+     "metric": 69951,
+     "url": "https://en.wikipedia.org/wiki/Manni_L._Perez",
+     "metricText": "조회 69,951회",
+     "rank": 21,
+     "score": 60.0
+    },
+    {
+     "key": "irongate~antioch",
+     "match": "irongate",
+     "keyword": "Iron Gate",
+     "subtitle": "Antioch",
+     "metric": 69354,
+     "url": "https://en.wikipedia.org/wiki/Iron_Gate_(Antioch)",
+     "metricText": "조회 69,354회",
+     "rank": 22,
+     "score": 58.0
+    },
+    {
+     "key": "luciacaminos",
+     "match": "luciacaminos",
+     "keyword": "Lucia Caminos",
+     "subtitle": null,
+     "metric": 65359,
+     "url": "https://en.wikipedia.org/wiki/Lucia_Caminos",
+     "metricText": "조회 65,359회",
+     "rank": 23,
+     "score": 56.0
+    },
+    {
+     "key": "brooksdunn",
+     "match": "brooksdunn",
+     "keyword": "Brooks & Dunn",
+     "subtitle": null,
+     "metric": 63225,
+     "url": "https://en.wikipedia.org/wiki/Brooks_%26_Dunn",
+     "metricText": "조회 63,225회",
+     "rank": 24,
+     "score": 54.0
+    },
+    {
+     "key": "ananyabirla",
+     "match": "ananyabirla",
+     "keyword": "Ananya Birla",
+     "subtitle": null,
+     "metric": 63029,
+     "url": "https://en.wikipedia.org/wiki/Ananya_Birla",
+     "metricText": "조회 63,029회",
+     "rank": 25,
+     "score": 52.0
+    },
+    {
+     "key": "hunterschafer",
+     "match": "hunterschafer",
+     "keyword": "Hunter Schafer",
+     "subtitle": null,
+     "metric": 56290,
+     "url": "https://en.wikipedia.org/wiki/Hunter_Schafer",
+     "metricText": "조회 56,290회",
+     "rank": 26,
+     "score": 50.0
+    },
+    {
+     "key": "devlinhodges",
+     "match": "devlinhodges",
+     "keyword": "Devlin Hodges",
+     "subtitle": null,
+     "metric": 55407,
+     "url": "https://en.wikipedia.org/wiki/Devlin_Hodges",
+     "metricText": "조회 55,407회",
+     "rank": 27,
+     "score": 48.0
+    },
+    {
+     "key": "listofjamesbondfilms",
+     "match": "listofjamesbondfilms",
+     "keyword": "List of James Bond films",
+     "subtitle": null,
+     "metric": 53294,
+     "url": "https://en.wikipedia.org/wiki/List_of_James_Bond_films",
+     "metricText": "조회 53,294회",
+     "rank": 28,
+     "score": 46.0
+    },
+    {
+     "key": "grandtheftauto~videogame",
+     "match": "grandtheftauto",
+     "keyword": "Grand Theft Auto",
+     "subtitle": "video game",
+     "metric": 52109,
+     "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto_(video_game)",
+     "metricText": "조회 52,109회",
+     "rank": 29,
+     "score": 44.0
+    },
+    {
+     "key": "timmcgraw",
+     "match": "timmcgraw",
+     "keyword": "Tim McGraw",
+     "subtitle": null,
+     "metric": 51134,
+     "url": "https://en.wikipedia.org/wiki/Tim_McGraw",
+     "metricText": "조회 51,134회",
+     "rank": 30,
+     "score": 42.0
+    },
+    {
+     "key": "theredclaystrays",
+     "match": "theredclaystrays",
+     "keyword": "The Red Clay Strays",
+     "subtitle": null,
+     "metric": 50905,
+     "url": "https://en.wikipedia.org/wiki/The_Red_Clay_Strays",
+     "metricText": "조회 50,905회",
+     "rank": 31,
+     "score": 40.0
+    },
+    {
+     "key": "madden~film",
+     "match": "madden",
+     "keyword": "Madden",
+     "subtitle": "film",
+     "metric": 50802,
+     "url": "https://en.wikipedia.org/wiki/Madden_(film)",
+     "metricText": "조회 50,802회",
+     "rank": 32,
+     "score": 38.0
+    },
+    {
+     "key": "grandtheftautoiv",
+     "match": "grandtheftautoiv",
+     "keyword": "Grand Theft Auto IV",
+     "subtitle": null,
+     "metric": 49198,
+     "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto_IV",
+     "metricText": "조회 49,198회",
+     "rank": 33,
+     "score": 36.0
+    },
+    {
+     "key": "florencepugh",
+     "match": "florencepugh",
+     "keyword": "Florence Pugh",
+     "subtitle": null,
+     "metric": 49066,
+     "url": "https://en.wikipedia.org/wiki/Florence_Pugh",
+     "metricText": "조회 49,066회",
+     "rank": 34,
+     "score": 34.0
+    },
+    {
+     "key": "hollywoodfreewaychickens",
+     "match": "hollywoodfreewaychickens",
+     "keyword": "Hollywood Freeway chickens",
+     "subtitle": null,
+     "metric": 48323,
+     "url": "https://en.wikipedia.org/wiki/Hollywood_Freeway_chickens",
+     "metricText": "조회 48,323회",
+     "rank": 35,
+     "score": 32.0
+    },
+    {
+     "key": "thenightingale~hannahnovel",
+     "match": "thenightingale",
+     "keyword": "The Nightingale",
+     "subtitle": "Hannah novel",
+     "metric": 46898,
+     "url": "https://en.wikipedia.org/wiki/The_Nightingale_(Hannah_novel)",
+     "metricText": "조회 46,898회",
+     "rank": 36,
+     "score": 30.0
+    },
+    {
+     "key": "mirandalambert",
+     "match": "mirandalambert",
+     "keyword": "Miranda Lambert",
+     "subtitle": null,
+     "metric": 46833,
+     "url": "https://en.wikipedia.org/wiki/Miranda_Lambert",
+     "metricText": "조회 46,833회",
+     "rank": 37,
+     "score": 28.0
+    },
+    {
+     "key": "ronniedunn",
+     "match": "ronniedunn",
+     "keyword": "Ronnie Dunn",
+     "subtitle": null,
+     "metric": 46178,
+     "url": "https://en.wikipedia.org/wiki/Ronnie_Dunn",
+     "metricText": "조회 46,178회",
+     "rank": 38,
+     "score": 26.0
+    },
+    {
+     "key": "grandtheftautovicecity",
+     "match": "grandtheftautovicecity",
+     "keyword": "Grand Theft Auto: Vice City",
+     "subtitle": null,
+     "metric": 46068,
+     "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto:_Vice_City",
+     "metricText": "조회 46,068회",
+     "rank": 39,
+     "score": 24.0
+    },
+    {
+     "key": "aldavis",
+     "match": "aldavis",
+     "keyword": "Al Davis",
+     "subtitle": null,
+     "metric": 45158,
+     "url": "https://en.wikipedia.org/wiki/Al_Davis",
+     "metricText": "조회 45,158회",
+     "rank": 40,
+     "score": 22.0
+    },
+    {
+     "key": "xxx~kendricklamarsong",
+     "match": "xxx",
+     "keyword": "XXX",
+     "subtitle": "Kendrick Lamar song",
+     "metric": 45060,
+     "url": "https://en.wikipedia.org/wiki/XXX_(Kendrick_Lamar_song)",
+     "metricText": "조회 45,060회",
+     "rank": 41,
+     "score": 20.0
+    },
+    {
+     "key": "marlonhumphrey",
+     "match": "marlonhumphrey",
+     "keyword": "Marlon Humphrey",
+     "subtitle": null,
+     "metric": 43326,
+     "url": "https://en.wikipedia.org/wiki/Marlon_Humphrey",
+     "metricText": "조회 43,326회",
+     "rank": 42,
+     "score": 18.0
+    },
+    {
+     "key": "leighfrancis",
+     "match": "leighfrancis",
+     "keyword": "Leigh Francis",
+     "subtitle": null,
+     "metric": 43149,
+     "url": "https://en.wikipedia.org/wiki/Leigh_Francis",
+     "metricText": "조회 43,149회",
+     "rank": 43,
+     "score": 16.0
+    },
+    {
+     "key": "leightonmeester",
+     "match": "leightonmeester",
+     "keyword": "Leighton Meester",
+     "subtitle": null,
+     "metric": 42796,
+     "url": "https://en.wikipedia.org/wiki/Leighton_Meester",
+     "metricText": "조회 42,796회",
+     "rank": 44,
+     "score": 14.0
+    },
+    {
+     "key": "sunriseonthereaping",
+     "match": "sunriseonthereaping",
+     "keyword": "Sunrise on the Reaping",
+     "subtitle": null,
+     "metric": 42694,
+     "url": "https://en.wikipedia.org/wiki/Sunrise_on_the_Reaping",
+     "metricText": "조회 42,694회",
+     "rank": 45,
+     "score": 12.0
+    },
+    {
+     "key": "guardingstars",
+     "match": "guardingstars",
+     "keyword": "Guarding Stars",
+     "subtitle": null,
+     "metric": 41945,
+     "url": "https://en.wikipedia.org/wiki/Guarding_Stars",
+     "metricText": "조회 41,945회",
+     "rank": 46,
+     "score": 10.0
+    },
+    {
+     "key": "vsbabu",
+     "match": "vsbabu",
+     "keyword": "V. S. Babu",
+     "subtitle": null,
+     "metric": 41711,
+     "url": "https://en.wikipedia.org/wiki/V._S._Babu",
+     "metricText": "조회 41,711회",
+     "rank": 47,
+     "score": 8.0
+    },
+    {
+     "key": "grandtheftautoiii",
+     "match": "grandtheftautoiii",
+     "keyword": "Grand Theft Auto III",
+     "subtitle": null,
+     "metric": 41455,
+     "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto_III",
+     "metricText": "조회 41,455회",
+     "rank": 48,
+     "score": 6.0
+    },
+    {
+     "key": "grandtheftautosanandreas",
+     "match": "grandtheftautosanandreas",
+     "keyword": "Grand Theft Auto: San Andreas",
+     "subtitle": null,
+     "metric": 41292,
+     "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto:_San_Andreas",
+     "metricText": "조회 41,292회",
+     "rank": 49,
+     "score": 4.0
+    },
+    {
+     "key": "mckennagrace",
+     "match": "mckennagrace",
+     "keyword": "Mckenna Grace",
+     "subtitle": null,
+     "metric": 40678,
+     "url": "https://en.wikipedia.org/wiki/Mckenna_Grace",
+     "metricText": "조회 40,678회",
+     "rank": 50,
+     "score": 2.0
+    }
+   ],
+   "excluded": [
+    "Grand Theft Auto VI",
+    "Ramayana: Part 1",
+    "Deaths in 2026",
+    "List of highest-grossing Indian films",
+    "The Body",
+    "Jeff Bezos",
+    "Ansel Adams",
+    "The Odyssey",
+    "Jensen Huang",
+    "Russell Brand",
+    "Elizabeth Holmes",
+    "Sara Boustany",
+    "ChatGPT",
+    "You Can See Everything",
+    "Avengers: Doomsday",
+    "XXXX",
+    "Empress Elisabeth of Austria",
+    "MobLand",
+    "2026 United States elections",
+    "The Lord of the Rings: The Rings of Power season 3",
+    "Scene",
+    "The Lord of the Rings: The Rings of Power",
+    "Donald Trump",
+    "YouTube",
+    "Anna's Archive",
+    "Jailer 2",
+    "United States",
+    "2026 United States House of Representatives elections"
+   ],
+   "note": "최근 10일 중 60% 이상 상위권이던 상시 인기 문서 28건 제외"
+  }
+ ],
+ "start": "2026-11-19",
+ "end": "2026-11-19",
+ "days": [
+  "2026-11-19"
+ ],
+ "combined": [
+  {
+   "key": "stephenwilsonjr",
+   "keyword": "Stephen Wilson Jr.",
+   "score": 50.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 1,
+     "score": 100.0,
+     "contribution": 50.0
+    }
+   ],
+   "rank": 1,
+   "prevRank": null
+  },
+  {
+   "key": "ellalangley",
+   "keyword": "Ella Langley",
+   "score": 49.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 2,
+     "score": 98.0,
+     "contribution": 49.0
+    }
+   ],
+   "rank": 2,
+   "prevRank": null
+  },
+  {
+   "key": "kenmcelroy",
+   "keyword": "Ken McElroy",
+   "score": 48.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 3,
+     "score": 96.0,
+     "contribution": 48.0
+    }
+   ],
+   "rank": 3,
+   "prevRank": null
+  },
+  {
+   "key": "robertpattinson",
+   "keyword": "Robert Pattinson",
+   "score": 47.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 4,
+     "score": 94.0,
+     "contribution": 47.0
+    }
+   ],
+   "rank": 4,
+   "prevRank": 1
+  },
+  {
+   "key": "grandtheftauto",
+   "keyword": "Grand Theft Auto",
+   "score": 46.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 5,
+     "score": 92.0,
+     "contribution": 46.0
+    }
+   ],
+   "rank": 5,
+   "prevRank": 6
+  },
+  {
+   "key": "darioamodei",
+   "keyword": "Dario Amodei",
+   "score": 45.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 6,
+     "score": 90.0,
+     "contribution": 45.0
+    }
+   ],
+   "rank": 6,
+   "prevRank": null
+  },
+  {
+   "key": "larrypoindexter",
+   "keyword": "Larry Poindexter",
+   "score": 44.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 7,
+     "score": 88.0,
+     "contribution": 44.0
+    }
+   ],
+   "rank": 7,
+   "prevRank": null
+  },
+  {
+   "key": "thehungergamessunriseonthereaping",
+   "keyword": "The Hunger Games: Sunrise on the Reaping",
+   "score": 43.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 8,
+     "score": 86.0,
+     "contribution": 43.0
+    }
+   ],
+   "rank": 8,
+   "prevRank": 7
+  },
+  {
+   "key": "internationalmensday",
+   "keyword": "International Men's Day",
+   "score": 42.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 9,
+     "score": 84.0,
+     "contribution": 42.0
+    }
+   ],
+   "rank": 9,
+   "prevRank": null
+  },
+  {
+   "key": "rockstargames",
+   "keyword": "Rockstar Games",
+   "score": 41.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 10,
+     "score": 82.0,
+     "contribution": 41.0
+    }
+   ],
+   "rank": 10,
+   "prevRank": 12
+  },
+  {
+   "key": "anthropic",
+   "keyword": "Anthropic",
+   "score": 40.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 11,
+     "score": 80.0,
+     "contribution": 40.0
+    }
+   ],
+   "rank": 11,
+   "prevRank": null
+  },
+  {
+   "key": "grandtheftautov",
+   "keyword": "Grand Theft Auto V",
+   "score": 39.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 12,
+     "score": 78.0,
+     "contribution": 39.0
+    }
+   ],
+   "rank": 12,
+   "prevRank": 11
+  },
+  {
+   "key": "johnmadden",
+   "keyword": "John Madden",
+   "score": 38.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 13,
+     "score": 76.0,
+     "contribution": 38.0
+    }
+   ],
+   "rank": 13,
+   "prevRank": 32
+  },
+  {
+   "key": "leighnash",
+   "keyword": "Leigh Nash",
+   "score": 37.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 14,
+     "score": 74.0,
+     "contribution": 37.0
+    }
+   ],
+   "rank": 14,
+   "prevRank": null
+  },
+  {
+   "key": "danielaamodei",
+   "keyword": "Daniela Amodei",
+   "score": 36.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 15,
+     "score": 72.0,
+     "contribution": 36.0
+    }
+   ],
+   "rank": 15,
+   "prevRank": null
+  },
+  {
+   "key": "laineywilson",
+   "keyword": "Lainey Wilson",
+   "score": 35.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 16,
+     "score": 70.0,
+     "contribution": 35.0
+    }
+   ],
+   "rank": 16,
+   "prevRank": null
+  },
+  {
+   "key": "fiona",
+   "keyword": "Fiona",
+   "score": 34.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 17,
+     "score": 68.0,
+     "contribution": 34.0
+    }
+   ],
+   "rank": 17,
+   "prevRank": null
+  },
+  {
+   "key": "susansmith",
+   "keyword": "Susan Smith",
+   "score": 33.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 18,
+     "score": 66.0,
+     "contribution": 33.0
+    }
+   ],
+   "rank": 18,
+   "prevRank": null
+  },
+  {
+   "key": "hakeemjeffries",
+   "keyword": "Hakeem Jeffries",
+   "score": 32.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 19,
+     "score": 64.0,
+     "contribution": 32.0
+    }
+   ],
+   "rank": 19,
+   "prevRank": 10
+  },
+  {
+   "key": "sukiwaterhouse",
+   "keyword": "Suki Waterhouse",
+   "score": 31.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 20,
+     "score": 62.0,
+     "contribution": 31.0
+    }
+   ],
+   "rank": 20,
+   "prevRank": 3
+  },
+  {
+   "key": "mannilperez",
+   "keyword": "Manni L. Perez",
+   "score": 30.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 21,
+     "score": 60.0,
+     "contribution": 30.0
+    }
+   ],
+   "rank": 21,
+   "prevRank": 15
+  },
+  {
+   "key": "irongate",
+   "keyword": "Iron Gate",
+   "score": 29.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 22,
+     "score": 58.0,
+     "contribution": 29.0
+    }
+   ],
+   "rank": 22,
+   "prevRank": null
+  },
+  {
+   "key": "luciacaminos",
+   "keyword": "Lucia Caminos",
+   "score": 28.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 23,
+     "score": 56.0,
+     "contribution": 28.0
+    }
+   ],
+   "rank": 23,
+   "prevRank": null
+  },
+  {
+   "key": "brooksdunn",
+   "keyword": "Brooks & Dunn",
+   "score": 27.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 24,
+     "score": 54.0,
+     "contribution": 27.0
+    }
+   ],
+   "rank": 24,
+   "prevRank": null
+  },
+  {
+   "key": "ananyabirla",
+   "keyword": "Ananya Birla",
+   "score": 26.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 25,
+     "score": 52.0,
+     "contribution": 26.0
+    }
+   ],
+   "rank": 25,
+   "prevRank": null
+  },
+  {
+   "key": "hunterschafer",
+   "keyword": "Hunter Schafer",
+   "score": 25.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 26,
+     "score": 50.0,
+     "contribution": 25.0
+    }
+   ],
+   "rank": 26,
+   "prevRank": 8
+  },
+  {
+   "key": "devlinhodges",
+   "keyword": "Devlin Hodges",
+   "score": 24.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 27,
+     "score": 48.0,
+     "contribution": 24.0
+    }
+   ],
+   "rank": 27,
+   "prevRank": null
+  },
+  {
+   "key": "listofjamesbondfilms",
+   "keyword": "List of James Bond films",
+   "score": 23.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 28,
+     "score": 46.0,
+     "contribution": 23.0
+    }
+   ],
+   "rank": 28,
+   "prevRank": 13
+  },
+  {
+   "key": "timmcgraw",
+   "keyword": "Tim McGraw",
+   "score": 21.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 30,
+     "score": 42.0,
+     "contribution": 21.0
+    }
+   ],
+   "rank": 29,
+   "prevRank": null
+  },
+  {
+   "key": "theredclaystrays",
+   "keyword": "The Red Clay Strays",
+   "score": 20.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 31,
+     "score": 40.0,
+     "contribution": 20.0
+    }
+   ],
+   "rank": 30,
+   "prevRank": null
+  },
+  {
+   "key": "madden",
+   "keyword": "Madden",
+   "score": 19.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 32,
+     "score": 38.0,
+     "contribution": 19.0
+    }
+   ],
+   "rank": 31,
+   "prevRank": null
+  },
+  {
+   "key": "grandtheftautoiv",
+   "keyword": "Grand Theft Auto IV",
+   "score": 18.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 33,
+     "score": 36.0,
+     "contribution": 18.0
+    }
+   ],
+   "rank": 32,
+   "prevRank": null
+  },
+  {
+   "key": "florencepugh",
+   "keyword": "Florence Pugh",
+   "score": 17.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 34,
+     "score": 34.0,
+     "contribution": 17.0
+    }
+   ],
+   "rank": 33,
+   "prevRank": null
+  },
+  {
+   "key": "hollywoodfreewaychickens",
+   "keyword": "Hollywood Freeway chickens",
+   "score": 16.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 35,
+     "score": 32.0,
+     "contribution": 16.0
+    }
+   ],
+   "rank": 34,
+   "prevRank": 33
+  },
+  {
+   "key": "thenightingale",
+   "keyword": "The Nightingale",
+   "score": 15.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 36,
+     "score": 30.0,
+     "contribution": 15.0
+    }
+   ],
+   "rank": 35,
+   "prevRank": null
+  },
+  {
+   "key": "mirandalambert",
+   "keyword": "Miranda Lambert",
+   "score": 14.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 37,
+     "score": 28.0,
+     "contribution": 14.0
+    }
+   ],
+   "rank": 36,
+   "prevRank": null
+  },
+  {
+   "key": "ronniedunn",
+   "keyword": "Ronnie Dunn",
+   "score": 13.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 38,
+     "score": 26.0,
+     "contribution": 13.0
+    }
+   ],
+   "rank": 37,
+   "prevRank": null
+  },
+  {
+   "key": "grandtheftautovicecity",
+   "keyword": "Grand Theft Auto: Vice City",
+   "score": 12.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 39,
+     "score": 24.0,
+     "contribution": 12.0
+    }
+   ],
+   "rank": 38,
+   "prevRank": null
+  },
+  {
+   "key": "aldavis",
+   "keyword": "Al Davis",
+   "score": 11.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 40,
+     "score": 22.0,
+     "contribution": 11.0
+    }
+   ],
+   "rank": 39,
+   "prevRank": null
+  },
+  {
+   "key": "xxx",
+   "keyword": "XXX",
+   "score": 10.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 41,
+     "score": 20.0,
+     "contribution": 10.0
+    }
+   ],
+   "rank": 40,
+   "prevRank": 44
+  },
+  {
+   "key": "marlonhumphrey",
+   "keyword": "Marlon Humphrey",
+   "score": 9.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 42,
+     "score": 18.0,
+     "contribution": 9.0
+    }
+   ],
+   "rank": 41,
+   "prevRank": null
+  },
+  {
+   "key": "leighfrancis",
+   "keyword": "Leigh Francis",
+   "score": 8.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 43,
+     "score": 16.0,
+     "contribution": 8.0
+    }
+   ],
+   "rank": 42,
+   "prevRank": null
+  },
+  {
+   "key": "leightonmeester",
+   "keyword": "Leighton Meester",
+   "score": 7.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 44,
+     "score": 14.0,
+     "contribution": 7.0
+    }
+   ],
+   "rank": 43,
+   "prevRank": null
+  },
+  {
+   "key": "sunriseonthereaping",
+   "keyword": "Sunrise on the Reaping",
+   "score": 6.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 45,
+     "score": 12.0,
+     "contribution": 6.0
+    }
+   ],
+   "rank": 44,
+   "prevRank": 43
+  },
+  {
+   "key": "guardingstars",
+   "keyword": "Guarding Stars",
+   "score": 5.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 46,
+     "score": 10.0,
+     "contribution": 5.0
+    }
+   ],
+   "rank": 45,
+   "prevRank": null
+  },
+  {
+   "key": "vsbabu",
+   "keyword": "V. S. Babu",
+   "score": 4.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 47,
+     "score": 8.0,
+     "contribution": 4.0
+    }
+   ],
+   "rank": 46,
+   "prevRank": null
+  },
+  {
+   "key": "grandtheftautoiii",
+   "keyword": "Grand Theft Auto III",
+   "score": 3.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 48,
+     "score": 6.0,
+     "contribution": 3.0
+    }
+   ],
+   "rank": 47,
+   "prevRank": null
+  },
+  {
+   "key": "grandtheftautosanandreas",
+   "keyword": "Grand Theft Auto: San Andreas",
+   "score": 2.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 49,
+     "score": 4.0,
+     "contribution": 2.0
+    }
+   ],
+   "rank": 48,
+   "prevRank": null
+  },
+  {
+   "key": "mckennagrace",
+   "keyword": "Mckenna Grace",
+   "score": 1.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 50,
+     "score": 2.0,
+     "contribution": 1.0
+    }
+   ],
+   "rank": 49,
+   "prevRank": 47
+  }
+ ],
+ "hasPrevious": true,
+ "isPartial": false,
+ "generatedAt": "2026-12-12T01:52:15Z"
+}

@@ -1,0 +1,2250 @@
+{
+ "schemaVersion": 1,
+ "region": "US",
+ "period": "daily",
+ "key": "2026-11-26",
+ "sources": [
+  {
+   "id": "google_trends",
+   "status": "missing",
+   "message": null,
+   "updatedAt": null,
+   "items": []
+  },
+  {
+   "id": "wikipedia",
+   "status": "ok",
+   "message": null,
+   "updatedAt": "2026-12-12T01:52:15Z",
+   "candidates": [
+    {
+     "key": "andytaylor~guitarist",
+     "match": "andytaylor",
+     "keyword": "Andy Taylor",
+     "subtitle": "guitarist",
+     "metric": 318400,
+     "url": "https://en.wikipedia.org/wiki/Andy_Taylor_(guitarist)"
+    },
+    {
+     "key": "ramayanapart1",
+     "match": "ramayanapart1",
+     "keyword": "Ramayana: Part 1",
+     "subtitle": null,
+     "metric": 256714,
+     "url": "https://en.wikipedia.org/wiki/Ramayana:_Part_1"
+    },
+    {
+     "key": "aaronrodgers",
+     "match": "aaronrodgers",
+     "keyword": "Aaron Rodgers",
+     "subtitle": null,
+     "metric": 183037,
+     "url": "https://en.wikipedia.org/wiki/Aaron_Rodgers"
+    },
+    {
+     "key": "mikemccarthy",
+     "match": "mikemccarthy",
+     "keyword": "Mike McCarthy",
+     "subtitle": null,
+     "metric": 178864,
+     "url": "https://en.wikipedia.org/wiki/Mike_McCarthy"
+    },
+    {
+     "key": "duranduran",
+     "match": "duranduran",
+     "keyword": "Duran Duran",
+     "subtitle": null,
+     "metric": 164045,
+     "url": "https://en.wikipedia.org/wiki/Duran_Duran"
+    },
+    {
+     "key": "wutangclan",
+     "match": "wutangclan",
+     "keyword": "Wu-Tang Clan",
+     "subtitle": null,
+     "metric": 147607,
+     "url": "https://en.wikipedia.org/wiki/Wu-Tang_Clan"
+    },
+    {
+     "key": "deathsin2026",
+     "match": "deathsin2026",
+     "keyword": "Deaths in 2026",
+     "subtitle": null,
+     "metric": 134094,
+     "url": "https://en.wikipedia.org/wiki/Deaths_in_2026"
+    },
+    {
+     "key": "listofhighestgrossingindianfilms",
+     "match": "listofhighestgrossingindianfilms",
+     "keyword": "List of highest-grossing Indian films",
+     "subtitle": null,
+     "metric": 125901,
+     "url": "https://en.wikipedia.org/wiki/List_of_highest-grossing_Indian_films"
+    },
+    {
+     "key": "grandtheftautovi",
+     "match": "grandtheftautovi",
+     "keyword": "Grand Theft Auto VI",
+     "subtitle": null,
+     "metric": 123574,
+     "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI"
+    },
+    {
+     "key": "ezrafrech",
+     "match": "ezrafrech",
+     "keyword": "Ezra Frech",
+     "subtitle": null,
+     "metric": 119420,
+     "url": "https://en.wikipedia.org/wiki/Ezra_Frech"
+    },
+    {
+     "key": "elizabethholmes",
+     "match": "elizabethholmes",
+     "keyword": "Elizabeth Holmes",
+     "subtitle": null,
+     "metric": 109388,
+     "url": "https://en.wikipedia.org/wiki/Elizabeth_Holmes"
+    },
+    {
+     "key": "johntuggle",
+     "match": "johntuggle",
+     "keyword": "John Tuggle",
+     "subtitle": null,
+     "metric": 101935,
+     "url": "https://en.wikipedia.org/wiki/John_Tuggle"
+    },
+    {
+     "key": "thanksgiving",
+     "match": "thanksgiving",
+     "keyword": "Thanksgiving",
+     "subtitle": null,
+     "metric": 101703,
+     "url": "https://en.wikipedia.org/wiki/Thanksgiving"
+    },
+    {
+     "key": "mirandalambert",
+     "match": "mirandalambert",
+     "keyword": "Miranda Lambert",
+     "subtitle": null,
+     "metric": 98353,
+     "url": "https://en.wikipedia.org/wiki/Miranda_Lambert"
+    },
+    {
+     "key": "youcanseeeverything",
+     "match": "youcanseeeverything",
+     "keyword": "You Can See Everything",
+     "subtitle": null,
+     "metric": 96770,
+     "url": "https://en.wikipedia.org/wiki/You_Can_See_Everything"
+    },
+    {
+     "key": "thehungergamessunriseonthereaping",
+     "match": "thehungergamessunriseonthereaping",
+     "keyword": "The Hunger Games: Sunrise on the Reaping",
+     "subtitle": null,
+     "metric": 95691,
+     "url": "https://en.wikipedia.org/wiki/The_Hunger_Games:_Sunrise_on_the_Reaping"
+    },
+    {
+     "key": "marthafirestoneford",
+     "match": "marthafirestoneford",
+     "keyword": "Martha Firestone Ford",
+     "subtitle": null,
+     "metric": 89240,
+     "url": "https://en.wikipedia.org/wiki/Martha_Firestone_Ford"
+    },
+    {
+     "key": "iowaleadazidedetonation",
+     "match": "iowaleadazidedetonation",
+     "keyword": "Iowa lead azide detonation",
+     "subtitle": null,
+     "metric": 88544,
+     "url": "https://en.wikipedia.org/wiki/Iowa_lead_azide_detonation"
+    },
+    {
+     "key": "zyri",
+     "match": "zyri",
+     "keyword": "Zyri",
+     "subtitle": null,
+     "metric": 88538,
+     "url": "https://en.wikipedia.org/wiki/Zyri"
+    },
+    {
+     "key": "bladerunner2099",
+     "match": "bladerunner2099",
+     "keyword": "Blade Runner 2099",
+     "subtitle": null,
+     "metric": 82520,
+     "url": "https://en.wikipedia.org/wiki/Blade_Runner_2099"
+    },
+    {
+     "key": "veruschka",
+     "match": "veruschka",
+     "keyword": "Veruschka",
+     "subtitle": null,
+     "metric": 81230,
+     "url": "https://en.wikipedia.org/wiki/Veruschka"
+    },
+    {
+     "key": "thanksgiving~unitedstates",
+     "match": "thanksgiving",
+     "keyword": "Thanksgiving",
+     "subtitle": "United States",
+     "metric": 79016,
+     "url": "https://en.wikipedia.org/wiki/Thanksgiving_(United_States)"
+    },
+    {
+     "key": "avengersdoomsday",
+     "match": "avengersdoomsday",
+     "keyword": "Avengers: Doomsday",
+     "subtitle": null,
+     "metric": 75914,
+     "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
+    },
+    {
+     "key": "joemilton",
+     "match": "joemilton",
+     "keyword": "Joe Milton",
+     "subtitle": null,
+     "metric": 75672,
+     "url": "https://en.wikipedia.org/wiki/Joe_Milton"
+    },
+    {
+     "key": "johnmadden",
+     "match": "johnmadden",
+     "keyword": "John Madden",
+     "subtitle": null,
+     "metric": 74597,
+     "url": "https://en.wikipedia.org/wiki/John_Madden"
+    },
+    {
+     "key": "johntaylor~bassguitarist",
+     "match": "johntaylor",
+     "keyword": "John Taylor",
+     "subtitle": "bass guitarist",
+     "metric": 72841,
+     "url": "https://en.wikipedia.org/wiki/John_Taylor_(bass_guitarist)"
+    },
+    {
+     "key": "adeadepitan",
+     "match": "adeadepitan",
+     "keyword": "Ade Adepitan",
+     "subtitle": null,
+     "metric": 69749,
+     "url": "https://en.wikipedia.org/wiki/Ade_Adepitan"
+    },
+    {
+     "key": "chadsmith",
+     "match": "chadsmith",
+     "keyword": "Chad Smith",
+     "subtitle": null,
+     "metric": 69113,
+     "url": "https://en.wikipedia.org/wiki/Chad_Smith"
+    },
+    {
+     "key": "bono",
+     "match": "bono",
+     "keyword": "Bono",
+     "subtitle": null,
+     "metric": 67105,
+     "url": "https://en.wikipedia.org/wiki/Bono"
+    },
+    {
+     "key": "hunterschafer",
+     "match": "hunterschafer",
+     "keyword": "Hunter Schafer",
+     "subtitle": null,
+     "metric": 65453,
+     "url": "https://en.wikipedia.org/wiki/Hunter_Schafer"
+    },
+    {
+     "key": "anseladams",
+     "match": "anseladams",
+     "keyword": "Ansel Adams",
+     "subtitle": null,
+     "metric": 65159,
+     "url": "https://en.wikipedia.org/wiki/Ansel_Adams"
+    },
+    {
+     "key": "themosquitobowl",
+     "match": "themosquitobowl",
+     "keyword": "The Mosquito Bowl",
+     "subtitle": null,
+     "metric": 65116,
+     "url": "https://en.wikipedia.org/wiki/The_Mosquito_Bowl"
+    },
+    {
+     "key": "riemannhypothesis",
+     "match": "riemannhypothesis",
+     "keyword": "Riemann hypothesis",
+     "subtitle": null,
+     "metric": 64326,
+     "url": "https://en.wikipedia.org/wiki/Riemann_hypothesis"
+    },
+    {
+     "key": "jensenhuang",
+     "match": "jensenhuang",
+     "keyword": "Jensen Huang",
+     "subtitle": null,
+     "metric": 63923,
+     "url": "https://en.wikipedia.org/wiki/Jensen_Huang"
+    },
+    {
+     "key": "fockerinlaw",
+     "match": "fockerinlaw",
+     "keyword": "Focker-in-Law",
+     "subtitle": null,
+     "metric": 63751,
+     "url": "https://en.wikipedia.org/wiki/Focker-in-Law"
+    },
+    {
+     "key": "missuniverse2026",
+     "match": "missuniverse2026",
+     "keyword": "Miss Universe 2026",
+     "subtitle": null,
+     "metric": 61878,
+     "url": "https://en.wikipedia.org/wiki/Miss_Universe_2026"
+    },
+    {
+     "key": "thebody~tvseries",
+     "match": "thebody",
+     "keyword": "The Body",
+     "subtitle": "TV series",
+     "metric": 60038,
+     "url": "https://en.wikipedia.org/wiki/The_Body_(TV_series)"
+    },
+    {
+     "key": "anantkumarsingh",
+     "match": "anantkumarsingh",
+     "keyword": "Anant Kumar Singh",
+     "subtitle": null,
+     "metric": 59392,
+     "url": "https://en.wikipedia.org/wiki/Anant_Kumar_Singh"
+    },
+    {
+     "key": "u2",
+     "match": "u2",
+     "keyword": "U2",
+     "subtitle": null,
+     "metric": 59174,
+     "url": "https://en.wikipedia.org/wiki/U2"
+    },
+    {
+     "key": "roblowe",
+     "match": "roblowe",
+     "keyword": "Rob Lowe",
+     "subtitle": null,
+     "metric": 59123,
+     "url": "https://en.wikipedia.org/wiki/Rob_Lowe"
+    },
+    {
+     "key": "thefurthermisadventuresofcliffbooth",
+     "match": "thefurthermisadventuresofcliffbooth",
+     "keyword": "The Further Mis-Adventures of Cliff Booth",
+     "subtitle": null,
+     "metric": 58402,
+     "url": "https://en.wikipedia.org/wiki/The_Further_Mis-Adventures_of_Cliff_Booth"
+    },
+    {
+     "key": "billyevans~businessman",
+     "match": "billyevans",
+     "keyword": "Billy Evans",
+     "subtitle": "businessman",
+     "metric": 56542,
+     "url": "https://en.wikipedia.org/wiki/Billy_Evans_(businessman)"
+    },
+    {
+     "key": "chatgpt",
+     "match": "chatgpt",
+     "keyword": "ChatGPT",
+     "subtitle": null,
+     "metric": 56000,
+     "url": "https://en.wikipedia.org/wiki/ChatGPT"
+    },
+    {
+     "key": "mckennagrace",
+     "match": "mckennagrace",
+     "keyword": "Mckenna Grace",
+     "subtitle": null,
+     "metric": 52505,
+     "url": "https://en.wikipedia.org/wiki/Mckenna_Grace"
+    },
+    {
+     "key": "sambankmanfried",
+     "match": "sambankmanfried",
+     "keyword": "Sam Bankman-Fried",
+     "subtitle": null,
+     "metric": 51722,
+     "url": "https://en.wikipedia.org/wiki/Sam_Bankman-Fried"
+    },
+    {
+     "key": "hexed~2026film",
+     "match": "hexed",
+     "keyword": "Hexed",
+     "subtitle": "2026 film",
+     "metric": 50949,
+     "url": "https://en.wikipedia.org/wiki/Hexed_(2026_film)"
+    },
+    {
+     "key": "josephzada",
+     "match": "josephzada",
+     "keyword": "Joseph Zada",
+     "subtitle": null,
+     "metric": 50842,
+     "url": "https://en.wikipedia.org/wiki/Joseph_Zada"
+    },
+    {
+     "key": "mrirrelevant~film",
+     "match": "mrirrelevant",
+     "keyword": "Mr. Irrelevant",
+     "subtitle": "film",
+     "metric": 50320,
+     "url": "https://en.wikipedia.org/wiki/Mr._Irrelevant_(film)"
+    },
+    {
+     "key": "mariellafrostrup",
+     "match": "mariellafrostrup",
+     "keyword": "Mariella Frostrup",
+     "subtitle": null,
+     "metric": 50246,
+     "url": "https://en.wikipedia.org/wiki/Mariella_Frostrup"
+    },
+    {
+     "key": "blakecorum",
+     "match": "blakecorum",
+     "keyword": "Blake Corum",
+     "subtitle": null,
+     "metric": 49112,
+     "url": "https://en.wikipedia.org/wiki/Blake_Corum"
+    },
+    {
+     "key": "jahmyrgibbs",
+     "match": "jahmyrgibbs",
+     "keyword": "Jahmyr Gibbs",
+     "subtitle": null,
+     "metric": 48964,
+     "url": "https://en.wikipedia.org/wiki/Jahmyr_Gibbs"
+    },
+    {
+     "key": "rogertaylor~durandurandrummer",
+     "match": "rogertaylor",
+     "keyword": "Roger Taylor",
+     "subtitle": "Duran Duran drummer",
+     "metric": 48498,
+     "url": "https://en.wikipedia.org/wiki/Roger_Taylor_(Duran_Duran_drummer)"
+    },
+    {
+     "key": "macysthanksgivingdayparade",
+     "match": "macysthanksgivingdayparade",
+     "keyword": "Macy's Thanksgiving Day Parade",
+     "subtitle": null,
+     "metric": 45113,
+     "url": "https://en.wikipedia.org/wiki/Macy%27s_Thanksgiving_Day_Parade"
+    },
+    {
+     "key": "jenniferbarreto",
+     "match": "jenniferbarreto",
+     "keyword": "Jennifer Barreto",
+     "subtitle": null,
+     "metric": 44527,
+     "url": "https://en.wikipedia.org/wiki/Jennifer_Barreto"
+    },
+    {
+     "key": "daniellakaragach",
+     "match": "daniellakaragach",
+     "keyword": "Daniella Karagach",
+     "subtitle": null,
+     "metric": 44007,
+     "url": "https://en.wikipedia.org/wiki/Daniella_Karagach"
+    },
+    {
+     "key": "omoperationmole",
+     "match": "omoperationmole",
+     "keyword": "O.M: Operation Mole",
+     "subtitle": null,
+     "metric": 43535,
+     "url": "https://en.wikipedia.org/wiki/O.M:_Operation_Mole"
+    },
+    {
+     "key": "dancampbell",
+     "match": "dancampbell",
+     "keyword": "Dan Campbell",
+     "subtitle": null,
+     "metric": 41834,
+     "url": "https://en.wikipedia.org/wiki/Dan_Campbell"
+    },
+    {
+     "key": "carolineellison",
+     "match": "carolineellison",
+     "keyword": "Caroline Ellison",
+     "subtitle": null,
+     "metric": 41812,
+     "url": "https://en.wikipedia.org/wiki/Caroline_Ellison"
+    },
+    {
+     "key": "spidermanbrandnewday",
+     "match": "spidermanbrandnewday",
+     "keyword": "Spider-Man: Brand New Day",
+     "subtitle": null,
+     "metric": 41111,
+     "url": "https://en.wikipedia.org/wiki/Spider-Man:_Brand_New_Day"
+    },
+    {
+     "key": "nathanfielder",
+     "match": "nathanfielder",
+     "keyword": "Nathan Fielder",
+     "subtitle": null,
+     "metric": 40939,
+     "url": "https://en.wikipedia.org/wiki/Nathan_Fielder"
+    },
+    {
+     "key": "theodyssey~2026film",
+     "match": "theodyssey",
+     "keyword": "The Odyssey",
+     "subtitle": "2026 film",
+     "metric": 40520,
+     "url": "https://en.wikipedia.org/wiki/The_Odyssey_(2026_film)"
+    },
+    {
+     "key": "grandtheftauto",
+     "match": "grandtheftauto",
+     "keyword": "Grand Theft Auto",
+     "subtitle": null,
+     "metric": 39889,
+     "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto"
+    },
+    {
+     "key": "simonlebon",
+     "match": "simonlebon",
+     "keyword": "Simon Le Bon",
+     "subtitle": null,
+     "metric": 39752,
+     "url": "https://en.wikipedia.org/wiki/Simon_Le_Bon"
+    },
+    {
+     "key": "thehungergamestheballadofsongbirdssnakes",
+     "match": "thehungergamestheballadofsongbirdssnakes",
+     "keyword": "The Hunger Games: The Ballad of Songbirds & Snakes",
+     "subtitle": null,
+     "metric": 39695,
+     "url": "https://en.wikipedia.org/wiki/The_Hunger_Games:_The_Ballad_of_Songbirds_%26_Snakes"
+    },
+    {
+     "key": "calebwilliams",
+     "match": "calebwilliams",
+     "keyword": "Caleb Williams",
+     "subtitle": null,
+     "metric": 39612,
+     "url": "https://en.wikipedia.org/wiki/Caleb_Williams"
+    },
+    {
+     "key": "robertpattinson",
+     "match": "robertpattinson",
+     "keyword": "Robert Pattinson",
+     "subtitle": null,
+     "metric": 39030,
+     "url": "https://en.wikipedia.org/wiki/Robert_Pattinson"
+    },
+    {
+     "key": "tonybutkovich",
+     "match": "tonybutkovich",
+     "keyword": "Tony Butkovich",
+     "subtitle": null,
+     "metric": 38997,
+     "url": "https://en.wikipedia.org/wiki/Tony_Butkovich"
+    },
+    {
+     "key": "xxxx~beer",
+     "match": "xxxx",
+     "keyword": "XXXX",
+     "subtitle": "beer",
+     "metric": 38775,
+     "url": "https://en.wikipedia.org/wiki/XXXX_(beer)"
+    },
+    {
+     "key": "survivor51",
+     "match": "survivor51",
+     "keyword": "Survivor 51",
+     "subtitle": null,
+     "metric": 38549,
+     "url": "https://en.wikipedia.org/wiki/Survivor_51"
+    },
+    {
+     "key": "amandaseyfried",
+     "match": "amandaseyfried",
+     "keyword": "Amanda Seyfried",
+     "subtitle": null,
+     "metric": 38497,
+     "url": "https://en.wikipedia.org/wiki/Amanda_Seyfried"
+    },
+    {
+     "key": "oldirtybastard",
+     "match": "oldirtybastard",
+     "keyword": "Ol' Dirty Bastard",
+     "subtitle": null,
+     "metric": 38357,
+     "url": "https://en.wikipedia.org/wiki/Ol%27_Dirty_Bastard"
+    },
+    {
+     "key": "tomcruisefilmography",
+     "match": "tomcruisefilmography",
+     "keyword": "Tom Cruise filmography",
+     "subtitle": null,
+     "metric": 37927,
+     "url": "https://en.wikipedia.org/wiki/Tom_Cruise_filmography"
+    },
+    {
+     "key": "thelordoftheringstheringsofpower",
+     "match": "thelordoftheringstheringsofpower",
+     "keyword": "The Lord of the Rings: The Rings of Power",
+     "subtitle": null,
+     "metric": 37572,
+     "url": "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Rings_of_Power"
+    },
+    {
+     "key": "2026fifau17worldcup",
+     "match": "2026fifau17worldcup",
+     "keyword": "2026 FIFA U-17 World Cup",
+     "subtitle": null,
+     "metric": 37244,
+     "url": "https://en.wikipedia.org/wiki/2026_FIFA_U-17_World_Cup"
+    },
+    {
+     "key": "thelordoftheringstheringsofpowerseason3",
+     "match": "thelordoftheringstheringsofpowerseason3",
+     "keyword": "The Lord of the Rings: The Rings of Power season 3",
+     "subtitle": null,
+     "metric": 36376,
+     "url": "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Rings_of_Power_season_3"
+    },
+    {
+     "key": "williamclayfordsr",
+     "match": "williamclayfordsr",
+     "keyword": "William Clay Ford Sr.",
+     "subtitle": null,
+     "metric": 36323,
+     "url": "https://en.wikipedia.org/wiki/William_Clay_Ford_Sr."
+    },
+    {
+     "key": "steps~film",
+     "match": "steps",
+     "keyword": "Steps",
+     "subtitle": "film",
+     "metric": 36102,
+     "url": "https://en.wikipedia.org/wiki/Steps_(film)"
+    },
+    {
+     "key": "alpögesproofoftheriemannhypothesis",
+     "match": "alpögesproofoftheriemannhypothesis",
+     "keyword": "Alpöge's proof of the Riemann hypothesis",
+     "subtitle": null,
+     "metric": 35908,
+     "url": "https://en.wikipedia.org/wiki/Alp%C3%B6ge%27s_proof_of_the_Riemann_hypothesis"
+    },
+    {
+     "key": "listofmarvelcinematicuniversefilms",
+     "match": "listofmarvelcinematicuniversefilms",
+     "keyword": "List of Marvel Cinematic Universe films",
+     "subtitle": null,
+     "metric": 35555,
+     "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_films"
+    },
+    {
+     "key": "planestrainsandautomobiles",
+     "match": "planestrainsandautomobiles",
+     "keyword": "Planes, Trains and Automobiles",
+     "subtitle": null,
+     "metric": 35154,
+     "url": "https://en.wikipedia.org/wiki/Planes,_Trains_and_Automobiles"
+    },
+    {
+     "key": "from~tvseries",
+     "match": "from",
+     "keyword": "From",
+     "subtitle": "TV series",
+     "metric": 35096,
+     "url": "https://en.wikipedia.org/wiki/From_(TV_series)"
+    },
+    {
+     "key": "leadiiazide",
+     "match": "leadiiazide",
+     "keyword": "Lead(II) azide",
+     "subtitle": null,
+     "metric": 34919,
+     "url": "https://en.wikipedia.org/wiki/Lead(II)_azide"
+    },
+    {
+     "key": "sylvesterstallone",
+     "match": "sylvesterstallone",
+     "keyword": "Sylvester Stallone",
+     "subtitle": null,
+     "metric": 34586,
+     "url": "https://en.wikipedia.org/wiki/Sylvester_Stallone"
+    },
+    {
+     "key": "annasarchive",
+     "match": "annasarchive",
+     "keyword": "Anna's Archive",
+     "subtitle": null,
+     "metric": 34103,
+     "url": "https://en.wikipedia.org/wiki/Anna%27s_Archive"
+    },
+    {
+     "key": "leménagemodernedumadamebutterfly",
+     "match": "leménagemodernedumadamebutterfly",
+     "keyword": "Le ménage moderne du Madame Butterfly",
+     "subtitle": null,
+     "metric": 33561,
+     "url": "https://en.wikipedia.org/wiki/Le_m%C3%A9nage_moderne_du_Madame_Butterfly"
+    },
+    {
+     "key": "sunriseonthereaping",
+     "match": "sunriseonthereaping",
+     "keyword": "Sunrise on the Reaping",
+     "subtitle": null,
+     "metric": 33337,
+     "url": "https://en.wikipedia.org/wiki/Sunrise_on_the_Reaping"
+    },
+    {
+     "key": "thehungergames",
+     "match": "thehungergames",
+     "keyword": "The Hunger Games",
+     "subtitle": null,
+     "metric": 32718,
+     "url": "https://en.wikipedia.org/wiki/The_Hunger_Games"
+    },
+    {
+     "key": "thehuntingwives",
+     "match": "thehuntingwives",
+     "keyword": "The Hunting Wives",
+     "subtitle": null,
+     "metric": 32718,
+     "url": "https://en.wikipedia.org/wiki/The_Hunting_Wives"
+    },
+    {
+     "key": "xnxx",
+     "match": "xnxx",
+     "keyword": "XNXX",
+     "subtitle": null,
+     "metric": 32297,
+     "url": "https://en.wikipedia.org/wiki/XNXX"
+    },
+    {
+     "key": "johnnyflynn",
+     "match": "johnnyflynn",
+     "keyword": "Johnny Flynn",
+     "subtitle": null,
+     "metric": 32284,
+     "url": "https://en.wikipedia.org/wiki/Johnny_Flynn"
+    },
+    {
+     "key": "xxx~kendricklamarsong",
+     "match": "xxx",
+     "keyword": "XXX",
+     "subtitle": "Kendrick Lamar song",
+     "metric": 30979,
+     "url": "https://en.wikipedia.org/wiki/XXX_(Kendrick_Lamar_song)"
+    },
+    {
+     "key": "tabancalelanguage",
+     "match": "tabancalelanguage",
+     "keyword": "Tabancale language",
+     "subtitle": null,
+     "metric": 30617,
+     "url": "https://en.wikipedia.org/wiki/Tabancale_language"
+    },
+    {
+     "key": "saraboustany",
+     "match": "saraboustany",
+     "keyword": "Sara Boustany",
+     "subtitle": null,
+     "metric": 30577,
+     "url": "https://en.wikipedia.org/wiki/Sara_Boustany"
+    },
+    {
+     "key": "methodman",
+     "match": "methodman",
+     "keyword": "Method Man",
+     "subtitle": null,
+     "metric": 30484,
+     "url": "https://en.wikipedia.org/wiki/Method_Man"
+    },
+    {
+     "key": "lukekuechly",
+     "match": "lukekuechly",
+     "keyword": "Luke Kuechly",
+     "subtitle": null,
+     "metric": 30367,
+     "url": "https://en.wikipedia.org/wiki/Luke_Kuechly"
+    },
+    {
+     "key": "2008mumbaiattacks",
+     "match": "2008mumbaiattacks",
+     "keyword": "2008 Mumbai attacks",
+     "subtitle": null,
+     "metric": 30098,
+     "url": "https://en.wikipedia.org/wiki/2008_Mumbai_attacks"
+    },
+    {
+     "key": "masonrudolph~americanfootball",
+     "match": "masonrudolph",
+     "keyword": "Mason Rudolph",
+     "subtitle": "American football",
+     "metric": 29831,
+     "url": "https://en.wikipedia.org/wiki/Mason_Rudolph_(American_football)"
+    },
+    {
+     "key": "leightonmeester",
+     "match": "leightonmeester",
+     "keyword": "Leighton Meester",
+     "subtitle": null,
+     "metric": 29829,
+     "url": "https://en.wikipedia.org/wiki/Leighton_Meester"
+    },
+    {
+     "key": "norseatlanticairways",
+     "match": "norseatlanticairways",
+     "keyword": "Norse Atlantic Airways",
+     "subtitle": null,
+     "metric": 29643,
+     "url": "https://en.wikipedia.org/wiki/Norse_Atlantic_Airways"
+    },
+    {
+     "key": "youtube",
+     "match": "youtube",
+     "keyword": "YouTube",
+     "subtitle": null,
+     "metric": 29375,
+     "url": "https://en.wikipedia.org/wiki/YouTube"
+    }
+   ],
+   "items": [
+    {
+     "key": "andytaylor~guitarist",
+     "match": "andytaylor",
+     "keyword": "Andy Taylor",
+     "subtitle": "guitarist",
+     "metric": 318400,
+     "url": "https://en.wikipedia.org/wiki/Andy_Taylor_(guitarist)",
+     "metricText": "조회 318,400회",
+     "rank": 1,
+     "score": 100.0
+    },
+    {
+     "key": "aaronrodgers",
+     "match": "aaronrodgers",
+     "keyword": "Aaron Rodgers",
+     "subtitle": null,
+     "metric": 183037,
+     "url": "https://en.wikipedia.org/wiki/Aaron_Rodgers",
+     "metricText": "조회 183,037회",
+     "rank": 2,
+     "score": 98.0
+    },
+    {
+     "key": "mikemccarthy",
+     "match": "mikemccarthy",
+     "keyword": "Mike McCarthy",
+     "subtitle": null,
+     "metric": 178864,
+     "url": "https://en.wikipedia.org/wiki/Mike_McCarthy",
+     "metricText": "조회 178,864회",
+     "rank": 3,
+     "score": 96.0
+    },
+    {
+     "key": "duranduran",
+     "match": "duranduran",
+     "keyword": "Duran Duran",
+     "subtitle": null,
+     "metric": 164045,
+     "url": "https://en.wikipedia.org/wiki/Duran_Duran",
+     "metricText": "조회 164,045회",
+     "rank": 4,
+     "score": 94.0
+    },
+    {
+     "key": "wutangclan",
+     "match": "wutangclan",
+     "keyword": "Wu-Tang Clan",
+     "subtitle": null,
+     "metric": 147607,
+     "url": "https://en.wikipedia.org/wiki/Wu-Tang_Clan",
+     "metricText": "조회 147,607회",
+     "rank": 5,
+     "score": 92.0
+    },
+    {
+     "key": "ezrafrech",
+     "match": "ezrafrech",
+     "keyword": "Ezra Frech",
+     "subtitle": null,
+     "metric": 119420,
+     "url": "https://en.wikipedia.org/wiki/Ezra_Frech",
+     "metricText": "조회 119,420회",
+     "rank": 6,
+     "score": 90.0
+    },
+    {
+     "key": "johntuggle",
+     "match": "johntuggle",
+     "keyword": "John Tuggle",
+     "subtitle": null,
+     "metric": 101935,
+     "url": "https://en.wikipedia.org/wiki/John_Tuggle",
+     "metricText": "조회 101,935회",
+     "rank": 7,
+     "score": 88.0
+    },
+    {
+     "key": "thanksgiving",
+     "match": "thanksgiving",
+     "keyword": "Thanksgiving",
+     "subtitle": null,
+     "metric": 101703,
+     "url": "https://en.wikipedia.org/wiki/Thanksgiving",
+     "metricText": "조회 101,703회",
+     "rank": 8,
+     "score": 86.0
+    },
+    {
+     "key": "mirandalambert",
+     "match": "mirandalambert",
+     "keyword": "Miranda Lambert",
+     "subtitle": null,
+     "metric": 98353,
+     "url": "https://en.wikipedia.org/wiki/Miranda_Lambert",
+     "metricText": "조회 98,353회",
+     "rank": 9,
+     "score": 84.0
+    },
+    {
+     "key": "marthafirestoneford",
+     "match": "marthafirestoneford",
+     "keyword": "Martha Firestone Ford",
+     "subtitle": null,
+     "metric": 89240,
+     "url": "https://en.wikipedia.org/wiki/Martha_Firestone_Ford",
+     "metricText": "조회 89,240회",
+     "rank": 10,
+     "score": 82.0
+    },
+    {
+     "key": "iowaleadazidedetonation",
+     "match": "iowaleadazidedetonation",
+     "keyword": "Iowa lead azide detonation",
+     "subtitle": null,
+     "metric": 88544,
+     "url": "https://en.wikipedia.org/wiki/Iowa_lead_azide_detonation",
+     "metricText": "조회 88,544회",
+     "rank": 11,
+     "score": 80.0
+    },
+    {
+     "key": "zyri",
+     "match": "zyri",
+     "keyword": "Zyri",
+     "subtitle": null,
+     "metric": 88538,
+     "url": "https://en.wikipedia.org/wiki/Zyri",
+     "metricText": "조회 88,538회",
+     "rank": 12,
+     "score": 78.0
+    },
+    {
+     "key": "bladerunner2099",
+     "match": "bladerunner2099",
+     "keyword": "Blade Runner 2099",
+     "subtitle": null,
+     "metric": 82520,
+     "url": "https://en.wikipedia.org/wiki/Blade_Runner_2099",
+     "metricText": "조회 82,520회",
+     "rank": 13,
+     "score": 76.0
+    },
+    {
+     "key": "veruschka",
+     "match": "veruschka",
+     "keyword": "Veruschka",
+     "subtitle": null,
+     "metric": 81230,
+     "url": "https://en.wikipedia.org/wiki/Veruschka",
+     "metricText": "조회 81,230회",
+     "rank": 14,
+     "score": 74.0
+    },
+    {
+     "key": "thanksgiving~unitedstates",
+     "match": "thanksgiving",
+     "keyword": "Thanksgiving",
+     "subtitle": "United States",
+     "metric": 79016,
+     "url": "https://en.wikipedia.org/wiki/Thanksgiving_(United_States)",
+     "metricText": "조회 79,016회",
+     "rank": 15,
+     "score": 72.0
+    },
+    {
+     "key": "joemilton",
+     "match": "joemilton",
+     "keyword": "Joe Milton",
+     "subtitle": null,
+     "metric": 75672,
+     "url": "https://en.wikipedia.org/wiki/Joe_Milton",
+     "metricText": "조회 75,672회",
+     "rank": 16,
+     "score": 70.0
+    },
+    {
+     "key": "johntaylor~bassguitarist",
+     "match": "johntaylor",
+     "keyword": "John Taylor",
+     "subtitle": "bass guitarist",
+     "metric": 72841,
+     "url": "https://en.wikipedia.org/wiki/John_Taylor_(bass_guitarist)",
+     "metricText": "조회 72,841회",
+     "rank": 17,
+     "score": 68.0
+    },
+    {
+     "key": "adeadepitan",
+     "match": "adeadepitan",
+     "keyword": "Ade Adepitan",
+     "subtitle": null,
+     "metric": 69749,
+     "url": "https://en.wikipedia.org/wiki/Ade_Adepitan",
+     "metricText": "조회 69,749회",
+     "rank": 18,
+     "score": 66.0
+    },
+    {
+     "key": "chadsmith",
+     "match": "chadsmith",
+     "keyword": "Chad Smith",
+     "subtitle": null,
+     "metric": 69113,
+     "url": "https://en.wikipedia.org/wiki/Chad_Smith",
+     "metricText": "조회 69,113회",
+     "rank": 19,
+     "score": 64.0
+    },
+    {
+     "key": "bono",
+     "match": "bono",
+     "keyword": "Bono",
+     "subtitle": null,
+     "metric": 67105,
+     "url": "https://en.wikipedia.org/wiki/Bono",
+     "metricText": "조회 67,105회",
+     "rank": 20,
+     "score": 62.0
+    },
+    {
+     "key": "hunterschafer",
+     "match": "hunterschafer",
+     "keyword": "Hunter Schafer",
+     "subtitle": null,
+     "metric": 65453,
+     "url": "https://en.wikipedia.org/wiki/Hunter_Schafer",
+     "metricText": "조회 65,453회",
+     "rank": 21,
+     "score": 60.0
+    },
+    {
+     "key": "themosquitobowl",
+     "match": "themosquitobowl",
+     "keyword": "The Mosquito Bowl",
+     "subtitle": null,
+     "metric": 65116,
+     "url": "https://en.wikipedia.org/wiki/The_Mosquito_Bowl",
+     "metricText": "조회 65,116회",
+     "rank": 22,
+     "score": 58.0
+    },
+    {
+     "key": "riemannhypothesis",
+     "match": "riemannhypothesis",
+     "keyword": "Riemann hypothesis",
+     "subtitle": null,
+     "metric": 64326,
+     "url": "https://en.wikipedia.org/wiki/Riemann_hypothesis",
+     "metricText": "조회 64,326회",
+     "rank": 23,
+     "score": 56.0
+    },
+    {
+     "key": "fockerinlaw",
+     "match": "fockerinlaw",
+     "keyword": "Focker-in-Law",
+     "subtitle": null,
+     "metric": 63751,
+     "url": "https://en.wikipedia.org/wiki/Focker-in-Law",
+     "metricText": "조회 63,751회",
+     "rank": 24,
+     "score": 54.0
+    },
+    {
+     "key": "missuniverse2026",
+     "match": "missuniverse2026",
+     "keyword": "Miss Universe 2026",
+     "subtitle": null,
+     "metric": 61878,
+     "url": "https://en.wikipedia.org/wiki/Miss_Universe_2026",
+     "metricText": "조회 61,878회",
+     "rank": 25,
+     "score": 52.0
+    },
+    {
+     "key": "anantkumarsingh",
+     "match": "anantkumarsingh",
+     "keyword": "Anant Kumar Singh",
+     "subtitle": null,
+     "metric": 59392,
+     "url": "https://en.wikipedia.org/wiki/Anant_Kumar_Singh",
+     "metricText": "조회 59,392회",
+     "rank": 26,
+     "score": 50.0
+    },
+    {
+     "key": "u2",
+     "match": "u2",
+     "keyword": "U2",
+     "subtitle": null,
+     "metric": 59174,
+     "url": "https://en.wikipedia.org/wiki/U2",
+     "metricText": "조회 59,174회",
+     "rank": 27,
+     "score": 48.0
+    },
+    {
+     "key": "roblowe",
+     "match": "roblowe",
+     "keyword": "Rob Lowe",
+     "subtitle": null,
+     "metric": 59123,
+     "url": "https://en.wikipedia.org/wiki/Rob_Lowe",
+     "metricText": "조회 59,123회",
+     "rank": 28,
+     "score": 46.0
+    },
+    {
+     "key": "thefurthermisadventuresofcliffbooth",
+     "match": "thefurthermisadventuresofcliffbooth",
+     "keyword": "The Further Mis-Adventures of Cliff Booth",
+     "subtitle": null,
+     "metric": 58402,
+     "url": "https://en.wikipedia.org/wiki/The_Further_Mis-Adventures_of_Cliff_Booth",
+     "metricText": "조회 58,402회",
+     "rank": 29,
+     "score": 44.0
+    },
+    {
+     "key": "billyevans~businessman",
+     "match": "billyevans",
+     "keyword": "Billy Evans",
+     "subtitle": "businessman",
+     "metric": 56542,
+     "url": "https://en.wikipedia.org/wiki/Billy_Evans_(businessman)",
+     "metricText": "조회 56,542회",
+     "rank": 30,
+     "score": 42.0
+    },
+    {
+     "key": "sambankmanfried",
+     "match": "sambankmanfried",
+     "keyword": "Sam Bankman-Fried",
+     "subtitle": null,
+     "metric": 51722,
+     "url": "https://en.wikipedia.org/wiki/Sam_Bankman-Fried",
+     "metricText": "조회 51,722회",
+     "rank": 31,
+     "score": 40.0
+    },
+    {
+     "key": "hexed~2026film",
+     "match": "hexed",
+     "keyword": "Hexed",
+     "subtitle": "2026 film",
+     "metric": 50949,
+     "url": "https://en.wikipedia.org/wiki/Hexed_(2026_film)",
+     "metricText": "조회 50,949회",
+     "rank": 32,
+     "score": 38.0
+    },
+    {
+     "key": "mrirrelevant~film",
+     "match": "mrirrelevant",
+     "keyword": "Mr. Irrelevant",
+     "subtitle": "film",
+     "metric": 50320,
+     "url": "https://en.wikipedia.org/wiki/Mr._Irrelevant_(film)",
+     "metricText": "조회 50,320회",
+     "rank": 33,
+     "score": 36.0
+    },
+    {
+     "key": "blakecorum",
+     "match": "blakecorum",
+     "keyword": "Blake Corum",
+     "subtitle": null,
+     "metric": 49112,
+     "url": "https://en.wikipedia.org/wiki/Blake_Corum",
+     "metricText": "조회 49,112회",
+     "rank": 34,
+     "score": 34.0
+    },
+    {
+     "key": "jahmyrgibbs",
+     "match": "jahmyrgibbs",
+     "keyword": "Jahmyr Gibbs",
+     "subtitle": null,
+     "metric": 48964,
+     "url": "https://en.wikipedia.org/wiki/Jahmyr_Gibbs",
+     "metricText": "조회 48,964회",
+     "rank": 35,
+     "score": 32.0
+    },
+    {
+     "key": "rogertaylor~durandurandrummer",
+     "match": "rogertaylor",
+     "keyword": "Roger Taylor",
+     "subtitle": "Duran Duran drummer",
+     "metric": 48498,
+     "url": "https://en.wikipedia.org/wiki/Roger_Taylor_(Duran_Duran_drummer)",
+     "metricText": "조회 48,498회",
+     "rank": 36,
+     "score": 30.0
+    },
+    {
+     "key": "macysthanksgivingdayparade",
+     "match": "macysthanksgivingdayparade",
+     "keyword": "Macy's Thanksgiving Day Parade",
+     "subtitle": null,
+     "metric": 45113,
+     "url": "https://en.wikipedia.org/wiki/Macy%27s_Thanksgiving_Day_Parade",
+     "metricText": "조회 45,113회",
+     "rank": 37,
+     "score": 28.0
+    },
+    {
+     "key": "jenniferbarreto",
+     "match": "jenniferbarreto",
+     "keyword": "Jennifer Barreto",
+     "subtitle": null,
+     "metric": 44527,
+     "url": "https://en.wikipedia.org/wiki/Jennifer_Barreto",
+     "metricText": "조회 44,527회",
+     "rank": 38,
+     "score": 26.0
+    },
+    {
+     "key": "daniellakaragach",
+     "match": "daniellakaragach",
+     "keyword": "Daniella Karagach",
+     "subtitle": null,
+     "metric": 44007,
+     "url": "https://en.wikipedia.org/wiki/Daniella_Karagach",
+     "metricText": "조회 44,007회",
+     "rank": 39,
+     "score": 24.0
+    },
+    {
+     "key": "omoperationmole",
+     "match": "omoperationmole",
+     "keyword": "O.M: Operation Mole",
+     "subtitle": null,
+     "metric": 43535,
+     "url": "https://en.wikipedia.org/wiki/O.M:_Operation_Mole",
+     "metricText": "조회 43,535회",
+     "rank": 40,
+     "score": 22.0
+    },
+    {
+     "key": "dancampbell",
+     "match": "dancampbell",
+     "keyword": "Dan Campbell",
+     "subtitle": null,
+     "metric": 41834,
+     "url": "https://en.wikipedia.org/wiki/Dan_Campbell",
+     "metricText": "조회 41,834회",
+     "rank": 41,
+     "score": 20.0
+    },
+    {
+     "key": "carolineellison",
+     "match": "carolineellison",
+     "keyword": "Caroline Ellison",
+     "subtitle": null,
+     "metric": 41812,
+     "url": "https://en.wikipedia.org/wiki/Caroline_Ellison",
+     "metricText": "조회 41,812회",
+     "rank": 42,
+     "score": 18.0
+    },
+    {
+     "key": "spidermanbrandnewday",
+     "match": "spidermanbrandnewday",
+     "keyword": "Spider-Man: Brand New Day",
+     "subtitle": null,
+     "metric": 41111,
+     "url": "https://en.wikipedia.org/wiki/Spider-Man:_Brand_New_Day",
+     "metricText": "조회 41,111회",
+     "rank": 43,
+     "score": 16.0
+    },
+    {
+     "key": "nathanfielder",
+     "match": "nathanfielder",
+     "keyword": "Nathan Fielder",
+     "subtitle": null,
+     "metric": 40939,
+     "url": "https://en.wikipedia.org/wiki/Nathan_Fielder",
+     "metricText": "조회 40,939회",
+     "rank": 44,
+     "score": 14.0
+    },
+    {
+     "key": "simonlebon",
+     "match": "simonlebon",
+     "keyword": "Simon Le Bon",
+     "subtitle": null,
+     "metric": 39752,
+     "url": "https://en.wikipedia.org/wiki/Simon_Le_Bon",
+     "metricText": "조회 39,752회",
+     "rank": 45,
+     "score": 12.0
+    },
+    {
+     "key": "calebwilliams",
+     "match": "calebwilliams",
+     "keyword": "Caleb Williams",
+     "subtitle": null,
+     "metric": 39612,
+     "url": "https://en.wikipedia.org/wiki/Caleb_Williams",
+     "metricText": "조회 39,612회",
+     "rank": 46,
+     "score": 10.0
+    },
+    {
+     "key": "tonybutkovich",
+     "match": "tonybutkovich",
+     "keyword": "Tony Butkovich",
+     "subtitle": null,
+     "metric": 38997,
+     "url": "https://en.wikipedia.org/wiki/Tony_Butkovich",
+     "metricText": "조회 38,997회",
+     "rank": 47,
+     "score": 8.0
+    },
+    {
+     "key": "survivor51",
+     "match": "survivor51",
+     "keyword": "Survivor 51",
+     "subtitle": null,
+     "metric": 38549,
+     "url": "https://en.wikipedia.org/wiki/Survivor_51",
+     "metricText": "조회 38,549회",
+     "rank": 48,
+     "score": 6.0
+    },
+    {
+     "key": "amandaseyfried",
+     "match": "amandaseyfried",
+     "keyword": "Amanda Seyfried",
+     "subtitle": null,
+     "metric": 38497,
+     "url": "https://en.wikipedia.org/wiki/Amanda_Seyfried",
+     "metricText": "조회 38,497회",
+     "rank": 49,
+     "score": 4.0
+    },
+    {
+     "key": "oldirtybastard",
+     "match": "oldirtybastard",
+     "keyword": "Ol' Dirty Bastard",
+     "subtitle": null,
+     "metric": 38357,
+     "url": "https://en.wikipedia.org/wiki/Ol%27_Dirty_Bastard",
+     "metricText": "조회 38,357회",
+     "rank": 50,
+     "score": 2.0
+    }
+   ],
+   "excluded": [
+    "Ramayana: Part 1",
+    "Deaths in 2026",
+    "List of highest-grossing Indian films",
+    "Grand Theft Auto VI",
+    "Elizabeth Holmes",
+    "You Can See Everything",
+    "The Hunger Games: Sunrise on the Reaping",
+    "Avengers: Doomsday",
+    "John Madden",
+    "Ansel Adams",
+    "Jensen Huang",
+    "The Body",
+    "ChatGPT",
+    "Mckenna Grace",
+    "Joseph Zada",
+    "Mariella Frostrup",
+    "The Odyssey",
+    "Grand Theft Auto",
+    "The Hunger Games: The Ballad of Songbirds & Snakes",
+    "Robert Pattinson",
+    "XXXX",
+    "The Lord of the Rings: The Rings of Power",
+    "The Lord of the Rings: The Rings of Power season 3",
+    "Sylvester Stallone",
+    "Anna's Archive",
+    "Sunrise on the Reaping",
+    "Johnny Flynn",
+    "Sara Boustany",
+    "YouTube"
+   ],
+   "note": "최근 13일 중 60% 이상 상위권이던 상시 인기 문서 29건 제외"
+  }
+ ],
+ "start": "2026-11-26",
+ "end": "2026-11-26",
+ "days": [
+  "2026-11-26"
+ ],
+ "combined": [
+  {
+   "key": "andytaylor",
+   "keyword": "Andy Taylor",
+   "score": 50.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 1,
+     "score": 100.0,
+     "contribution": 50.0
+    }
+   ],
+   "rank": 1,
+   "prevRank": 5
+  },
+  {
+   "key": "aaronrodgers",
+   "keyword": "Aaron Rodgers",
+   "score": 49.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 2,
+     "score": 98.0,
+     "contribution": 49.0
+    }
+   ],
+   "rank": 2,
+   "prevRank": 7
+  },
+  {
+   "key": "mikemccarthy",
+   "keyword": "Mike McCarthy",
+   "score": 48.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 3,
+     "score": 96.0,
+     "contribution": 48.0
+    }
+   ],
+   "rank": 3,
+   "prevRank": 6
+  },
+  {
+   "key": "duranduran",
+   "keyword": "Duran Duran",
+   "score": 47.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 4,
+     "score": 94.0,
+     "contribution": 47.0
+    }
+   ],
+   "rank": 4,
+   "prevRank": 21
+  },
+  {
+   "key": "wutangclan",
+   "keyword": "Wu-Tang Clan",
+   "score": 46.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 5,
+     "score": 92.0,
+     "contribution": 46.0
+    }
+   ],
+   "rank": 5,
+   "prevRank": null
+  },
+  {
+   "key": "ezrafrech",
+   "keyword": "Ezra Frech",
+   "score": 45.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 6,
+     "score": 90.0,
+     "contribution": 45.0
+    }
+   ],
+   "rank": 6,
+   "prevRank": 2
+  },
+  {
+   "key": "johntuggle",
+   "keyword": "John Tuggle",
+   "score": 44.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 7,
+     "score": 88.0,
+     "contribution": 44.0
+    }
+   ],
+   "rank": 7,
+   "prevRank": null
+  },
+  {
+   "key": "thanksgiving",
+   "keyword": "Thanksgiving",
+   "score": 43.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 8,
+     "score": 86.0,
+     "contribution": 43.0
+    }
+   ],
+   "rank": 8,
+   "prevRank": 49
+  },
+  {
+   "key": "mirandalambert",
+   "keyword": "Miranda Lambert",
+   "score": 42.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 9,
+     "score": 84.0,
+     "contribution": 42.0
+    }
+   ],
+   "rank": 9,
+   "prevRank": null
+  },
+  {
+   "key": "marthafirestoneford",
+   "keyword": "Martha Firestone Ford",
+   "score": 41.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 10,
+     "score": 82.0,
+     "contribution": 41.0
+    }
+   ],
+   "rank": 10,
+   "prevRank": 9
+  },
+  {
+   "key": "iowaleadazidedetonation",
+   "keyword": "Iowa lead azide detonation",
+   "score": 40.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 11,
+     "score": 80.0,
+     "contribution": 40.0
+    }
+   ],
+   "rank": 11,
+   "prevRank": 13
+  },
+  {
+   "key": "zyri",
+   "keyword": "Zyri",
+   "score": 39.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 12,
+     "score": 78.0,
+     "contribution": 39.0
+    }
+   ],
+   "rank": 12,
+   "prevRank": 16
+  },
+  {
+   "key": "bladerunner2099",
+   "keyword": "Blade Runner 2099",
+   "score": 38.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 13,
+     "score": 76.0,
+     "contribution": 38.0
+    }
+   ],
+   "rank": 13,
+   "prevRank": 12
+  },
+  {
+   "key": "veruschka",
+   "keyword": "Veruschka",
+   "score": 37.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 14,
+     "score": 74.0,
+     "contribution": 37.0
+    }
+   ],
+   "rank": 14,
+   "prevRank": null
+  },
+  {
+   "key": "joemilton",
+   "keyword": "Joe Milton",
+   "score": 35.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 16,
+     "score": 70.0,
+     "contribution": 35.0
+    }
+   ],
+   "rank": 15,
+   "prevRank": null
+  },
+  {
+   "key": "johntaylor",
+   "keyword": "John Taylor",
+   "score": 34.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 17,
+     "score": 68.0,
+     "contribution": 34.0
+    }
+   ],
+   "rank": 16,
+   "prevRank": null
+  },
+  {
+   "key": "adeadepitan",
+   "keyword": "Ade Adepitan",
+   "score": 33.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 18,
+     "score": 66.0,
+     "contribution": 33.0
+    }
+   ],
+   "rank": 17,
+   "prevRank": 15
+  },
+  {
+   "key": "chadsmith",
+   "keyword": "Chad Smith",
+   "score": 32.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 19,
+     "score": 64.0,
+     "contribution": 32.0
+    }
+   ],
+   "rank": 18,
+   "prevRank": null
+  },
+  {
+   "key": "bono",
+   "keyword": "Bono",
+   "score": 31.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 20,
+     "score": 62.0,
+     "contribution": 31.0
+    }
+   ],
+   "rank": 19,
+   "prevRank": null
+  },
+  {
+   "key": "hunterschafer",
+   "keyword": "Hunter Schafer",
+   "score": 30.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 21,
+     "score": 60.0,
+     "contribution": 30.0
+    }
+   ],
+   "rank": 20,
+   "prevRank": 27
+  },
+  {
+   "key": "themosquitobowl",
+   "keyword": "The Mosquito Bowl",
+   "score": 29.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 22,
+     "score": 58.0,
+     "contribution": 29.0
+    }
+   ],
+   "rank": 21,
+   "prevRank": 47
+  },
+  {
+   "key": "riemannhypothesis",
+   "keyword": "Riemann hypothesis",
+   "score": 28.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 23,
+     "score": 56.0,
+     "contribution": 28.0
+    }
+   ],
+   "rank": 22,
+   "prevRank": 20
+  },
+  {
+   "key": "fockerinlaw",
+   "keyword": "Focker-in-Law",
+   "score": 27.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 24,
+     "score": 54.0,
+     "contribution": 27.0
+    }
+   ],
+   "rank": 23,
+   "prevRank": 28
+  },
+  {
+   "key": "missuniverse2026",
+   "keyword": "Miss Universe 2026",
+   "score": 26.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 25,
+     "score": 52.0,
+     "contribution": 26.0
+    }
+   ],
+   "rank": 24,
+   "prevRank": 1
+  },
+  {
+   "key": "anantkumarsingh",
+   "keyword": "Anant Kumar Singh",
+   "score": 25.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 26,
+     "score": 50.0,
+     "contribution": 25.0
+    }
+   ],
+   "rank": 25,
+   "prevRank": null
+  },
+  {
+   "key": "u2",
+   "keyword": "U2",
+   "score": 24.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 27,
+     "score": 48.0,
+     "contribution": 24.0
+    }
+   ],
+   "rank": 26,
+   "prevRank": null
+  },
+  {
+   "key": "roblowe",
+   "keyword": "Rob Lowe",
+   "score": 23.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 28,
+     "score": 46.0,
+     "contribution": 23.0
+    }
+   ],
+   "rank": 27,
+   "prevRank": 18
+  },
+  {
+   "key": "thefurthermisadventuresofcliffbooth",
+   "keyword": "The Further Mis-Adventures of Cliff Booth",
+   "score": 22.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 29,
+     "score": 44.0,
+     "contribution": 22.0
+    }
+   ],
+   "rank": 28,
+   "prevRank": 41
+  },
+  {
+   "key": "billyevans",
+   "keyword": "Billy Evans",
+   "score": 21.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 30,
+     "score": 42.0,
+     "contribution": 21.0
+    }
+   ],
+   "rank": 29,
+   "prevRank": 31
+  },
+  {
+   "key": "sambankmanfried",
+   "keyword": "Sam Bankman-Fried",
+   "score": 20.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 31,
+     "score": 40.0,
+     "contribution": 20.0
+    }
+   ],
+   "rank": 30,
+   "prevRank": 25
+  },
+  {
+   "key": "hexed",
+   "keyword": "Hexed",
+   "score": 19.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 32,
+     "score": 38.0,
+     "contribution": 19.0
+    }
+   ],
+   "rank": 31,
+   "prevRank": 30
+  },
+  {
+   "key": "mrirrelevant",
+   "keyword": "Mr. Irrelevant",
+   "score": 18.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 33,
+     "score": 36.0,
+     "contribution": 18.0
+    }
+   ],
+   "rank": 32,
+   "prevRank": null
+  },
+  {
+   "key": "blakecorum",
+   "keyword": "Blake Corum",
+   "score": 17.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 34,
+     "score": 34.0,
+     "contribution": 17.0
+    }
+   ],
+   "rank": 33,
+   "prevRank": null
+  },
+  {
+   "key": "jahmyrgibbs",
+   "keyword": "Jahmyr Gibbs",
+   "score": 16.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 35,
+     "score": 32.0,
+     "contribution": 16.0
+    }
+   ],
+   "rank": 34,
+   "prevRank": null
+  },
+  {
+   "key": "rogertaylor",
+   "keyword": "Roger Taylor",
+   "score": 15.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 36,
+     "score": 30.0,
+     "contribution": 15.0
+    }
+   ],
+   "rank": 35,
+   "prevRank": null
+  },
+  {
+   "key": "macysthanksgivingdayparade",
+   "keyword": "Macy's Thanksgiving Day Parade",
+   "score": 14.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 37,
+     "score": 28.0,
+     "contribution": 14.0
+    }
+   ],
+   "rank": 36,
+   "prevRank": null
+  },
+  {
+   "key": "jenniferbarreto",
+   "keyword": "Jennifer Barreto",
+   "score": 13.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 38,
+     "score": 26.0,
+     "contribution": 13.0
+    }
+   ],
+   "rank": 37,
+   "prevRank": 4
+  },
+  {
+   "key": "daniellakaragach",
+   "keyword": "Daniella Karagach",
+   "score": 12.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 39,
+     "score": 24.0,
+     "contribution": 12.0
+    }
+   ],
+   "rank": 38,
+   "prevRank": 11
+  },
+  {
+   "key": "omoperationmole",
+   "keyword": "O.M: Operation Mole",
+   "score": 11.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 40,
+     "score": 22.0,
+     "contribution": 11.0
+    }
+   ],
+   "rank": 39,
+   "prevRank": 33
+  },
+  {
+   "key": "dancampbell",
+   "keyword": "Dan Campbell",
+   "score": 10.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 41,
+     "score": 20.0,
+     "contribution": 10.0
+    }
+   ],
+   "rank": 40,
+   "prevRank": null
+  },
+  {
+   "key": "carolineellison",
+   "keyword": "Caroline Ellison",
+   "score": 9.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 42,
+     "score": 18.0,
+     "contribution": 9.0
+    }
+   ],
+   "rank": 41,
+   "prevRank": 37
+  },
+  {
+   "key": "spidermanbrandnewday",
+   "keyword": "Spider-Man: Brand New Day",
+   "score": 8.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 43,
+     "score": 16.0,
+     "contribution": 8.0
+    }
+   ],
+   "rank": 42,
+   "prevRank": null
+  },
+  {
+   "key": "nathanfielder",
+   "keyword": "Nathan Fielder",
+   "score": 7.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 44,
+     "score": 14.0,
+     "contribution": 7.0
+    }
+   ],
+   "rank": 43,
+   "prevRank": 48
+  },
+  {
+   "key": "simonlebon",
+   "keyword": "Simon Le Bon",
+   "score": 6.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 45,
+     "score": 12.0,
+     "contribution": 6.0
+    }
+   ],
+   "rank": 44,
+   "prevRank": null
+  },
+  {
+   "key": "calebwilliams",
+   "keyword": "Caleb Williams",
+   "score": 5.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 46,
+     "score": 10.0,
+     "contribution": 5.0
+    }
+   ],
+   "rank": 45,
+   "prevRank": null
+  },
+  {
+   "key": "tonybutkovich",
+   "keyword": "Tony Butkovich",
+   "score": 4.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 47,
+     "score": 8.0,
+     "contribution": 4.0
+    }
+   ],
+   "rank": 46,
+   "prevRank": null
+  },
+  {
+   "key": "survivor51",
+   "keyword": "Survivor 51",
+   "score": 3.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 48,
+     "score": 6.0,
+     "contribution": 3.0
+    }
+   ],
+   "rank": 47,
+   "prevRank": null
+  },
+  {
+   "key": "amandaseyfried",
+   "keyword": "Amanda Seyfried",
+   "score": 2.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 49,
+     "score": 4.0,
+     "contribution": 2.0
+    }
+   ],
+   "rank": 48,
+   "prevRank": 46
+  },
+  {
+   "key": "oldirtybastard",
+   "keyword": "Ol' Dirty Bastard",
+   "score": 1.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 50,
+     "score": 2.0,
+     "contribution": 1.0
+    }
+   ],
+   "rank": 49,
+   "prevRank": null
+  }
+ ],
+ "hasPrevious": true,
+ "isPartial": false,
+ "generatedAt": "2026-12-12T01:52:15Z"
+}

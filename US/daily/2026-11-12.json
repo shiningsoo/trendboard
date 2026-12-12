@@ -1,0 +1,31 @@
+{
+ "schemaVersion": 1,
+ "region": "US",
+ "period": "daily",
+ "key": "2026-11-12",
+ "sources": [
+  {
+   "id": "google_trends",
+   "status": "missing",
+   "message": null,
+   "updatedAt": null,
+   "items": []
+  },
+  {
+   "id": "wikipedia",
+   "status": "pending",
+   "message": "UTC 기준 하루가 끝난 뒤 집계돼요",
+   "updatedAt": "2026-12-12T01:52:15Z",
+   "items": []
+  }
+ ],
+ "start": "2026-11-12",
+ "end": "2026-11-12",
+ "days": [
+  "2026-11-12"
+ ],
+ "combined": [],
+ "hasPrevious": false,
+ "isPartial": true,
+ "generatedAt": "2026-12-12T01:52:15Z"
+}

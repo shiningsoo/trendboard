@@ -1,0 +1,2265 @@
+{
+ "schemaVersion": 1,
+ "region": "US",
+ "period": "daily",
+ "key": "2026-11-15",
+ "sources": [
+  {
+   "id": "google_trends",
+   "status": "missing",
+   "message": null,
+   "updatedAt": null,
+   "items": []
+  },
+  {
+   "id": "wikipedia",
+   "status": "ok",
+   "message": null,
+   "updatedAt": "2026-12-12T01:52:15Z",
+   "candidates": [
+    {
+     "key": "archiveofourown",
+     "match": "archiveofourown",
+     "keyword": "Archive of Our Own",
+     "subtitle": null,
+     "metric": 860729,
+     "url": "https://en.wikipedia.org/wiki/Archive_of_Our_Own"
+    },
+    {
+     "key": "ramayanapart1",
+     "match": "ramayanapart1",
+     "keyword": "Ramayana: Part 1",
+     "subtitle": null,
+     "metric": 591692,
+     "url": "https://en.wikipedia.org/wiki/Ramayana:_Part_1"
+    },
+    {
+     "key": "ufc334",
+     "match": "ufc334",
+     "keyword": "UFC 334",
+     "subtitle": null,
+     "metric": 321149,
+     "url": "https://en.wikipedia.org/wiki/UFC_334"
+    },
+    {
+     "key": "listofhighestgrossingindianfilms",
+     "match": "listofhighestgrossingindianfilms",
+     "keyword": "List of highest-grossing Indian films",
+     "subtitle": null,
+     "metric": 214408,
+     "url": "https://en.wikipedia.org/wiki/List_of_highest-grossing_Indian_films"
+    },
+    {
+     "key": "jensenhuang",
+     "match": "jensenhuang",
+     "keyword": "Jensen Huang",
+     "subtitle": null,
+     "metric": 194070,
+     "url": "https://en.wikipedia.org/wiki/Jensen_Huang"
+    },
+    {
+     "key": "fullgear~2026",
+     "match": "fullgear",
+     "keyword": "Full Gear",
+     "subtitle": "2026",
+     "metric": 175811,
+     "url": "https://en.wikipedia.org/wiki/Full_Gear_(2026)"
+    },
+    {
+     "key": "joshhokit",
+     "match": "joshhokit",
+     "keyword": "Josh Hokit",
+     "subtitle": null,
+     "metric": 168260,
+     "url": "https://en.wikipedia.org/wiki/Josh_Hokit"
+    },
+    {
+     "key": "seanduffy",
+     "match": "seanduffy",
+     "keyword": "Sean Duffy",
+     "subtitle": null,
+     "metric": 161039,
+     "url": "https://en.wikipedia.org/wiki/Sean_Duffy"
+    },
+    {
+     "key": "kaylaharrison",
+     "match": "kaylaharrison",
+     "keyword": "Kayla Harrison",
+     "subtitle": null,
+     "metric": 145493,
+     "url": "https://en.wikipedia.org/wiki/Kayla_Harrison"
+    },
+    {
+     "key": "deathsin2026",
+     "match": "deathsin2026",
+     "keyword": "Deaths in 2026",
+     "subtitle": null,
+     "metric": 127367,
+     "url": "https://en.wikipedia.org/wiki/Deaths_in_2026"
+    },
+    {
+     "key": "kirkcousins",
+     "match": "kirkcousins",
+     "keyword": "Kirk Cousins",
+     "subtitle": null,
+     "metric": 121498,
+     "url": "https://en.wikipedia.org/wiki/Kirk_Cousins"
+    },
+    {
+     "key": "thebody~tvseries",
+     "match": "thebody",
+     "keyword": "The Body",
+     "subtitle": "TV series",
+     "metric": 120538,
+     "url": "https://en.wikipedia.org/wiki/The_Body_(TV_series)"
+    },
+    {
+     "key": "elizabethholmes",
+     "match": "elizabethholmes",
+     "keyword": "Elizabeth Holmes",
+     "subtitle": null,
+     "metric": 115753,
+     "url": "https://en.wikipedia.org/wiki/Elizabeth_Holmes"
+    },
+    {
+     "key": "anseladams",
+     "match": "anseladams",
+     "keyword": "Ansel Adams",
+     "subtitle": null,
+     "metric": 115262,
+     "url": "https://en.wikipedia.org/wiki/Ansel_Adams"
+    },
+    {
+     "key": "amonrastbrown",
+     "match": "amonrastbrown",
+     "keyword": "Amon-Ra St. Brown",
+     "subtitle": null,
+     "metric": 112331,
+     "url": "https://en.wikipedia.org/wiki/Amon-Ra_St._Brown"
+    },
+    {
+     "key": "russellbrand",
+     "match": "russellbrand",
+     "keyword": "Russell Brand",
+     "subtitle": null,
+     "metric": 109938,
+     "url": "https://en.wikipedia.org/wiki/Russell_Brand"
+    },
+    {
+     "key": "stephenthompson~fighter",
+     "match": "stephenthompson",
+     "keyword": "Stephen Thompson",
+     "subtitle": "fighter",
+     "metric": 106236,
+     "url": "https://en.wikipedia.org/wiki/Stephen_Thompson_(fighter)"
+    },
+    {
+     "key": "ebenezer~2026film",
+     "match": "ebenezer",
+     "keyword": "Ebenezer",
+     "subtitle": "2026 film",
+     "metric": 98174,
+     "url": "https://en.wikipedia.org/wiki/Ebenezer_(2026_film)"
+    },
+    {
+     "key": "richardsterban",
+     "match": "richardsterban",
+     "keyword": "Richard Sterban",
+     "subtitle": null,
+     "metric": 96199,
+     "url": "https://en.wikipedia.org/wiki/Richard_Sterban"
+    },
+    {
+     "key": "amandanunes",
+     "match": "amandanunes",
+     "keyword": "Amanda Nunes",
+     "subtitle": null,
+     "metric": 95411,
+     "url": "https://en.wikipedia.org/wiki/Amanda_Nunes"
+    },
+    {
+     "key": "cirylgane",
+     "match": "cirylgane",
+     "keyword": "Ciryl Gane",
+     "subtitle": null,
+     "metric": 90061,
+     "url": "https://en.wikipedia.org/wiki/Ciryl_Gane"
+    },
+    {
+     "key": "johnmulaney",
+     "match": "johnmulaney",
+     "keyword": "John Mulaney",
+     "subtitle": null,
+     "metric": 89468,
+     "url": "https://en.wikipedia.org/wiki/John_Mulaney"
+    },
+    {
+     "key": "archmanning",
+     "match": "archmanning",
+     "keyword": "Arch Manning",
+     "subtitle": null,
+     "metric": 83253,
+     "url": "https://en.wikipedia.org/wiki/Arch_Manning"
+    },
+    {
+     "key": "jailer2",
+     "match": "jailer2",
+     "keyword": "Jailer 2",
+     "subtitle": null,
+     "metric": 82569,
+     "url": "https://en.wikipedia.org/wiki/Jailer_2"
+    },
+    {
+     "key": "grandtheftautovi",
+     "match": "grandtheftautovi",
+     "keyword": "Grand Theft Auto VI",
+     "subtitle": null,
+     "metric": 82149,
+     "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI"
+    },
+    {
+     "key": "202627uefanationsleague",
+     "match": "202627uefanationsleague",
+     "keyword": "2026–27 UEFA Nations League",
+     "subtitle": null,
+     "metric": 79669,
+     "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Nations_League"
+    },
+    {
+     "key": "adolfhitler",
+     "match": "adolfhitler",
+     "keyword": "Adolf Hitler",
+     "subtitle": null,
+     "metric": 77931,
+     "url": "https://en.wikipedia.org/wiki/Adolf_Hitler"
+    },
+    {
+     "key": "theendofoakstreet",
+     "match": "theendofoakstreet",
+     "keyword": "The End of Oak Street",
+     "subtitle": null,
+     "metric": 77707,
+     "url": "https://en.wikipedia.org/wiki/The_End_of_Oak_Street"
+    },
+    {
+     "key": "philcollins",
+     "match": "philcollins",
+     "keyword": "Phil Collins",
+     "subtitle": null,
+     "metric": 75595,
+     "url": "https://en.wikipedia.org/wiki/Phil_Collins"
+    },
+    {
+     "key": "scene~2026film",
+     "match": "scene",
+     "keyword": "Scene",
+     "subtitle": "2026 film",
+     "metric": 75488,
+     "url": "https://en.wikipedia.org/wiki/Scene_(2026_film)"
+    },
+    {
+     "key": "alicehuang~executive",
+     "match": "alicehuang",
+     "keyword": "Alice Huang",
+     "subtitle": "executive",
+     "metric": 71596,
+     "url": "https://en.wikipedia.org/wiki/Alice_Huang_(executive)"
+    },
+    {
+     "key": "saraboustany",
+     "match": "saraboustany",
+     "keyword": "Sara Boustany",
+     "subtitle": null,
+     "metric": 69765,
+     "url": "https://en.wikipedia.org/wiki/Sara_Boustany"
+    },
+    {
+     "key": "godzillaminuszero",
+     "match": "godzillaminuszero",
+     "keyword": "Godzilla Minus Zero",
+     "subtitle": null,
+     "metric": 69353,
+     "url": "https://en.wikipedia.org/wiki/Godzilla_Minus_Zero"
+    },
+    {
+     "key": "youcanseeeverything",
+     "match": "youcanseeeverything",
+     "keyword": "You Can See Everything",
+     "subtitle": null,
+     "metric": 69140,
+     "url": "https://en.wikipedia.org/wiki/You_Can_See_Everything"
+    },
+    {
+     "key": "jamestrafford",
+     "match": "jamestrafford",
+     "keyword": "James Trafford",
+     "subtitle": null,
+     "metric": 68822,
+     "url": "https://en.wikipedia.org/wiki/James_Trafford"
+    },
+    {
+     "key": "phoebebridgers",
+     "match": "phoebebridgers",
+     "keyword": "Phoebe Bridgers",
+     "subtitle": null,
+     "metric": 66489,
+     "url": "https://en.wikipedia.org/wiki/Phoebe_Bridgers"
+    },
+    {
+     "key": "empresselisabethofaustria",
+     "match": "empresselisabethofaustria",
+     "keyword": "Empress Elisabeth of Austria",
+     "subtitle": null,
+     "metric": 66052,
+     "url": "https://en.wikipedia.org/wiki/Empress_Elisabeth_of_Austria"
+    },
+    {
+     "key": "ronaldinho",
+     "match": "ronaldinho",
+     "keyword": "Ronaldinho",
+     "subtitle": null,
+     "metric": 65734,
+     "url": "https://en.wikipedia.org/wiki/Ronaldinho"
+    },
+    {
+     "key": "hannahfry",
+     "match": "hannahfry",
+     "keyword": "Hannah Fry",
+     "subtitle": null,
+     "metric": 65480,
+     "url": "https://en.wikipedia.org/wiki/Hannah_Fry"
+    },
+    {
+     "key": "nvidia",
+     "match": "nvidia",
+     "keyword": "Nvidia",
+     "subtitle": null,
+     "metric": 65277,
+     "url": "https://en.wikipedia.org/wiki/Nvidia"
+    },
+    {
+     "key": "uefanationsleague",
+     "match": "uefanationsleague",
+     "keyword": "UEFA Nations League",
+     "subtitle": null,
+     "metric": 64739,
+     "url": "https://en.wikipedia.org/wiki/UEFA_Nations_League"
+    },
+    {
+     "key": "2026unitedstateselections",
+     "match": "2026unitedstateselections",
+     "keyword": "2026 United States elections",
+     "subtitle": null,
+     "metric": 58863,
+     "url": "https://en.wikipedia.org/wiki/2026_United_States_elections"
+    },
+    {
+     "key": "fernandomendoza",
+     "match": "fernandomendoza",
+     "keyword": "Fernando Mendoza",
+     "subtitle": null,
+     "metric": 58053,
+     "url": "https://en.wikipedia.org/wiki/Fernando_Mendoza"
+    },
+    {
+     "key": "heartland~2026film",
+     "match": "heartland",
+     "keyword": "Heartland",
+     "subtitle": "2026 film",
+     "metric": 58016,
+     "url": "https://en.wikipedia.org/wiki/Heartland_(2026_film)"
+    },
+    {
+     "key": "billyevans~businessman",
+     "match": "billyevans",
+     "keyword": "Billy Evans",
+     "subtitle": "businessman",
+     "metric": 55262,
+     "url": "https://en.wikipedia.org/wiki/Billy_Evans_(businessman)"
+    },
+    {
+     "key": "michèlelamy",
+     "match": "michèlelamy",
+     "keyword": "Michèle Lamy",
+     "subtitle": null,
+     "metric": 54867,
+     "url": "https://en.wikipedia.org/wiki/Mich%C3%A8le_Lamy"
+    },
+    {
+     "key": "theodyssey~2026film",
+     "match": "theodyssey",
+     "keyword": "The Odyssey",
+     "subtitle": "2026 film",
+     "metric": 53018,
+     "url": "https://en.wikipedia.org/wiki/The_Odyssey_(2026_film)"
+    },
+    {
+     "key": "kristinabogic",
+     "match": "kristinabogic",
+     "keyword": "Kristina Bogic",
+     "subtitle": null,
+     "metric": 52779,
+     "url": "https://en.wikipedia.org/wiki/Kristina_Bogic"
+    },
+    {
+     "key": "blackdoves",
+     "match": "blackdoves",
+     "keyword": "Black Doves",
+     "subtitle": null,
+     "metric": 52424,
+     "url": "https://en.wikipedia.org/wiki/Black_Doves"
+    },
+    {
+     "key": "chrisvanhollen",
+     "match": "chrisvanhollen",
+     "keyword": "Chris Van Hollen",
+     "subtitle": null,
+     "metric": 52381,
+     "url": "https://en.wikipedia.org/wiki/Chris_Van_Hollen"
+    },
+    {
+     "key": "visionquest",
+     "match": "visionquest",
+     "keyword": "VisionQuest",
+     "subtitle": null,
+     "metric": 52341,
+     "url": "https://en.wikipedia.org/wiki/VisionQuest"
+    },
+    {
+     "key": "colettekress",
+     "match": "colettekress",
+     "keyword": "Colette Kress",
+     "subtitle": null,
+     "metric": 51023,
+     "url": "https://en.wikipedia.org/wiki/Colette_Kress"
+    },
+    {
+     "key": "thelordoftheringstheringsofpowerseason3",
+     "match": "thelordoftheringstheringsofpowerseason3",
+     "keyword": "The Lord of the Rings: The Rings of Power season 3",
+     "subtitle": null,
+     "metric": 49876,
+     "url": "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Rings_of_Power_season_3"
+    },
+    {
+     "key": "avrillavigne",
+     "match": "avrillavigne",
+     "keyword": "Avril Lavigne",
+     "subtitle": null,
+     "metric": 49356,
+     "url": "https://en.wikipedia.org/wiki/Avril_Lavigne"
+    },
+    {
+     "key": "avengersendgameencore",
+     "match": "avengersendgameencore",
+     "keyword": "Avengers Endgame: Encore",
+     "subtitle": null,
+     "metric": 48983,
+     "url": "https://en.wikipedia.org/wiki/Avengers_Endgame:_Encore"
+    },
+    {
+     "key": "avengersdoomsday",
+     "match": "avengersdoomsday",
+     "keyword": "Avengers: Doomsday",
+     "subtitle": null,
+     "metric": 48794,
+     "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
+    },
+    {
+     "key": "thelordoftheringstheringsofpower",
+     "match": "thelordoftheringstheringsofpower",
+     "keyword": "The Lord of the Rings: The Rings of Power",
+     "subtitle": null,
+     "metric": 46832,
+     "url": "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Rings_of_Power"
+    },
+    {
+     "key": "biggbosstamiltvseriesseason10",
+     "match": "biggbosstamiltvseriesseason10",
+     "keyword": "Bigg Boss (Tamil TV series) season 10",
+     "subtitle": null,
+     "metric": 45764,
+     "url": "https://en.wikipedia.org/wiki/Bigg_Boss_(Tamil_TV_series)_season_10"
+    },
+    {
+     "key": "coopermanning",
+     "match": "coopermanning",
+     "keyword": "Cooper Manning",
+     "subtitle": null,
+     "metric": 44277,
+     "url": "https://en.wikipedia.org/wiki/Cooper_Manning"
+    },
+    {
+     "key": "wildhorsenine",
+     "match": "wildhorsenine",
+     "keyword": "Wild Horse Nine",
+     "subtitle": null,
+     "metric": 44276,
+     "url": "https://en.wikipedia.org/wiki/Wild_Horse_Nine"
+    },
+    {
+     "key": "danhicks~sportscaster",
+     "match": "danhicks",
+     "keyword": "Dan Hicks",
+     "subtitle": "sportscaster",
+     "metric": 43605,
+     "url": "https://en.wikipedia.org/wiki/Dan_Hicks_(sportscaster)"
+    },
+    {
+     "key": "2026kidschoiceawards",
+     "match": "2026kidschoiceawards",
+     "keyword": "2026 Kids' Choice Awards",
+     "subtitle": null,
+     "metric": 43360,
+     "url": "https://en.wikipedia.org/wiki/2026_Kids%27_Choice_Awards"
+    },
+    {
+     "key": "2026unitedstatessenateelectioninalaska",
+     "match": "2026unitedstatessenateelectioninalaska",
+     "keyword": "2026 United States Senate election in Alaska",
+     "subtitle": null,
+     "metric": 43244,
+     "url": "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Alaska"
+    },
+    {
+     "key": "lilycollins",
+     "match": "lilycollins",
+     "keyword": "Lily Collins",
+     "subtitle": null,
+     "metric": 43210,
+     "url": "https://en.wikipedia.org/wiki/Lily_Collins"
+    },
+    {
+     "key": "johnnyflynn",
+     "match": "johnnyflynn",
+     "keyword": "Johnny Flynn",
+     "subtitle": null,
+     "metric": 43025,
+     "url": "https://en.wikipedia.org/wiki/Johnny_Flynn"
+    },
+    {
+     "key": "mobland",
+     "match": "mobland",
+     "keyword": "MobLand",
+     "subtitle": null,
+     "metric": 42677,
+     "url": "https://en.wikipedia.org/wiki/MobLand"
+    },
+    {
+     "key": "theoakridgeboys",
+     "match": "theoakridgeboys",
+     "keyword": "The Oak Ridge Boys",
+     "subtitle": null,
+     "metric": 42651,
+     "url": "https://en.wikipedia.org/wiki/The_Oak_Ridge_Boys"
+    },
+    {
+     "key": "tommydevito~americanfootball",
+     "match": "tommydevito",
+     "keyword": "Tommy DeVito",
+     "subtitle": "American football",
+     "metric": 42376,
+     "url": "https://en.wikipedia.org/wiki/Tommy_DeVito_(American_football)"
+    },
+    {
+     "key": "tomboftheunknownsoldier~arlingtonnationalcemetery",
+     "match": "tomboftheunknownsoldier",
+     "keyword": "Tomb of the Unknown Soldier",
+     "subtitle": "Arlington National Cemetery",
+     "metric": 42265,
+     "url": "https://en.wikipedia.org/wiki/Tomb_of_the_Unknown_Soldier_(Arlington_National_Cemetery)"
+    },
+    {
+     "key": "eurovisionsongcontestasia",
+     "match": "eurovisionsongcontestasia",
+     "keyword": "Eurovision Song Contest Asia",
+     "subtitle": null,
+     "metric": 42194,
+     "url": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_Asia"
+    },
+    {
+     "key": "jessicachastain",
+     "match": "jessicachastain",
+     "keyword": "Jessica Chastain",
+     "subtitle": null,
+     "metric": 41995,
+     "url": "https://en.wikipedia.org/wiki/Jessica_Chastain"
+    },
+    {
+     "key": "harpersteele",
+     "match": "harpersteele",
+     "keyword": "Harper Steele",
+     "subtitle": null,
+     "metric": 41751,
+     "url": "https://en.wikipedia.org/wiki/Harper_Steele"
+    },
+    {
+     "key": "wildwood~film",
+     "match": "wildwood",
+     "keyword": "Wildwood",
+     "subtitle": "film",
+     "metric": 41511,
+     "url": "https://en.wikipedia.org/wiki/Wildwood_(film)"
+    },
+    {
+     "key": "sylvesterstallone",
+     "match": "sylvesterstallone",
+     "keyword": "Sylvester Stallone",
+     "subtitle": null,
+     "metric": 41303,
+     "url": "https://en.wikipedia.org/wiki/Sylvester_Stallone"
+    },
+    {
+     "key": "creedbrothers",
+     "match": "creedbrothers",
+     "keyword": "Creed Brothers",
+     "subtitle": null,
+     "metric": 40088,
+     "url": "https://en.wikipedia.org/wiki/Creed_Brothers"
+    },
+    {
+     "key": "jeffbezos",
+     "match": "jeffbezos",
+     "keyword": "Jeff Bezos",
+     "subtitle": null,
+     "metric": 40086,
+     "url": "https://en.wikipedia.org/wiki/Jeff_Bezos"
+    },
+    {
+     "key": "samhartman",
+     "match": "samhartman",
+     "keyword": "Sam Hartman",
+     "subtitle": null,
+     "metric": 39665,
+     "url": "https://en.wikipedia.org/wiki/Sam_Hartman"
+    },
+    {
+     "key": "2026unitedstatessenateelections",
+     "match": "2026unitedstatessenateelections",
+     "keyword": "2026 United States Senate elections",
+     "subtitle": null,
+     "metric": 39491,
+     "url": "https://en.wikipedia.org/wiki/2026_United_States_Senate_elections"
+    },
+    {
+     "key": "ranabaali",
+     "match": "ranabaali",
+     "keyword": "Ranabaali",
+     "subtitle": null,
+     "metric": 39351,
+     "url": "https://en.wikipedia.org/wiki/Ranabaali"
+    },
+    {
+     "key": "maximilianiofmexico",
+     "match": "maximilianiofmexico",
+     "keyword": "Maximilian I of Mexico",
+     "subtitle": null,
+     "metric": 39255,
+     "url": "https://en.wikipedia.org/wiki/Maximilian_I_of_Mexico"
+    },
+    {
+     "key": "xxxx~beer",
+     "match": "xxxx",
+     "keyword": "XXXX",
+     "subtitle": "beer",
+     "metric": 39132,
+     "url": "https://en.wikipedia.org/wiki/XXXX_(beer)"
+    },
+    {
+     "key": "rachelcamposduffy",
+     "match": "rachelcamposduffy",
+     "keyword": "Rachel Campos-Duffy",
+     "subtitle": null,
+     "metric": 39101,
+     "url": "https://en.wikipedia.org/wiki/Rachel_Campos-Duffy"
+    },
+    {
+     "key": "mckennagrace",
+     "match": "mckennagrace",
+     "keyword": "Mckenna Grace",
+     "subtitle": null,
+     "metric": 38792,
+     "url": "https://en.wikipedia.org/wiki/Mckenna_Grace"
+    },
+    {
+     "key": "jensenhuangspyingscandal",
+     "match": "jensenhuangspyingscandal",
+     "keyword": "Jensen Huang spying scandal",
+     "subtitle": null,
+     "metric": 38612,
+     "url": "https://en.wikipedia.org/wiki/Jensen_Huang_spying_scandal"
+    },
+    {
+     "key": "thehungergamessunriseonthereaping",
+     "match": "thehungergamessunriseonthereaping",
+     "keyword": "The Hunger Games: Sunrise on the Reaping",
+     "subtitle": null,
+     "metric": 38557,
+     "url": "https://en.wikipedia.org/wiki/The_Hunger_Games:_Sunrise_on_the_Reaping"
+    },
+    {
+     "key": "suzanevonrichthofen",
+     "match": "suzanevonrichthofen",
+     "keyword": "Suzane von Richthofen",
+     "subtitle": null,
+     "metric": 38169,
+     "url": "https://en.wikipedia.org/wiki/Suzane_von_Richthofen"
+    },
+    {
+     "key": "annasarchive",
+     "match": "annasarchive",
+     "keyword": "Anna's Archive",
+     "subtitle": null,
+     "metric": 37685,
+     "url": "https://en.wikipedia.org/wiki/Anna%27s_Archive"
+    },
+    {
+     "key": "hannahstorm",
+     "match": "hannahstorm",
+     "keyword": "Hannah Storm",
+     "subtitle": null,
+     "metric": 37607,
+     "url": "https://en.wikipedia.org/wiki/Hannah_Storm"
+    },
+    {
+     "key": "abdulelsayed",
+     "match": "abdulelsayed",
+     "keyword": "Abdul El-Sayed",
+     "subtitle": null,
+     "metric": 37439,
+     "url": "https://en.wikipedia.org/wiki/Abdul_El-Sayed"
+    },
+    {
+     "key": "mariofrick~footballer",
+     "match": "mariofrick",
+     "keyword": "Mario Frick",
+     "subtitle": "footballer",
+     "metric": 37389,
+     "url": "https://en.wikipedia.org/wiki/Mario_Frick_(footballer)"
+    },
+    {
+     "key": "davidwalliams",
+     "match": "davidwalliams",
+     "keyword": "David Walliams",
+     "subtitle": null,
+     "metric": 37317,
+     "url": "https://en.wikipedia.org/wiki/David_Walliams"
+    },
+    {
+     "key": "daayra",
+     "match": "daayra",
+     "keyword": "Daayra",
+     "subtitle": null,
+     "metric": 36746,
+     "url": "https://en.wikipedia.org/wiki/Daayra"
+    },
+    {
+     "key": "thegooddaughter~americantvseries",
+     "match": "thegooddaughter",
+     "keyword": "The Good Daughter",
+     "subtitle": "American TV series",
+     "metric": 36737,
+     "url": "https://en.wikipedia.org/wiki/The_Good_Daughter_(American_TV_series)"
+    },
+    {
+     "key": "giribabu",
+     "match": "giribabu",
+     "keyword": "Giri Babu",
+     "subtitle": null,
+     "metric": 36208,
+     "url": "https://en.wikipedia.org/wiki/Giri_Babu"
+    },
+    {
+     "key": "yousribelgaroui",
+     "match": "yousribelgaroui",
+     "keyword": "Yousri Belgaroui",
+     "subtitle": null,
+     "metric": 36087,
+     "url": "https://en.wikipedia.org/wiki/Yousri_Belgaroui"
+    },
+    {
+     "key": "mauriciopochettino",
+     "match": "mauriciopochettino",
+     "keyword": "Mauricio Pochettino",
+     "subtitle": null,
+     "metric": 35679,
+     "url": "https://en.wikipedia.org/wiki/Mauricio_Pochettino"
+    },
+    {
+     "key": "xxx~filmseries",
+     "match": "xxx",
+     "keyword": "XXX",
+     "subtitle": "film series",
+     "metric": 35361,
+     "url": "https://en.wikipedia.org/wiki/XXX_(film_series)"
+    },
+    {
+     "key": "biggbosshinditvseriesseason20",
+     "match": "biggbosshinditvseriesseason20",
+     "keyword": "Bigg Boss (Hindi TV series) season 20",
+     "subtitle": null,
+     "metric": 35286,
+     "url": "https://en.wikipedia.org/wiki/Bigg_Boss_(Hindi_TV_series)_season_20"
+    },
+    {
+     "key": "xxx~2002film",
+     "match": "xxx",
+     "keyword": "XXX",
+     "subtitle": "2002 film",
+     "metric": 35227,
+     "url": "https://en.wikipedia.org/wiki/XXX_(2002_film)"
+    },
+    {
+     "key": "sebastiancroft",
+     "match": "sebastiancroft",
+     "keyword": "Sebastian Croft",
+     "subtitle": null,
+     "metric": 35205,
+     "url": "https://en.wikipedia.org/wiki/Sebastian_Croft"
+    }
+   ],
+   "items": [
+    {
+     "key": "archiveofourown",
+     "match": "archiveofourown",
+     "keyword": "Archive of Our Own",
+     "subtitle": null,
+     "metric": 860729,
+     "url": "https://en.wikipedia.org/wiki/Archive_of_Our_Own",
+     "metricText": "조회 860,729회",
+     "rank": 1,
+     "score": 100.0
+    },
+    {
+     "key": "ufc334",
+     "match": "ufc334",
+     "keyword": "UFC 334",
+     "subtitle": null,
+     "metric": 321149,
+     "url": "https://en.wikipedia.org/wiki/UFC_334",
+     "metricText": "조회 321,149회",
+     "rank": 2,
+     "score": 98.0
+    },
+    {
+     "key": "fullgear~2026",
+     "match": "fullgear",
+     "keyword": "Full Gear",
+     "subtitle": "2026",
+     "metric": 175811,
+     "url": "https://en.wikipedia.org/wiki/Full_Gear_(2026)",
+     "metricText": "조회 175,811회",
+     "rank": 3,
+     "score": 96.0
+    },
+    {
+     "key": "joshhokit",
+     "match": "joshhokit",
+     "keyword": "Josh Hokit",
+     "subtitle": null,
+     "metric": 168260,
+     "url": "https://en.wikipedia.org/wiki/Josh_Hokit",
+     "metricText": "조회 168,260회",
+     "rank": 4,
+     "score": 94.0
+    },
+    {
+     "key": "seanduffy",
+     "match": "seanduffy",
+     "keyword": "Sean Duffy",
+     "subtitle": null,
+     "metric": 161039,
+     "url": "https://en.wikipedia.org/wiki/Sean_Duffy",
+     "metricText": "조회 161,039회",
+     "rank": 5,
+     "score": 92.0
+    },
+    {
+     "key": "kaylaharrison",
+     "match": "kaylaharrison",
+     "keyword": "Kayla Harrison",
+     "subtitle": null,
+     "metric": 145493,
+     "url": "https://en.wikipedia.org/wiki/Kayla_Harrison",
+     "metricText": "조회 145,493회",
+     "rank": 6,
+     "score": 90.0
+    },
+    {
+     "key": "kirkcousins",
+     "match": "kirkcousins",
+     "keyword": "Kirk Cousins",
+     "subtitle": null,
+     "metric": 121498,
+     "url": "https://en.wikipedia.org/wiki/Kirk_Cousins",
+     "metricText": "조회 121,498회",
+     "rank": 7,
+     "score": 88.0
+    },
+    {
+     "key": "amonrastbrown",
+     "match": "amonrastbrown",
+     "keyword": "Amon-Ra St. Brown",
+     "subtitle": null,
+     "metric": 112331,
+     "url": "https://en.wikipedia.org/wiki/Amon-Ra_St._Brown",
+     "metricText": "조회 112,331회",
+     "rank": 8,
+     "score": 86.0
+    },
+    {
+     "key": "stephenthompson~fighter",
+     "match": "stephenthompson",
+     "keyword": "Stephen Thompson",
+     "subtitle": "fighter",
+     "metric": 106236,
+     "url": "https://en.wikipedia.org/wiki/Stephen_Thompson_(fighter)",
+     "metricText": "조회 106,236회",
+     "rank": 9,
+     "score": 84.0
+    },
+    {
+     "key": "richardsterban",
+     "match": "richardsterban",
+     "keyword": "Richard Sterban",
+     "subtitle": null,
+     "metric": 96199,
+     "url": "https://en.wikipedia.org/wiki/Richard_Sterban",
+     "metricText": "조회 96,199회",
+     "rank": 10,
+     "score": 82.0
+    },
+    {
+     "key": "amandanunes",
+     "match": "amandanunes",
+     "keyword": "Amanda Nunes",
+     "subtitle": null,
+     "metric": 95411,
+     "url": "https://en.wikipedia.org/wiki/Amanda_Nunes",
+     "metricText": "조회 95,411회",
+     "rank": 11,
+     "score": 80.0
+    },
+    {
+     "key": "cirylgane",
+     "match": "cirylgane",
+     "keyword": "Ciryl Gane",
+     "subtitle": null,
+     "metric": 90061,
+     "url": "https://en.wikipedia.org/wiki/Ciryl_Gane",
+     "metricText": "조회 90,061회",
+     "rank": 12,
+     "score": 78.0
+    },
+    {
+     "key": "johnmulaney",
+     "match": "johnmulaney",
+     "keyword": "John Mulaney",
+     "subtitle": null,
+     "metric": 89468,
+     "url": "https://en.wikipedia.org/wiki/John_Mulaney",
+     "metricText": "조회 89,468회",
+     "rank": 13,
+     "score": 76.0
+    },
+    {
+     "key": "archmanning",
+     "match": "archmanning",
+     "keyword": "Arch Manning",
+     "subtitle": null,
+     "metric": 83253,
+     "url": "https://en.wikipedia.org/wiki/Arch_Manning",
+     "metricText": "조회 83,253회",
+     "rank": 14,
+     "score": 74.0
+    },
+    {
+     "key": "202627uefanationsleague",
+     "match": "202627uefanationsleague",
+     "keyword": "2026–27 UEFA Nations League",
+     "subtitle": null,
+     "metric": 79669,
+     "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Nations_League",
+     "metricText": "조회 79,669회",
+     "rank": 15,
+     "score": 72.0
+    },
+    {
+     "key": "adolfhitler",
+     "match": "adolfhitler",
+     "keyword": "Adolf Hitler",
+     "subtitle": null,
+     "metric": 77931,
+     "url": "https://en.wikipedia.org/wiki/Adolf_Hitler",
+     "metricText": "조회 77,931회",
+     "rank": 16,
+     "score": 70.0
+    },
+    {
+     "key": "theendofoakstreet",
+     "match": "theendofoakstreet",
+     "keyword": "The End of Oak Street",
+     "subtitle": null,
+     "metric": 77707,
+     "url": "https://en.wikipedia.org/wiki/The_End_of_Oak_Street",
+     "metricText": "조회 77,707회",
+     "rank": 17,
+     "score": 68.0
+    },
+    {
+     "key": "philcollins",
+     "match": "philcollins",
+     "keyword": "Phil Collins",
+     "subtitle": null,
+     "metric": 75595,
+     "url": "https://en.wikipedia.org/wiki/Phil_Collins",
+     "metricText": "조회 75,595회",
+     "rank": 18,
+     "score": 66.0
+    },
+    {
+     "key": "alicehuang~executive",
+     "match": "alicehuang",
+     "keyword": "Alice Huang",
+     "subtitle": "executive",
+     "metric": 71596,
+     "url": "https://en.wikipedia.org/wiki/Alice_Huang_(executive)",
+     "metricText": "조회 71,596회",
+     "rank": 19,
+     "score": 64.0
+    },
+    {
+     "key": "jamestrafford",
+     "match": "jamestrafford",
+     "keyword": "James Trafford",
+     "subtitle": null,
+     "metric": 68822,
+     "url": "https://en.wikipedia.org/wiki/James_Trafford",
+     "metricText": "조회 68,822회",
+     "rank": 20,
+     "score": 62.0
+    },
+    {
+     "key": "phoebebridgers",
+     "match": "phoebebridgers",
+     "keyword": "Phoebe Bridgers",
+     "subtitle": null,
+     "metric": 66489,
+     "url": "https://en.wikipedia.org/wiki/Phoebe_Bridgers",
+     "metricText": "조회 66,489회",
+     "rank": 21,
+     "score": 60.0
+    },
+    {
+     "key": "ronaldinho",
+     "match": "ronaldinho",
+     "keyword": "Ronaldinho",
+     "subtitle": null,
+     "metric": 65734,
+     "url": "https://en.wikipedia.org/wiki/Ronaldinho",
+     "metricText": "조회 65,734회",
+     "rank": 22,
+     "score": 58.0
+    },
+    {
+     "key": "hannahfry",
+     "match": "hannahfry",
+     "keyword": "Hannah Fry",
+     "subtitle": null,
+     "metric": 65480,
+     "url": "https://en.wikipedia.org/wiki/Hannah_Fry",
+     "metricText": "조회 65,480회",
+     "rank": 23,
+     "score": 56.0
+    },
+    {
+     "key": "nvidia",
+     "match": "nvidia",
+     "keyword": "Nvidia",
+     "subtitle": null,
+     "metric": 65277,
+     "url": "https://en.wikipedia.org/wiki/Nvidia",
+     "metricText": "조회 65,277회",
+     "rank": 24,
+     "score": 54.0
+    },
+    {
+     "key": "uefanationsleague",
+     "match": "uefanationsleague",
+     "keyword": "UEFA Nations League",
+     "subtitle": null,
+     "metric": 64739,
+     "url": "https://en.wikipedia.org/wiki/UEFA_Nations_League",
+     "metricText": "조회 64,739회",
+     "rank": 25,
+     "score": 52.0
+    },
+    {
+     "key": "fernandomendoza",
+     "match": "fernandomendoza",
+     "keyword": "Fernando Mendoza",
+     "subtitle": null,
+     "metric": 58053,
+     "url": "https://en.wikipedia.org/wiki/Fernando_Mendoza",
+     "metricText": "조회 58,053회",
+     "rank": 26,
+     "score": 50.0
+    },
+    {
+     "key": "heartland~2026film",
+     "match": "heartland",
+     "keyword": "Heartland",
+     "subtitle": "2026 film",
+     "metric": 58016,
+     "url": "https://en.wikipedia.org/wiki/Heartland_(2026_film)",
+     "metricText": "조회 58,016회",
+     "rank": 27,
+     "score": 48.0
+    },
+    {
+     "key": "billyevans~businessman",
+     "match": "billyevans",
+     "keyword": "Billy Evans",
+     "subtitle": "businessman",
+     "metric": 55262,
+     "url": "https://en.wikipedia.org/wiki/Billy_Evans_(businessman)",
+     "metricText": "조회 55,262회",
+     "rank": 28,
+     "score": 46.0
+    },
+    {
+     "key": "michèlelamy",
+     "match": "michèlelamy",
+     "keyword": "Michèle Lamy",
+     "subtitle": null,
+     "metric": 54867,
+     "url": "https://en.wikipedia.org/wiki/Mich%C3%A8le_Lamy",
+     "metricText": "조회 54,867회",
+     "rank": 29,
+     "score": 44.0
+    },
+    {
+     "key": "chrisvanhollen",
+     "match": "chrisvanhollen",
+     "keyword": "Chris Van Hollen",
+     "subtitle": null,
+     "metric": 52381,
+     "url": "https://en.wikipedia.org/wiki/Chris_Van_Hollen",
+     "metricText": "조회 52,381회",
+     "rank": 30,
+     "score": 42.0
+    },
+    {
+     "key": "visionquest",
+     "match": "visionquest",
+     "keyword": "VisionQuest",
+     "subtitle": null,
+     "metric": 52341,
+     "url": "https://en.wikipedia.org/wiki/VisionQuest",
+     "metricText": "조회 52,341회",
+     "rank": 31,
+     "score": 40.0
+    },
+    {
+     "key": "colettekress",
+     "match": "colettekress",
+     "keyword": "Colette Kress",
+     "subtitle": null,
+     "metric": 51023,
+     "url": "https://en.wikipedia.org/wiki/Colette_Kress",
+     "metricText": "조회 51,023회",
+     "rank": 32,
+     "score": 38.0
+    },
+    {
+     "key": "thelordoftheringstheringsofpowerseason3",
+     "match": "thelordoftheringstheringsofpowerseason3",
+     "keyword": "The Lord of the Rings: The Rings of Power season 3",
+     "subtitle": null,
+     "metric": 49876,
+     "url": "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Rings_of_Power_season_3",
+     "metricText": "조회 49,876회",
+     "rank": 33,
+     "score": 36.0
+    },
+    {
+     "key": "avrillavigne",
+     "match": "avrillavigne",
+     "keyword": "Avril Lavigne",
+     "subtitle": null,
+     "metric": 49356,
+     "url": "https://en.wikipedia.org/wiki/Avril_Lavigne",
+     "metricText": "조회 49,356회",
+     "rank": 34,
+     "score": 34.0
+    },
+    {
+     "key": "avengersendgameencore",
+     "match": "avengersendgameencore",
+     "keyword": "Avengers Endgame: Encore",
+     "subtitle": null,
+     "metric": 48983,
+     "url": "https://en.wikipedia.org/wiki/Avengers_Endgame:_Encore",
+     "metricText": "조회 48,983회",
+     "rank": 35,
+     "score": 32.0
+    },
+    {
+     "key": "thelordoftheringstheringsofpower",
+     "match": "thelordoftheringstheringsofpower",
+     "keyword": "The Lord of the Rings: The Rings of Power",
+     "subtitle": null,
+     "metric": 46832,
+     "url": "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Rings_of_Power",
+     "metricText": "조회 46,832회",
+     "rank": 36,
+     "score": 30.0
+    },
+    {
+     "key": "biggbosstamiltvseriesseason10",
+     "match": "biggbosstamiltvseriesseason10",
+     "keyword": "Bigg Boss (Tamil TV series) season 10",
+     "subtitle": null,
+     "metric": 45764,
+     "url": "https://en.wikipedia.org/wiki/Bigg_Boss_(Tamil_TV_series)_season_10",
+     "metricText": "조회 45,764회",
+     "rank": 37,
+     "score": 28.0
+    },
+    {
+     "key": "coopermanning",
+     "match": "coopermanning",
+     "keyword": "Cooper Manning",
+     "subtitle": null,
+     "metric": 44277,
+     "url": "https://en.wikipedia.org/wiki/Cooper_Manning",
+     "metricText": "조회 44,277회",
+     "rank": 38,
+     "score": 26.0
+    },
+    {
+     "key": "wildhorsenine",
+     "match": "wildhorsenine",
+     "keyword": "Wild Horse Nine",
+     "subtitle": null,
+     "metric": 44276,
+     "url": "https://en.wikipedia.org/wiki/Wild_Horse_Nine",
+     "metricText": "조회 44,276회",
+     "rank": 39,
+     "score": 24.0
+    },
+    {
+     "key": "danhicks~sportscaster",
+     "match": "danhicks",
+     "keyword": "Dan Hicks",
+     "subtitle": "sportscaster",
+     "metric": 43605,
+     "url": "https://en.wikipedia.org/wiki/Dan_Hicks_(sportscaster)",
+     "metricText": "조회 43,605회",
+     "rank": 40,
+     "score": 22.0
+    },
+    {
+     "key": "2026kidschoiceawards",
+     "match": "2026kidschoiceawards",
+     "keyword": "2026 Kids' Choice Awards",
+     "subtitle": null,
+     "metric": 43360,
+     "url": "https://en.wikipedia.org/wiki/2026_Kids%27_Choice_Awards",
+     "metricText": "조회 43,360회",
+     "rank": 41,
+     "score": 20.0
+    },
+    {
+     "key": "2026unitedstatessenateelectioninalaska",
+     "match": "2026unitedstatessenateelectioninalaska",
+     "keyword": "2026 United States Senate election in Alaska",
+     "subtitle": null,
+     "metric": 43244,
+     "url": "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Alaska",
+     "metricText": "조회 43,244회",
+     "rank": 42,
+     "score": 18.0
+    },
+    {
+     "key": "lilycollins",
+     "match": "lilycollins",
+     "keyword": "Lily Collins",
+     "subtitle": null,
+     "metric": 43210,
+     "url": "https://en.wikipedia.org/wiki/Lily_Collins",
+     "metricText": "조회 43,210회",
+     "rank": 43,
+     "score": 16.0
+    },
+    {
+     "key": "johnnyflynn",
+     "match": "johnnyflynn",
+     "keyword": "Johnny Flynn",
+     "subtitle": null,
+     "metric": 43025,
+     "url": "https://en.wikipedia.org/wiki/Johnny_Flynn",
+     "metricText": "조회 43,025회",
+     "rank": 44,
+     "score": 14.0
+    },
+    {
+     "key": "theoakridgeboys",
+     "match": "theoakridgeboys",
+     "keyword": "The Oak Ridge Boys",
+     "subtitle": null,
+     "metric": 42651,
+     "url": "https://en.wikipedia.org/wiki/The_Oak_Ridge_Boys",
+     "metricText": "조회 42,651회",
+     "rank": 45,
+     "score": 12.0
+    },
+    {
+     "key": "tommydevito~americanfootball",
+     "match": "tommydevito",
+     "keyword": "Tommy DeVito",
+     "subtitle": "American football",
+     "metric": 42376,
+     "url": "https://en.wikipedia.org/wiki/Tommy_DeVito_(American_football)",
+     "metricText": "조회 42,376회",
+     "rank": 46,
+     "score": 10.0
+    },
+    {
+     "key": "tomboftheunknownsoldier~arlingtonnationalcemetery",
+     "match": "tomboftheunknownsoldier",
+     "keyword": "Tomb of the Unknown Soldier",
+     "subtitle": "Arlington National Cemetery",
+     "metric": 42265,
+     "url": "https://en.wikipedia.org/wiki/Tomb_of_the_Unknown_Soldier_(Arlington_National_Cemetery)",
+     "metricText": "조회 42,265회",
+     "rank": 47,
+     "score": 8.0
+    },
+    {
+     "key": "eurovisionsongcontestasia",
+     "match": "eurovisionsongcontestasia",
+     "keyword": "Eurovision Song Contest Asia",
+     "subtitle": null,
+     "metric": 42194,
+     "url": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_Asia",
+     "metricText": "조회 42,194회",
+     "rank": 48,
+     "score": 6.0
+    },
+    {
+     "key": "jessicachastain",
+     "match": "jessicachastain",
+     "keyword": "Jessica Chastain",
+     "subtitle": null,
+     "metric": 41995,
+     "url": "https://en.wikipedia.org/wiki/Jessica_Chastain",
+     "metricText": "조회 41,995회",
+     "rank": 49,
+     "score": 4.0
+    },
+    {
+     "key": "harpersteele",
+     "match": "harpersteele",
+     "keyword": "Harper Steele",
+     "subtitle": null,
+     "metric": 41751,
+     "url": "https://en.wikipedia.org/wiki/Harper_Steele",
+     "metricText": "조회 41,751회",
+     "rank": 50,
+     "score": 2.0
+    }
+   ],
+   "excluded": [
+    "Ramayana: Part 1",
+    "List of highest-grossing Indian films",
+    "Jensen Huang",
+    "Deaths in 2026",
+    "The Body",
+    "Elizabeth Holmes",
+    "Ansel Adams",
+    "Russell Brand",
+    "Ebenezer",
+    "Jailer 2",
+    "Grand Theft Auto VI",
+    "Scene",
+    "Sara Boustany",
+    "Godzilla Minus Zero",
+    "You Can See Everything",
+    "Empress Elisabeth of Austria",
+    "2026 United States elections",
+    "The Odyssey",
+    "Kristina Bogic",
+    "Black Doves",
+    "Avengers: Doomsday",
+    "MobLand",
+    "Sylvester Stallone",
+    "Jeff Bezos",
+    "XXXX",
+    "The Hunger Games: Sunrise on the Reaping",
+    "Anna's Archive"
+   ],
+   "note": "최근 14일 중 60% 이상 상위권이던 상시 인기 문서 27건 제외"
+  }
+ ],
+ "start": "2026-11-15",
+ "end": "2026-11-15",
+ "days": [
+  "2026-11-15"
+ ],
+ "combined": [
+  {
+   "key": "archiveofourown",
+   "keyword": "Archive of Our Own",
+   "score": 50.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 1,
+     "score": 100.0,
+     "contribution": 50.0
+    }
+   ],
+   "rank": 1,
+   "prevRank": 37
+  },
+  {
+   "key": "ufc334",
+   "keyword": "UFC 334",
+   "score": 49.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 2,
+     "score": 98.0,
+     "contribution": 49.0
+    }
+   ],
+   "rank": 2,
+   "prevRank": 14
+  },
+  {
+   "key": "fullgear",
+   "keyword": "Full Gear",
+   "score": 48.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 3,
+     "score": 96.0,
+     "contribution": 48.0
+    }
+   ],
+   "rank": 3,
+   "prevRank": null
+  },
+  {
+   "key": "joshhokit",
+   "keyword": "Josh Hokit",
+   "score": 47.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 4,
+     "score": 94.0,
+     "contribution": 47.0
+    }
+   ],
+   "rank": 4,
+   "prevRank": 24
+  },
+  {
+   "key": "seanduffy",
+   "keyword": "Sean Duffy",
+   "score": 46.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 5,
+     "score": 92.0,
+     "contribution": 46.0
+    }
+   ],
+   "rank": 5,
+   "prevRank": 1
+  },
+  {
+   "key": "kaylaharrison",
+   "keyword": "Kayla Harrison",
+   "score": 45.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 6,
+     "score": 90.0,
+     "contribution": 45.0
+    }
+   ],
+   "rank": 6,
+   "prevRank": null
+  },
+  {
+   "key": "kirkcousins",
+   "keyword": "Kirk Cousins",
+   "score": 44.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 7,
+     "score": 88.0,
+     "contribution": 44.0
+    }
+   ],
+   "rank": 7,
+   "prevRank": null
+  },
+  {
+   "key": "amonrastbrown",
+   "keyword": "Amon-Ra St. Brown",
+   "score": 43.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 8,
+     "score": 86.0,
+     "contribution": 43.0
+    }
+   ],
+   "rank": 8,
+   "prevRank": null
+  },
+  {
+   "key": "stephenthompson",
+   "keyword": "Stephen Thompson",
+   "score": 42.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 9,
+     "score": 84.0,
+     "contribution": 42.0
+    }
+   ],
+   "rank": 9,
+   "prevRank": null
+  },
+  {
+   "key": "richardsterban",
+   "keyword": "Richard Sterban",
+   "score": 41.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 10,
+     "score": 82.0,
+     "contribution": 41.0
+    }
+   ],
+   "rank": 10,
+   "prevRank": null
+  },
+  {
+   "key": "amandanunes",
+   "keyword": "Amanda Nunes",
+   "score": 40.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 11,
+     "score": 80.0,
+     "contribution": 40.0
+    }
+   ],
+   "rank": 11,
+   "prevRank": null
+  },
+  {
+   "key": "cirylgane",
+   "keyword": "Ciryl Gane",
+   "score": 39.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 12,
+     "score": 78.0,
+     "contribution": 39.0
+    }
+   ],
+   "rank": 12,
+   "prevRank": null
+  },
+  {
+   "key": "johnmulaney",
+   "keyword": "John Mulaney",
+   "score": 38.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 13,
+     "score": 76.0,
+     "contribution": 38.0
+    }
+   ],
+   "rank": 13,
+   "prevRank": null
+  },
+  {
+   "key": "archmanning",
+   "keyword": "Arch Manning",
+   "score": 37.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 14,
+     "score": 74.0,
+     "contribution": 37.0
+    }
+   ],
+   "rank": 14,
+   "prevRank": null
+  },
+  {
+   "key": "202627uefanationsleague",
+   "keyword": "2026–27 UEFA Nations League",
+   "score": 36.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 15,
+     "score": 72.0,
+     "contribution": 36.0
+    }
+   ],
+   "rank": 15,
+   "prevRank": 38
+  },
+  {
+   "key": "adolfhitler",
+   "keyword": "Adolf Hitler",
+   "score": 35.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 16,
+     "score": 70.0,
+     "contribution": 35.0
+    }
+   ],
+   "rank": 16,
+   "prevRank": null
+  },
+  {
+   "key": "theendofoakstreet",
+   "keyword": "The End of Oak Street",
+   "score": 34.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 17,
+     "score": 68.0,
+     "contribution": 34.0
+    }
+   ],
+   "rank": 17,
+   "prevRank": 12
+  },
+  {
+   "key": "philcollins",
+   "keyword": "Phil Collins",
+   "score": 33.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 18,
+     "score": 66.0,
+     "contribution": 33.0
+    }
+   ],
+   "rank": 18,
+   "prevRank": null
+  },
+  {
+   "key": "alicehuang",
+   "keyword": "Alice Huang",
+   "score": 32.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 19,
+     "score": 64.0,
+     "contribution": 32.0
+    }
+   ],
+   "rank": 19,
+   "prevRank": 7
+  },
+  {
+   "key": "jamestrafford",
+   "keyword": "James Trafford",
+   "score": 31.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 20,
+     "score": 62.0,
+     "contribution": 31.0
+    }
+   ],
+   "rank": 20,
+   "prevRank": null
+  },
+  {
+   "key": "phoebebridgers",
+   "keyword": "Phoebe Bridgers",
+   "score": 30.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 21,
+     "score": 60.0,
+     "contribution": 30.0
+    }
+   ],
+   "rank": 21,
+   "prevRank": null
+  },
+  {
+   "key": "ronaldinho",
+   "keyword": "Ronaldinho",
+   "score": 29.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 22,
+     "score": 58.0,
+     "contribution": 29.0
+    }
+   ],
+   "rank": 22,
+   "prevRank": null
+  },
+  {
+   "key": "hannahfry",
+   "keyword": "Hannah Fry",
+   "score": 28.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 23,
+     "score": 56.0,
+     "contribution": 28.0
+    }
+   ],
+   "rank": 23,
+   "prevRank": null
+  },
+  {
+   "key": "nvidia",
+   "keyword": "Nvidia",
+   "score": 27.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 24,
+     "score": 54.0,
+     "contribution": 27.0
+    }
+   ],
+   "rank": 24,
+   "prevRank": 3
+  },
+  {
+   "key": "uefanationsleague",
+   "keyword": "UEFA Nations League",
+   "score": 26.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 25,
+     "score": 52.0,
+     "contribution": 26.0
+    }
+   ],
+   "rank": 25,
+   "prevRank": null
+  },
+  {
+   "key": "fernandomendoza",
+   "keyword": "Fernando Mendoza",
+   "score": 25.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 26,
+     "score": 50.0,
+     "contribution": 25.0
+    }
+   ],
+   "rank": 26,
+   "prevRank": null
+  },
+  {
+   "key": "heartland",
+   "keyword": "Heartland",
+   "score": 24.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 27,
+     "score": 48.0,
+     "contribution": 24.0
+    }
+   ],
+   "rank": 27,
+   "prevRank": null
+  },
+  {
+   "key": "billyevans",
+   "keyword": "Billy Evans",
+   "score": 23.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 28,
+     "score": 46.0,
+     "contribution": 23.0
+    }
+   ],
+   "rank": 28,
+   "prevRank": null
+  },
+  {
+   "key": "michèlelamy",
+   "keyword": "Michèle Lamy",
+   "score": 22.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 29,
+     "score": 44.0,
+     "contribution": 22.0
+    }
+   ],
+   "rank": 29,
+   "prevRank": null
+  },
+  {
+   "key": "chrisvanhollen",
+   "keyword": "Chris Van Hollen",
+   "score": 21.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 30,
+     "score": 42.0,
+     "contribution": 21.0
+    }
+   ],
+   "rank": 30,
+   "prevRank": 17
+  },
+  {
+   "key": "visionquest",
+   "keyword": "VisionQuest",
+   "score": 20.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 31,
+     "score": 40.0,
+     "contribution": 20.0
+    }
+   ],
+   "rank": 31,
+   "prevRank": 18
+  },
+  {
+   "key": "colettekress",
+   "keyword": "Colette Kress",
+   "score": 19.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 32,
+     "score": 38.0,
+     "contribution": 19.0
+    }
+   ],
+   "rank": 32,
+   "prevRank": 5
+  },
+  {
+   "key": "thelordoftheringstheringsofpowerseason3",
+   "keyword": "The Lord of the Rings: The Rings of Power season 3",
+   "score": 18.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 33,
+     "score": 36.0,
+     "contribution": 18.0
+    }
+   ],
+   "rank": 33,
+   "prevRank": 25
+  },
+  {
+   "key": "avrillavigne",
+   "keyword": "Avril Lavigne",
+   "score": 17.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 34,
+     "score": 34.0,
+     "contribution": 17.0
+    }
+   ],
+   "rank": 34,
+   "prevRank": 6
+  },
+  {
+   "key": "avengersendgameencore",
+   "keyword": "Avengers Endgame: Encore",
+   "score": 16.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 35,
+     "score": 32.0,
+     "contribution": 16.0
+    }
+   ],
+   "rank": 35,
+   "prevRank": 15
+  },
+  {
+   "key": "thelordoftheringstheringsofpower",
+   "keyword": "The Lord of the Rings: The Rings of Power",
+   "score": 15.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 36,
+     "score": 30.0,
+     "contribution": 15.0
+    }
+   ],
+   "rank": 36,
+   "prevRank": 31
+  },
+  {
+   "key": "biggbosstamiltvseriesseason10",
+   "keyword": "Bigg Boss (Tamil TV series) season 10",
+   "score": 14.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 37,
+     "score": 28.0,
+     "contribution": 14.0
+    }
+   ],
+   "rank": 37,
+   "prevRank": 30
+  },
+  {
+   "key": "coopermanning",
+   "keyword": "Cooper Manning",
+   "score": 13.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 38,
+     "score": 26.0,
+     "contribution": 13.0
+    }
+   ],
+   "rank": 38,
+   "prevRank": null
+  },
+  {
+   "key": "wildhorsenine",
+   "keyword": "Wild Horse Nine",
+   "score": 12.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 39,
+     "score": 24.0,
+     "contribution": 12.0
+    }
+   ],
+   "rank": 39,
+   "prevRank": 41
+  },
+  {
+   "key": "danhicks",
+   "keyword": "Dan Hicks",
+   "score": 11.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 40,
+     "score": 22.0,
+     "contribution": 11.0
+    }
+   ],
+   "rank": 40,
+   "prevRank": 43
+  },
+  {
+   "key": "2026kidschoiceawards",
+   "keyword": "2026 Kids' Choice Awards",
+   "score": 10.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 41,
+     "score": 20.0,
+     "contribution": 10.0
+    }
+   ],
+   "rank": 41,
+   "prevRank": null
+  },
+  {
+   "key": "2026unitedstatessenateelectioninalaska",
+   "keyword": "2026 United States Senate election in Alaska",
+   "score": 9.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 42,
+     "score": 18.0,
+     "contribution": 9.0
+    }
+   ],
+   "rank": 42,
+   "prevRank": 32
+  },
+  {
+   "key": "lilycollins",
+   "keyword": "Lily Collins",
+   "score": 8.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 43,
+     "score": 16.0,
+     "contribution": 8.0
+    }
+   ],
+   "rank": 43,
+   "prevRank": null
+  },
+  {
+   "key": "johnnyflynn",
+   "keyword": "Johnny Flynn",
+   "score": 7.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 44,
+     "score": 14.0,
+     "contribution": 7.0
+    }
+   ],
+   "rank": 44,
+   "prevRank": 46
+  },
+  {
+   "key": "theoakridgeboys",
+   "keyword": "The Oak Ridge Boys",
+   "score": 6.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 45,
+     "score": 12.0,
+     "contribution": 6.0
+    }
+   ],
+   "rank": 45,
+   "prevRank": null
+  },
+  {
+   "key": "tommydevito",
+   "keyword": "Tommy DeVito",
+   "score": 5.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 46,
+     "score": 10.0,
+     "contribution": 5.0
+    }
+   ],
+   "rank": 46,
+   "prevRank": null
+  },
+  {
+   "key": "tomboftheunknownsoldier",
+   "keyword": "Tomb of the Unknown Soldier",
+   "score": 4.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 47,
+     "score": 8.0,
+     "contribution": 4.0
+    }
+   ],
+   "rank": 47,
+   "prevRank": null
+  },
+  {
+   "key": "eurovisionsongcontestasia",
+   "keyword": "Eurovision Song Contest Asia",
+   "score": 3.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 48,
+     "score": 6.0,
+     "contribution": 3.0
+    }
+   ],
+   "rank": 48,
+   "prevRank": 13
+  },
+  {
+   "key": "jessicachastain",
+   "keyword": "Jessica Chastain",
+   "score": 2.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 49,
+     "score": 4.0,
+     "contribution": 2.0
+    }
+   ],
+   "rank": 49,
+   "prevRank": null
+  },
+  {
+   "key": "harpersteele",
+   "keyword": "Harper Steele",
+   "score": 1.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 50,
+     "score": 2.0,
+     "contribution": 1.0
+    }
+   ],
+   "rank": 50,
+   "prevRank": 48
+  }
+ ],
+ "hasPrevious": true,
+ "isPartial": false,
+ "generatedAt": "2026-12-12T01:52:15Z"
+}

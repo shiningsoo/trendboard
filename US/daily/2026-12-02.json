@@ -1,0 +1,2263 @@
+{
+ "schemaVersion": 1,
+ "region": "US",
+ "period": "daily",
+ "key": "2026-12-02",
+ "sources": [
+  {
+   "id": "google_trends",
+   "status": "missing",
+   "message": null,
+   "updatedAt": null,
+   "items": []
+  },
+  {
+   "id": "wikipedia",
+   "status": "ok",
+   "message": null,
+   "updatedAt": "2026-12-12T01:52:15Z",
+   "candidates": [
+    {
+     "key": "warrenbuffett",
+     "match": "warrenbuffett",
+     "keyword": "Warren Buffett",
+     "subtitle": null,
+     "metric": 1903088,
+     "url": "https://en.wikipedia.org/wiki/Warren_Buffett"
+    },
+    {
+     "key": "michaelcaine",
+     "match": "michaelcaine",
+     "keyword": "Michael Caine",
+     "subtitle": null,
+     "metric": 1542466,
+     "url": "https://en.wikipedia.org/wiki/Michael_Caine"
+    },
+    {
+     "key": "shakiracaine",
+     "match": "shakiracaine",
+     "keyword": "Shakira Caine",
+     "subtitle": null,
+     "metric": 565097,
+     "url": "https://en.wikipedia.org/wiki/Shakira_Caine"
+    },
+    {
+     "key": "michaelcainefilmography",
+     "match": "michaelcainefilmography",
+     "keyword": "Michael Caine filmography",
+     "subtitle": null,
+     "metric": 301516,
+     "url": "https://en.wikipedia.org/wiki/Michael_Caine_filmography"
+    },
+    {
+     "key": "susanbuffett",
+     "match": "susanbuffett",
+     "keyword": "Susan Buffett",
+     "subtitle": null,
+     "metric": 244405,
+     "url": "https://en.wikipedia.org/wiki/Susan_Buffett"
+    },
+    {
+     "key": "patriciahaines",
+     "match": "patriciahaines",
+     "keyword": "Patricia Haines",
+     "subtitle": null,
+     "metric": 228938,
+     "url": "https://en.wikipedia.org/wiki/Patricia_Haines"
+    },
+    {
+     "key": "howardgrahambuffett",
+     "match": "howardgrahambuffett",
+     "keyword": "Howard Graham Buffett",
+     "subtitle": null,
+     "metric": 198497,
+     "url": "https://en.wikipedia.org/wiki/Howard_Graham_Buffett"
+    },
+    {
+     "key": "berkshirehathaway",
+     "match": "berkshirehathaway",
+     "keyword": "Berkshire Hathaway",
+     "subtitle": null,
+     "metric": 184857,
+     "url": "https://en.wikipedia.org/wiki/Berkshire_Hathaway"
+    },
+    {
+     "key": "deathsin2026",
+     "match": "deathsin2026",
+     "keyword": "Deaths in 2026",
+     "subtitle": null,
+     "metric": 170921,
+     "url": "https://en.wikipedia.org/wiki/Deaths_in_2026"
+    },
+    {
+     "key": "susanalicebuffett",
+     "match": "susanalicebuffett",
+     "keyword": "Susan Alice Buffett",
+     "subtitle": null,
+     "metric": 162308,
+     "url": "https://en.wikipedia.org/wiki/Susan_Alice_Buffett"
+    },
+    {
+     "key": "peterbuffett",
+     "match": "peterbuffett",
+     "keyword": "Peter Buffett",
+     "subtitle": null,
+     "metric": 141885,
+     "url": "https://en.wikipedia.org/wiki/Peter_Buffett"
+    },
+    {
+     "key": "ramayanapart1",
+     "match": "ramayanapart1",
+     "keyword": "Ramayana: Part 1",
+     "subtitle": null,
+     "metric": 124868,
+     "url": "https://en.wikipedia.org/wiki/Ramayana:_Part_1"
+    },
+    {
+     "key": "listofhighestgrossingindianfilms",
+     "match": "listofhighestgrossingindianfilms",
+     "keyword": "List of highest-grossing Indian films",
+     "subtitle": null,
+     "metric": 112481,
+     "url": "https://en.wikipedia.org/wiki/List_of_highest-grossing_Indian_films"
+    },
+    {
+     "key": "chimcbride",
+     "match": "chimcbride",
+     "keyword": "Chi McBride",
+     "subtitle": null,
+     "metric": 100372,
+     "url": "https://en.wikipedia.org/wiki/Chi_McBride"
+    },
+    {
+     "key": "howardwarrenbuffett",
+     "match": "howardwarrenbuffett",
+     "keyword": "Howard Warren Buffett",
+     "subtitle": null,
+     "metric": 93476,
+     "url": "https://en.wikipedia.org/wiki/Howard_Warren_Buffett"
+    },
+    {
+     "key": "charliemunger",
+     "match": "charliemunger",
+     "keyword": "Charlie Munger",
+     "subtitle": null,
+     "metric": 91378,
+     "url": "https://en.wikipedia.org/wiki/Charlie_Munger"
+    },
+    {
+     "key": "stanleycaine",
+     "match": "stanleycaine",
+     "keyword": "Stanley Caine",
+     "subtitle": null,
+     "metric": 88285,
+     "url": "https://en.wikipedia.org/wiki/Stanley_Caine"
+    },
+    {
+     "key": "howardbuffett",
+     "match": "howardbuffett",
+     "keyword": "Howard Buffett",
+     "subtitle": null,
+     "metric": 86400,
+     "url": "https://en.wikipedia.org/wiki/Howard_Buffett"
+    },
+    {
+     "key": "johnwayne",
+     "match": "johnwayne",
+     "keyword": "John Wayne",
+     "subtitle": null,
+     "metric": 83731,
+     "url": "https://en.wikipedia.org/wiki/John_Wayne"
+    },
+    {
+     "key": "halotingata",
+     "match": "halotingata",
+     "keyword": "Haloti Ngata",
+     "subtitle": null,
+     "metric": 83190,
+     "url": "https://en.wikipedia.org/wiki/Haloti_Ngata"
+    },
+    {
+     "key": "huwedwards",
+     "match": "huwedwards",
+     "keyword": "Huw Edwards",
+     "subtitle": null,
+     "metric": 79222,
+     "url": "https://en.wikipedia.org/wiki/Huw_Edwards"
+    },
+    {
+     "key": "jeffbezos",
+     "match": "jeffbezos",
+     "keyword": "Jeff Bezos",
+     "subtitle": null,
+     "metric": 78204,
+     "url": "https://en.wikipedia.org/wiki/Jeff_Bezos"
+    },
+    {
+     "key": "chatgpt",
+     "match": "chatgpt",
+     "keyword": "ChatGPT",
+     "subtitle": null,
+     "metric": 78031,
+     "url": "https://en.wikipedia.org/wiki/ChatGPT"
+    },
+    {
+     "key": "elizabethholmes",
+     "match": "elizabethholmes",
+     "keyword": "Elizabeth Holmes",
+     "subtitle": null,
+     "metric": 76647,
+     "url": "https://en.wikipedia.org/wiki/Elizabeth_Holmes"
+    },
+    {
+     "key": "youcanseeeverything",
+     "match": "youcanseeeverything",
+     "keyword": "You Can See Everything",
+     "subtitle": null,
+     "metric": 73087,
+     "url": "https://en.wikipedia.org/wiki/You_Can_See_Everything"
+    },
+    {
+     "key": "thegreatescaper",
+     "match": "thegreatescaper",
+     "keyword": "The Great Escaper",
+     "subtitle": null,
+     "metric": 72264,
+     "url": "https://en.wikipedia.org/wiki/The_Great_Escaper"
+    },
+    {
+     "key": "josechameleone",
+     "match": "josechameleone",
+     "keyword": "Jose Chameleone",
+     "subtitle": null,
+     "metric": 70132,
+     "url": "https://en.wikipedia.org/wiki/Jose_Chameleone"
+    },
+    {
+     "key": "anseladams",
+     "match": "anseladams",
+     "keyword": "Ansel Adams",
+     "subtitle": null,
+     "metric": 68943,
+     "url": "https://en.wikipedia.org/wiki/Ansel_Adams"
+    },
+    {
+     "key": "grandtheftautovi",
+     "match": "grandtheftautovi",
+     "keyword": "Grand Theft Auto VI",
+     "subtitle": null,
+     "metric": 67849,
+     "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI"
+    },
+    {
+     "key": "avengersdoomsday",
+     "match": "avengersdoomsday",
+     "keyword": "Avengers: Doomsday",
+     "subtitle": null,
+     "metric": 61164,
+     "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
+    },
+    {
+     "key": "thehuntingwives",
+     "match": "thehuntingwives",
+     "keyword": "The Hunting Wives",
+     "subtitle": null,
+     "metric": 59787,
+     "url": "https://en.wikipedia.org/wiki/The_Hunting_Wives"
+    },
+    {
+     "key": "thehungergamessunriseonthereaping",
+     "match": "thehungergamessunriseonthereaping",
+     "keyword": "The Hunger Games: Sunrise on the Reaping",
+     "subtitle": null,
+     "metric": 58471,
+     "url": "https://en.wikipedia.org/wiki/The_Hunger_Games:_Sunrise_on_the_Reaping"
+    },
+    {
+     "key": "ramayana~2026film",
+     "match": "ramayana",
+     "keyword": "Ramayana",
+     "subtitle": "2026 film",
+     "metric": 58018,
+     "url": "https://en.wikipedia.org/wiki/Ramayana_(2026_film)"
+    },
+    {
+     "key": "hunterschafer",
+     "match": "hunterschafer",
+     "keyword": "Hunter Schafer",
+     "subtitle": null,
+     "metric": 57990,
+     "url": "https://en.wikipedia.org/wiki/Hunter_Schafer"
+    },
+    {
+     "key": "thinkinginsystemsaprimer",
+     "match": "thinkinginsystemsaprimer",
+     "keyword": "Thinking In Systems: A Primer",
+     "subtitle": null,
+     "metric": 54374,
+     "url": "https://en.wikipedia.org/wiki/Thinking_In_Systems:_A_Primer"
+    },
+    {
+     "key": "amandaseyfried",
+     "match": "amandaseyfried",
+     "keyword": "Amanda Seyfried",
+     "subtitle": null,
+     "metric": 53924,
+     "url": "https://en.wikipedia.org/wiki/Amanda_Seyfried"
+    },
+    {
+     "key": "womanofpeiting",
+     "match": "womanofpeiting",
+     "keyword": "Woman of Peiting",
+     "subtitle": null,
+     "metric": 53663,
+     "url": "https://en.wikipedia.org/wiki/Woman_of_Peiting"
+    },
+    {
+     "key": "jackskipper",
+     "match": "jackskipper",
+     "keyword": "Jack Skipper",
+     "subtitle": null,
+     "metric": 53336,
+     "url": "https://en.wikipedia.org/wiki/Jack_Skipper"
+    },
+    {
+     "key": "bernardkay",
+     "match": "bernardkay",
+     "keyword": "Bernard Kay",
+     "subtitle": null,
+     "metric": 52768,
+     "url": "https://en.wikipedia.org/wiki/Bernard_Kay"
+    },
+    {
+     "key": "trinity~2026tvseries",
+     "match": "trinity",
+     "keyword": "Trinity",
+     "subtitle": "2026 TV series",
+     "metric": 51853,
+     "url": "https://en.wikipedia.org/wiki/Trinity_(2026_TV_series)"
+    },
+    {
+     "key": "thebody~tvseries",
+     "match": "thebody",
+     "keyword": "The Body",
+     "subtitle": "TV series",
+     "metric": 51372,
+     "url": "https://en.wikipedia.org/wiki/The_Body_(TV_series)"
+    },
+    {
+     "key": "teetotalism",
+     "match": "teetotalism",
+     "keyword": "Teetotalism",
+     "subtitle": null,
+     "metric": 50876,
+     "url": "https://en.wikipedia.org/wiki/Teetotalism"
+    },
+    {
+     "key": "jensenhuang",
+     "match": "jensenhuang",
+     "keyword": "Jensen Huang",
+     "subtitle": null,
+     "metric": 48938,
+     "url": "https://en.wikipedia.org/wiki/Jensen_Huang"
+    },
+    {
+     "key": "constitution132ndamendmentbill2026",
+     "match": "constitution132ndamendmentbill2026",
+     "keyword": "Constitution (132nd Amendment) Bill, 2026",
+     "subtitle": null,
+     "metric": 48847,
+     "url": "https://en.wikipedia.org/wiki/Constitution_(132nd_Amendment)_Bill,_2026"
+    },
+    {
+     "key": "2026spanishgeneralelection",
+     "match": "2026spanishgeneralelection",
+     "keyword": "2026 Spanish general election",
+     "subtitle": null,
+     "metric": 48690,
+     "url": "https://en.wikipedia.org/wiki/2026_Spanish_general_election"
+    },
+    {
+     "key": "thedelimitationsecondbill2026",
+     "match": "thedelimitationsecondbill2026",
+     "keyword": "The Delimitation (Second) Bill, 2026",
+     "subtitle": null,
+     "metric": 48185,
+     "url": "https://en.wikipedia.org/wiki/The_Delimitation_(Second)_Bill,_2026"
+    },
+    {
+     "key": "annasarchive",
+     "match": "annasarchive",
+     "keyword": "Anna's Archive",
+     "subtitle": null,
+     "metric": 46617,
+     "url": "https://en.wikipedia.org/wiki/Anna%27s_Archive"
+    },
+    {
+     "key": "chuckschumer",
+     "match": "chuckschumer",
+     "keyword": "Chuck Schumer",
+     "subtitle": null,
+     "metric": 43294,
+     "url": "https://en.wikipedia.org/wiki/Chuck_Schumer"
+    },
+    {
+     "key": "spidermanbrandnewday",
+     "match": "spidermanbrandnewday",
+     "keyword": "Spider-Man: Brand New Day",
+     "subtitle": null,
+     "metric": 42220,
+     "url": "https://en.wikipedia.org/wiki/Spider-Man:_Brand_New_Day"
+    },
+    {
+     "key": "morganfreeman",
+     "match": "morganfreeman",
+     "keyword": "Morgan Freeman",
+     "subtitle": null,
+     "metric": 41585,
+     "url": "https://en.wikipedia.org/wiki/Morgan_Freeman"
+    },
+    {
+     "key": "gregabel",
+     "match": "gregabel",
+     "keyword": "Greg Abel",
+     "subtitle": null,
+     "metric": 41381,
+     "url": "https://en.wikipedia.org/wiki/Greg_Abel"
+    },
+    {
+     "key": "juliamontes",
+     "match": "juliamontes",
+     "keyword": "Julia Montes",
+     "subtitle": null,
+     "metric": 41132,
+     "url": "https://en.wikipedia.org/wiki/Julia_Montes"
+    },
+    {
+     "key": "arnoldschwarzenegger",
+     "match": "arnoldschwarzenegger",
+     "keyword": "Arnold Schwarzenegger",
+     "subtitle": null,
+     "metric": 40873,
+     "url": "https://en.wikipedia.org/wiki/Arnold_Schwarzenegger"
+    },
+    {
+     "key": "malinakerman",
+     "match": "malinakerman",
+     "keyword": "Malin Akerman",
+     "subtitle": null,
+     "metric": 40696,
+     "url": "https://en.wikipedia.org/wiki/Malin_Akerman"
+    },
+    {
+     "key": "voltron~film",
+     "match": "voltron",
+     "keyword": "Voltron",
+     "subtitle": "film",
+     "metric": 40555,
+     "url": "https://en.wikipedia.org/wiki/Voltron_(film)"
+    },
+    {
+     "key": "dorisbuffett",
+     "match": "dorisbuffett",
+     "keyword": "Doris Buffett",
+     "subtitle": null,
+     "metric": 40424,
+     "url": "https://en.wikipedia.org/wiki/Doris_Buffett"
+    },
+    {
+     "key": "dongabay",
+     "match": "dongabay",
+     "keyword": "Dong Abay",
+     "subtitle": null,
+     "metric": 39943,
+     "url": "https://en.wikipedia.org/wiki/Dong_Abay"
+    },
+    {
+     "key": "zendaya",
+     "match": "zendaya",
+     "keyword": "Zendaya",
+     "subtitle": null,
+     "metric": 39562,
+     "url": "https://en.wikipedia.org/wiki/Zendaya"
+    },
+    {
+     "key": "rajyasabha",
+     "match": "rajyasabha",
+     "keyword": "Rajya Sabha",
+     "subtitle": null,
+     "metric": 38212,
+     "url": "https://en.wikipedia.org/wiki/Rajya_Sabha"
+    },
+    {
+     "key": "billyevans~businessman",
+     "match": "billyevans",
+     "keyword": "Billy Evans",
+     "subtitle": "businessman",
+     "metric": 38135,
+     "url": "https://en.wikipedia.org/wiki/Billy_Evans_(businessman)"
+    },
+    {
+     "key": "starwarsstarfighter",
+     "match": "starwarsstarfighter",
+     "keyword": "Star Wars: Starfighter",
+     "subtitle": null,
+     "metric": 38114,
+     "url": "https://en.wikipedia.org/wiki/Star_Wars:_Starfighter"
+    },
+    {
+     "key": "maceoparker",
+     "match": "maceoparker",
+     "keyword": "Maceo Parker",
+     "subtitle": null,
+     "metric": 37567,
+     "url": "https://en.wikipedia.org/wiki/Maceo_Parker"
+    },
+    {
+     "key": "brittanysnow",
+     "match": "brittanysnow",
+     "keyword": "Brittany Snow",
+     "subtitle": null,
+     "metric": 37340,
+     "url": "https://en.wikipedia.org/wiki/Brittany_Snow"
+    },
+    {
+     "key": "jimlmora",
+     "match": "jimlmora",
+     "keyword": "Jim L. Mora",
+     "subtitle": null,
+     "metric": 37231,
+     "url": "https://en.wikipedia.org/wiki/Jim_L._Mora"
+    },
+    {
+     "key": "kayleehottle",
+     "match": "kayleehottle",
+     "keyword": "Kaylee Hottle",
+     "subtitle": null,
+     "metric": 37122,
+     "url": "https://en.wikipedia.org/wiki/Kaylee_Hottle"
+    },
+    {
+     "key": "zulu~1964film",
+     "match": "zulu",
+     "keyword": "Zulu",
+     "subtitle": "1964 film",
+     "metric": 36796,
+     "url": "https://en.wikipedia.org/wiki/Zulu_(1964_film)"
+    },
+    {
+     "key": "shakirabaksh",
+     "match": "shakirabaksh",
+     "keyword": "Shakira Baksh",
+     "subtitle": null,
+     "metric": 36486,
+     "url": "https://en.wikipedia.org/wiki/Shakira_Baksh"
+    },
+    {
+     "key": "sambankmanfried",
+     "match": "sambankmanfried",
+     "keyword": "Sam Bankman-Fried",
+     "subtitle": null,
+     "metric": 35368,
+     "url": "https://en.wikipedia.org/wiki/Sam_Bankman-Fried"
+    },
+    {
+     "key": "supriyasule",
+     "match": "supriyasule",
+     "keyword": "Supriya Sule",
+     "subtitle": null,
+     "metric": 34906,
+     "url": "https://en.wikipedia.org/wiki/Supriya_Sule"
+    },
+    {
+     "key": "xxxx~beer",
+     "match": "xxxx",
+     "keyword": "XXXX",
+     "subtitle": "beer",
+     "metric": 34650,
+     "url": "https://en.wikipedia.org/wiki/XXXX_(beer)"
+    },
+    {
+     "key": "themanwiththebag~film",
+     "match": "themanwiththebag",
+     "keyword": "The Man with the Bag",
+     "subtitle": "film",
+     "metric": 34141,
+     "url": "https://en.wikipedia.org/wiki/The_Man_with_the_Bag_(film)"
+    },
+    {
+     "key": "theciderhouserules",
+     "match": "theciderhouserules",
+     "keyword": "The Cider House Rules",
+     "subtitle": null,
+     "metric": 33360,
+     "url": "https://en.wikipedia.org/wiki/The_Cider_House_Rules"
+    },
+    {
+     "key": "from~tvseries",
+     "match": "from",
+     "keyword": "From",
+     "subtitle": "TV series",
+     "metric": 33139,
+     "url": "https://en.wikipedia.org/wiki/From_(TV_series)"
+    },
+    {
+     "key": "theitalianjob",
+     "match": "theitalianjob",
+     "keyword": "The Italian Job",
+     "subtitle": null,
+     "metric": 32627,
+     "url": "https://en.wikipedia.org/wiki/The_Italian_Job"
+    },
+    {
+     "key": "youtube",
+     "match": "youtube",
+     "keyword": "YouTube",
+     "subtitle": null,
+     "metric": 32546,
+     "url": "https://en.wikipedia.org/wiki/YouTube"
+    },
+    {
+     "key": "listofmarvelcinematicuniversefilms",
+     "match": "listofmarvelcinematicuniversefilms",
+     "keyword": "List of Marvel Cinematic Universe films",
+     "subtitle": null,
+     "metric": 32506,
+     "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_films"
+    },
+    {
+     "key": "unitedstates",
+     "match": "unitedstates",
+     "keyword": "United States",
+     "subtitle": null,
+     "metric": 32313,
+     "url": "https://en.wikipedia.org/wiki/United_States"
+    },
+    {
+     "key": "chileancruiseresmeralda~1883",
+     "match": "chileancruiseresmeralda",
+     "keyword": "Chilean cruiser Esmeralda",
+     "subtitle": "1883",
+     "metric": 32167,
+     "url": "https://en.wikipedia.org/wiki/Chilean_cruiser_Esmeralda_(1883)"
+    },
+    {
+     "key": "nathanfielder",
+     "match": "nathanfielder",
+     "keyword": "Nathan Fielder",
+     "subtitle": null,
+     "metric": 31880,
+     "url": "https://en.wikipedia.org/wiki/Nathan_Fielder"
+    },
+    {
+     "key": "neemkarolibaba",
+     "match": "neemkarolibaba",
+     "keyword": "Neem Karoli Baba",
+     "subtitle": null,
+     "metric": 31835,
+     "url": "https://en.wikipedia.org/wiki/Neem_Karoli_Baba"
+    },
+    {
+     "key": "alfie~1966film",
+     "match": "alfie",
+     "keyword": "Alfie",
+     "subtitle": "1966 film",
+     "metric": 31556,
+     "url": "https://en.wikipedia.org/wiki/Alfie_(1966_film)"
+    },
+    {
+     "key": "bladerunner2099",
+     "match": "bladerunner2099",
+     "keyword": "Blade Runner 2099",
+     "subtitle": null,
+     "metric": 31544,
+     "url": "https://en.wikipedia.org/wiki/Blade_Runner_2099"
+    },
+    {
+     "key": "themanwhowouldbeking~film",
+     "match": "themanwhowouldbeking",
+     "keyword": "The Man Who Would Be King",
+     "subtitle": "film",
+     "metric": 31430,
+     "url": "https://en.wikipedia.org/wiki/The_Man_Who_Would_Be_King_(film)"
+    },
+    {
+     "key": "mckennagrace",
+     "match": "mckennagrace",
+     "keyword": "Mckenna Grace",
+     "subtitle": null,
+     "metric": 31304,
+     "url": "https://en.wikipedia.org/wiki/Mckenna_Grace"
+    },
+    {
+     "key": "robertpattinson",
+     "match": "robertpattinson",
+     "keyword": "Robert Pattinson",
+     "subtitle": null,
+     "metric": 30681,
+     "url": "https://en.wikipedia.org/wiki/Robert_Pattinson"
+    },
+    {
+     "key": "pedropascal",
+     "match": "pedropascal",
+     "keyword": "Pedro Pascal",
+     "subtitle": null,
+     "metric": 30510,
+     "url": "https://en.wikipedia.org/wiki/Pedro_Pascal"
+    },
+    {
+     "key": "themosquitobowl",
+     "match": "themosquitobowl",
+     "keyword": "The Mosquito Bowl",
+     "subtitle": null,
+     "metric": 29718,
+     "url": "https://en.wikipedia.org/wiki/The_Mosquito_Bowl"
+    },
+    {
+     "key": "thomassadoski",
+     "match": "thomassadoski",
+     "keyword": "Thomas Sadoski",
+     "subtitle": null,
+     "metric": 29664,
+     "url": "https://en.wikipedia.org/wiki/Thomas_Sadoski"
+    },
+    {
+     "key": "josephzada",
+     "match": "josephzada",
+     "keyword": "Joseph Zada",
+     "subtitle": null,
+     "metric": 29619,
+     "url": "https://en.wikipedia.org/wiki/Joseph_Zada"
+    },
+    {
+     "key": "roblowe",
+     "match": "roblowe",
+     "keyword": "Rob Lowe",
+     "subtitle": null,
+     "metric": 29255,
+     "url": "https://en.wikipedia.org/wiki/Rob_Lowe"
+    },
+    {
+     "key": "dateworld",
+     "match": "dateworld",
+     "keyword": "DATE World",
+     "subtitle": null,
+     "metric": 28858,
+     "url": "https://en.wikipedia.org/wiki/DATE_World"
+    },
+    {
+     "key": "scene~2026film",
+     "match": "scene",
+     "keyword": "Scene",
+     "subtitle": "2026 film",
+     "metric": 27771,
+     "url": "https://en.wikipedia.org/wiki/Scene_(2026_film)"
+    },
+    {
+     "key": "gunmaasterg9",
+     "match": "gunmaasterg9",
+     "keyword": "Gunmaaster G9",
+     "subtitle": null,
+     "metric": 27502,
+     "url": "https://en.wikipedia.org/wiki/Gunmaaster_G9"
+    },
+    {
+     "key": "sylvesterstallone",
+     "match": "sylvesterstallone",
+     "keyword": "Sylvester Stallone",
+     "subtitle": null,
+     "metric": 27064,
+     "url": "https://en.wikipedia.org/wiki/Sylvester_Stallone"
+    },
+    {
+     "key": "ayannapressley",
+     "match": "ayannapressley",
+     "keyword": "Ayanna Pressley",
+     "subtitle": null,
+     "metric": 26973,
+     "url": "https://en.wikipedia.org/wiki/Ayanna_Pressley"
+    },
+    {
+     "key": "benjamingraham",
+     "match": "benjamingraham",
+     "keyword": "Benjamin Graham",
+     "subtitle": null,
+     "metric": 26859,
+     "url": "https://en.wikipedia.org/wiki/Benjamin_Graham"
+    },
+    {
+     "key": "loksabha",
+     "match": "loksabha",
+     "keyword": "Lok Sabha",
+     "subtitle": null,
+     "metric": 26730,
+     "url": "https://en.wikipedia.org/wiki/Lok_Sabha"
+    },
+    {
+     "key": "tupacshakur",
+     "match": "tupacshakur",
+     "keyword": "Tupac Shakur",
+     "subtitle": null,
+     "metric": 26558,
+     "url": "https://en.wikipedia.org/wiki/Tupac_Shakur"
+    },
+    {
+     "key": "xxx~2002film",
+     "match": "xxx",
+     "keyword": "XXX",
+     "subtitle": "2002 film",
+     "metric": 26542,
+     "url": "https://en.wikipedia.org/wiki/XXX_(2002_film)"
+    },
+    {
+     "key": "googlenews",
+     "match": "googlenews",
+     "keyword": "Google News",
+     "subtitle": null,
+     "metric": 26410,
+     "url": "https://en.wikipedia.org/wiki/Google_News"
+    }
+   ],
+   "items": [
+    {
+     "key": "warrenbuffett",
+     "match": "warrenbuffett",
+     "keyword": "Warren Buffett",
+     "subtitle": null,
+     "metric": 1903088,
+     "url": "https://en.wikipedia.org/wiki/Warren_Buffett",
+     "metricText": "조회 1,903,088회",
+     "rank": 1,
+     "score": 100.0
+    },
+    {
+     "key": "michaelcaine",
+     "match": "michaelcaine",
+     "keyword": "Michael Caine",
+     "subtitle": null,
+     "metric": 1542466,
+     "url": "https://en.wikipedia.org/wiki/Michael_Caine",
+     "metricText": "조회 1,542,466회",
+     "rank": 2,
+     "score": 98.0
+    },
+    {
+     "key": "shakiracaine",
+     "match": "shakiracaine",
+     "keyword": "Shakira Caine",
+     "subtitle": null,
+     "metric": 565097,
+     "url": "https://en.wikipedia.org/wiki/Shakira_Caine",
+     "metricText": "조회 565,097회",
+     "rank": 3,
+     "score": 96.0
+    },
+    {
+     "key": "michaelcainefilmography",
+     "match": "michaelcainefilmography",
+     "keyword": "Michael Caine filmography",
+     "subtitle": null,
+     "metric": 301516,
+     "url": "https://en.wikipedia.org/wiki/Michael_Caine_filmography",
+     "metricText": "조회 301,516회",
+     "rank": 4,
+     "score": 94.0
+    },
+    {
+     "key": "susanbuffett",
+     "match": "susanbuffett",
+     "keyword": "Susan Buffett",
+     "subtitle": null,
+     "metric": 244405,
+     "url": "https://en.wikipedia.org/wiki/Susan_Buffett",
+     "metricText": "조회 244,405회",
+     "rank": 5,
+     "score": 92.0
+    },
+    {
+     "key": "patriciahaines",
+     "match": "patriciahaines",
+     "keyword": "Patricia Haines",
+     "subtitle": null,
+     "metric": 228938,
+     "url": "https://en.wikipedia.org/wiki/Patricia_Haines",
+     "metricText": "조회 228,938회",
+     "rank": 6,
+     "score": 90.0
+    },
+    {
+     "key": "howardgrahambuffett",
+     "match": "howardgrahambuffett",
+     "keyword": "Howard Graham Buffett",
+     "subtitle": null,
+     "metric": 198497,
+     "url": "https://en.wikipedia.org/wiki/Howard_Graham_Buffett",
+     "metricText": "조회 198,497회",
+     "rank": 7,
+     "score": 88.0
+    },
+    {
+     "key": "berkshirehathaway",
+     "match": "berkshirehathaway",
+     "keyword": "Berkshire Hathaway",
+     "subtitle": null,
+     "metric": 184857,
+     "url": "https://en.wikipedia.org/wiki/Berkshire_Hathaway",
+     "metricText": "조회 184,857회",
+     "rank": 8,
+     "score": 86.0
+    },
+    {
+     "key": "susanalicebuffett",
+     "match": "susanalicebuffett",
+     "keyword": "Susan Alice Buffett",
+     "subtitle": null,
+     "metric": 162308,
+     "url": "https://en.wikipedia.org/wiki/Susan_Alice_Buffett",
+     "metricText": "조회 162,308회",
+     "rank": 9,
+     "score": 84.0
+    },
+    {
+     "key": "peterbuffett",
+     "match": "peterbuffett",
+     "keyword": "Peter Buffett",
+     "subtitle": null,
+     "metric": 141885,
+     "url": "https://en.wikipedia.org/wiki/Peter_Buffett",
+     "metricText": "조회 141,885회",
+     "rank": 10,
+     "score": 82.0
+    },
+    {
+     "key": "chimcbride",
+     "match": "chimcbride",
+     "keyword": "Chi McBride",
+     "subtitle": null,
+     "metric": 100372,
+     "url": "https://en.wikipedia.org/wiki/Chi_McBride",
+     "metricText": "조회 100,372회",
+     "rank": 11,
+     "score": 80.0
+    },
+    {
+     "key": "howardwarrenbuffett",
+     "match": "howardwarrenbuffett",
+     "keyword": "Howard Warren Buffett",
+     "subtitle": null,
+     "metric": 93476,
+     "url": "https://en.wikipedia.org/wiki/Howard_Warren_Buffett",
+     "metricText": "조회 93,476회",
+     "rank": 12,
+     "score": 78.0
+    },
+    {
+     "key": "charliemunger",
+     "match": "charliemunger",
+     "keyword": "Charlie Munger",
+     "subtitle": null,
+     "metric": 91378,
+     "url": "https://en.wikipedia.org/wiki/Charlie_Munger",
+     "metricText": "조회 91,378회",
+     "rank": 13,
+     "score": 76.0
+    },
+    {
+     "key": "stanleycaine",
+     "match": "stanleycaine",
+     "keyword": "Stanley Caine",
+     "subtitle": null,
+     "metric": 88285,
+     "url": "https://en.wikipedia.org/wiki/Stanley_Caine",
+     "metricText": "조회 88,285회",
+     "rank": 14,
+     "score": 74.0
+    },
+    {
+     "key": "howardbuffett",
+     "match": "howardbuffett",
+     "keyword": "Howard Buffett",
+     "subtitle": null,
+     "metric": 86400,
+     "url": "https://en.wikipedia.org/wiki/Howard_Buffett",
+     "metricText": "조회 86,400회",
+     "rank": 15,
+     "score": 72.0
+    },
+    {
+     "key": "johnwayne",
+     "match": "johnwayne",
+     "keyword": "John Wayne",
+     "subtitle": null,
+     "metric": 83731,
+     "url": "https://en.wikipedia.org/wiki/John_Wayne",
+     "metricText": "조회 83,731회",
+     "rank": 16,
+     "score": 70.0
+    },
+    {
+     "key": "halotingata",
+     "match": "halotingata",
+     "keyword": "Haloti Ngata",
+     "subtitle": null,
+     "metric": 83190,
+     "url": "https://en.wikipedia.org/wiki/Haloti_Ngata",
+     "metricText": "조회 83,190회",
+     "rank": 17,
+     "score": 68.0
+    },
+    {
+     "key": "huwedwards",
+     "match": "huwedwards",
+     "keyword": "Huw Edwards",
+     "subtitle": null,
+     "metric": 79222,
+     "url": "https://en.wikipedia.org/wiki/Huw_Edwards",
+     "metricText": "조회 79,222회",
+     "rank": 18,
+     "score": 66.0
+    },
+    {
+     "key": "thegreatescaper",
+     "match": "thegreatescaper",
+     "keyword": "The Great Escaper",
+     "subtitle": null,
+     "metric": 72264,
+     "url": "https://en.wikipedia.org/wiki/The_Great_Escaper",
+     "metricText": "조회 72,264회",
+     "rank": 19,
+     "score": 64.0
+    },
+    {
+     "key": "josechameleone",
+     "match": "josechameleone",
+     "keyword": "Jose Chameleone",
+     "subtitle": null,
+     "metric": 70132,
+     "url": "https://en.wikipedia.org/wiki/Jose_Chameleone",
+     "metricText": "조회 70,132회",
+     "rank": 20,
+     "score": 62.0
+    },
+    {
+     "key": "thehuntingwives",
+     "match": "thehuntingwives",
+     "keyword": "The Hunting Wives",
+     "subtitle": null,
+     "metric": 59787,
+     "url": "https://en.wikipedia.org/wiki/The_Hunting_Wives",
+     "metricText": "조회 59,787회",
+     "rank": 21,
+     "score": 60.0
+    },
+    {
+     "key": "ramayana~2026film",
+     "match": "ramayana",
+     "keyword": "Ramayana",
+     "subtitle": "2026 film",
+     "metric": 58018,
+     "url": "https://en.wikipedia.org/wiki/Ramayana_(2026_film)",
+     "metricText": "조회 58,018회",
+     "rank": 22,
+     "score": 58.0
+    },
+    {
+     "key": "thinkinginsystemsaprimer",
+     "match": "thinkinginsystemsaprimer",
+     "keyword": "Thinking In Systems: A Primer",
+     "subtitle": null,
+     "metric": 54374,
+     "url": "https://en.wikipedia.org/wiki/Thinking_In_Systems:_A_Primer",
+     "metricText": "조회 54,374회",
+     "rank": 23,
+     "score": 56.0
+    },
+    {
+     "key": "amandaseyfried",
+     "match": "amandaseyfried",
+     "keyword": "Amanda Seyfried",
+     "subtitle": null,
+     "metric": 53924,
+     "url": "https://en.wikipedia.org/wiki/Amanda_Seyfried",
+     "metricText": "조회 53,924회",
+     "rank": 24,
+     "score": 54.0
+    },
+    {
+     "key": "womanofpeiting",
+     "match": "womanofpeiting",
+     "keyword": "Woman of Peiting",
+     "subtitle": null,
+     "metric": 53663,
+     "url": "https://en.wikipedia.org/wiki/Woman_of_Peiting",
+     "metricText": "조회 53,663회",
+     "rank": 25,
+     "score": 52.0
+    },
+    {
+     "key": "jackskipper",
+     "match": "jackskipper",
+     "keyword": "Jack Skipper",
+     "subtitle": null,
+     "metric": 53336,
+     "url": "https://en.wikipedia.org/wiki/Jack_Skipper",
+     "metricText": "조회 53,336회",
+     "rank": 26,
+     "score": 50.0
+    },
+    {
+     "key": "bernardkay",
+     "match": "bernardkay",
+     "keyword": "Bernard Kay",
+     "subtitle": null,
+     "metric": 52768,
+     "url": "https://en.wikipedia.org/wiki/Bernard_Kay",
+     "metricText": "조회 52,768회",
+     "rank": 27,
+     "score": 48.0
+    },
+    {
+     "key": "trinity~2026tvseries",
+     "match": "trinity",
+     "keyword": "Trinity",
+     "subtitle": "2026 TV series",
+     "metric": 51853,
+     "url": "https://en.wikipedia.org/wiki/Trinity_(2026_TV_series)",
+     "metricText": "조회 51,853회",
+     "rank": 28,
+     "score": 46.0
+    },
+    {
+     "key": "teetotalism",
+     "match": "teetotalism",
+     "keyword": "Teetotalism",
+     "subtitle": null,
+     "metric": 50876,
+     "url": "https://en.wikipedia.org/wiki/Teetotalism",
+     "metricText": "조회 50,876회",
+     "rank": 29,
+     "score": 44.0
+    },
+    {
+     "key": "constitution132ndamendmentbill2026",
+     "match": "constitution132ndamendmentbill2026",
+     "keyword": "Constitution (132nd Amendment) Bill, 2026",
+     "subtitle": null,
+     "metric": 48847,
+     "url": "https://en.wikipedia.org/wiki/Constitution_(132nd_Amendment)_Bill,_2026",
+     "metricText": "조회 48,847회",
+     "rank": 30,
+     "score": 42.0
+    },
+    {
+     "key": "2026spanishgeneralelection",
+     "match": "2026spanishgeneralelection",
+     "keyword": "2026 Spanish general election",
+     "subtitle": null,
+     "metric": 48690,
+     "url": "https://en.wikipedia.org/wiki/2026_Spanish_general_election",
+     "metricText": "조회 48,690회",
+     "rank": 31,
+     "score": 40.0
+    },
+    {
+     "key": "thedelimitationsecondbill2026",
+     "match": "thedelimitationsecondbill2026",
+     "keyword": "The Delimitation (Second) Bill, 2026",
+     "subtitle": null,
+     "metric": 48185,
+     "url": "https://en.wikipedia.org/wiki/The_Delimitation_(Second)_Bill,_2026",
+     "metricText": "조회 48,185회",
+     "rank": 32,
+     "score": 38.0
+    },
+    {
+     "key": "chuckschumer",
+     "match": "chuckschumer",
+     "keyword": "Chuck Schumer",
+     "subtitle": null,
+     "metric": 43294,
+     "url": "https://en.wikipedia.org/wiki/Chuck_Schumer",
+     "metricText": "조회 43,294회",
+     "rank": 33,
+     "score": 36.0
+    },
+    {
+     "key": "spidermanbrandnewday",
+     "match": "spidermanbrandnewday",
+     "keyword": "Spider-Man: Brand New Day",
+     "subtitle": null,
+     "metric": 42220,
+     "url": "https://en.wikipedia.org/wiki/Spider-Man:_Brand_New_Day",
+     "metricText": "조회 42,220회",
+     "rank": 34,
+     "score": 34.0
+    },
+    {
+     "key": "morganfreeman",
+     "match": "morganfreeman",
+     "keyword": "Morgan Freeman",
+     "subtitle": null,
+     "metric": 41585,
+     "url": "https://en.wikipedia.org/wiki/Morgan_Freeman",
+     "metricText": "조회 41,585회",
+     "rank": 35,
+     "score": 32.0
+    },
+    {
+     "key": "gregabel",
+     "match": "gregabel",
+     "keyword": "Greg Abel",
+     "subtitle": null,
+     "metric": 41381,
+     "url": "https://en.wikipedia.org/wiki/Greg_Abel",
+     "metricText": "조회 41,381회",
+     "rank": 36,
+     "score": 30.0
+    },
+    {
+     "key": "juliamontes",
+     "match": "juliamontes",
+     "keyword": "Julia Montes",
+     "subtitle": null,
+     "metric": 41132,
+     "url": "https://en.wikipedia.org/wiki/Julia_Montes",
+     "metricText": "조회 41,132회",
+     "rank": 37,
+     "score": 28.0
+    },
+    {
+     "key": "arnoldschwarzenegger",
+     "match": "arnoldschwarzenegger",
+     "keyword": "Arnold Schwarzenegger",
+     "subtitle": null,
+     "metric": 40873,
+     "url": "https://en.wikipedia.org/wiki/Arnold_Schwarzenegger",
+     "metricText": "조회 40,873회",
+     "rank": 38,
+     "score": 26.0
+    },
+    {
+     "key": "malinakerman",
+     "match": "malinakerman",
+     "keyword": "Malin Akerman",
+     "subtitle": null,
+     "metric": 40696,
+     "url": "https://en.wikipedia.org/wiki/Malin_Akerman",
+     "metricText": "조회 40,696회",
+     "rank": 39,
+     "score": 24.0
+    },
+    {
+     "key": "voltron~film",
+     "match": "voltron",
+     "keyword": "Voltron",
+     "subtitle": "film",
+     "metric": 40555,
+     "url": "https://en.wikipedia.org/wiki/Voltron_(film)",
+     "metricText": "조회 40,555회",
+     "rank": 40,
+     "score": 22.0
+    },
+    {
+     "key": "dorisbuffett",
+     "match": "dorisbuffett",
+     "keyword": "Doris Buffett",
+     "subtitle": null,
+     "metric": 40424,
+     "url": "https://en.wikipedia.org/wiki/Doris_Buffett",
+     "metricText": "조회 40,424회",
+     "rank": 41,
+     "score": 20.0
+    },
+    {
+     "key": "dongabay",
+     "match": "dongabay",
+     "keyword": "Dong Abay",
+     "subtitle": null,
+     "metric": 39943,
+     "url": "https://en.wikipedia.org/wiki/Dong_Abay",
+     "metricText": "조회 39,943회",
+     "rank": 42,
+     "score": 18.0
+    },
+    {
+     "key": "zendaya",
+     "match": "zendaya",
+     "keyword": "Zendaya",
+     "subtitle": null,
+     "metric": 39562,
+     "url": "https://en.wikipedia.org/wiki/Zendaya",
+     "metricText": "조회 39,562회",
+     "rank": 43,
+     "score": 16.0
+    },
+    {
+     "key": "rajyasabha",
+     "match": "rajyasabha",
+     "keyword": "Rajya Sabha",
+     "subtitle": null,
+     "metric": 38212,
+     "url": "https://en.wikipedia.org/wiki/Rajya_Sabha",
+     "metricText": "조회 38,212회",
+     "rank": 44,
+     "score": 14.0
+    },
+    {
+     "key": "starwarsstarfighter",
+     "match": "starwarsstarfighter",
+     "keyword": "Star Wars: Starfighter",
+     "subtitle": null,
+     "metric": 38114,
+     "url": "https://en.wikipedia.org/wiki/Star_Wars:_Starfighter",
+     "metricText": "조회 38,114회",
+     "rank": 45,
+     "score": 12.0
+    },
+    {
+     "key": "maceoparker",
+     "match": "maceoparker",
+     "keyword": "Maceo Parker",
+     "subtitle": null,
+     "metric": 37567,
+     "url": "https://en.wikipedia.org/wiki/Maceo_Parker",
+     "metricText": "조회 37,567회",
+     "rank": 46,
+     "score": 10.0
+    },
+    {
+     "key": "brittanysnow",
+     "match": "brittanysnow",
+     "keyword": "Brittany Snow",
+     "subtitle": null,
+     "metric": 37340,
+     "url": "https://en.wikipedia.org/wiki/Brittany_Snow",
+     "metricText": "조회 37,340회",
+     "rank": 47,
+     "score": 8.0
+    },
+    {
+     "key": "jimlmora",
+     "match": "jimlmora",
+     "keyword": "Jim L. Mora",
+     "subtitle": null,
+     "metric": 37231,
+     "url": "https://en.wikipedia.org/wiki/Jim_L._Mora",
+     "metricText": "조회 37,231회",
+     "rank": 48,
+     "score": 6.0
+    },
+    {
+     "key": "kayleehottle",
+     "match": "kayleehottle",
+     "keyword": "Kaylee Hottle",
+     "subtitle": null,
+     "metric": 37122,
+     "url": "https://en.wikipedia.org/wiki/Kaylee_Hottle",
+     "metricText": "조회 37,122회",
+     "rank": 49,
+     "score": 4.0
+    },
+    {
+     "key": "zulu~1964film",
+     "match": "zulu",
+     "keyword": "Zulu",
+     "subtitle": "1964 film",
+     "metric": 36796,
+     "url": "https://en.wikipedia.org/wiki/Zulu_(1964_film)",
+     "metricText": "조회 36,796회",
+     "rank": 50,
+     "score": 2.0
+    }
+   ],
+   "excluded": [
+    "Deaths in 2026",
+    "Ramayana: Part 1",
+    "List of highest-grossing Indian films",
+    "Jeff Bezos",
+    "ChatGPT",
+    "Elizabeth Holmes",
+    "You Can See Everything",
+    "Ansel Adams",
+    "Grand Theft Auto VI",
+    "Avengers: Doomsday",
+    "The Hunger Games: Sunrise on the Reaping",
+    "Hunter Schafer",
+    "The Body",
+    "Jensen Huang",
+    "Anna's Archive",
+    "Billy Evans",
+    "Sam Bankman-Fried",
+    "XXXX",
+    "YouTube",
+    "List of Marvel Cinematic Universe films",
+    "Mckenna Grace",
+    "Robert Pattinson",
+    "Joseph Zada",
+    "Scene",
+    "Sylvester Stallone"
+   ],
+   "note": "최근 14일 중 60% 이상 상위권이던 상시 인기 문서 25건 제외"
+  }
+ ],
+ "start": "2026-12-02",
+ "end": "2026-12-02",
+ "days": [
+  "2026-12-02"
+ ],
+ "combined": [
+  {
+   "key": "warrenbuffett",
+   "keyword": "Warren Buffett",
+   "score": 50.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 1,
+     "score": 100.0,
+     "contribution": 50.0
+    }
+   ],
+   "rank": 1,
+   "prevRank": 4
+  },
+  {
+   "key": "michaelcaine",
+   "keyword": "Michael Caine",
+   "score": 49.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 2,
+     "score": 98.0,
+     "contribution": 49.0
+    }
+   ],
+   "rank": 2,
+   "prevRank": 1
+  },
+  {
+   "key": "shakiracaine",
+   "keyword": "Shakira Caine",
+   "score": 48.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 3,
+     "score": 96.0,
+     "contribution": 48.0
+    }
+   ],
+   "rank": 3,
+   "prevRank": 6
+  },
+  {
+   "key": "michaelcainefilmography",
+   "keyword": "Michael Caine filmography",
+   "score": 47.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 4,
+     "score": 94.0,
+     "contribution": 47.0
+    }
+   ],
+   "rank": 4,
+   "prevRank": 2
+  },
+  {
+   "key": "susanbuffett",
+   "keyword": "Susan Buffett",
+   "score": 46.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 5,
+     "score": 92.0,
+     "contribution": 46.0
+    }
+   ],
+   "rank": 5,
+   "prevRank": null
+  },
+  {
+   "key": "patriciahaines",
+   "keyword": "Patricia Haines",
+   "score": 45.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 6,
+     "score": 90.0,
+     "contribution": 45.0
+    }
+   ],
+   "rank": 6,
+   "prevRank": 7
+  },
+  {
+   "key": "howardgrahambuffett",
+   "keyword": "Howard Graham Buffett",
+   "score": 44.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 7,
+     "score": 88.0,
+     "contribution": 44.0
+    }
+   ],
+   "rank": 7,
+   "prevRank": null
+  },
+  {
+   "key": "berkshirehathaway",
+   "keyword": "Berkshire Hathaway",
+   "score": 43.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 8,
+     "score": 86.0,
+     "contribution": 43.0
+    }
+   ],
+   "rank": 8,
+   "prevRank": null
+  },
+  {
+   "key": "susanalicebuffett",
+   "keyword": "Susan Alice Buffett",
+   "score": 42.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 9,
+     "score": 84.0,
+     "contribution": 42.0
+    }
+   ],
+   "rank": 9,
+   "prevRank": null
+  },
+  {
+   "key": "peterbuffett",
+   "keyword": "Peter Buffett",
+   "score": 41.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 10,
+     "score": 82.0,
+     "contribution": 41.0
+    }
+   ],
+   "rank": 10,
+   "prevRank": null
+  },
+  {
+   "key": "chimcbride",
+   "keyword": "Chi McBride",
+   "score": 40.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 11,
+     "score": 80.0,
+     "contribution": 40.0
+    }
+   ],
+   "rank": 11,
+   "prevRank": null
+  },
+  {
+   "key": "howardwarrenbuffett",
+   "keyword": "Howard Warren Buffett",
+   "score": 39.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 12,
+     "score": 78.0,
+     "contribution": 39.0
+    }
+   ],
+   "rank": 12,
+   "prevRank": null
+  },
+  {
+   "key": "charliemunger",
+   "keyword": "Charlie Munger",
+   "score": 38.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 13,
+     "score": 76.0,
+     "contribution": 38.0
+    }
+   ],
+   "rank": 13,
+   "prevRank": null
+  },
+  {
+   "key": "stanleycaine",
+   "keyword": "Stanley Caine",
+   "score": 37.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 14,
+     "score": 74.0,
+     "contribution": 37.0
+    }
+   ],
+   "rank": 14,
+   "prevRank": 10
+  },
+  {
+   "key": "howardbuffett",
+   "keyword": "Howard Buffett",
+   "score": 36.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 15,
+     "score": 72.0,
+     "contribution": 36.0
+    }
+   ],
+   "rank": 15,
+   "prevRank": null
+  },
+  {
+   "key": "johnwayne",
+   "keyword": "John Wayne",
+   "score": 35.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 16,
+     "score": 70.0,
+     "contribution": 35.0
+    }
+   ],
+   "rank": 16,
+   "prevRank": 34
+  },
+  {
+   "key": "halotingata",
+   "keyword": "Haloti Ngata",
+   "score": 34.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 17,
+     "score": 68.0,
+     "contribution": 34.0
+    }
+   ],
+   "rank": 17,
+   "prevRank": 3
+  },
+  {
+   "key": "huwedwards",
+   "keyword": "Huw Edwards",
+   "score": 33.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 18,
+     "score": 66.0,
+     "contribution": 33.0
+    }
+   ],
+   "rank": 18,
+   "prevRank": 12
+  },
+  {
+   "key": "thegreatescaper",
+   "keyword": "The Great Escaper",
+   "score": 32.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 19,
+     "score": 64.0,
+     "contribution": 32.0
+    }
+   ],
+   "rank": 19,
+   "prevRank": 13
+  },
+  {
+   "key": "josechameleone",
+   "keyword": "Jose Chameleone",
+   "score": 31.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 20,
+     "score": 62.0,
+     "contribution": 31.0
+    }
+   ],
+   "rank": 20,
+   "prevRank": null
+  },
+  {
+   "key": "thehuntingwives",
+   "keyword": "The Hunting Wives",
+   "score": 30.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 21,
+     "score": 60.0,
+     "contribution": 30.0
+    }
+   ],
+   "rank": 21,
+   "prevRank": 17
+  },
+  {
+   "key": "ramayana",
+   "keyword": "Ramayana",
+   "score": 29.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 22,
+     "score": 58.0,
+     "contribution": 29.0
+    }
+   ],
+   "rank": 22,
+   "prevRank": 20
+  },
+  {
+   "key": "thinkinginsystemsaprimer",
+   "keyword": "Thinking In Systems: A Primer",
+   "score": 28.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 23,
+     "score": 56.0,
+     "contribution": 28.0
+    }
+   ],
+   "rank": 23,
+   "prevRank": null
+  },
+  {
+   "key": "amandaseyfried",
+   "keyword": "Amanda Seyfried",
+   "score": 27.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 24,
+     "score": 54.0,
+     "contribution": 27.0
+    }
+   ],
+   "rank": 24,
+   "prevRank": 33
+  },
+  {
+   "key": "womanofpeiting",
+   "keyword": "Woman of Peiting",
+   "score": 26.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 25,
+     "score": 52.0,
+     "contribution": 26.0
+    }
+   ],
+   "rank": 25,
+   "prevRank": null
+  },
+  {
+   "key": "jackskipper",
+   "keyword": "Jack Skipper",
+   "score": 25.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 26,
+     "score": 50.0,
+     "contribution": 25.0
+    }
+   ],
+   "rank": 26,
+   "prevRank": null
+  },
+  {
+   "key": "bernardkay",
+   "keyword": "Bernard Kay",
+   "score": 24.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 27,
+     "score": 48.0,
+     "contribution": 24.0
+    }
+   ],
+   "rank": 27,
+   "prevRank": 28
+  },
+  {
+   "key": "trinity",
+   "keyword": "Trinity",
+   "score": 23.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 28,
+     "score": 46.0,
+     "contribution": 23.0
+    }
+   ],
+   "rank": 28,
+   "prevRank": 39
+  },
+  {
+   "key": "teetotalism",
+   "keyword": "Teetotalism",
+   "score": 22.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 29,
+     "score": 44.0,
+     "contribution": 22.0
+    }
+   ],
+   "rank": 29,
+   "prevRank": null
+  },
+  {
+   "key": "constitution132ndamendmentbill2026",
+   "keyword": "Constitution (132nd Amendment) Bill, 2026",
+   "score": 21.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 30,
+     "score": 42.0,
+     "contribution": 21.0
+    }
+   ],
+   "rank": 30,
+   "prevRank": null
+  },
+  {
+   "key": "2026spanishgeneralelection",
+   "keyword": "2026 Spanish general election",
+   "score": 20.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 31,
+     "score": 40.0,
+     "contribution": 20.0
+    }
+   ],
+   "rank": 31,
+   "prevRank": 11
+  },
+  {
+   "key": "thedelimitationsecondbill2026",
+   "keyword": "The Delimitation (Second) Bill, 2026",
+   "score": 19.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 32,
+     "score": 38.0,
+     "contribution": 19.0
+    }
+   ],
+   "rank": 32,
+   "prevRank": 27
+  },
+  {
+   "key": "chuckschumer",
+   "keyword": "Chuck Schumer",
+   "score": 18.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 33,
+     "score": 36.0,
+     "contribution": 18.0
+    }
+   ],
+   "rank": 33,
+   "prevRank": 15
+  },
+  {
+   "key": "spidermanbrandnewday",
+   "keyword": "Spider-Man: Brand New Day",
+   "score": 17.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 34,
+     "score": 34.0,
+     "contribution": 17.0
+    }
+   ],
+   "rank": 34,
+   "prevRank": null
+  },
+  {
+   "key": "morganfreeman",
+   "keyword": "Morgan Freeman",
+   "score": 16.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 35,
+     "score": 32.0,
+     "contribution": 16.0
+    }
+   ],
+   "rank": 35,
+   "prevRank": null
+  },
+  {
+   "key": "gregabel",
+   "keyword": "Greg Abel",
+   "score": 15.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 36,
+     "score": 30.0,
+     "contribution": 15.0
+    }
+   ],
+   "rank": 36,
+   "prevRank": null
+  },
+  {
+   "key": "juliamontes",
+   "keyword": "Julia Montes",
+   "score": 14.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 37,
+     "score": 28.0,
+     "contribution": 14.0
+    }
+   ],
+   "rank": 37,
+   "prevRank": 36
+  },
+  {
+   "key": "arnoldschwarzenegger",
+   "keyword": "Arnold Schwarzenegger",
+   "score": 13.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 38,
+     "score": 26.0,
+     "contribution": 13.0
+    }
+   ],
+   "rank": 38,
+   "prevRank": null
+  },
+  {
+   "key": "malinakerman",
+   "keyword": "Malin Akerman",
+   "score": 12.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 39,
+     "score": 24.0,
+     "contribution": 12.0
+    }
+   ],
+   "rank": 39,
+   "prevRank": 29
+  },
+  {
+   "key": "voltron",
+   "keyword": "Voltron",
+   "score": 11.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 40,
+     "score": 22.0,
+     "contribution": 11.0
+    }
+   ],
+   "rank": 40,
+   "prevRank": 16
+  },
+  {
+   "key": "dorisbuffett",
+   "keyword": "Doris Buffett",
+   "score": 10.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 41,
+     "score": 20.0,
+     "contribution": 10.0
+    }
+   ],
+   "rank": 41,
+   "prevRank": null
+  },
+  {
+   "key": "dongabay",
+   "keyword": "Dong Abay",
+   "score": 9.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 42,
+     "score": 18.0,
+     "contribution": 9.0
+    }
+   ],
+   "rank": 42,
+   "prevRank": null
+  },
+  {
+   "key": "zendaya",
+   "keyword": "Zendaya",
+   "score": 8.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 43,
+     "score": 16.0,
+     "contribution": 8.0
+    }
+   ],
+   "rank": 43,
+   "prevRank": null
+  },
+  {
+   "key": "rajyasabha",
+   "keyword": "Rajya Sabha",
+   "score": 7.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 44,
+     "score": 14.0,
+     "contribution": 7.0
+    }
+   ],
+   "rank": 44,
+   "prevRank": 37
+  },
+  {
+   "key": "starwarsstarfighter",
+   "keyword": "Star Wars: Starfighter",
+   "score": 6.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 45,
+     "score": 12.0,
+     "contribution": 6.0
+    }
+   ],
+   "rank": 45,
+   "prevRank": 9
+  },
+  {
+   "key": "maceoparker",
+   "keyword": "Maceo Parker",
+   "score": 5.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 46,
+     "score": 10.0,
+     "contribution": 5.0
+    }
+   ],
+   "rank": 46,
+   "prevRank": null
+  },
+  {
+   "key": "brittanysnow",
+   "keyword": "Brittany Snow",
+   "score": 4.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 47,
+     "score": 8.0,
+     "contribution": 4.0
+    }
+   ],
+   "rank": 47,
+   "prevRank": 48
+  },
+  {
+   "key": "jimlmora",
+   "keyword": "Jim L. Mora",
+   "score": 3.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 48,
+     "score": 6.0,
+     "contribution": 3.0
+    }
+   ],
+   "rank": 48,
+   "prevRank": null
+  },
+  {
+   "key": "kayleehottle",
+   "keyword": "Kaylee Hottle",
+   "score": 2.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 49,
+     "score": 4.0,
+     "contribution": 2.0
+    }
+   ],
+   "rank": 49,
+   "prevRank": null
+  },
+  {
+   "key": "zulu",
+   "keyword": "Zulu",
+   "score": 1.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 50,
+     "score": 2.0,
+     "contribution": 1.0
+    }
+   ],
+   "rank": 50,
+   "prevRank": null
+  }
+ ],
+ "hasPrevious": true,
+ "isPartial": false,
+ "generatedAt": "2026-12-12T01:52:15Z"
+}

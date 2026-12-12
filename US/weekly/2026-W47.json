@@ -1,0 +1,3345 @@
+{
+ "schemaVersion": 1,
+ "region": "US",
+ "period": "weekly",
+ "key": "2026-W47",
+ "start": "2026-11-16",
+ "end": "2026-11-22",
+ "isPartial": false,
+ "generatedAt": "2026-12-12T01:52:15Z",
+ "days": [
+  "2026-11-16",
+  "2026-11-17",
+  "2026-11-18",
+  "2026-11-19",
+  "2026-11-20",
+  "2026-11-21",
+  "2026-11-22"
+ ],
+ "partialDays": [],
+ "sources": [
+  {
+   "id": "google_trends",
+   "status": "missing",
+   "message": "7일 중 0일 수집",
+   "updatedAt": null,
+   "items": []
+  },
+  {
+   "id": "wikipedia",
+   "status": "ok",
+   "message": null,
+   "updatedAt": "2026-12-12T01:52:15Z",
+   "items": [
+    {
+     "key": "robertpattinson",
+     "match": "robertpattinson",
+     "keyword": "Robert Pattinson",
+     "url": "https://en.wikipedia.org/wiki/Robert_Pattinson",
+     "score": 94.86,
+     "bestRank": 1,
+     "days": 7,
+     "metric": 3054635,
+     "metricText": "조회 누적 3,054,635회",
+     "rank": 1
+    },
+    {
+     "key": "sukiwaterhouse",
+     "match": "sukiwaterhouse",
+     "keyword": "Suki Waterhouse",
+     "url": "https://en.wikipedia.org/wiki/Suki_Waterhouse",
+     "score": 65.14,
+     "bestRank": 2,
+     "days": 6,
+     "metric": 1004496,
+     "metricText": "조회 누적 1,004,496회",
+     "rank": 2
+    },
+    {
+     "key": "grandtheftauto",
+     "match": "grandtheftauto",
+     "keyword": "Grand Theft Auto",
+     "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto",
+     "score": 64.86,
+     "bestRank": 4,
+     "days": 6,
+     "metric": 641068,
+     "metricText": "조회 누적 641,068회",
+     "rank": 3
+    },
+    {
+     "key": "thehungergamessunriseonthereaping",
+     "match": "thehungergamessunriseonthereaping",
+     "keyword": "The Hunger Games: Sunrise on the Reaping",
+     "url": "https://en.wikipedia.org/wiki/The_Hunger_Games:_Sunrise_on_the_Reaping",
+     "score": 64.0,
+     "bestRank": 2,
+     "days": 5,
+     "metric": 694166,
+     "metricText": "조회 누적 694,166회",
+     "rank": 4
+    },
+    {
+     "key": "listofjamesbondfilms",
+     "match": "listofjamesbondfilms",
+     "keyword": "List of James Bond films",
+     "url": "https://en.wikipedia.org/wiki/List_of_James_Bond_films",
+     "score": 53.71,
+     "bestRank": 5,
+     "days": 7,
+     "metric": 490509,
+     "metricText": "조회 누적 490,509회",
+     "rank": 5
+    },
+    {
+     "key": "rockstargames",
+     "match": "rockstargames",
+     "keyword": "Rockstar Games",
+     "url": "https://en.wikipedia.org/wiki/Rockstar_Games",
+     "score": 53.71,
+     "bestRank": 10,
+     "days": 5,
+     "metric": 421714,
+     "metricText": "조회 누적 421,714회",
+     "rank": 6
+    },
+    {
+     "key": "grandtheftautov",
+     "match": "grandtheftautov",
+     "keyword": "Grand Theft Auto V",
+     "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto_V",
+     "score": 50.86,
+     "bestRank": 11,
+     "days": 5,
+     "metric": 399098,
+     "metricText": "조회 누적 399,098회",
+     "rank": 7
+    },
+    {
+     "key": "johnmadden",
+     "match": "johnmadden",
+     "keyword": "John Madden",
+     "url": "https://en.wikipedia.org/wiki/John_Madden",
+     "score": 48.86,
+     "bestRank": 12,
+     "days": 5,
+     "metric": 376599,
+     "metricText": "조회 누적 376,599회",
+     "rank": 8
+    },
+    {
+     "key": "riemannhypothesis",
+     "match": "riemannhypothesis",
+     "keyword": "Riemann hypothesis",
+     "url": "https://en.wikipedia.org/wiki/Riemann_hypothesis",
+     "score": 42.57,
+     "bestRank": 1,
+     "days": 3,
+     "metric": 889238,
+     "metricText": "조회 누적 889,238회",
+     "rank": 9
+    },
+    {
+     "key": "thebody~tvseries",
+     "match": "thebody",
+     "keyword": "The Body",
+     "subtitle": "TV series",
+     "url": "https://en.wikipedia.org/wiki/The_Body_(TV_series)",
+     "score": 40.0,
+     "bestRank": 3,
+     "days": 3,
+     "metric": 387989,
+     "metricText": "조회 누적 387,989회",
+     "rank": 10
+    },
+    {
+     "key": "mariellafrostrup",
+     "match": "mariellafrostrup",
+     "keyword": "Mariella Frostrup",
+     "url": "https://en.wikipedia.org/wiki/Mariella_Frostrup",
+     "score": 40.0,
+     "bestRank": 13,
+     "days": 5,
+     "metric": 321157,
+     "metricText": "조회 누적 321,157회",
+     "rank": 11
+    },
+    {
+     "key": "omoperationmole",
+     "match": "omoperationmole",
+     "keyword": "O.M: Operation Mole",
+     "url": "https://en.wikipedia.org/wiki/O.M:_Operation_Mole",
+     "score": 39.14,
+     "bestRank": 3,
+     "days": 3,
+     "metric": 353585,
+     "metricText": "조회 누적 353,585회",
+     "rank": 12
+    },
+    {
+     "key": "sunriseonthereaping",
+     "match": "sunriseonthereaping",
+     "keyword": "Sunrise on the Reaping",
+     "url": "https://en.wikipedia.org/wiki/Sunrise_on_the_Reaping",
+     "score": 35.14,
+     "bestRank": 11,
+     "days": 5,
+     "metric": 294591,
+     "metricText": "조회 누적 294,591회",
+     "rank": 13
+    },
+    {
+     "key": "robertpattinsonfilmography",
+     "match": "robertpattinsonfilmography",
+     "keyword": "Robert Pattinson filmography",
+     "url": "https://en.wikipedia.org/wiki/Robert_Pattinson_filmography",
+     "score": 34.57,
+     "bestRank": 3,
+     "days": 3,
+     "metric": 371109,
+     "metricText": "조회 누적 371,109회",
+     "rank": 14
+    },
+    {
+     "key": "leventalpöge",
+     "match": "leventalpöge",
+     "keyword": "Levent Alpöge",
+     "url": "https://en.wikipedia.org/wiki/Levent_Alp%C3%B6ge",
+     "score": 34.0,
+     "bestRank": 5,
+     "days": 3,
+     "metric": 288099,
+     "metricText": "조회 누적 288,099회",
+     "rank": 15
+    },
+    {
+     "key": "josephzada",
+     "match": "josephzada",
+     "keyword": "Joseph Zada",
+     "url": "https://en.wikipedia.org/wiki/Joseph_Zada",
+     "score": 33.14,
+     "bestRank": 6,
+     "days": 3,
+     "metric": 239314,
+     "metricText": "조회 누적 239,314회",
+     "rank": 16
+    },
+    {
+     "key": "202627uefanationsleague",
+     "match": "202627uefanationsleague",
+     "keyword": "2026–27 UEFA Nations League",
+     "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Nations_League",
+     "score": 32.86,
+     "bestRank": 10,
+     "days": 4,
+     "metric": 296062,
+     "metricText": "조회 누적 296,062회",
+     "rank": 17
+    },
+    {
+     "key": "mannilperez",
+     "match": "mannilperez",
+     "keyword": "Manni L. Perez",
+     "url": "https://en.wikipedia.org/wiki/Manni_L._Perez",
+     "score": 31.71,
+     "bestRank": 15,
+     "days": 5,
+     "metric": 280955,
+     "metricText": "조회 누적 280,955회",
+     "rank": 18
+    },
+    {
+     "key": "darioamodei",
+     "match": "darioamodei",
+     "keyword": "Dario Amodei",
+     "url": "https://en.wikipedia.org/wiki/Dario_Amodei",
+     "score": 31.43,
+     "bestRank": 6,
+     "days": 3,
+     "metric": 341745,
+     "metricText": "조회 누적 341,745회",
+     "rank": 19
+    },
+    {
+     "key": "danielcraig",
+     "match": "danielcraig",
+     "keyword": "Daniel Craig",
+     "url": "https://en.wikipedia.org/wiki/Daniel_Craig",
+     "score": 31.43,
+     "bestRank": 7,
+     "days": 3,
+     "metric": 259447,
+     "metricText": "조회 누적 259,447회",
+     "rank": 20
+    },
+    {
+     "key": "mckennagrace",
+     "match": "mckennagrace",
+     "keyword": "Mckenna Grace",
+     "url": "https://en.wikipedia.org/wiki/Mckenna_Grace",
+     "score": 30.57,
+     "bestRank": 10,
+     "days": 5,
+     "metric": 280667,
+     "metricText": "조회 누적 280,667회",
+     "rank": 21
+    },
+    {
+     "key": "fiona~hippopotamus",
+     "match": "fiona",
+     "keyword": "Fiona",
+     "subtitle": "hippopotamus",
+     "url": "https://en.wikipedia.org/wiki/Fiona_(hippopotamus)",
+     "score": 30.29,
+     "bestRank": 6,
+     "days": 3,
+     "metric": 262050,
+     "metricText": "조회 누적 262,050회",
+     "rank": 22
+    },
+    {
+     "key": "hunterschafer",
+     "match": "hunterschafer",
+     "keyword": "Hunter Schafer",
+     "url": "https://en.wikipedia.org/wiki/Hunter_Schafer",
+     "score": 28.86,
+     "bestRank": 8,
+     "days": 5,
+     "metric": 291269,
+     "metricText": "조회 누적 291,269회",
+     "rank": 23
+    },
+    {
+     "key": "seanduffy",
+     "match": "seanduffy",
+     "keyword": "Sean Duffy",
+     "url": "https://en.wikipedia.org/wiki/Sean_Duffy",
+     "score": 27.71,
+     "bestRank": 10,
+     "days": 3,
+     "metric": 240912,
+     "metricText": "조회 누적 240,912회",
+     "rank": 24
+    },
+    {
+     "key": "kenmcelroy",
+     "match": "kenmcelroy",
+     "keyword": "Ken McElroy",
+     "url": "https://en.wikipedia.org/wiki/Ken_McElroy",
+     "score": 27.43,
+     "bestRank": 3,
+     "days": 2,
+     "metric": 330916,
+     "metricText": "조회 누적 330,916회",
+     "rank": 25
+    },
+    {
+     "key": "saraboustany",
+     "match": "saraboustany",
+     "keyword": "Sara Boustany",
+     "url": "https://en.wikipedia.org/wiki/Sara_Boustany",
+     "score": 26.57,
+     "bestRank": 19,
+     "days": 3,
+     "metric": 196870,
+     "metricText": "조회 누적 196,870회",
+     "rank": 26
+    },
+    {
+     "key": "saturndevouringhisson",
+     "match": "saturndevouringhisson",
+     "keyword": "Saturn Devouring His Son",
+     "url": "https://en.wikipedia.org/wiki/Saturn_Devouring_His_Son",
+     "score": 26.29,
+     "bestRank": 4,
+     "days": 2,
+     "metric": 284815,
+     "metricText": "조회 누적 284,815회",
+     "rank": 27
+    },
+    {
+     "key": "thehungergamestheballadofsongbirdssnakes",
+     "match": "thehungergamestheballadofsongbirdssnakes",
+     "keyword": "The Hunger Games: The Ballad of Songbirds & Snakes",
+     "url": "https://en.wikipedia.org/wiki/The_Hunger_Games:_The_Ballad_of_Songbirds_%26_Snakes",
+     "score": 25.14,
+     "bestRank": 15,
+     "days": 4,
+     "metric": 223296,
+     "metricText": "조회 누적 223,296회",
+     "rank": 28
+    },
+    {
+     "key": "stephenwilsonjr",
+     "match": "stephenwilsonjr",
+     "keyword": "Stephen Wilson Jr.",
+     "url": "https://en.wikipedia.org/wiki/Stephen_Wilson_Jr.",
+     "score": 24.0,
+     "bestRank": 1,
+     "days": 2,
+     "metric": 391969,
+     "metricText": "조회 누적 391,969회",
+     "rank": 29
+    },
+    {
+     "key": "sambankmanfried",
+     "match": "sambankmanfried",
+     "keyword": "Sam Bankman-Fried",
+     "url": "https://en.wikipedia.org/wiki/Sam_Bankman-Fried",
+     "score": 24.0,
+     "bestRank": 14,
+     "days": 3,
+     "metric": 177306,
+     "metricText": "조회 누적 177,306회",
+     "rank": 30
+    },
+    {
+     "key": "anthropic",
+     "match": "anthropic",
+     "keyword": "Anthropic",
+     "url": "https://en.wikipedia.org/wiki/Anthropic",
+     "score": 23.14,
+     "bestRank": 11,
+     "days": 3,
+     "metric": 238996,
+     "metricText": "조회 누적 238,996회",
+     "rank": 31
+    },
+    {
+     "key": "ellalangley",
+     "match": "ellalangley",
+     "keyword": "Ella Langley",
+     "url": "https://en.wikipedia.org/wiki/Ella_Langley",
+     "score": 22.0,
+     "bestRank": 2,
+     "days": 2,
+     "metric": 245792,
+     "metricText": "조회 누적 245,792회",
+     "rank": 32
+    },
+    {
+     "key": "hakeemjeffries",
+     "match": "hakeemjeffries",
+     "keyword": "Hakeem Jeffries",
+     "url": "https://en.wikipedia.org/wiki/Hakeem_Jeffries",
+     "score": 20.86,
+     "bestRank": 10,
+     "days": 2,
+     "metric": 168704,
+     "metricText": "조회 누적 168,704회",
+     "rank": 33
+    },
+    {
+     "key": "sharadkapoor",
+     "match": "sharadkapoor",
+     "keyword": "Sharad Kapoor",
+     "url": "https://en.wikipedia.org/wiki/Sharad_Kapoor",
+     "score": 20.57,
+     "bestRank": 7,
+     "days": 2,
+     "metric": 180239,
+     "metricText": "조회 누적 180,239회",
+     "rank": 34
+    },
+    {
+     "key": "jamesbond",
+     "match": "jamesbond",
+     "keyword": "James Bond",
+     "url": "https://en.wikipedia.org/wiki/James_Bond",
+     "score": 19.71,
+     "bestRank": 15,
+     "days": 2,
+     "metric": 151981,
+     "metricText": "조회 누적 151,981회",
+     "rank": 35
+    },
+    {
+     "key": "adeadepitan",
+     "match": "adeadepitan",
+     "keyword": "Ade Adepitan",
+     "url": "https://en.wikipedia.org/wiki/Ade_Adepitan",
+     "score": 19.71,
+     "bestRank": 16,
+     "days": 2,
+     "metric": 132172,
+     "metricText": "조회 누적 132,172회",
+     "rank": 36
+    },
+    {
+     "key": "steps~film",
+     "match": "steps",
+     "keyword": "Steps",
+     "subtitle": "film",
+     "url": "https://en.wikipedia.org/wiki/Steps_(film)",
+     "score": 19.43,
+     "bestRank": 17,
+     "days": 3,
+     "metric": 170859,
+     "metricText": "조회 누적 170,859회",
+     "rank": 37
+    },
+    {
+     "key": "larrypoindexter",
+     "match": "larrypoindexter",
+     "keyword": "Larry Poindexter",
+     "url": "https://en.wikipedia.org/wiki/Larry_Poindexter",
+     "score": 19.14,
+     "bestRank": 7,
+     "days": 2,
+     "metric": 175565,
+     "metricText": "조회 누적 175,565회",
+     "rank": 38
+    },
+    {
+     "key": "listofbestsellingvideogames",
+     "match": "listofbestsellingvideogames",
+     "keyword": "List of best-selling video games",
+     "url": "https://en.wikipedia.org/wiki/List_of_best-selling_video_games",
+     "score": 19.14,
+     "bestRank": 15,
+     "days": 2,
+     "metric": 130703,
+     "metricText": "조회 누적 130,703회",
+     "rank": 39
+    },
+    {
+     "key": "danielaamodei",
+     "match": "danielaamodei",
+     "keyword": "Daniela Amodei",
+     "url": "https://en.wikipedia.org/wiki/Daniela_Amodei",
+     "score": 18.86,
+     "bestRank": 15,
+     "days": 2,
+     "metric": 152319,
+     "metricText": "조회 누적 152,319회",
+     "rank": 40
+    },
+    {
+     "key": "survivorserieswargames~2026",
+     "match": "survivorserieswargames",
+     "keyword": "Survivor Series: WarGames",
+     "subtitle": "2026",
+     "url": "https://en.wikipedia.org/wiki/Survivor_Series:_WarGames_(2026)",
+     "score": 17.43,
+     "bestRank": 10,
+     "days": 2,
+     "metric": 136479,
+     "metricText": "조회 누적 136,479회",
+     "rank": 41
+    },
+    {
+     "key": "uefanationsleague",
+     "match": "uefanationsleague",
+     "keyword": "UEFA Nations League",
+     "url": "https://en.wikipedia.org/wiki/UEFA_Nations_League",
+     "score": 17.14,
+     "bestRank": 21,
+     "days": 3,
+     "metric": 169548,
+     "metricText": "조회 누적 169,548회",
+     "rank": 42
+    },
+    {
+     "key": "lizzypattinson",
+     "match": "lizzypattinson",
+     "keyword": "Lizzy Pattinson",
+     "url": "https://en.wikipedia.org/wiki/Lizzy_Pattinson",
+     "score": 16.29,
+     "bestRank": 17,
+     "days": 2,
+     "metric": 133626,
+     "metricText": "조회 누적 133,626회",
+     "rank": 43
+    },
+    {
+     "key": "susansmith",
+     "match": "susansmith",
+     "keyword": "Susan Smith",
+     "url": "https://en.wikipedia.org/wiki/Susan_Smith",
+     "score": 15.71,
+     "bestRank": 18,
+     "days": 2,
+     "metric": 132181,
+     "metricText": "조회 누적 132,181회",
+     "rank": 44
+    },
+    {
+     "key": "leightonmeester",
+     "match": "leightonmeester",
+     "keyword": "Leighton Meester",
+     "url": "https://en.wikipedia.org/wiki/Leighton_Meester",
+     "score": 15.43,
+     "bestRank": 30,
+     "days": 4,
+     "metric": 189404,
+     "metricText": "조회 누적 189,404회",
+     "rank": 45
+    },
+    {
+     "key": "2026mamaawards",
+     "match": "2026mamaawards",
+     "keyword": "2026 MAMA Awards",
+     "url": "https://en.wikipedia.org/wiki/2026_MAMA_Awards",
+     "score": 15.14,
+     "bestRank": 23,
+     "days": 2,
+     "metric": 107443,
+     "metricText": "조회 누적 107,443회",
+     "rank": 46
+    },
+    {
+     "key": "portrayalofjamesbondinfilm",
+     "match": "portrayalofjamesbondinfilm",
+     "keyword": "Portrayal of James Bond in film",
+     "url": "https://en.wikipedia.org/wiki/Portrayal_of_James_Bond_in_film",
+     "score": 14.86,
+     "bestRank": 23,
+     "days": 2,
+     "metric": 128000,
+     "metricText": "조회 누적 128,000회",
+     "rank": 47
+    },
+    {
+     "key": "sylvesterstallone",
+     "match": "sylvesterstallone",
+     "keyword": "Sylvester Stallone",
+     "url": "https://en.wikipedia.org/wiki/Sylvester_Stallone",
+     "score": 14.86,
+     "bestRank": 25,
+     "days": 2,
+     "metric": 112085,
+     "metricText": "조회 누적 112,085회",
+     "rank": 48
+    },
+    {
+     "key": "piercebrosnan",
+     "match": "piercebrosnan",
+     "keyword": "Pierce Brosnan",
+     "url": "https://en.wikipedia.org/wiki/Pierce_Brosnan",
+     "score": 14.57,
+     "bestRank": 20,
+     "days": 2,
+     "metric": 125681,
+     "metricText": "조회 누적 125,681회",
+     "rank": 49
+    },
+    {
+     "key": "tomjackson~americanfootballborn1951",
+     "match": "tomjackson",
+     "keyword": "Tom Jackson",
+     "subtitle": "American football, born 1951",
+     "url": "https://en.wikipedia.org/wiki/Tom_Jackson_(American_football,_born_1951)",
+     "score": 14.29,
+     "bestRank": 1,
+     "days": 1,
+     "metric": 263973,
+     "metricText": "조회 누적 263,973회",
+     "rank": 50
+    }
+   ]
+  }
+ ],
+ "combined": [
+  {
+   "key": "robertpattinson",
+   "keyword": "Robert Pattinson",
+   "score": 47.43,
+   "days": 7,
+   "bestRank": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 1,
+     "score": 94.86,
+     "contribution": 47.43
+    }
+   ],
+   "series": [
+    50.0,
+    50.0,
+    50.0,
+    47.0,
+    44.0,
+    47.0,
+    44.0
+   ],
+   "rank": 1,
+   "prevRank": null
+  },
+  {
+   "key": "sukiwaterhouse",
+   "keyword": "Suki Waterhouse",
+   "score": 32.57,
+   "days": 6,
+   "bestRank": 2,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 2,
+     "score": 65.14,
+     "contribution": 32.57
+    }
+   ],
+   "series": [
+    49.0,
+    49.0,
+    48.0,
+    31.0,
+    26.0,
+    25.0,
+    0.0
+   ],
+   "rank": 2,
+   "prevRank": null
+  },
+  {
+   "key": "grandtheftauto",
+   "keyword": "Grand Theft Auto",
+   "score": 32.43,
+   "days": 6,
+   "bestRank": 4,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 3,
+     "score": 64.86,
+     "contribution": 32.43
+    }
+   ],
+   "series": [
+    0.0,
+    1.0,
+    45.0,
+    46.0,
+    47.0,
+    46.0,
+    42.0
+   ],
+   "rank": 3,
+   "prevRank": null
+  },
+  {
+   "key": "thehungergamessunriseonthereaping",
+   "keyword": "The Hunger Games: Sunrise on the Reaping",
+   "score": 32.0,
+   "days": 5,
+   "bestRank": 2,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 4,
+     "score": 64.0,
+     "contribution": 32.0
+    }
+   ],
+   "series": [
+    0.0,
+    39.0,
+    44.0,
+    43.0,
+    49.0,
+    49.0,
+    0.0
+   ],
+   "rank": 4,
+   "prevRank": null
+  },
+  {
+   "key": "listofjamesbondfilms",
+   "keyword": "List of James Bond films",
+   "score": 26.86,
+   "days": 7,
+   "bestRank": 5,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 5,
+     "score": 53.71,
+     "contribution": 26.86
+    }
+   ],
+   "series": [
+    42.0,
+    46.0,
+    38.0,
+    23.0,
+    17.0,
+    16.0,
+    6.0
+   ],
+   "rank": 5,
+   "prevRank": null
+  },
+  {
+   "key": "rockstargames",
+   "keyword": "Rockstar Games",
+   "score": 26.86,
+   "days": 5,
+   "bestRank": 10,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 6,
+     "score": 53.71,
+     "contribution": 26.86
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    39.0,
+    41.0,
+    41.0,
+    40.0,
+    27.0
+   ],
+   "rank": 6,
+   "prevRank": null
+  },
+  {
+   "key": "grandtheftautov",
+   "keyword": "Grand Theft Auto V",
+   "score": 25.43,
+   "days": 5,
+   "bestRank": 11,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 7,
+     "score": 50.86,
+     "contribution": 25.43
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    40.0,
+    39.0,
+    39.0,
+    35.0,
+    25.0
+   ],
+   "rank": 7,
+   "prevRank": null
+  },
+  {
+   "key": "johnmadden",
+   "keyword": "John Madden",
+   "score": 24.43,
+   "days": 5,
+   "bestRank": 12,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 8,
+     "score": 48.86,
+     "contribution": 24.43
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    19.0,
+    38.0,
+    37.0,
+    39.0,
+    38.0
+   ],
+   "rank": 8,
+   "prevRank": null
+  },
+  {
+   "key": "riemannhypothesis",
+   "keyword": "Riemann hypothesis",
+   "score": 21.29,
+   "days": 3,
+   "bestRank": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 9,
+     "score": 42.57,
+     "contribution": 21.29
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    50.0,
+    50.0,
+    49.0
+   ],
+   "rank": 9,
+   "prevRank": null
+  },
+  {
+   "key": "mariellafrostrup",
+   "keyword": "Mariella Frostrup",
+   "score": 20.0,
+   "days": 5,
+   "bestRank": 13,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 11,
+     "score": 40.0,
+     "contribution": 20.0
+    }
+   ],
+   "series": [
+    0.0,
+    38.0,
+    28.0,
+    0.0,
+    9.0,
+    32.0,
+    33.0
+   ],
+   "rank": 10,
+   "prevRank": null
+  },
+  {
+   "key": "thebody",
+   "keyword": "The Body",
+   "score": 20.0,
+   "days": 3,
+   "bestRank": 3,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 10,
+     "score": 40.0,
+     "contribution": 20.0
+    }
+   ],
+   "series": [
+    46.0,
+    48.0,
+    46.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rank": 11,
+   "prevRank": null
+  },
+  {
+   "key": "omoperationmole",
+   "keyword": "O.M: Operation Mole",
+   "score": 19.57,
+   "days": 3,
+   "bestRank": 3,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 12,
+     "score": 39.14,
+     "contribution": 19.57
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    42.0,
+    48.0,
+    47.0
+   ],
+   "rank": 12,
+   "prevRank": null
+  },
+  {
+   "key": "sunriseonthereaping",
+   "keyword": "Sunrise on the Reaping",
+   "score": 17.57,
+   "days": 5,
+   "bestRank": 11,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 13,
+     "score": 35.14,
+     "contribution": 17.57
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    8.0,
+    6.0,
+    31.0,
+    38.0,
+    40.0
+   ],
+   "rank": 13,
+   "prevRank": null
+  },
+  {
+   "key": "robertpattinsonfilmography",
+   "keyword": "Robert Pattinson filmography",
+   "score": 17.29,
+   "days": 3,
+   "bestRank": 3,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 14,
+     "score": 34.57,
+     "contribution": 17.29
+    }
+   ],
+   "series": [
+    48.0,
+    47.0,
+    26.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rank": 14,
+   "prevRank": null
+  },
+  {
+   "key": "leventalpöge",
+   "keyword": "Levent Alpöge",
+   "score": 17.0,
+   "days": 3,
+   "bestRank": 5,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 15,
+     "score": 34.0,
+     "contribution": 17.0
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    46.0,
+    45.0,
+    28.0
+   ],
+   "rank": 15,
+   "prevRank": null
+  },
+  {
+   "key": "josephzada",
+   "keyword": "Joseph Zada",
+   "score": 16.57,
+   "days": 3,
+   "bestRank": 6,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 16,
+     "score": 33.14,
+     "contribution": 16.57
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    29.0,
+    42.0,
+    45.0
+   ],
+   "rank": 16,
+   "prevRank": null
+  },
+  {
+   "key": "202627uefanationsleague",
+   "keyword": "2026–27 UEFA Nations League",
+   "score": 16.43,
+   "days": 4,
+   "bestRank": 10,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 17,
+     "score": 32.86,
+     "contribution": 16.43
+    }
+   ],
+   "series": [
+    40.0,
+    41.0,
+    33.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   "rank": 17,
+   "prevRank": 38
+  },
+  {
+   "key": "mannilperez",
+   "keyword": "Manni L. Perez",
+   "score": 15.86,
+   "days": 5,
+   "bestRank": 15,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 18,
+     "score": 31.71,
+     "contribution": 15.86
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    36.0,
+    30.0,
+    27.0,
+    11.0,
+    7.0
+   ],
+   "rank": 18,
+   "prevRank": null
+  },
+  {
+   "key": "darioamodei",
+   "keyword": "Dario Amodei",
+   "score": 15.71,
+   "days": 3,
+   "bestRank": 6,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 19,
+     "score": 31.43,
+     "contribution": 15.71
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    45.0,
+    43.0,
+    22.0,
+    0.0
+   ],
+   "rank": 19,
+   "prevRank": null
+  },
+  {
+   "key": "danielcraig",
+   "keyword": "Daniel Craig",
+   "score": 15.71,
+   "days": 3,
+   "bestRank": 7,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 20,
+     "score": 31.43,
+     "contribution": 15.71
+    }
+   ],
+   "series": [
+    43.0,
+    44.0,
+    23.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rank": 20,
+   "prevRank": null
+  },
+  {
+   "key": "mckennagrace",
+   "keyword": "Mckenna Grace",
+   "score": 15.29,
+   "days": 5,
+   "bestRank": 10,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 21,
+     "score": 30.57,
+     "contribution": 15.29
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    4.0,
+    1.0,
+    24.0,
+    37.0,
+    41.0
+   ],
+   "rank": 21,
+   "prevRank": null
+  },
+  {
+   "key": "fiona",
+   "keyword": "Fiona",
+   "score": 15.14,
+   "days": 3,
+   "bestRank": 6,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 22,
+     "score": 30.29,
+     "contribution": 15.14
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    34.0,
+    45.0,
+    27.0,
+    0.0
+   ],
+   "rank": 22,
+   "prevRank": null
+  },
+  {
+   "key": "hunterschafer",
+   "keyword": "Hunter Schafer",
+   "score": 14.43,
+   "days": 5,
+   "bestRank": 8,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 23,
+     "score": 28.86,
+     "contribution": 14.43
+    }
+   ],
+   "series": [
+    0.0,
+    5.0,
+    43.0,
+    25.0,
+    16.0,
+    12.0,
+    0.0
+   ],
+   "rank": 23,
+   "prevRank": null
+  },
+  {
+   "key": "seanduffy",
+   "keyword": "Sean Duffy",
+   "score": 13.86,
+   "days": 3,
+   "bestRank": 10,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 24,
+     "score": 27.71,
+     "contribution": 13.86
+    }
+   ],
+   "series": [
+    41.0,
+    40.0,
+    16.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rank": 24,
+   "prevRank": 12
+  },
+  {
+   "key": "kenmcelroy",
+   "keyword": "Ken McElroy",
+   "score": 13.71,
+   "days": 2,
+   "bestRank": 3,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 25,
+     "score": 27.43,
+     "contribution": 13.71
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    48.0,
+    48.0,
+    0.0,
+    0.0
+   ],
+   "rank": 25,
+   "prevRank": null
+  },
+  {
+   "key": "saraboustany",
+   "keyword": "Sara Boustany",
+   "score": 13.29,
+   "days": 3,
+   "bestRank": 19,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 26,
+     "score": 26.57,
+     "contribution": 13.29
+    }
+   ],
+   "series": [
+    31.0,
+    32.0,
+    30.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rank": 26,
+   "prevRank": null
+  },
+  {
+   "key": "saturndevouringhisson",
+   "keyword": "Saturn Devouring His Son",
+   "score": 13.14,
+   "days": 2,
+   "bestRank": 4,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 27,
+     "score": 26.29,
+     "contribution": 13.14
+    }
+   ],
+   "series": [
+    47.0,
+    45.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rank": 27,
+   "prevRank": null
+  },
+  {
+   "key": "thehungergamestheballadofsongbirdssnakes",
+   "keyword": "The Hunger Games: The Ballad of Songbirds & Snakes",
+   "score": 12.57,
+   "days": 4,
+   "bestRank": 15,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 28,
+     "score": 25.14,
+     "contribution": 12.57
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    21.0,
+    30.0,
+    36.0
+   ],
+   "rank": 28,
+   "prevRank": null
+  },
+  {
+   "key": "sambankmanfried",
+   "keyword": "Sam Bankman-Fried",
+   "score": 12.0,
+   "days": 3,
+   "bestRank": 14,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 30,
+     "score": 24.0,
+     "contribution": 12.0
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    18.0,
+    29.0,
+    37.0
+   ],
+   "rank": 29,
+   "prevRank": null
+  },
+  {
+   "key": "stephenwilsonjr",
+   "keyword": "Stephen Wilson Jr.",
+   "score": 12.0,
+   "days": 2,
+   "bestRank": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 29,
+     "score": 24.0,
+     "contribution": 12.0
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    50.0,
+    34.0,
+    0.0,
+    0.0
+   ],
+   "rank": 30,
+   "prevRank": null
+  },
+  {
+   "key": "anthropic",
+   "keyword": "Anthropic",
+   "score": 11.57,
+   "days": 3,
+   "bestRank": 11,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 31,
+     "score": 23.14,
+     "contribution": 11.57
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    40.0,
+    40.0,
+    1.0,
+    0.0
+   ],
+   "rank": 31,
+   "prevRank": null
+  },
+  {
+   "key": "ellalangley",
+   "keyword": "Ella Langley",
+   "score": 11.0,
+   "days": 2,
+   "bestRank": 2,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 32,
+     "score": 22.0,
+     "contribution": 11.0
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    49.0,
+    28.0,
+    0.0,
+    0.0
+   ],
+   "rank": 32,
+   "prevRank": null
+  },
+  {
+   "key": "hakeemjeffries",
+   "keyword": "Hakeem Jeffries",
+   "score": 10.43,
+   "days": 2,
+   "bestRank": 10,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 33,
+     "score": 20.86,
+     "contribution": 10.43
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    41.0,
+    32.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rank": 33,
+   "prevRank": null
+  },
+  {
+   "key": "sharadkapoor",
+   "keyword": "Sharad Kapoor",
+   "score": 10.29,
+   "days": 2,
+   "bestRank": 7,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 34,
+     "score": 20.57,
+     "contribution": 10.29
+    }
+   ],
+   "series": [
+    44.0,
+    28.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rank": 34,
+   "prevRank": 37
+  },
+  {
+   "key": "jamesbond",
+   "keyword": "James Bond",
+   "score": 9.86,
+   "days": 2,
+   "bestRank": 15,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 35,
+     "score": 19.71,
+     "contribution": 9.86
+    }
+   ],
+   "series": [
+    33.0,
+    36.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rank": 35,
+   "prevRank": null
+  },
+  {
+   "key": "adeadepitan",
+   "keyword": "Ade Adepitan",
+   "score": 9.86,
+   "days": 2,
+   "bestRank": 16,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 36,
+     "score": 19.71,
+     "contribution": 9.86
+    }
+   ],
+   "series": [
+    0.0,
+    35.0,
+    34.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rank": 36,
+   "prevRank": null
+  },
+  {
+   "key": "steps",
+   "keyword": "Steps",
+   "score": 9.71,
+   "days": 3,
+   "bestRank": 17,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 37,
+     "score": 19.43,
+     "contribution": 9.71
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.0,
+    34.0,
+    31.0
+   ],
+   "rank": 37,
+   "prevRank": null
+  },
+  {
+   "key": "larrypoindexter",
+   "keyword": "Larry Poindexter",
+   "score": 9.57,
+   "days": 2,
+   "bestRank": 7,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 38,
+     "score": 19.14,
+     "contribution": 9.57
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    44.0,
+    23.0,
+    0.0,
+    0.0
+   ],
+   "rank": 38,
+   "prevRank": null
+  },
+  {
+   "key": "listofbestsellingvideogames",
+   "keyword": "List of best-selling video games",
+   "score": 9.57,
+   "days": 2,
+   "bestRank": 15,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 39,
+     "score": 19.14,
+     "contribution": 9.57
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    36.0,
+    31.0,
+    0.0
+   ],
+   "rank": 39,
+   "prevRank": null
+  },
+  {
+   "key": "danielaamodei",
+   "keyword": "Daniela Amodei",
+   "score": 9.43,
+   "days": 2,
+   "bestRank": 15,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 40,
+     "score": 18.86,
+     "contribution": 9.43
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    36.0,
+    30.0,
+    0.0,
+    0.0
+   ],
+   "rank": 40,
+   "prevRank": null
+  },
+  {
+   "key": "xxx",
+   "keyword": "XXX",
+   "score": 8.86,
+   "days": 4,
+   "bestRank": 18,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": null,
+     "score": 17.71,
+     "contribution": 8.86
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    7.0,
+    10.0,
+    0.0,
+    33.0,
+    12.0
+   ],
+   "rank": 41,
+   "prevRank": 30
+  },
+  {
+   "key": "survivorserieswargames",
+   "keyword": "Survivor Series: WarGames",
+   "score": 8.71,
+   "days": 2,
+   "bestRank": 10,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 41,
+     "score": 17.43,
+     "contribution": 8.71
+    }
+   ],
+   "series": [
+    0.0,
+    20.0,
+    0.0,
+    0.0,
+    0.0,
+    41.0,
+    0.0
+   ],
+   "rank": 42,
+   "prevRank": 26
+  },
+  {
+   "key": "uefanationsleague",
+   "keyword": "UEFA Nations League",
+   "score": 8.57,
+   "days": 3,
+   "bestRank": 21,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 42,
+     "score": 17.14,
+     "contribution": 8.57
+    }
+   ],
+   "series": [
+    30.0,
+    27.0,
+    3.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rank": 43,
+   "prevRank": null
+  },
+  {
+   "key": "lizzypattinson",
+   "keyword": "Lizzy Pattinson",
+   "score": 8.14,
+   "days": 2,
+   "bestRank": 17,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 43,
+     "score": 16.29,
+     "contribution": 8.14
+    }
+   ],
+   "series": [
+    34.0,
+    23.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rank": 44,
+   "prevRank": null
+  },
+  {
+   "key": "susansmith",
+   "keyword": "Susan Smith",
+   "score": 7.86,
+   "days": 2,
+   "bestRank": 18,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 44,
+     "score": 15.71,
+     "contribution": 7.86
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    33.0,
+    22.0,
+    0.0,
+    0.0
+   ],
+   "rank": 45,
+   "prevRank": null
+  },
+  {
+   "key": "leightonmeester",
+   "keyword": "Leighton Meester",
+   "score": 7.71,
+   "days": 4,
+   "bestRank": 30,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 45,
+     "score": 15.43,
+     "contribution": 7.71
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    7.0,
+    7.0,
+    19.0,
+    21.0
+   ],
+   "rank": 46,
+   "prevRank": null
+  },
+  {
+   "key": "2026mamaawards",
+   "keyword": "2026 MAMA Awards",
+   "score": 7.57,
+   "days": 2,
+   "bestRank": 23,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 46,
+     "score": 15.14,
+     "contribution": 7.57
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    25.0,
+    28.0,
+    0.0
+   ],
+   "rank": 47,
+   "prevRank": null
+  },
+  {
+   "key": "portrayalofjamesbondinfilm",
+   "keyword": "Portrayal of James Bond in film",
+   "score": 7.43,
+   "days": 2,
+   "bestRank": 23,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 47,
+     "score": 14.86,
+     "contribution": 7.43
+    }
+   ],
+   "series": [
+    28.0,
+    24.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rank": 48,
+   "prevRank": null
+  },
+  {
+   "key": "sylvesterstallone",
+   "keyword": "Sylvester Stallone",
+   "score": 7.43,
+   "days": 2,
+   "bestRank": 25,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 48,
+     "score": 14.86,
+     "contribution": 7.43
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    26.0,
+    26.0
+   ],
+   "rank": 49,
+   "prevRank": null
+  },
+  {
+   "key": "piercebrosnan",
+   "keyword": "Pierce Brosnan",
+   "score": 7.29,
+   "days": 2,
+   "bestRank": 20,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 49,
+     "score": 14.57,
+     "contribution": 7.29
+    }
+   ],
+   "series": [
+    20.0,
+    31.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rank": 50,
+   "prevRank": null
+  },
+  {
+   "key": "guardingstars",
+   "keyword": "Guarding Stars",
+   "score": 7.14,
+   "days": 4,
+   "bestRank": 31,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": null,
+     "score": 14.29,
+     "contribution": 7.14
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    5.0,
+    6.0,
+    20.0,
+    19.0
+   ],
+   "rank": 51,
+   "prevRank": null
+  },
+  {
+   "key": "jenniferlawrence",
+   "keyword": "Jennifer Lawrence",
+   "score": 7.14,
+   "days": 3,
+   "bestRank": 27,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": null,
+     "score": 14.29,
+     "contribution": 7.14
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    8.0,
+    24.0,
+    18.0
+   ],
+   "rank": 52,
+   "prevRank": null
+  },
+  {
+   "key": "tomjackson",
+   "keyword": "Tom Jackson",
+   "score": 7.14,
+   "days": 1,
+   "bestRank": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 50,
+     "score": 14.29,
+     "contribution": 7.14
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    50.0
+   ],
+   "rank": 53,
+   "prevRank": null
+  },
+  {
+   "key": "avengersdoomsday",
+   "keyword": "Avengers: Doomsday",
+   "score": 7.0,
+   "days": 3,
+   "bestRank": 27,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": null,
+     "score": 14.0,
+     "contribution": 7.0
+    }
+   ],
+   "series": [
+    10.0,
+    15.0,
+    24.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rank": 54,
+   "prevRank": null
+  },
+  {
+   "key": "dancingwiththestarsamericantvseriesseason35",
+   "keyword": "Dancing with the Stars (American TV series) season 35",
+   "score": 7.0,
+   "days": 1,
+   "bestRank": 2,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": null,
+     "score": 14.0,
+     "contribution": 7.0
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    49.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rank": 55,
+   "prevRank": null
+  },
+  {
+   "key": "mileycyrus",
+   "keyword": "Miley Cyrus",
+   "score": 6.86,
+   "days": 1,
+   "bestRank": 3,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": null,
+     "score": 13.71,
+     "contribution": 6.86
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    48.0
+   ],
+   "rank": 56,
+   "prevRank": null
+  },
+  {
+   "key": "empresselisabethofaustria",
+   "keyword": "Empress Elisabeth of Austria",
+   "score": 6.71,
+   "days": 3,
+   "bestRank": 34,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": null,
+     "score": 13.43,
+     "contribution": 6.71
+    }
+   ],
+   "series": [
+    16.0,
+    14.0,
+    17.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rank": 57,
+   "prevRank": null
+  },
+  {
+   "key": "denisvilleneuve",
+   "keyword": "Denis Villeneuve",
+   "score": 6.71,
+   "days": 2,
+   "bestRank": 26,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": null,
+     "score": 13.43,
+     "contribution": 6.71
+    }
+   ],
+   "series": [
+    25.0,
+    22.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rank": 58,
+   "prevRank": null
+  },
+  {
+   "key": "marypeltola",
+   "keyword": "Mary Peltola",
+   "score": 6.71,
+   "days": 1,
+   "bestRank": 4,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": null,
+     "score": 13.43,
+     "contribution": 6.71
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    47.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rank": 59,
+   "prevRank": null
+  },
+  {
+   "key": "grandtheftautoiv",
+   "keyword": "Grand Theft Auto IV",
+   "score": 6.57,
+   "days": 3,
+   "bestRank": 32,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": null,
+     "score": 13.14,
+     "contribution": 6.57
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    18.0,
+    19.0,
+    9.0,
+    0.0
+   ],
+   "rank": 60,
+   "prevRank": null
+  },
+  {
+   "key": "carolineellison",
+   "keyword": "Caroline Ellison",
+   "score": 6.57,
+   "days": 2,
+   "bestRank": 22,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": null,
+     "score": 13.14,
+     "contribution": 6.57
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    17.0,
+    29.0
+   ],
+   "rank": 61,
+   "prevRank": null
+  },
+  {
+   "key": "sclub",
+   "keyword": "S Club",
+   "score": 6.57,
+   "days": 1,
+   "bestRank": 5,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": null,
+     "score": 13.14,
+     "contribution": 6.57
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    46.0
+   ],
+   "rank": 62,
+   "prevRank": null
+  },
+  {
+   "key": "mordechaivanunu",
+   "keyword": "Mordechai Vanunu",
+   "score": 6.43,
+   "days": 1,
+   "bestRank": 6,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": null,
+     "score": 12.86,
+     "contribution": 6.43
+    }
+   ],
+   "series": [
+    45.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rank": 63,
+   "prevRank": null
+  },
+  {
+   "key": "kristenstewart",
+   "keyword": "Kristen Stewart",
+   "score": 6.29,
+   "days": 2,
+   "bestRank": 22,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": null,
+     "score": 12.57,
+     "contribution": 6.29
+    }
+   ],
+   "series": [
+    15.0,
+    29.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rank": 64,
+   "prevRank": null
+  },
+  {
+   "key": "ufcfightnightprocházkavsstirling",
+   "keyword": "UFC Fight Night: Procházka vs. Stirling",
+   "score": 6.29,
+   "days": 1,
+   "bestRank": 7,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": null,
+     "score": 12.57,
+     "contribution": 6.29
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    44.0,
+    0.0
+   ],
+   "rank": 65,
+   "prevRank": null
+  },
+  {
+   "key": "nikhilchaudhary",
+   "keyword": "Nikhil Chaudhary",
+   "score": 6.14,
+   "days": 1,
+   "bestRank": 8,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": null,
+     "score": 12.29,
+     "contribution": 6.14
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    43.0,
+    0.0
+   ],
+   "rank": 66,
+   "prevRank": null
+  },
+  {
+   "key": "raytintori",
+   "keyword": "Ray Tintori",
+   "score": 6.14,
+   "days": 1,
+   "bestRank": 8,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": null,
+     "score": 12.29,
+     "contribution": 6.14
+    }
+   ],
+   "series": [
+    0.0,
+    43.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rank": 67,
+   "prevRank": null
+  },
+  {
+   "key": "xxxreturnofxandercage",
+   "keyword": "XXX: Return of Xander Cage",
+   "score": 6.14,
+   "days": 1,
+   "bestRank": 8,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": null,
+     "score": 12.29,
+     "contribution": 6.14
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    43.0
+   ],
+   "rank": 68,
+   "prevRank": null
+  },
+  {
+   "key": "luciacaminos",
+   "keyword": "Lucia Caminos",
+   "score": 6.0,
+   "days": 2,
+   "bestRank": 23,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": null,
+     "score": 12.0,
+     "contribution": 6.0
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    28.0,
+    14.0,
+    0.0,
+    0.0
+   ],
+   "rank": 69,
+   "prevRank": null
+  },
+  {
+   "key": "andrejstojaković",
+   "keyword": "Andrej Stojaković",
+   "score": 6.0,
+   "days": 1,
+   "bestRank": 9,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": null,
+     "score": 12.0,
+     "contribution": 6.0
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    42.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rank": 70,
+   "prevRank": null
+  },
+  {
+   "key": "internationalmensday",
+   "keyword": "International Men's Day",
+   "score": 6.0,
+   "days": 1,
+   "bestRank": 9,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": null,
+     "score": 12.0,
+     "contribution": 6.0
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    42.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rank": 71,
+   "prevRank": null
+  },
+  {
+   "key": "jacobybrissett",
+   "keyword": "Jacoby Brissett",
+   "score": 6.0,
+   "days": 1,
+   "bestRank": 9,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": null,
+     "score": 12.0,
+     "contribution": 6.0
+    }
+   ],
+   "series": [
+    0.0,
+    42.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rank": 72,
+   "prevRank": null
+  },
+  {
+   "key": "notimetodie",
+   "keyword": "No Time to Die",
+   "score": 5.57,
+   "days": 2,
+   "bestRank": 26,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": null,
+     "score": 11.14,
+     "contribution": 5.57
+    }
+   ],
+   "series": [
+    14.0,
+    25.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rank": 73,
+   "prevRank": null
+  },
+  {
+   "key": "johnmalkovich",
+   "keyword": "John Malkovich",
+   "score": 5.57,
+   "days": 1,
+   "bestRank": 12,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": null,
+     "score": 11.14,
+     "contribution": 5.57
+    }
+   ],
+   "series": [
+    39.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rank": 74,
+   "prevRank": null
+  },
+  {
+   "key": "mauriciopochettino",
+   "keyword": "Mauricio Pochettino",
+   "score": 5.57,
+   "days": 1,
+   "bestRank": 12,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": null,
+     "score": 11.14,
+     "contribution": 5.57
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    39.0
+   ],
+   "rank": 75,
+   "prevRank": 8
+  },
+  {
+   "key": "colettekress",
+   "keyword": "Colette Kress",
+   "score": 5.43,
+   "days": 2,
+   "bestRank": 24,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": null,
+     "score": 10.86,
+     "contribution": 5.43
+    }
+   ],
+   "series": [
+    0.0,
+    11.0,
+    27.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rank": 76,
+   "prevRank": 9
+  },
+  {
+   "key": "callumturner",
+   "keyword": "Callum Turner",
+   "score": 5.43,
+   "days": 2,
+   "bestRank": 30,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": null,
+     "score": 10.86,
+     "contribution": 5.43
+    }
+   ],
+   "series": [
+    21.0,
+    17.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rank": 77,
+   "prevRank": null
+  },
+  {
+   "key": "69thannualgrammyawards",
+   "keyword": "69th Annual Grammy Awards",
+   "score": 5.43,
+   "days": 1,
+   "bestRank": 13,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": null,
+     "score": 10.86,
+     "contribution": 5.43
+    }
+   ],
+   "series": [
+    38.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rank": 78,
+   "prevRank": null
+  },
+  {
+   "key": "lancebroadway",
+   "keyword": "Lance Broadway",
+   "score": 5.43,
+   "days": 1,
+   "bestRank": 13,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": null,
+     "score": 10.86,
+     "contribution": 5.43
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    38.0,
+    0.0,
+    0.0
+   ],
+   "rank": 79,
+   "prevRank": null
+  },
+  {
+   "key": "seanconnery",
+   "keyword": "Sean Connery",
+   "score": 5.29,
+   "days": 2,
+   "bestRank": 25,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": null,
+     "score": 10.57,
+     "contribution": 5.29
+    }
+   ],
+   "series": [
+    11.0,
+    26.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rank": 80,
+   "prevRank": null
+  },
+  {
+   "key": "thehungergames",
+   "keyword": "The Hunger Games",
+   "score": 5.29,
+   "days": 2,
+   "bestRank": 29,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": null,
+     "score": 10.57,
+     "contribution": 5.29
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    15.0,
+    22.0
+   ],
+   "rank": 81,
+   "prevRank": null
+  },
+  {
+   "key": "ebenezer",
+   "keyword": "Ebenezer",
+   "score": 5.29,
+   "days": 1,
+   "bestRank": 14,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": null,
+     "score": 10.57,
+     "contribution": 5.29
+    }
+   ],
+   "series": [
+    37.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rank": 82,
+   "prevRank": null
+  },
+  {
+   "key": "heidigardner",
+   "keyword": "Heidi Gardner",
+   "score": 5.29,
+   "days": 1,
+   "bestRank": 14,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": null,
+     "score": 10.57,
+     "contribution": 5.29
+    }
+   ],
+   "series": [
+    0.0,
+    37.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rank": 83,
+   "prevRank": null
+  },
+  {
+   "key": "leighnash",
+   "keyword": "Leigh Nash",
+   "score": 5.29,
+   "days": 1,
+   "bestRank": 14,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": null,
+     "score": 10.57,
+     "contribution": 5.29
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    37.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rank": 84,
+   "prevRank": null
+  },
+  {
+   "key": "quentingrimes",
+   "keyword": "Quentin Grimes",
+   "score": 5.29,
+   "days": 1,
+   "bestRank": 14,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": null,
+     "score": 10.57,
+     "contribution": 5.29
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    37.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rank": 85,
+   "prevRank": null
+  },
+  {
+   "key": "lewismoody",
+   "keyword": "Lewis Moody",
+   "score": 5.14,
+   "days": 1,
+   "bestRank": 15,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": null,
+     "score": 10.29,
+     "contribution": 5.14
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    36.0,
+    0.0
+   ],
+   "rank": 86,
+   "prevRank": null
+  },
+  {
+   "key": "palestinenationalfootballteam",
+   "keyword": "Palestine national football team",
+   "score": 5.14,
+   "days": 1,
+   "bestRank": 15,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": null,
+     "score": 10.29,
+     "contribution": 5.14
+    }
+   ],
+   "series": [
+    36.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rank": 87,
+   "prevRank": null
+  },
+  {
+   "key": "rickywilson",
+   "keyword": "Ricky Wilson",
+   "score": 5.0,
+   "days": 2,
+   "bestRank": 24,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": null,
+     "score": 10.0,
+     "contribution": 5.0
+    }
+   ],
+   "series": [
+    27.0,
+    8.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rank": 88,
+   "prevRank": null
+  },
+  {
+   "key": "harambe",
+   "keyword": "Harambe",
+   "score": 5.0,
+   "days": 1,
+   "bestRank": 16,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": null,
+     "score": 10.0,
+     "contribution": 5.0
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    35.0,
+    0.0,
+    0.0
+   ],
+   "rank": 89,
+   "prevRank": null
+  },
+  {
+   "key": "johntuggle",
+   "keyword": "John Tuggle",
+   "score": 5.0,
+   "days": 1,
+   "bestRank": 16,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": null,
+     "score": 10.0,
+     "contribution": 5.0
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    35.0
+   ],
+   "rank": 90,
+   "prevRank": null
+  },
+  {
+   "key": "kirkcousins",
+   "keyword": "Kirk Cousins",
+   "score": 5.0,
+   "days": 1,
+   "bestRank": 16,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": null,
+     "score": 10.0,
+     "contribution": 5.0
+    }
+   ],
+   "series": [
+    35.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rank": 91,
+   "prevRank": 16
+  },
+  {
+   "key": "laineywilson",
+   "keyword": "Lainey Wilson",
+   "score": 5.0,
+   "days": 1,
+   "bestRank": 16,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": null,
+     "score": 10.0,
+     "contribution": 5.0
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    35.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rank": 92,
+   "prevRank": null
+  },
+  {
+   "key": "tatyanaali",
+   "keyword": "Tatyana Ali",
+   "score": 5.0,
+   "days": 1,
+   "bestRank": 16,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": null,
+     "score": 10.0,
+     "contribution": 5.0
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    35.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rank": 93,
+   "prevRank": null
+  },
+  {
+   "key": "hollywoodfreewaychickens",
+   "keyword": "Hollywood Freeway chickens",
+   "score": 4.86,
+   "days": 2,
+   "bestRank": 33,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": null,
+     "score": 9.71,
+     "contribution": 4.86
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    18.0,
+    16.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rank": 94,
+   "prevRank": null
+  },
+  {
+   "key": "johnchrist",
+   "keyword": "John Christ",
+   "score": 4.86,
+   "days": 1,
+   "bestRank": 17,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": null,
+     "score": 9.71,
+     "contribution": 4.86
+    }
+   ],
+   "series": [
+    0.0,
+    34.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rank": 95,
+   "prevRank": null
+  },
+  {
+   "key": "maxxmorando",
+   "keyword": "Maxx Morando",
+   "score": 4.86,
+   "days": 1,
+   "bestRank": 17,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": null,
+     "score": 9.71,
+     "contribution": 4.86
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    34.0
+   ],
+   "rank": 96,
+   "prevRank": null
+  },
+  {
+   "key": "navajostirling",
+   "keyword": "Navajo Stirling",
+   "score": 4.71,
+   "days": 2,
+   "bestRank": 28,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": null,
+     "score": 9.43,
+     "contribution": 4.71
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    23.0,
+    10.0
+   ],
+   "rank": 97,
+   "prevRank": null
+  },
+  {
+   "key": "listofsongsrecordedbythebeatles",
+   "keyword": "List of songs recorded by the Beatles",
+   "score": 4.71,
+   "days": 1,
+   "bestRank": 18,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": null,
+     "score": 9.43,
+     "contribution": 4.71
+    }
+   ],
+   "series": [
+    0.0,
+    33.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rank": 98,
+   "prevRank": null
+  },
+  {
+   "key": "thetraitorsnewblood",
+   "keyword": "The Traitors: New Blood",
+   "score": 4.71,
+   "days": 1,
+   "bestRank": 18,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": null,
+     "score": 9.43,
+     "contribution": 4.71
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    33.0,
+    0.0,
+    0.0
+   ],
+   "rank": 99,
+   "prevRank": null
+  },
+  {
+   "key": "2026formulaoneworldchampionship",
+   "keyword": "2026 Formula One World Championship",
+   "score": 4.57,
+   "days": 1,
+   "bestRank": 19,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": null,
+     "score": 9.14,
+     "contribution": 4.57
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    32.0
+   ],
+   "rank": 100,
+   "prevRank": null
+  }
+ ],
+ "hasPrevious": true
+}
