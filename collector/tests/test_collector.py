@@ -86,16 +86,23 @@ class WikipediaTest(unittest.TestCase):
             return {"status": "ok", "candidates": [
                 {"key": n, "match": n, "keyword": n, "subtitle": None, "metric": 1000 - i, "url": ""}
                 for i, n in enumerate(names)]}
+        window = wikipedia.EVERGREEN_WINDOW
         today = cand("방송사", "화제", "포털")
-        history = [cand("방송사", "포털", f"어제{i}") for i in range(7)]
-        history[0]["candidates"] = history[0]["candidates"][:1]  # 포털: 6/7 = 86% → 제외
+        history = [cand("방송사", "포털", f"어제{i}") for i in range(window)]
+        history[0]["candidates"] = history[0]["candidates"][:1]  # 포털: 27/28 → 제외
         wikipedia.apply_evergreen(today, history, 50)
         self.assertEqual([i["keyword"] for i in today["items"]], ["화제"])
         self.assertEqual(today["items"][0]["rank"], 1)
         self.assertEqual(sorted(today["excluded"]), ["방송사", "포털"])
 
+        # 열흘째 이어진 화제는 상시 문서가 아니다 (14일·60% 기준에서는 잘리던 경우)
+        burst = cand("방송사", "장기 화제")
+        history = [cand("방송사", *(["장기 화제"] if i < 10 else [])) for i in range(window)]
+        wikipedia.apply_evergreen(burst, history, 50)
+        self.assertEqual([i["keyword"] for i in burst["items"]], ["장기 화제"])
+
         early = cand("방송사", "화제")
-        wikipedia.apply_evergreen(early, history[:3], 50)  # 이력 부족 → 제외 안 함
+        wikipedia.apply_evergreen(early, history[:wikipedia.EVERGREEN_MIN_HISTORY - 1], 50)  # 이력 부족 → 제외 안 함
         self.assertEqual(len(early["items"]), 2)
 
     def test_article_url(self):

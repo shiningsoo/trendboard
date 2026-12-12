@@ -149,18 +149,30 @@ struct TrendLinesCard: View {
         }.prefix(5))
     }
 
+    private static let palette: [Color] = [.blue, .green, .orange, .red, .purple]
+
+    /// 범례·색 구분용 이름. 같은 키워드명이 둘이면 순위를 붙여 선이 합쳐지지 않게 한다.
+    private var labels: [String] {
+        let items = top
+        return items.map { item in
+            items.filter { $0.keyword == item.keyword }.count > 1 ? "\(item.keyword) (\(item.rank)위)" : item.keyword
+        }
+    }
+
     private var points: [Point] {
         let settled = report.settledDayIndices
-        return top.flatMap { item in
+        return zip(top, labels).flatMap { item, label in
             settled.compactMap { day, i in
                 guard let series = item.series, i < series.count,
                       let date = PeriodFormatter.date(fromDay: day) else { return nil }
-                return Point(id: "\(item.key)|\(i)", keyword: item.keyword, date: date, score: series[i])
+                return Point(id: "\(item.key)|\(i)", keyword: label, date: date, score: series[i])
             }
         }
     }
 
     var body: some View {
+        let labels = labels
+        let colors = Array(Self.palette.prefix(labels.count))
         DashboardCard(title: "상위 키워드 일별 추이", symbol: "chart.xyaxis.line") {
             Chart(points) { p in
                 LineMark(x: .value("날짜", p.date, unit: .day), y: .value("점수", p.score))
@@ -170,7 +182,9 @@ struct TrendLinesCard: View {
                     .foregroundStyle(by: .value("키워드", p.keyword))
                     .symbolSize(18)
             }
-            .chartLegend(position: .bottom, alignment: .leading, spacing: 10)
+            .chartForegroundStyleScale(domain: labels, range: colors)
+            // 기본 범례는 긴 키워드가 카드 밖으로 넘치므로 2열 범례를 직접 그린다
+            .chartLegend(.hidden)
             .chartXAxis {
                 AxisMarks(values: .automatic(desiredCount: 5)) { _ in
                     AxisGridLine()
@@ -179,6 +193,21 @@ struct TrendLinesCard: View {
             }
             .chartYScale(domain: 0...100)
             .frame(height: 200)
+
+            LazyVGrid(columns: [GridItem(.flexible(), spacing: 12, alignment: .leading),
+                                GridItem(.flexible(), spacing: 12, alignment: .leading)],
+                      alignment: .leading, spacing: 6) {
+                ForEach(Array(zip(labels, colors).enumerated()), id: \.offset) { _, pair in
+                    HStack(spacing: 6) {
+                        Circle().fill(pair.1).frame(width: 8, height: 8)
+                        Text(pair.0)
+                            .font(.caption)
+                            .foregroundStyle(.secondary)
+                            .lineLimit(1)
+                            .truncationMode(.tail)
+                    }
+                }
+            }
 
             if !(report.partialDays ?? []).isEmpty {
                 Text("집계가 끝나지 않은 날은 추이에서 제외했어요.")

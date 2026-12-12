@@ -177,7 +177,7 @@ def wikipedia_repair_dates(ctx: Context, code: str, utc_today: date, skip: set[d
 
 
 def wikipedia_history(store: Store, code: str, key: str) -> list[dict]:
-    """상시 인기 문서 판정용 이력: 직전 14일. 이력이 부족한 초기 구간(백필 시작부)은 이후 날짜로 보충."""
+    """상시 인기 문서 판정용 이력: 직전 EVERGREEN_WINDOW일. 이력이 부족한 초기 구간(백필 시작부)은 이후 날짜로 보충."""
 
     def block_at(d: date) -> dict | None:
         doc = store.load(code, "daily", d.isoformat())

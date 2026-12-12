@@ -28,10 +28,11 @@ BOT_DESKTOP_SHARE_MAX = 0.9
 BOT_DESKTOP_SHARE_MIN = 0.04
 
 # 상시 인기 문서(evergreen) 제외 기준
+# 창이 짧으면 1~2주 이어진 화제(예: 9일 연속 상위권)까지 상시 문서로 잘리므로 4주 창에 70%로 둔다.
 CANDIDATES = 100
-EVERGREEN_WINDOW = 14
-EVERGREEN_MIN_HISTORY = 7
-EVERGREEN_RATIO = 0.6
+EVERGREEN_WINDOW = 28
+EVERGREEN_MIN_HISTORY = 14
+EVERGREEN_RATIO = 0.7
 
 META = {
     "id": "wikipedia",
@@ -42,7 +43,7 @@ META = {
     "description": "위키미디어 재단이 공식 제공하는 Pageviews API의 일간 최다 조회 문서입니다. "
     "사람들이 실제로 찾아 읽은 주제를 보여줍니다.",
     "method": "UTC 기준 하루가 끝난 뒤 확정된 집계를 사용합니다. 대문·특수 문서를 빼고, "
-    "데스크톱 접속 비율이 비정상적인(봇 의심) 문서는 걸러냅니다. 또 최근 14일 중 60% 이상 "
+    "데스크톱 접속 비율이 비정상적인(봇 의심) 문서는 걸러냅니다. 또 최근 28일 중 70% 이상 "
     "상위권에 있던 상시 인기 문서(방송사·포털성 문서 등)는 '화제'가 아니므로 제외합니다.",
     "metricName": "페이지뷰",
 }
