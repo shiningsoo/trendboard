@@ -1315,6 +1315,17 @@
      "score": 12.0
     },
     {
+     "key": "billyevans~businessman",
+     "match": "billyevans",
+     "keyword": "Billy Evans",
+     "subtitle": "businessman",
+     "metric": 38135,
+     "url": "https://en.wikipedia.org/wiki/Billy_Evans_(businessman)",
+     "metricText": "조회 38,135회",
+     "rank": 46,
+     "score": 10.0
+    },
+    {
      "key": "starwarsstarfighter",
      "match": "starwarsstarfighter",
      "keyword": "Star Wars: Starfighter",
@@ -1322,8 +1333,8 @@
      "metric": 38114,
      "url": "https://en.wikipedia.org/wiki/Star_Wars:_Starfighter",
      "metricText": "조회 38,114회",
-     "rank": 46,
-     "score": 10.0
+     "rank": 47,
+     "score": 8.0
     },
     {
      "key": "maceoparker",
@@ -1333,8 +1344,8 @@
      "metric": 37567,
      "url": "https://en.wikipedia.org/wiki/Maceo_Parker",
      "metricText": "조회 37,567회",
-     "rank": 47,
-     "score": 8.0
+     "rank": 48,
+     "score": 6.0
     },
     {
      "key": "brittanysnow",
@@ -1344,8 +1355,8 @@
      "metric": 37340,
      "url": "https://en.wikipedia.org/wiki/Brittany_Snow",
      "metricText": "조회 37,340회",
-     "rank": 48,
-     "score": 6.0
+     "rank": 49,
+     "score": 4.0
     },
     {
      "key": "jimlmora",
@@ -1355,17 +1366,6 @@
      "metric": 37231,
      "url": "https://en.wikipedia.org/wiki/Jim_L._Mora",
      "metricText": "조회 37,231회",
-     "rank": 49,
-     "score": 4.0
-    },
-    {
-     "key": "kayleehottle",
-     "match": "kayleehottle",
-     "keyword": "Kaylee Hottle",
-     "subtitle": null,
-     "metric": 37122,
-     "url": "https://en.wikipedia.org/wiki/Kaylee_Hottle",
-     "metricText": "조회 37,122회",
      "rank": 50,
      "score": 2.0
     }
@@ -1385,14 +1385,11 @@
     "The Body",
     "Jensen Huang",
     "Anna's Archive",
-    "Billy Evans",
     "XXXX",
     "YouTube",
-    "Mckenna Grace",
-    "Scene",
-    "Sylvester Stallone"
+    "Scene"
    ],
-   "note": "최근 24일 중 70% 이상 상위권이던 상시 인기 문서 20건 제외"
+   "note": "최근 25일 중 70% 이상 상위권이던 상시 인기 문서 17건 제외"
   }
  ],
  "start": "2026-12-02",
@@ -2167,8 +2164,8 @@
    "prevRank": 39
   },
   {
-   "key": "starwarsstarfighter",
-   "keyword": "Star Wars: Starfighter",
+   "key": "billyevans",
+   "keyword": "Billy Evans",
    "score": 5.0,
    "days": 1,
    "image": null,
@@ -2181,11 +2178,11 @@
     }
    ],
    "rank": 46,
-   "prevRank": 9
+   "prevRank": 42
   },
   {
-   "key": "maceoparker",
-   "keyword": "Maceo Parker",
+   "key": "starwarsstarfighter",
+   "keyword": "Star Wars: Starfighter",
    "score": 4.0,
    "days": 1,
    "image": null,
@@ -2198,11 +2195,11 @@
     }
    ],
    "rank": 47,
-   "prevRank": null
+   "prevRank": 9
   },
   {
-   "key": "brittanysnow",
-   "keyword": "Brittany Snow",
+   "key": "maceoparker",
+   "keyword": "Maceo Parker",
    "score": 3.0,
    "days": 1,
    "image": null,
@@ -2218,8 +2215,8 @@
    "prevRank": null
   },
   {
-   "key": "jimlmora",
-   "keyword": "Jim L. Mora",
+   "key": "brittanysnow",
+   "keyword": "Brittany Snow",
    "score": 2.0,
    "days": 1,
    "image": null,
@@ -2235,8 +2232,8 @@
    "prevRank": null
   },
   {
-   "key": "kayleehottle",
-   "keyword": "Kaylee Hottle",
+   "key": "jimlmora",
+   "keyword": "Jim L. Mora",
    "score": 1.0,
    "days": 1,
    "image": null,
@@ -2254,5 +2251,5 @@
  ],
  "hasPrevious": true,
  "isPartial": false,
- "generatedAt": "2026-12-12T02:27:35Z"
+ "generatedAt": "2026-12-12T16:50:14Z"
 }

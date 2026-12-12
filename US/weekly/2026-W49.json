@@ -6,7 +6,7 @@
  "start": "2026-11-30",
  "end": "2026-12-06",
  "isPartial": false,
- "generatedAt": "2026-12-12T02:27:35Z",
+ "generatedAt": "2026-12-12T16:50:14Z",
  "days": [
   "2026-11-30",
   "2026-12-01",
@@ -97,8 +97,8 @@
      "match": "thehuntingwives",
      "keyword": "The Hunting Wives",
      "url": "https://en.wikipedia.org/wiki/The_Hunting_Wives",
-     "score": 49.14,
-     "bestRank": 14,
+     "score": 48.86,
+     "bestRank": 15,
      "days": 7,
      "metric": 376586,
      "metricText": "조회 누적 376,586회",
@@ -207,8 +207,8 @@
      "match": "hunterschafer",
      "keyword": "Hunter Schafer",
      "url": "https://en.wikipedia.org/wiki/Hunter_Schafer",
-     "score": 36.0,
-     "bestRank": 8,
+     "score": 35.71,
+     "bestRank": 9,
      "days": 4,
      "metric": 279147,
      "metricText": "조회 누적 279,147회",
@@ -255,7 +255,7 @@
      "match": "huwedwards",
      "keyword": "Huw Edwards",
      "url": "https://en.wikipedia.org/wiki/Huw_Edwards",
-     "score": 29.71,
+     "score": 29.43,
      "bestRank": 12,
      "days": 3,
      "metric": 231603,
@@ -276,18 +276,6 @@
      "rank": 20
     },
     {
-     "key": "starwarsstarfighter",
-     "match": "starwarsstarfighter",
-     "keyword": "Star Wars: Starfighter",
-     "url": "https://en.wikipedia.org/wiki/Star_Wars:_Starfighter",
-     "score": 27.14,
-     "bestRank": 3,
-     "days": 3,
-     "metric": 276755,
-     "metricText": "조회 누적 276,755회",
-     "rank": 21
-    },
-    {
      "key": "alanritchson",
      "match": "alanritchson",
      "keyword": "Alan Ritchson",
@@ -297,6 +285,18 @@
      "days": 4,
      "metric": 214651,
      "metricText": "조회 누적 214,651회",
+     "rank": 21
+    },
+    {
+     "key": "starwarsstarfighter",
+     "match": "starwarsstarfighter",
+     "keyword": "Star Wars: Starfighter",
+     "url": "https://en.wikipedia.org/wiki/Star_Wars:_Starfighter",
+     "score": 26.86,
+     "bestRank": 3,
+     "days": 3,
+     "metric": 276755,
+     "metricText": "조회 누적 276,755회",
      "rank": 22
     },
     {
@@ -557,8 +557,8 @@
      "match": "jamarcain",
      "keyword": "Jamar Cain",
      "url": "https://en.wikipedia.org/wiki/Jamar_Cain",
-     "score": 17.71,
-     "bestRank": 16,
+     "score": 17.43,
+     "bestRank": 17,
      "days": 2,
      "metric": 115340,
      "metricText": "조회 누적 115,340회",
@@ -629,8 +629,8 @@
      "match": "grovercleveland",
      "keyword": "Grover Cleveland",
      "url": "https://en.wikipedia.org/wiki/Grover_Cleveland",
-     "score": 14.29,
-     "bestRank": 15,
+     "score": 14.0,
+     "bestRank": 16,
      "days": 2,
      "metric": 106209,
      "metricText": "조회 누적 106,209회",
@@ -778,20 +778,20 @@
   {
    "key": "thehuntingwives",
    "keyword": "The Hunting Wives",
-   "score": 24.57,
+   "score": 24.43,
    "days": 7,
-   "bestRank": 14,
+   "bestRank": 15,
    "image": null,
    "sources": [
     {
      "id": "wikipedia",
      "rank": 6,
-     "score": 49.14,
-     "contribution": 24.57
+     "score": 48.86,
+     "contribution": 24.43
     }
    ],
    "series": [
-    37.0,
+    36.0,
     33.0,
     30.0,
     28.0,
@@ -800,7 +800,7 @@
     19.0
    ],
    "rank": 6,
-   "prevRank": 21
+   "prevRank": 22
   },
   {
    "key": "trinity",
@@ -992,33 +992,6 @@
    "prevRank": null
   },
   {
-   "key": "hunterschafer",
-   "keyword": "Hunter Schafer",
-   "score": 18.0,
-   "days": 4,
-   "bestRank": 8,
-   "image": null,
-   "sources": [
-    {
-     "id": "wikipedia",
-     "rank": 15,
-     "score": 36.0,
-     "contribution": 18.0
-    }
-   ],
-   "series": [
-    43.0,
-    36.0,
-    28.0,
-    19.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "rank": 14,
-   "prevRank": 8
-  },
-  {
    "key": "patriciahaines",
    "keyword": "Patricia Haines",
    "score": 18.0,
@@ -1042,8 +1015,35 @@
     0.0,
     0.0
    ],
-   "rank": 15,
+   "rank": 14,
    "prevRank": null
+  },
+  {
+   "key": "hunterschafer",
+   "keyword": "Hunter Schafer",
+   "score": 17.86,
+   "days": 4,
+   "bestRank": 9,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 15,
+     "score": 35.71,
+     "contribution": 17.86
+    }
+   ],
+   "series": [
+    42.0,
+    36.0,
+    28.0,
+    19.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rank": 15,
+   "prevRank": 8
   },
   {
    "key": "johnwayne",
@@ -1097,7 +1097,7 @@
     0.0
    ],
    "rank": 17,
-   "prevRank": 60
+   "prevRank": 59
   },
   {
    "key": "amandaseyfried",
@@ -1129,7 +1129,7 @@
   {
    "key": "huwedwards",
    "keyword": "Huw Edwards",
-   "score": 14.86,
+   "score": 14.71,
    "days": 3,
    "bestRank": 12,
    "image": null,
@@ -1137,12 +1137,12 @@
     {
      "id": "wikipedia",
      "rank": 19,
-     "score": 29.71,
-     "contribution": 14.86
+     "score": 29.43,
+     "contribution": 14.71
     }
    ],
    "series": [
-    32.0,
+    31.0,
     39.0,
     33.0,
     0.0,
@@ -1190,7 +1190,7 @@
    "sources": [
     {
      "id": "wikipedia",
-     "rank": 22,
+     "rank": 21,
      "score": 27.14,
      "contribution": 13.57
     }
@@ -1210,22 +1210,22 @@
   {
    "key": "starwarsstarfighter",
    "keyword": "Star Wars: Starfighter",
-   "score": 13.57,
+   "score": 13.43,
    "days": 3,
    "bestRank": 3,
    "image": null,
    "sources": [
     {
      "id": "wikipedia",
-     "rank": 21,
-     "score": 27.14,
-     "contribution": 13.57
+     "rank": 22,
+     "score": 26.86,
+     "contribution": 13.43
     }
    ],
    "series": [
     48.0,
     42.0,
-    5.0,
+    4.0,
     0.0,
     0.0,
     0.0,
@@ -1394,7 +1394,7 @@
     0.0
    ],
    "rank": 28,
-   "prevRank": 57
+   "prevRank": 56
   },
   {
    "key": "lisabonet",
@@ -1502,7 +1502,7 @@
     16.0
    ],
    "rank": 32,
-   "prevRank": 93
+   "prevRank": 97
   },
   {
    "key": "priyasaroj",
@@ -1745,7 +1745,7 @@
     34.0
    ],
    "rank": 41,
-   "prevRank": 80
+   "prevRank": 83
   },
   {
    "key": "israeladesanya",
@@ -1804,20 +1804,20 @@
   {
    "key": "jamarcain",
    "keyword": "Jamar Cain",
-   "score": 8.86,
+   "score": 8.71,
    "days": 2,
-   "bestRank": 16,
+   "bestRank": 17,
    "image": null,
    "sources": [
     {
      "id": "wikipedia",
      "rank": 44,
-     "score": 17.71,
-     "contribution": 8.86
+     "score": 17.43,
+     "contribution": 8.71
     }
    ],
    "series": [
-    35.0,
+    34.0,
     27.0,
     0.0,
     0.0,
@@ -1966,20 +1966,20 @@
   {
    "key": "grovercleveland",
    "keyword": "Grover Cleveland",
-   "score": 7.14,
+   "score": 7.0,
    "days": 2,
-   "bestRank": 15,
+   "bestRank": 16,
    "image": null,
    "sources": [
     {
      "id": "wikipedia",
      "rank": 50,
-     "score": 14.29,
-     "contribution": 7.14
+     "score": 14.0,
+     "contribution": 7.0
     }
    ],
    "series": [
-    36.0,
+    35.0,
     14.0,
     0.0,
     0.0,
@@ -1989,60 +1989,6 @@
    ],
    "rank": 50,
    "prevRank": null
-  },
-  {
-   "key": "malinakerman",
-   "keyword": "Malin Akerman",
-   "score": 7.0,
-   "days": 4,
-   "bestRank": 30,
-   "image": null,
-   "sources": [
-    {
-     "id": "wikipedia",
-     "rank": null,
-     "score": 14.0,
-     "contribution": 7.0
-    }
-   ],
-   "series": [
-    13.0,
-    21.0,
-    11.0,
-    4.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "rank": 51,
-   "prevRank": null
-  },
-  {
-   "key": "thebeachboys",
-   "keyword": "The Beach Boys",
-   "score": 7.0,
-   "days": 2,
-   "bestRank": 9,
-   "image": null,
-   "sources": [
-    {
-     "id": "wikipedia",
-     "rank": null,
-     "score": 14.0,
-     "contribution": 7.0
-    }
-   ],
-   "series": [
-    42.0,
-    7.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "rank": 52,
-   "prevRank": 63
   },
   {
    "key": "jasonmomoa",
@@ -2068,8 +2014,62 @@
     0.0,
     0.0
    ],
-   "rank": 53,
+   "rank": 51,
    "prevRank": null
+  },
+  {
+   "key": "malinakerman",
+   "keyword": "Malin Akerman",
+   "score": 6.86,
+   "days": 4,
+   "bestRank": 30,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": null,
+     "score": 13.71,
+     "contribution": 6.86
+    }
+   ],
+   "series": [
+    12.0,
+    21.0,
+    11.0,
+    4.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rank": 52,
+   "prevRank": null
+  },
+  {
+   "key": "thebeachboys",
+   "keyword": "The Beach Boys",
+   "score": 6.86,
+   "days": 2,
+   "bestRank": 10,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": null,
+     "score": 13.71,
+     "contribution": 6.86
+    }
+   ],
+   "series": [
+    41.0,
+    7.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rank": 53,
+   "prevRank": 63
   },
   {
    "key": "prairiemadness",
@@ -2234,33 +2234,6 @@
    "prevRank": null
   },
   {
-   "key": "bronsonreed",
-   "keyword": "Bronson Reed",
-   "score": 6.57,
-   "days": 2,
-   "bestRank": 22,
-   "image": null,
-   "sources": [
-    {
-     "id": "wikipedia",
-     "rank": null,
-     "score": 13.14,
-     "contribution": 6.57
-    }
-   ],
-   "series": [
-    29.0,
-    17.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "rank": 60,
-   "prevRank": 24
-  },
-  {
    "key": "jobachayhainsangsamaitlo",
    "keyword": "Jo Bachay Hain Sang Samait Lo",
    "score": 6.57,
@@ -2284,7 +2257,7 @@
     23.0,
     23.0
    ],
-   "rank": 61,
+   "rank": 60,
    "prevRank": null
   },
   {
@@ -2311,7 +2284,7 @@
     0.0,
     0.0
    ],
-   "rank": 62,
+   "rank": 61,
    "prevRank": null
   },
   {
@@ -2338,15 +2311,15 @@
     0.0,
     0.0
    ],
-   "rank": 63,
+   "rank": 62,
    "prevRank": null
   },
   {
-   "key": "bladerunner2099",
-   "keyword": "Blade Runner 2099",
+   "key": "bronsonreed",
+   "keyword": "Bronson Reed",
    "score": 6.43,
    "days": 2,
-   "bestRank": 24,
+   "bestRank": 23,
    "image": null,
    "sources": [
     {
@@ -2357,16 +2330,16 @@
     }
    ],
    "series": [
-    27.0,
-    18.0,
+    28.0,
+    17.0,
     0.0,
     0.0,
     0.0,
     0.0,
     0.0
    ],
-   "rank": 64,
-   "prevRank": 5
+   "rank": 63,
+   "prevRank": 24
   },
   {
    "key": "bernardkay",
@@ -2392,7 +2365,7 @@
     0.0,
     0.0
    ],
-   "rank": 65,
+   "rank": 64,
    "prevRank": null
   },
   {
@@ -2419,7 +2392,7 @@
     0.0,
     0.0
    ],
-   "rank": 66,
+   "rank": 65,
    "prevRank": null
   },
   {
@@ -2446,8 +2419,35 @@
     0.0,
     0.0
    ],
-   "rank": 67,
+   "rank": 66,
    "prevRank": null
+  },
+  {
+   "key": "bladerunner2099",
+   "keyword": "Blade Runner 2099",
+   "score": 6.29,
+   "days": 2,
+   "bestRank": 25,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": null,
+     "score": 12.57,
+     "contribution": 6.29
+    }
+   ],
+   "series": [
+    26.0,
+    18.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rank": 67,
+   "prevRank": 5
   },
   {
    "key": "dunepartthree",
@@ -2477,33 +2477,6 @@
    "prevRank": null
   },
   {
-   "key": "sambankmanfried",
-   "keyword": "Sam Bankman-Fried",
-   "score": 6.29,
-   "days": 2,
-   "bestRank": 27,
-   "image": null,
-   "sources": [
-    {
-     "id": "wikipedia",
-     "rank": null,
-     "score": 12.57,
-     "contribution": 6.29
-    }
-   ],
-   "series": [
-    24.0,
-    20.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "rank": 69,
-   "prevRank": 3
-  },
-  {
    "key": "peoplesparty",
    "keyword": "People's Party",
    "score": 6.29,
@@ -2527,7 +2500,7 @@
     0.0,
     0.0
    ],
-   "rank": 70,
+   "rank": 69,
    "prevRank": null
   },
   {
@@ -2554,7 +2527,7 @@
     0.0,
     0.0
    ],
-   "rank": 71,
+   "rank": 70,
    "prevRank": null
   },
   {
@@ -2581,8 +2554,35 @@
     0.0,
     0.0
    ],
-   "rank": 72,
+   "rank": 71,
    "prevRank": 10
+  },
+  {
+   "key": "sambankmanfried",
+   "keyword": "Sam Bankman-Fried",
+   "score": 6.14,
+   "days": 2,
+   "bestRank": 28,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": null,
+     "score": 12.29,
+     "contribution": 6.14
+    }
+   ],
+   "series": [
+    23.0,
+    20.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rank": 72,
+   "prevRank": 3
   },
   {
    "key": "paniccarefully",
@@ -2666,6 +2666,33 @@
    "prevRank": null
   },
   {
+   "key": "thehungergamessunriseonthereaping",
+   "keyword": "The Hunger Games: Sunrise on the Reaping",
+   "score": 6.14,
+   "days": 1,
+   "bestRank": 8,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": null,
+     "score": 12.29,
+     "contribution": 6.14
+    }
+   ],
+   "series": [
+    43.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rank": 76,
+   "prevRank": 1
+  },
+  {
    "key": "ufcfightnightadesanyavskopylov",
    "keyword": "UFC Fight Night: Adesanya vs. Kopylov",
    "score": 6.0,
@@ -2689,15 +2716,15 @@
     42.0,
     0.0
    ],
-   "rank": 76,
+   "rank": 77,
    "prevRank": null
   },
   {
-   "key": "themosquitobowl",
-   "keyword": "The Mosquito Bowl",
+   "key": "billyevans",
+   "keyword": "Billy Evans",
    "score": 5.86,
-   "days": 2,
-   "bestRank": 21,
+   "days": 3,
+   "bestRank": 24,
    "image": null,
    "sources": [
     {
@@ -2708,16 +2735,16 @@
     }
    ],
    "series": [
-    30.0,
-    11.0,
-    0.0,
+    27.0,
+    9.0,
+    5.0,
     0.0,
     0.0,
     0.0,
     0.0
    ],
-   "rank": 77,
-   "prevRank": 12
+   "rank": 78,
+   "prevRank": 9
   },
   {
    "key": "m110semiautomaticsnipersystem",
@@ -2743,7 +2770,7 @@
     12.0,
     29.0
    ],
-   "rank": 78,
+   "rank": 79,
    "prevRank": null
   },
   {
@@ -2770,39 +2797,39 @@
     0.0,
     0.0
    ],
-   "rank": 79,
+   "rank": 80,
    "prevRank": null
   },
   {
-   "key": "pedrosánchez",
-   "keyword": "Pedro Sánchez",
-   "score": 5.86,
-   "days": 1,
-   "bestRank": 10,
+   "key": "themosquitobowl",
+   "keyword": "The Mosquito Bowl",
+   "score": 5.71,
+   "days": 2,
+   "bestRank": 22,
    "image": null,
    "sources": [
     {
      "id": "wikipedia",
      "rank": null,
-     "score": 11.71,
-     "contribution": 5.86
+     "score": 11.43,
+     "contribution": 5.71
     }
    ],
    "series": [
-    41.0,
-    0.0,
+    29.0,
+    11.0,
     0.0,
     0.0,
     0.0,
     0.0,
     0.0
    ],
-   "rank": 80,
-   "prevRank": null
+   "rank": 81,
+   "prevRank": 13
   },
   {
-   "key": "fernandomendoza",
-   "keyword": "Fernando Mendoza",
+   "key": "pedrosánchez",
+   "keyword": "Pedro Sánchez",
    "score": 5.71,
    "days": 1,
    "bestRank": 11,
@@ -2824,7 +2851,7 @@
     0.0,
     0.0
    ],
-   "rank": 81,
+   "rank": 82,
    "prevRank": null
   },
   {
@@ -2851,12 +2878,12 @@
     0.0,
     39.0
    ],
-   "rank": 82,
+   "rank": 83,
    "prevRank": null
   },
   {
-   "key": "deshaunwatson",
-   "keyword": "Deshaun Watson",
+   "key": "fernandomendoza",
+   "keyword": "Fernando Mendoza",
    "score": 5.57,
    "days": 1,
    "bestRank": 12,
@@ -2878,7 +2905,7 @@
     0.0,
     0.0
    ],
-   "rank": 83,
+   "rank": 84,
    "prevRank": null
   },
   {
@@ -2905,7 +2932,7 @@
     0.0,
     0.0
    ],
-   "rank": 84,
+   "rank": 85,
    "prevRank": null
   },
   {
@@ -2932,12 +2959,12 @@
     39.0,
     0.0
    ],
-   "rank": 85,
+   "rank": 86,
    "prevRank": null
   },
   {
-   "key": "2023spanishgeneralelection",
-   "keyword": "2023 Spanish general election",
+   "key": "deshaunwatson",
+   "keyword": "Deshaun Watson",
    "score": 5.43,
    "days": 1,
    "bestRank": 13,
@@ -2959,15 +2986,15 @@
     0.0,
     0.0
    ],
-   "rank": 86,
+   "rank": 87,
    "prevRank": null
   },
   {
-   "key": "billyevans",
-   "keyword": "Billy Evans",
+   "key": "2023spanishgeneralelection",
+   "keyword": "2023 Spanish general election",
    "score": 5.29,
-   "days": 2,
-   "bestRank": 23,
+   "days": 1,
+   "bestRank": 14,
    "image": null,
    "sources": [
     {
@@ -2978,16 +3005,16 @@
     }
    ],
    "series": [
-    28.0,
-    9.0,
+    37.0,
+    0.0,
     0.0,
     0.0,
     0.0,
     0.0,
     0.0
    ],
-   "rank": 87,
-   "prevRank": 9
+   "rank": 88,
+   "prevRank": null
   },
   {
    "key": "jasonwilcox",
@@ -3013,7 +3040,7 @@
     0.0,
     0.0
    ],
-   "rank": 88,
+   "rank": 89,
    "prevRank": null
   },
   {
@@ -3040,7 +3067,7 @@
     0.0,
     0.0
    ],
-   "rank": 89,
+   "rank": 90,
    "prevRank": null
   },
   {
@@ -3067,7 +3094,7 @@
     0.0,
     0.0
    ],
-   "rank": 90,
+   "rank": 91,
    "prevRank": null
   },
   {
@@ -3094,7 +3121,7 @@
     0.0,
     36.0
    ],
-   "rank": 91,
+   "rank": 92,
    "prevRank": null
   },
   {
@@ -3120,33 +3147,6 @@
     0.0,
     0.0,
     35.0
-   ],
-   "rank": 92,
-   "prevRank": null
-  },
-  {
-   "key": "seconddelimitationbill2026",
-   "keyword": "Second Delimitation Bill, 2026",
-   "score": 4.86,
-   "days": 2,
-   "bestRank": 25,
-   "image": null,
-   "sources": [
-    {
-     "id": "wikipedia",
-     "rank": null,
-     "score": 9.71,
-     "contribution": 4.86
-    }
-   ],
-   "series": [
-    8.0,
-    26.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0
    ],
    "rank": 93,
    "prevRank": null
@@ -3179,23 +3179,23 @@
    "prevRank": null
   },
   {
-   "key": "thesoundofmusic",
-   "keyword": "The Sound of Music",
-   "score": 4.86,
-   "days": 1,
-   "bestRank": 17,
+   "key": "seconddelimitationbill2026",
+   "keyword": "Second Delimitation Bill, 2026",
+   "score": 4.71,
+   "days": 2,
+   "bestRank": 25,
    "image": null,
    "sources": [
     {
      "id": "wikipedia",
      "rank": null,
-     "score": 9.71,
-     "contribution": 4.86
+     "score": 9.43,
+     "contribution": 4.71
     }
    ],
    "series": [
-    34.0,
-    0.0,
+    7.0,
+    26.0,
     0.0,
     0.0,
     0.0,
@@ -3233,33 +3233,6 @@
    "prevRank": null
   },
   {
-   "key": "julieandrews",
-   "keyword": "Julie Andrews",
-   "score": 4.71,
-   "days": 1,
-   "bestRank": 18,
-   "image": null,
-   "sources": [
-    {
-     "id": "wikipedia",
-     "rank": null,
-     "score": 9.43,
-     "contribution": 4.71
-    }
-   ],
-   "series": [
-    33.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "rank": 97,
-   "prevRank": null
-  },
-  {
    "key": "justintucker",
    "keyword": "Justin Tucker",
    "score": 4.71,
@@ -3283,7 +3256,7 @@
     0.0,
     0.0
    ],
-   "rank": 98,
+   "rank": 97,
    "prevRank": null
   },
   {
@@ -3309,6 +3282,33 @@
     0.0,
     0.0,
     33.0
+   ],
+   "rank": 98,
+   "prevRank": null
+  },
+  {
+   "key": "thesoundofmusic",
+   "keyword": "The Sound of Music",
+   "score": 4.71,
+   "days": 1,
+   "bestRank": 18,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": null,
+     "score": 9.43,
+     "contribution": 4.71
+    }
+   ],
+   "series": [
+    33.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
    ],
    "rank": 99,
    "prevRank": null

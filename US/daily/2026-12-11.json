@@ -715,10 +715,1381 @@
   },
   {
    "id": "wikipedia",
-   "status": "pending",
-   "message": "UTC 기준 하루가 끝난 뒤 집계돼요",
-   "updatedAt": "2026-12-12T02:27:35Z",
-   "items": []
+   "status": "ok",
+   "message": null,
+   "updatedAt": "2026-12-12T16:50:14Z",
+   "candidates": [
+    {
+     "key": "thegameawards2026",
+     "match": "thegameawards2026",
+     "keyword": "The Game Awards 2026",
+     "subtitle": null,
+     "metric": 403393,
+     "url": "https://en.wikipedia.org/wiki/The_Game_Awards_2026"
+    },
+    {
+     "key": "donmclean",
+     "match": "donmclean",
+     "keyword": "Don McLean",
+     "subtitle": null,
+     "metric": 393476,
+     "url": "https://en.wikipedia.org/wiki/Don_McLean"
+    },
+    {
+     "key": "gadieisenkot",
+     "match": "gadieisenkot",
+     "keyword": "Gadi Eisenkot",
+     "subtitle": null,
+     "metric": 371420,
+     "url": "https://en.wikipedia.org/wiki/Gadi_Eisenkot"
+    },
+    {
+     "key": "killingofjonbenétramsey",
+     "match": "killingofjonbenétramsey",
+     "keyword": "Killing of JonBenét Ramsey",
+     "subtitle": null,
+     "metric": 226294,
+     "url": "https://en.wikipedia.org/wiki/Killing_of_JonBen%C3%A9t_Ramsey"
+    },
+    {
+     "key": "benjaminnetanyahu",
+     "match": "benjaminnetanyahu",
+     "keyword": "Benjamin Netanyahu",
+     "subtitle": null,
+     "metric": 206154,
+     "url": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu"
+    },
+    {
+     "key": "punch~monkey",
+     "match": "punch",
+     "keyword": "Punch",
+     "subtitle": "monkey",
+     "metric": 164041,
+     "url": "https://en.wikipedia.org/wiki/Punch_(monkey)"
+    },
+    {
+     "key": "eamonnholmes",
+     "match": "eamonnholmes",
+     "keyword": "Eamonn Holmes",
+     "subtitle": null,
+     "metric": 160008,
+     "url": "https://en.wikipedia.org/wiki/Eamonn_Holmes"
+    },
+    {
+     "key": "mannilperez",
+     "match": "mannilperez",
+     "keyword": "Manni L. Perez",
+     "subtitle": null,
+     "metric": 155217,
+     "url": "https://en.wikipedia.org/wiki/Manni_L._Perez"
+    },
+    {
+     "key": "deathsin2026",
+     "match": "deathsin2026",
+     "keyword": "Deaths in 2026",
+     "subtitle": null,
+     "metric": 149513,
+     "url": "https://en.wikipedia.org/wiki/Deaths_in_2026"
+    },
+    {
+     "key": "jakedickert",
+     "match": "jakedickert",
+     "keyword": "Jake Dickert",
+     "subtitle": null,
+     "metric": 129110,
+     "url": "https://en.wikipedia.org/wiki/Jake_Dickert"
+    },
+    {
+     "key": "killingofjackyjiecailiang",
+     "match": "killingofjackyjiecailiang",
+     "keyword": "Killing of Jacky Jie Cai Liang",
+     "subtitle": null,
+     "metric": 125990,
+     "url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang"
+    },
+    {
+     "key": "avengersdoomsday",
+     "match": "avengersdoomsday",
+     "keyword": "Avengers: Doomsday",
+     "subtitle": null,
+     "metric": 116995,
+     "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
+    },
+    {
+     "key": "tysonfury",
+     "match": "tysonfury",
+     "keyword": "Tyson Fury",
+     "subtitle": null,
+     "metric": 113078,
+     "url": "https://en.wikipedia.org/wiki/Tyson_Fury"
+    },
+    {
+     "key": "anthonyjoshua",
+     "match": "anthonyjoshua",
+     "keyword": "Anthony Joshua",
+     "subtitle": null,
+     "metric": 109759,
+     "url": "https://en.wikipedia.org/wiki/Anthony_Joshua"
+    },
+    {
+     "key": "ramayana~2026film",
+     "match": "ramayana",
+     "keyword": "Ramayana",
+     "subtitle": "2026 film",
+     "metric": 108871,
+     "url": "https://en.wikipedia.org/wiki/Ramayana_(2026_film)"
+    },
+    {
+     "key": "grandtheftautovi",
+     "match": "grandtheftautovi",
+     "keyword": "Grand Theft Auto VI",
+     "subtitle": null,
+     "metric": 107073,
+     "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI"
+    },
+    {
+     "key": "thegameawards",
+     "match": "thegameawards",
+     "keyword": "The Game Awards",
+     "subtitle": null,
+     "metric": 89739,
+     "url": "https://en.wikipedia.org/wiki/The_Game_Awards"
+    },
+    {
+     "key": "jeffbezos",
+     "match": "jeffbezos",
+     "keyword": "Jeff Bezos",
+     "subtitle": null,
+     "metric": 84113,
+     "url": "https://en.wikipedia.org/wiki/Jeff_Bezos"
+    },
+    {
+     "key": "kelseygrammer",
+     "match": "kelseygrammer",
+     "keyword": "Kelsey Grammer",
+     "subtitle": null,
+     "metric": 83558,
+     "url": "https://en.wikipedia.org/wiki/Kelsey_Grammer"
+    },
+    {
+     "key": "dylanrourke",
+     "match": "dylanrourke",
+     "keyword": "Dylan Rourke",
+     "subtitle": null,
+     "metric": 80749,
+     "url": "https://en.wikipedia.org/wiki/Dylan_Rourke"
+    },
+    {
+     "key": "eetha",
+     "match": "eetha",
+     "keyword": "Eetha",
+     "subtitle": null,
+     "metric": 80271,
+     "url": "https://en.wikipedia.org/wiki/Eetha"
+    },
+    {
+     "key": "americanpie~song",
+     "match": "americanpie",
+     "keyword": "American Pie",
+     "subtitle": "song",
+     "metric": 79558,
+     "url": "https://en.wikipedia.org/wiki/American_Pie_(song)"
+    },
+    {
+     "key": "anseladams",
+     "match": "anseladams",
+     "keyword": "Ansel Adams",
+     "subtitle": null,
+     "metric": 76483,
+     "url": "https://en.wikipedia.org/wiki/Ansel_Adams"
+    },
+    {
+     "key": "zairewade",
+     "match": "zairewade",
+     "keyword": "Zaire Wade",
+     "subtitle": null,
+     "metric": 76133,
+     "url": "https://en.wikipedia.org/wiki/Zaire_Wade"
+    },
+    {
+     "key": "patsyramsey",
+     "match": "patsyramsey",
+     "keyword": "Patsy Ramsey",
+     "subtitle": null,
+     "metric": 72214,
+     "url": "https://en.wikipedia.org/wiki/Patsy_Ramsey"
+    },
+    {
+     "key": "yashar~politicalparty",
+     "match": "yashar",
+     "keyword": "Yashar",
+     "subtitle": "political party",
+     "metric": 69597,
+     "url": "https://en.wikipedia.org/wiki/Yashar_(political_party)"
+    },
+    {
+     "key": "listofhighestgrossingindianfilms",
+     "match": "listofhighestgrossingindianfilms",
+     "keyword": "List of highest-grossing Indian films",
+     "subtitle": null,
+     "metric": 68938,
+     "url": "https://en.wikipedia.org/wiki/List_of_highest-grossing_Indian_films"
+    },
+    {
+     "key": "johnbennettramsey",
+     "match": "johnbennettramsey",
+     "keyword": "John Bennett Ramsey",
+     "subtitle": null,
+     "metric": 65056,
+     "url": "https://en.wikipedia.org/wiki/John_Bennett_Ramsey"
+    },
+    {
+     "key": "nickyhilton",
+     "match": "nickyhilton",
+     "keyword": "Nicky Hilton",
+     "subtitle": null,
+     "metric": 64395,
+     "url": "https://en.wikipedia.org/wiki/Nicky_Hilton"
+    },
+    {
+     "key": "javokhirsindarov",
+     "match": "javokhirsindarov",
+     "keyword": "Javokhir Sindarov",
+     "subtitle": null,
+     "metric": 63969,
+     "url": "https://en.wikipedia.org/wiki/Javokhir_Sindarov"
+    },
+    {
+     "key": "dwyanewade",
+     "match": "dwyanewade",
+     "keyword": "Dwyane Wade",
+     "subtitle": null,
+     "metric": 63588,
+     "url": "https://en.wikipedia.org/wiki/Dwyane_Wade"
+    },
+    {
+     "key": "dunepartthree",
+     "match": "dunepartthree",
+     "keyword": "Dune: Part Three",
+     "subtitle": null,
+     "metric": 60564,
+     "url": "https://en.wikipedia.org/wiki/Dune:_Part_Three"
+    },
+    {
+     "key": "darioamodei",
+     "match": "darioamodei",
+     "keyword": "Dario Amodei",
+     "subtitle": null,
+     "metric": 59406,
+     "url": "https://en.wikipedia.org/wiki/Dario_Amodei"
+    },
+    {
+     "key": "2026bwfworldtourfinals",
+     "match": "2026bwfworldtourfinals",
+     "keyword": "2026 BWF World Tour Finals",
+     "subtitle": null,
+     "metric": 59141,
+     "url": "https://en.wikipedia.org/wiki/2026_BWF_World_Tour_Finals"
+    },
+    {
+     "key": "tommydevito~americanfootball",
+     "match": "tommydevito",
+     "keyword": "Tommy DeVito",
+     "subtitle": "American football",
+     "metric": 57095,
+     "url": "https://en.wikipedia.org/wiki/Tommy_DeVito_(American_football)"
+    },
+    {
+     "key": "primeministerofisrael",
+     "match": "primeministerofisrael",
+     "keyword": "Prime Minister of Israel",
+     "subtitle": null,
+     "metric": 56826,
+     "url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Israel"
+    },
+    {
+     "key": "timepersonoftheyear",
+     "match": "timepersonoftheyear",
+     "keyword": "Time Person of the Year",
+     "subtitle": null,
+     "metric": 56461,
+     "url": "https://en.wikipedia.org/wiki/Time_Person_of_the_Year"
+    },
+    {
+     "key": "werwulf",
+     "match": "werwulf",
+     "keyword": "Werwulf",
+     "subtitle": null,
+     "metric": 56156,
+     "url": "https://en.wikipedia.org/wiki/Werwulf"
+    },
+    {
+     "key": "2027fifawomensworldcup",
+     "match": "2027fifawomensworldcup",
+     "keyword": "2027 FIFA Women's World Cup",
+     "subtitle": null,
+     "metric": 55116,
+     "url": "https://en.wikipedia.org/wiki/2027_FIFA_Women%27s_World_Cup"
+    },
+    {
+     "key": "bigwalk",
+     "match": "bigwalk",
+     "keyword": "Big Walk",
+     "subtitle": null,
+     "metric": 53700,
+     "url": "https://en.wikipedia.org/wiki/Big_Walk"
+    },
+    {
+     "key": "maatrubhumimaywarrestinpeace",
+     "match": "maatrubhumimaywarrestinpeace",
+     "keyword": "Maatrubhumi: May War Rest in Peace",
+     "subtitle": null,
+     "metric": 53444,
+     "url": "https://en.wikipedia.org/wiki/Maatrubhumi:_May_War_Rest_in_Peace"
+    },
+    {
+     "key": "2026israelilegislativeelection",
+     "match": "2026israelilegislativeelection",
+     "keyword": "2026 Israeli legislative election",
+     "subtitle": null,
+     "metric": 53097,
+     "url": "https://en.wikipedia.org/wiki/2026_Israeli_legislative_election"
+    },
+    {
+     "key": "navipillay",
+     "match": "navipillay",
+     "keyword": "Navi Pillay",
+     "subtitle": null,
+     "metric": 51897,
+     "url": "https://en.wikipedia.org/wiki/Navi_Pillay"
+    },
+    {
+     "key": "thesimpsonshitrun",
+     "match": "thesimpsonshitrun",
+     "keyword": "The Simpsons: Hit & Run",
+     "subtitle": null,
+     "metric": 50358,
+     "url": "https://en.wikipedia.org/wiki/The_Simpsons:_Hit_%26_Run"
+    },
+    {
+     "key": "bioshock",
+     "match": "bioshock",
+     "keyword": "BioShock",
+     "subtitle": null,
+     "metric": 49979,
+     "url": "https://en.wikipedia.org/wiki/BioShock"
+    },
+    {
+     "key": "thegameawardforgameoftheyear",
+     "match": "thegameawardforgameoftheyear",
+     "keyword": "The Game Award for Game of the Year",
+     "subtitle": null,
+     "metric": 49933,
+     "url": "https://en.wikipedia.org/wiki/The_Game_Award_for_Game_of_the_Year"
+    },
+    {
+     "key": "israel",
+     "match": "israel",
+     "keyword": "Israel",
+     "subtitle": null,
+     "metric": 49122,
+     "url": "https://en.wikipedia.org/wiki/Israel"
+    },
+    {
+     "key": "wrestlepalooza~2026",
+     "match": "wrestlepalooza",
+     "keyword": "Wrestlepalooza",
+     "subtitle": "2026",
+     "metric": 48033,
+     "url": "https://en.wikipedia.org/wiki/Wrestlepalooza_(2026)"
+    },
+    {
+     "key": "jamesrothschild",
+     "match": "jamesrothschild",
+     "keyword": "James Rothschild",
+     "subtitle": null,
+     "metric": 47856,
+     "url": "https://en.wikipedia.org/wiki/James_Rothschild"
+    },
+    {
+     "key": "biggbosshinditvseriesseason20",
+     "match": "biggbosshinditvseriesseason20",
+     "keyword": "Bigg Boss (Hindi TV series) season 20",
+     "subtitle": null,
+     "metric": 45997,
+     "url": "https://en.wikipedia.org/wiki/Bigg_Boss_(Hindi_TV_series)_season_20"
+    },
+    {
+     "key": "elizabethholmes",
+     "match": "elizabethholmes",
+     "keyword": "Elizabeth Holmes",
+     "subtitle": null,
+     "metric": 45559,
+     "url": "https://en.wikipedia.org/wiki/Elizabeth_Holmes"
+    },
+    {
+     "key": "annasarchive",
+     "match": "annasarchive",
+     "keyword": "Anna's Archive",
+     "subtitle": null,
+     "metric": 45239,
+     "url": "https://en.wikipedia.org/wiki/Anna%27s_Archive"
+    },
+    {
+     "key": "oleksandrusyk",
+     "match": "oleksandrusyk",
+     "keyword": "Oleksandr Usyk",
+     "subtitle": null,
+     "metric": 44190,
+     "url": "https://en.wikipedia.org/wiki/Oleksandr_Usyk"
+    },
+    {
+     "key": "priscillachan",
+     "match": "priscillachan",
+     "keyword": "Priscilla Chan",
+     "subtitle": null,
+     "metric": 44093,
+     "url": "https://en.wikipedia.org/wiki/Priscilla_Chan"
+    },
+    {
+     "key": "oliviadean",
+     "match": "oliviadean",
+     "keyword": "Olivia Dean",
+     "subtitle": null,
+     "metric": 43624,
+     "url": "https://en.wikipedia.org/wiki/Olivia_Dean"
+    },
+    {
+     "key": "camerondiaz",
+     "match": "camerondiaz",
+     "keyword": "Cameron Diaz",
+     "subtitle": null,
+     "metric": 43266,
+     "url": "https://en.wikipedia.org/wiki/Cameron_Diaz"
+    },
+    {
+     "key": "2027pdcworlddartschampionship",
+     "match": "2027pdcworlddartschampionship",
+     "keyword": "2027 PDC World Darts Championship",
+     "subtitle": null,
+     "metric": 42922,
+     "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
+    },
+    {
+     "key": "thegameawards2025",
+     "match": "thegameawards2025",
+     "keyword": "The Game Awards 2025",
+     "subtitle": null,
+     "metric": 41952,
+     "url": "https://en.wikipedia.org/wiki/The_Game_Awards_2025"
+    },
+    {
+     "key": "sarahchihaya",
+     "match": "sarahchihaya",
+     "keyword": "Sarah Chihaya",
+     "subtitle": null,
+     "metric": 41941,
+     "url": "https://en.wikipedia.org/wiki/Sarah_Chihaya"
+    },
+    {
+     "key": "thirtyeighthgovernmentofisrael",
+     "match": "thirtyeighthgovernmentofisrael",
+     "keyword": "Thirty-eighth government of Israel",
+     "subtitle": null,
+     "metric": 41876,
+     "url": "https://en.wikipedia.org/wiki/Thirty-eighth_government_of_Israel"
+    },
+    {
+     "key": "meredithbaxter",
+     "match": "meredithbaxter",
+     "keyword": "Meredith Baxter",
+     "subtitle": null,
+     "metric": 41870,
+     "url": "https://en.wikipedia.org/wiki/Meredith_Baxter"
+    },
+    {
+     "key": "markzuckerberg",
+     "match": "markzuckerberg",
+     "keyword": "Mark Zuckerberg",
+     "subtitle": null,
+     "metric": 40543,
+     "url": "https://en.wikipedia.org/wiki/Mark_Zuckerberg"
+    },
+    {
+     "key": "harrymckirdy",
+     "match": "harrymckirdy",
+     "keyword": "Harry McKirdy",
+     "subtitle": null,
+     "metric": 40170,
+     "url": "https://en.wikipedia.org/wiki/Harry_McKirdy"
+    },
+    {
+     "key": "michaelmcdonald~musician",
+     "match": "michaelmcdonald",
+     "keyword": "Michael McDonald",
+     "subtitle": "musician",
+     "metric": 39935,
+     "url": "https://en.wikipedia.org/wiki/Michael_McDonald_(musician)"
+    },
+    {
+     "key": "youcanseeeverything",
+     "match": "youcanseeeverything",
+     "keyword": "You Can See Everything",
+     "subtitle": null,
+     "metric": 39244,
+     "url": "https://en.wikipedia.org/wiki/You_Can_See_Everything"
+    },
+    {
+     "key": "listofmarvelcinematicuniversefilms",
+     "match": "listofmarvelcinematicuniversefilms",
+     "keyword": "List of Marvel Cinematic Universe films",
+     "subtitle": null,
+     "metric": 39218,
+     "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_films"
+    },
+    {
+     "key": "knesset",
+     "match": "knesset",
+     "keyword": "Knesset",
+     "subtitle": null,
+     "metric": 39098,
+     "url": "https://en.wikipedia.org/wiki/Knesset"
+    },
+    {
+     "key": "bioshock~series",
+     "match": "bioshock",
+     "keyword": "BioShock",
+     "subtitle": "series",
+     "metric": 38624,
+     "url": "https://en.wikipedia.org/wiki/BioShock_(series)"
+    },
+    {
+     "key": "goldiehawn",
+     "match": "goldiehawn",
+     "keyword": "Goldie Hawn",
+     "subtitle": null,
+     "metric": 38543,
+     "url": "https://en.wikipedia.org/wiki/Goldie_Hawn"
+    },
+    {
+     "key": "alexandriaocasiocortez",
+     "match": "alexandriaocasiocortez",
+     "keyword": "Alexandria Ocasio-Cortez",
+     "subtitle": null,
+     "metric": 38250,
+     "url": "https://en.wikipedia.org/wiki/Alexandria_Ocasio-Cortez"
+    },
+    {
+     "key": "hunterschafer",
+     "match": "hunterschafer",
+     "keyword": "Hunter Schafer",
+     "subtitle": null,
+     "metric": 37684,
+     "url": "https://en.wikipedia.org/wiki/Hunter_Schafer"
+    },
+    {
+     "key": "xxxx",
+     "match": "xxxx",
+     "keyword": "XXXX",
+     "subtitle": null,
+     "metric": 37461,
+     "url": "https://en.wikipedia.org/wiki/XXXX"
+    },
+    {
+     "key": "emmacorrin",
+     "match": "emmacorrin",
+     "keyword": "Emma Corrin",
+     "subtitle": null,
+     "metric": 37061,
+     "url": "https://en.wikipedia.org/wiki/Emma_Corrin"
+    },
+    {
+     "key": "geoffkeighley",
+     "match": "geoffkeighley",
+     "keyword": "Geoff Keighley",
+     "subtitle": null,
+     "metric": 36711,
+     "url": "https://en.wikipedia.org/wiki/Geoff_Keighley"
+    },
+    {
+     "key": "ethelcaterham",
+     "match": "ethelcaterham",
+     "keyword": "Ethel Caterham",
+     "subtitle": null,
+     "metric": 36655,
+     "url": "https://en.wikipedia.org/wiki/Ethel_Caterham"
+    },
+    {
+     "key": "thewitcheriv",
+     "match": "thewitcheriv",
+     "keyword": "The Witcher IV",
+     "subtitle": null,
+     "metric": 35770,
+     "url": "https://en.wikipedia.org/wiki/The_Witcher_IV"
+    },
+    {
+     "key": "justintimberlake",
+     "match": "justintimberlake",
+     "keyword": "Justin Timberlake",
+     "subtitle": null,
+     "metric": 35136,
+     "url": "https://en.wikipedia.org/wiki/Justin_Timberlake"
+    },
+    {
+     "key": "youtube",
+     "match": "youtube",
+     "keyword": "YouTube",
+     "subtitle": null,
+     "metric": 34572,
+     "url": "https://en.wikipedia.org/wiki/YouTube"
+    },
+    {
+     "key": "chatgpt",
+     "match": "chatgpt",
+     "keyword": "ChatGPT",
+     "subtitle": null,
+     "metric": 33829,
+     "url": "https://en.wikipedia.org/wiki/ChatGPT"
+    },
+    {
+     "key": "ruthlangsford",
+     "match": "ruthlangsford",
+     "keyword": "Ruth Langsford",
+     "subtitle": null,
+     "metric": 33585,
+     "url": "https://en.wikipedia.org/wiki/Ruth_Langsford"
+    },
+    {
+     "key": "mfdoom",
+     "match": "mfdoom",
+     "keyword": "MF Doom",
+     "subtitle": null,
+     "metric": 33524,
+     "url": "https://en.wikipedia.org/wiki/MF_Doom"
+    },
+    {
+     "key": "ibrahimalikhan~actor",
+     "match": "ibrahimalikhan",
+     "keyword": "Ibrahim Ali Khan",
+     "subtitle": "actor",
+     "metric": 33360,
+     "url": "https://en.wikipedia.org/wiki/Ibrahim_Ali_Khan_(actor)"
+    },
+    {
+     "key": "themurderofjonbenétramsey",
+     "match": "themurderofjonbenétramsey",
+     "keyword": "The Murder of JonBenét Ramsey",
+     "subtitle": null,
+     "metric": 33324,
+     "url": "https://en.wikipedia.org/wiki/The_Murder_of_JonBen%C3%A9t_Ramsey"
+    },
+    {
+     "key": "percyjacksonandtheolympians~tvseries",
+     "match": "percyjacksonandtheolympians",
+     "keyword": "Percy Jackson and the Olympians",
+     "subtitle": "TV series",
+     "metric": 33176,
+     "url": "https://en.wikipedia.org/wiki/Percy_Jackson_and_the_Olympians_(TV_series)"
+    },
+    {
+     "key": "kirkcousins",
+     "match": "kirkcousins",
+     "keyword": "Kirk Cousins",
+     "subtitle": null,
+     "metric": 33164,
+     "url": "https://en.wikipedia.org/wiki/Kirk_Cousins"
+    },
+    {
+     "key": "thebody~tvseries",
+     "match": "thebody",
+     "keyword": "The Body",
+     "subtitle": "TV series",
+     "metric": 33060,
+     "url": "https://en.wikipedia.org/wiki/The_Body_(TV_series)"
+    },
+    {
+     "key": "worldchesschampionship2026",
+     "match": "worldchesschampionship2026",
+     "keyword": "World Chess Championship 2026",
+     "subtitle": null,
+     "metric": 32204,
+     "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_2026"
+    },
+    {
+     "key": "frankmiller",
+     "match": "frankmiller",
+     "keyword": "Frank Miller",
+     "subtitle": null,
+     "metric": 32071,
+     "url": "https://en.wikipedia.org/wiki/Frank_Miller"
+    },
+    {
+     "key": "ujjwalnikam",
+     "match": "ujjwalnikam",
+     "keyword": "Ujjwal Nikam",
+     "subtitle": null,
+     "metric": 32063,
+     "url": "https://en.wikipedia.org/wiki/Ujjwal_Nikam"
+    },
+    {
+     "key": "listofprimeministersofisrael",
+     "match": "listofprimeministersofisrael",
+     "keyword": "List of prime ministers of Israel",
+     "subtitle": null,
+     "metric": 31856,
+     "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Israel"
+    },
+    {
+     "key": "melbrooks",
+     "match": "melbrooks",
+     "keyword": "Mel Brooks",
+     "subtitle": null,
+     "metric": 31851,
+     "url": "https://en.wikipedia.org/wiki/Mel_Brooks"
+    },
+    {
+     "key": "orbitals~videogame",
+     "match": "orbitals",
+     "keyword": "Orbitals",
+     "subtitle": "video game",
+     "metric": 31755,
+     "url": "https://en.wikipedia.org/wiki/Orbitals_(video_game)"
+    },
+    {
+     "key": "scene~2026film",
+     "match": "scene",
+     "keyword": "Scene",
+     "subtitle": "2026 film",
+     "metric": 31724,
+     "url": "https://en.wikipedia.org/wiki/Scene_(2026_film)"
+    },
+    {
+     "key": "deontaywilder",
+     "match": "deontaywilder",
+     "keyword": "Deontay Wilder",
+     "subtitle": null,
+     "metric": 31604,
+     "url": "https://en.wikipedia.org/wiki/Deontay_Wilder"
+    },
+    {
+     "key": "johndoe~film",
+     "match": "johndoe",
+     "keyword": "John Doe",
+     "subtitle": "film",
+     "metric": 31517,
+     "url": "https://en.wikipedia.org/wiki/John_Doe_(film)"
+    },
+    {
+     "key": "wikipedia",
+     "match": "wikipedia",
+     "keyword": "Wikipedia",
+     "subtitle": null,
+     "metric": 31403,
+     "url": "https://en.wikipedia.org/wiki/Wikipedia"
+    },
+    {
+     "key": "unitedstates",
+     "match": "unitedstates",
+     "keyword": "United States",
+     "subtitle": null,
+     "metric": 31137,
+     "url": "https://en.wikipedia.org/wiki/United_States"
+    },
+    {
+     "key": "xxx~filmseries",
+     "match": "xxx",
+     "keyword": "XXX",
+     "subtitle": "film series",
+     "metric": 31106,
+     "url": "https://en.wikipedia.org/wiki/XXX_(film_series)"
+    },
+    {
+     "key": "mckennagrace",
+     "match": "mckennagrace",
+     "keyword": "Mckenna Grace",
+     "subtitle": null,
+     "metric": 30927,
+     "url": "https://en.wikipedia.org/wiki/Mckenna_Grace"
+    },
+    {
+     "key": "thehungergamessunriseonthereaping",
+     "match": "thehungergamessunriseonthereaping",
+     "keyword": "The Hunger Games: Sunrise on the Reaping",
+     "subtitle": null,
+     "metric": 30618,
+     "url": "https://en.wikipedia.org/wiki/The_Hunger_Games:_Sunrise_on_the_Reaping"
+    }
+   ],
+   "items": [
+    {
+     "key": "thegameawards2026",
+     "match": "thegameawards2026",
+     "keyword": "The Game Awards 2026",
+     "subtitle": null,
+     "metric": 403393,
+     "url": "https://en.wikipedia.org/wiki/The_Game_Awards_2026",
+     "metricText": "조회 403,393회",
+     "rank": 1,
+     "score": 100.0
+    },
+    {
+     "key": "donmclean",
+     "match": "donmclean",
+     "keyword": "Don McLean",
+     "subtitle": null,
+     "metric": 393476,
+     "url": "https://en.wikipedia.org/wiki/Don_McLean",
+     "metricText": "조회 393,476회",
+     "rank": 2,
+     "score": 98.0
+    },
+    {
+     "key": "gadieisenkot",
+     "match": "gadieisenkot",
+     "keyword": "Gadi Eisenkot",
+     "subtitle": null,
+     "metric": 371420,
+     "url": "https://en.wikipedia.org/wiki/Gadi_Eisenkot",
+     "metricText": "조회 371,420회",
+     "rank": 3,
+     "score": 96.0
+    },
+    {
+     "key": "killingofjonbenétramsey",
+     "match": "killingofjonbenétramsey",
+     "keyword": "Killing of JonBenét Ramsey",
+     "subtitle": null,
+     "metric": 226294,
+     "url": "https://en.wikipedia.org/wiki/Killing_of_JonBen%C3%A9t_Ramsey",
+     "metricText": "조회 226,294회",
+     "rank": 4,
+     "score": 94.0
+    },
+    {
+     "key": "benjaminnetanyahu",
+     "match": "benjaminnetanyahu",
+     "keyword": "Benjamin Netanyahu",
+     "subtitle": null,
+     "metric": 206154,
+     "url": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu",
+     "metricText": "조회 206,154회",
+     "rank": 5,
+     "score": 92.0
+    },
+    {
+     "key": "punch~monkey",
+     "match": "punch",
+     "keyword": "Punch",
+     "subtitle": "monkey",
+     "metric": 164041,
+     "url": "https://en.wikipedia.org/wiki/Punch_(monkey)",
+     "metricText": "조회 164,041회",
+     "rank": 6,
+     "score": 90.0
+    },
+    {
+     "key": "eamonnholmes",
+     "match": "eamonnholmes",
+     "keyword": "Eamonn Holmes",
+     "subtitle": null,
+     "metric": 160008,
+     "url": "https://en.wikipedia.org/wiki/Eamonn_Holmes",
+     "metricText": "조회 160,008회",
+     "rank": 7,
+     "score": 88.0
+    },
+    {
+     "key": "mannilperez",
+     "match": "mannilperez",
+     "keyword": "Manni L. Perez",
+     "subtitle": null,
+     "metric": 155217,
+     "url": "https://en.wikipedia.org/wiki/Manni_L._Perez",
+     "metricText": "조회 155,217회",
+     "rank": 8,
+     "score": 86.0
+    },
+    {
+     "key": "jakedickert",
+     "match": "jakedickert",
+     "keyword": "Jake Dickert",
+     "subtitle": null,
+     "metric": 129110,
+     "url": "https://en.wikipedia.org/wiki/Jake_Dickert",
+     "metricText": "조회 129,110회",
+     "rank": 9,
+     "score": 84.0
+    },
+    {
+     "key": "killingofjackyjiecailiang",
+     "match": "killingofjackyjiecailiang",
+     "keyword": "Killing of Jacky Jie Cai Liang",
+     "subtitle": null,
+     "metric": 125990,
+     "url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang",
+     "metricText": "조회 125,990회",
+     "rank": 10,
+     "score": 82.0
+    },
+    {
+     "key": "tysonfury",
+     "match": "tysonfury",
+     "keyword": "Tyson Fury",
+     "subtitle": null,
+     "metric": 113078,
+     "url": "https://en.wikipedia.org/wiki/Tyson_Fury",
+     "metricText": "조회 113,078회",
+     "rank": 11,
+     "score": 80.0
+    },
+    {
+     "key": "anthonyjoshua",
+     "match": "anthonyjoshua",
+     "keyword": "Anthony Joshua",
+     "subtitle": null,
+     "metric": 109759,
+     "url": "https://en.wikipedia.org/wiki/Anthony_Joshua",
+     "metricText": "조회 109,759회",
+     "rank": 12,
+     "score": 78.0
+    },
+    {
+     "key": "ramayana~2026film",
+     "match": "ramayana",
+     "keyword": "Ramayana",
+     "subtitle": "2026 film",
+     "metric": 108871,
+     "url": "https://en.wikipedia.org/wiki/Ramayana_(2026_film)",
+     "metricText": "조회 108,871회",
+     "rank": 13,
+     "score": 76.0
+    },
+    {
+     "key": "thegameawards",
+     "match": "thegameawards",
+     "keyword": "The Game Awards",
+     "subtitle": null,
+     "metric": 89739,
+     "url": "https://en.wikipedia.org/wiki/The_Game_Awards",
+     "metricText": "조회 89,739회",
+     "rank": 14,
+     "score": 74.0
+    },
+    {
+     "key": "kelseygrammer",
+     "match": "kelseygrammer",
+     "keyword": "Kelsey Grammer",
+     "subtitle": null,
+     "metric": 83558,
+     "url": "https://en.wikipedia.org/wiki/Kelsey_Grammer",
+     "metricText": "조회 83,558회",
+     "rank": 15,
+     "score": 72.0
+    },
+    {
+     "key": "dylanrourke",
+     "match": "dylanrourke",
+     "keyword": "Dylan Rourke",
+     "subtitle": null,
+     "metric": 80749,
+     "url": "https://en.wikipedia.org/wiki/Dylan_Rourke",
+     "metricText": "조회 80,749회",
+     "rank": 16,
+     "score": 70.0
+    },
+    {
+     "key": "eetha",
+     "match": "eetha",
+     "keyword": "Eetha",
+     "subtitle": null,
+     "metric": 80271,
+     "url": "https://en.wikipedia.org/wiki/Eetha",
+     "metricText": "조회 80,271회",
+     "rank": 17,
+     "score": 68.0
+    },
+    {
+     "key": "americanpie~song",
+     "match": "americanpie",
+     "keyword": "American Pie",
+     "subtitle": "song",
+     "metric": 79558,
+     "url": "https://en.wikipedia.org/wiki/American_Pie_(song)",
+     "metricText": "조회 79,558회",
+     "rank": 18,
+     "score": 66.0
+    },
+    {
+     "key": "zairewade",
+     "match": "zairewade",
+     "keyword": "Zaire Wade",
+     "subtitle": null,
+     "metric": 76133,
+     "url": "https://en.wikipedia.org/wiki/Zaire_Wade",
+     "metricText": "조회 76,133회",
+     "rank": 19,
+     "score": 64.0
+    },
+    {
+     "key": "patsyramsey",
+     "match": "patsyramsey",
+     "keyword": "Patsy Ramsey",
+     "subtitle": null,
+     "metric": 72214,
+     "url": "https://en.wikipedia.org/wiki/Patsy_Ramsey",
+     "metricText": "조회 72,214회",
+     "rank": 20,
+     "score": 62.0
+    },
+    {
+     "key": "yashar~politicalparty",
+     "match": "yashar",
+     "keyword": "Yashar",
+     "subtitle": "political party",
+     "metric": 69597,
+     "url": "https://en.wikipedia.org/wiki/Yashar_(political_party)",
+     "metricText": "조회 69,597회",
+     "rank": 21,
+     "score": 60.0
+    },
+    {
+     "key": "johnbennettramsey",
+     "match": "johnbennettramsey",
+     "keyword": "John Bennett Ramsey",
+     "subtitle": null,
+     "metric": 65056,
+     "url": "https://en.wikipedia.org/wiki/John_Bennett_Ramsey",
+     "metricText": "조회 65,056회",
+     "rank": 22,
+     "score": 58.0
+    },
+    {
+     "key": "nickyhilton",
+     "match": "nickyhilton",
+     "keyword": "Nicky Hilton",
+     "subtitle": null,
+     "metric": 64395,
+     "url": "https://en.wikipedia.org/wiki/Nicky_Hilton",
+     "metricText": "조회 64,395회",
+     "rank": 23,
+     "score": 56.0
+    },
+    {
+     "key": "javokhirsindarov",
+     "match": "javokhirsindarov",
+     "keyword": "Javokhir Sindarov",
+     "subtitle": null,
+     "metric": 63969,
+     "url": "https://en.wikipedia.org/wiki/Javokhir_Sindarov",
+     "metricText": "조회 63,969회",
+     "rank": 24,
+     "score": 54.0
+    },
+    {
+     "key": "dwyanewade",
+     "match": "dwyanewade",
+     "keyword": "Dwyane Wade",
+     "subtitle": null,
+     "metric": 63588,
+     "url": "https://en.wikipedia.org/wiki/Dwyane_Wade",
+     "metricText": "조회 63,588회",
+     "rank": 25,
+     "score": 52.0
+    },
+    {
+     "key": "dunepartthree",
+     "match": "dunepartthree",
+     "keyword": "Dune: Part Three",
+     "subtitle": null,
+     "metric": 60564,
+     "url": "https://en.wikipedia.org/wiki/Dune:_Part_Three",
+     "metricText": "조회 60,564회",
+     "rank": 26,
+     "score": 50.0
+    },
+    {
+     "key": "darioamodei",
+     "match": "darioamodei",
+     "keyword": "Dario Amodei",
+     "subtitle": null,
+     "metric": 59406,
+     "url": "https://en.wikipedia.org/wiki/Dario_Amodei",
+     "metricText": "조회 59,406회",
+     "rank": 27,
+     "score": 48.0
+    },
+    {
+     "key": "2026bwfworldtourfinals",
+     "match": "2026bwfworldtourfinals",
+     "keyword": "2026 BWF World Tour Finals",
+     "subtitle": null,
+     "metric": 59141,
+     "url": "https://en.wikipedia.org/wiki/2026_BWF_World_Tour_Finals",
+     "metricText": "조회 59,141회",
+     "rank": 28,
+     "score": 46.0
+    },
+    {
+     "key": "tommydevito~americanfootball",
+     "match": "tommydevito",
+     "keyword": "Tommy DeVito",
+     "subtitle": "American football",
+     "metric": 57095,
+     "url": "https://en.wikipedia.org/wiki/Tommy_DeVito_(American_football)",
+     "metricText": "조회 57,095회",
+     "rank": 29,
+     "score": 44.0
+    },
+    {
+     "key": "primeministerofisrael",
+     "match": "primeministerofisrael",
+     "keyword": "Prime Minister of Israel",
+     "subtitle": null,
+     "metric": 56826,
+     "url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Israel",
+     "metricText": "조회 56,826회",
+     "rank": 30,
+     "score": 42.0
+    },
+    {
+     "key": "timepersonoftheyear",
+     "match": "timepersonoftheyear",
+     "keyword": "Time Person of the Year",
+     "subtitle": null,
+     "metric": 56461,
+     "url": "https://en.wikipedia.org/wiki/Time_Person_of_the_Year",
+     "metricText": "조회 56,461회",
+     "rank": 31,
+     "score": 40.0
+    },
+    {
+     "key": "werwulf",
+     "match": "werwulf",
+     "keyword": "Werwulf",
+     "subtitle": null,
+     "metric": 56156,
+     "url": "https://en.wikipedia.org/wiki/Werwulf",
+     "metricText": "조회 56,156회",
+     "rank": 32,
+     "score": 38.0
+    },
+    {
+     "key": "2027fifawomensworldcup",
+     "match": "2027fifawomensworldcup",
+     "keyword": "2027 FIFA Women's World Cup",
+     "subtitle": null,
+     "metric": 55116,
+     "url": "https://en.wikipedia.org/wiki/2027_FIFA_Women%27s_World_Cup",
+     "metricText": "조회 55,116회",
+     "rank": 33,
+     "score": 36.0
+    },
+    {
+     "key": "bigwalk",
+     "match": "bigwalk",
+     "keyword": "Big Walk",
+     "subtitle": null,
+     "metric": 53700,
+     "url": "https://en.wikipedia.org/wiki/Big_Walk",
+     "metricText": "조회 53,700회",
+     "rank": 34,
+     "score": 34.0
+    },
+    {
+     "key": "maatrubhumimaywarrestinpeace",
+     "match": "maatrubhumimaywarrestinpeace",
+     "keyword": "Maatrubhumi: May War Rest in Peace",
+     "subtitle": null,
+     "metric": 53444,
+     "url": "https://en.wikipedia.org/wiki/Maatrubhumi:_May_War_Rest_in_Peace",
+     "metricText": "조회 53,444회",
+     "rank": 35,
+     "score": 32.0
+    },
+    {
+     "key": "2026israelilegislativeelection",
+     "match": "2026israelilegislativeelection",
+     "keyword": "2026 Israeli legislative election",
+     "subtitle": null,
+     "metric": 53097,
+     "url": "https://en.wikipedia.org/wiki/2026_Israeli_legislative_election",
+     "metricText": "조회 53,097회",
+     "rank": 36,
+     "score": 30.0
+    },
+    {
+     "key": "navipillay",
+     "match": "navipillay",
+     "keyword": "Navi Pillay",
+     "subtitle": null,
+     "metric": 51897,
+     "url": "https://en.wikipedia.org/wiki/Navi_Pillay",
+     "metricText": "조회 51,897회",
+     "rank": 37,
+     "score": 28.0
+    },
+    {
+     "key": "thesimpsonshitrun",
+     "match": "thesimpsonshitrun",
+     "keyword": "The Simpsons: Hit & Run",
+     "subtitle": null,
+     "metric": 50358,
+     "url": "https://en.wikipedia.org/wiki/The_Simpsons:_Hit_%26_Run",
+     "metricText": "조회 50,358회",
+     "rank": 38,
+     "score": 26.0
+    },
+    {
+     "key": "bioshock",
+     "match": "bioshock",
+     "keyword": "BioShock",
+     "subtitle": null,
+     "metric": 49979,
+     "url": "https://en.wikipedia.org/wiki/BioShock",
+     "metricText": "조회 49,979회",
+     "rank": 39,
+     "score": 24.0
+    },
+    {
+     "key": "thegameawardforgameoftheyear",
+     "match": "thegameawardforgameoftheyear",
+     "keyword": "The Game Award for Game of the Year",
+     "subtitle": null,
+     "metric": 49933,
+     "url": "https://en.wikipedia.org/wiki/The_Game_Award_for_Game_of_the_Year",
+     "metricText": "조회 49,933회",
+     "rank": 40,
+     "score": 22.0
+    },
+    {
+     "key": "israel",
+     "match": "israel",
+     "keyword": "Israel",
+     "subtitle": null,
+     "metric": 49122,
+     "url": "https://en.wikipedia.org/wiki/Israel",
+     "metricText": "조회 49,122회",
+     "rank": 41,
+     "score": 20.0
+    },
+    {
+     "key": "wrestlepalooza~2026",
+     "match": "wrestlepalooza",
+     "keyword": "Wrestlepalooza",
+     "subtitle": "2026",
+     "metric": 48033,
+     "url": "https://en.wikipedia.org/wiki/Wrestlepalooza_(2026)",
+     "metricText": "조회 48,033회",
+     "rank": 42,
+     "score": 18.0
+    },
+    {
+     "key": "jamesrothschild",
+     "match": "jamesrothschild",
+     "keyword": "James Rothschild",
+     "subtitle": null,
+     "metric": 47856,
+     "url": "https://en.wikipedia.org/wiki/James_Rothschild",
+     "metricText": "조회 47,856회",
+     "rank": 43,
+     "score": 16.0
+    },
+    {
+     "key": "biggbosshinditvseriesseason20",
+     "match": "biggbosshinditvseriesseason20",
+     "keyword": "Bigg Boss (Hindi TV series) season 20",
+     "subtitle": null,
+     "metric": 45997,
+     "url": "https://en.wikipedia.org/wiki/Bigg_Boss_(Hindi_TV_series)_season_20",
+     "metricText": "조회 45,997회",
+     "rank": 44,
+     "score": 14.0
+    },
+    {
+     "key": "oleksandrusyk",
+     "match": "oleksandrusyk",
+     "keyword": "Oleksandr Usyk",
+     "subtitle": null,
+     "metric": 44190,
+     "url": "https://en.wikipedia.org/wiki/Oleksandr_Usyk",
+     "metricText": "조회 44,190회",
+     "rank": 45,
+     "score": 12.0
+    },
+    {
+     "key": "priscillachan",
+     "match": "priscillachan",
+     "keyword": "Priscilla Chan",
+     "subtitle": null,
+     "metric": 44093,
+     "url": "https://en.wikipedia.org/wiki/Priscilla_Chan",
+     "metricText": "조회 44,093회",
+     "rank": 46,
+     "score": 10.0
+    },
+    {
+     "key": "oliviadean",
+     "match": "oliviadean",
+     "keyword": "Olivia Dean",
+     "subtitle": null,
+     "metric": 43624,
+     "url": "https://en.wikipedia.org/wiki/Olivia_Dean",
+     "metricText": "조회 43,624회",
+     "rank": 47,
+     "score": 8.0
+    },
+    {
+     "key": "camerondiaz",
+     "match": "camerondiaz",
+     "keyword": "Cameron Diaz",
+     "subtitle": null,
+     "metric": 43266,
+     "url": "https://en.wikipedia.org/wiki/Cameron_Diaz",
+     "metricText": "조회 43,266회",
+     "rank": 48,
+     "score": 6.0
+    },
+    {
+     "key": "2027pdcworlddartschampionship",
+     "match": "2027pdcworlddartschampionship",
+     "keyword": "2027 PDC World Darts Championship",
+     "subtitle": null,
+     "metric": 42922,
+     "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
+     "metricText": "조회 42,922회",
+     "rank": 49,
+     "score": 4.0
+    },
+    {
+     "key": "thegameawards2025",
+     "match": "thegameawards2025",
+     "keyword": "The Game Awards 2025",
+     "subtitle": null,
+     "metric": 41952,
+     "url": "https://en.wikipedia.org/wiki/The_Game_Awards_2025",
+     "metricText": "조회 41,952회",
+     "rank": 50,
+     "score": 2.0
+    }
+   ],
+   "excluded": [
+    "Deaths in 2026",
+    "Avengers: Doomsday",
+    "Grand Theft Auto VI",
+    "Jeff Bezos",
+    "Ansel Adams",
+    "List of highest-grossing Indian films",
+    "Elizabeth Holmes",
+    "Anna's Archive",
+    "You Can See Everything",
+    "YouTube",
+    "ChatGPT",
+    "The Body",
+    "Scene",
+    "Mckenna Grace",
+    "The Hunger Games: Sunrise on the Reaping"
+   ],
+   "note": "최근 28일 중 70% 이상 상위권이던 상시 인기 문서 15건 제외"
   }
  ],
  "start": "2026-12-11",
@@ -745,6 +2116,57 @@
    "prevRank": null
   },
   {
+   "key": "thegameawards2026",
+   "keyword": "The Game Awards 2026",
+   "score": 50.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 1,
+     "score": 100.0,
+     "contribution": 50.0
+    }
+   ],
+   "rank": 2,
+   "prevRank": 17
+  },
+  {
+   "key": "donmclean",
+   "keyword": "Don McLean",
+   "score": 49.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 2,
+     "score": 98.0,
+     "contribution": 49.0
+    }
+   ],
+   "rank": 3,
+   "prevRank": 3
+  },
+  {
+   "key": "gadieisenkot",
+   "keyword": "Gadi Eisenkot",
+   "score": 48.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 3,
+     "score": 96.0,
+     "contribution": 48.0
+    }
+   ],
+   "rank": 4,
+   "prevRank": 2
+  },
+  {
    "key": "hacker",
    "keyword": "hacker",
    "score": 47.5,
@@ -758,8 +2180,42 @@
      "contribution": 47.5
     }
    ],
-   "rank": 2,
+   "rank": 5,
    "prevRank": null
+  },
+  {
+   "key": "killingofjonbenétramsey",
+   "keyword": "Killing of JonBenét Ramsey",
+   "score": 47.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 4,
+     "score": 94.0,
+     "contribution": 47.0
+    }
+   ],
+   "rank": 6,
+   "prevRank": 7
+  },
+  {
+   "key": "benjaminnetanyahu",
+   "keyword": "Benjamin Netanyahu",
+   "score": 46.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 5,
+     "score": 92.0,
+     "contribution": 46.0
+    }
+   ],
+   "rank": 7,
+   "prevRank": 5
   },
   {
    "key": "anthonyjoshuawife",
@@ -775,7 +2231,58 @@
      "contribution": 45.0
     }
    ],
-   "rank": 3,
+   "rank": 8,
+   "prevRank": null
+  },
+  {
+   "key": "punch",
+   "keyword": "Punch",
+   "score": 45.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 6,
+     "score": 90.0,
+     "contribution": 45.0
+    }
+   ],
+   "rank": 9,
+   "prevRank": null
+  },
+  {
+   "key": "eamonnholmes",
+   "keyword": "Eamonn Holmes",
+   "score": 44.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 7,
+     "score": 88.0,
+     "contribution": 44.0
+    }
+   ],
+   "rank": 10,
+   "prevRank": 1
+  },
+  {
+   "key": "mannilperez",
+   "keyword": "Manni L. Perez",
+   "score": 43.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 8,
+     "score": 86.0,
+     "contribution": 43.0
+    }
+   ],
+   "rank": 11,
    "prevRank": null
   },
   {
@@ -792,8 +2299,42 @@
      "contribution": 42.5
     }
    ],
-   "rank": 4,
+   "rank": 12,
    "prevRank": null
+  },
+  {
+   "key": "jakedickert",
+   "keyword": "Jake Dickert",
+   "score": 42.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 9,
+     "score": 84.0,
+     "contribution": 42.0
+    }
+   ],
+   "rank": 13,
+   "prevRank": 6
+  },
+  {
+   "key": "killingofjackyjiecailiang",
+   "keyword": "Killing of Jacky Jie Cai Liang",
+   "score": 41.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 10,
+     "score": 82.0,
+     "contribution": 41.0
+    }
+   ],
+   "rank": 14,
+   "prevRank": 4
   },
   {
    "key": "kingsvssharks",
@@ -809,8 +2350,59 @@
      "contribution": 40.0
     }
    ],
-   "rank": 5,
+   "rank": 15,
    "prevRank": null
+  },
+  {
+   "key": "tysonfury",
+   "keyword": "Tyson Fury",
+   "score": 40.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 11,
+     "score": 80.0,
+     "contribution": 40.0
+    }
+   ],
+   "rank": 16,
+   "prevRank": 23
+  },
+  {
+   "key": "anthonyjoshua",
+   "keyword": "Anthony Joshua",
+   "score": 39.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 12,
+     "score": 78.0,
+     "contribution": 39.0
+    }
+   ],
+   "rank": 17,
+   "prevRank": 19
+  },
+  {
+   "key": "ramayana",
+   "keyword": "Ramayana",
+   "score": 38.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 13,
+     "score": 76.0,
+     "contribution": 38.0
+    }
+   ],
+   "rank": 18,
+   "prevRank": 8
   },
   {
    "key": "ufcfights",
@@ -826,7 +2418,58 @@
      "contribution": 37.5
     }
    ],
-   "rank": 6,
+   "rank": 19,
+   "prevRank": null
+  },
+  {
+   "key": "thegameawards",
+   "keyword": "The Game Awards",
+   "score": 37.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 14,
+     "score": 74.0,
+     "contribution": 37.0
+    }
+   ],
+   "rank": 20,
+   "prevRank": null
+  },
+  {
+   "key": "kelseygrammer",
+   "keyword": "Kelsey Grammer",
+   "score": 36.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 15,
+     "score": 72.0,
+     "contribution": 36.0
+    }
+   ],
+   "rank": 21,
+   "prevRank": 24
+  },
+  {
+   "key": "dylanrourke",
+   "keyword": "Dylan Rourke",
+   "score": 35.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 16,
+     "score": 70.0,
+     "contribution": 35.0
+    }
+   ],
+   "rank": 22,
    "prevRank": null
   },
   {
@@ -843,7 +2486,41 @@
      "contribution": 35.0
     }
    ],
-   "rank": 7,
+   "rank": 23,
+   "prevRank": null
+  },
+  {
+   "key": "eetha",
+   "keyword": "Eetha",
+   "score": 34.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 17,
+     "score": 68.0,
+     "contribution": 34.0
+    }
+   ],
+   "rank": 24,
+   "prevRank": 10
+  },
+  {
+   "key": "americanpie",
+   "keyword": "American Pie",
+   "score": 33.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 18,
+     "score": 66.0,
+     "contribution": 33.0
+    }
+   ],
+   "rank": 25,
    "prevRank": null
   },
   {
@@ -860,8 +2537,42 @@
      "contribution": 32.5
     }
    ],
-   "rank": 8,
+   "rank": 26,
    "prevRank": null
+  },
+  {
+   "key": "zairewade",
+   "keyword": "Zaire Wade",
+   "score": 32.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 19,
+     "score": 64.0,
+     "contribution": 32.0
+    }
+   ],
+   "rank": 27,
+   "prevRank": null
+  },
+  {
+   "key": "patsyramsey",
+   "keyword": "Patsy Ramsey",
+   "score": 31.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 20,
+     "score": 62.0,
+     "contribution": 31.0
+    }
+   ],
+   "rank": 28,
+   "prevRank": 42
   },
   {
    "key": "johnfury",
@@ -877,8 +2588,59 @@
      "contribution": 30.0
     }
    ],
-   "rank": 9,
+   "rank": 29,
    "prevRank": null
+  },
+  {
+   "key": "yashar",
+   "keyword": "Yashar",
+   "score": 30.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 21,
+     "score": 60.0,
+     "contribution": 30.0
+    }
+   ],
+   "rank": 30,
+   "prevRank": 26
+  },
+  {
+   "key": "johnbennettramsey",
+   "keyword": "John Bennett Ramsey",
+   "score": 29.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 22,
+     "score": 58.0,
+     "contribution": 29.0
+    }
+   ],
+   "rank": 31,
+   "prevRank": null
+  },
+  {
+   "key": "nickyhilton",
+   "keyword": "Nicky Hilton",
+   "score": 28.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 23,
+     "score": 56.0,
+     "contribution": 28.0
+    }
+   ],
+   "rank": 32,
+   "prevRank": 12
   },
   {
    "key": "johnmalkovich",
@@ -894,8 +2656,59 @@
      "contribution": 27.5
     }
    ],
-   "rank": 10,
+   "rank": 33,
    "prevRank": null
+  },
+  {
+   "key": "javokhirsindarov",
+   "keyword": "Javokhir Sindarov",
+   "score": 27.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 24,
+     "score": 54.0,
+     "contribution": 27.0
+    }
+   ],
+   "rank": 34,
+   "prevRank": 43
+  },
+  {
+   "key": "dwyanewade",
+   "keyword": "Dwyane Wade",
+   "score": 26.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 25,
+     "score": 52.0,
+     "contribution": 26.0
+    }
+   ],
+   "rank": 35,
+   "prevRank": null
+  },
+  {
+   "key": "dunepartthree",
+   "keyword": "Dune: Part Three",
+   "score": 25.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 26,
+     "score": 50.0,
+     "contribution": 25.0
+    }
+   ],
+   "rank": 36,
+   "prevRank": 11
   },
   {
    "key": "northcrowleyfootball",
@@ -911,7 +2724,41 @@
      "contribution": 25.0
     }
    ],
-   "rank": 11,
+   "rank": 37,
+   "prevRank": null
+  },
+  {
+   "key": "darioamodei",
+   "keyword": "Dario Amodei",
+   "score": 24.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 27,
+     "score": 48.0,
+     "contribution": 24.0
+    }
+   ],
+   "rank": 38,
+   "prevRank": 15
+  },
+  {
+   "key": "2026bwfworldtourfinals",
+   "keyword": "2026 BWF World Tour Finals",
+   "score": 23.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 28,
+     "score": 46.0,
+     "contribution": 23.0
+    }
+   ],
+   "rank": 39,
    "prevRank": null
   },
   {
@@ -928,8 +2775,42 @@
      "contribution": 22.5
     }
    ],
-   "rank": 12,
+   "rank": 40,
    "prevRank": null
+  },
+  {
+   "key": "tommydevito",
+   "keyword": "Tommy DeVito",
+   "score": 22.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 29,
+     "score": 44.0,
+     "contribution": 22.0
+    }
+   ],
+   "rank": 41,
+   "prevRank": null
+  },
+  {
+   "key": "primeministerofisrael",
+   "keyword": "Prime Minister of Israel",
+   "score": 21.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 30,
+     "score": 42.0,
+     "contribution": 21.0
+    }
+   ],
+   "rank": 42,
+   "prevRank": 30
   },
   {
    "key": "harpermurray",
@@ -945,7 +2826,58 @@
      "contribution": 20.0
     }
    ],
-   "rank": 13,
+   "rank": 43,
+   "prevRank": null
+  },
+  {
+   "key": "timepersonoftheyear",
+   "keyword": "Time Person of the Year",
+   "score": 20.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 31,
+     "score": 40.0,
+     "contribution": 20.0
+    }
+   ],
+   "rank": 44,
+   "prevRank": 13
+  },
+  {
+   "key": "werwulf",
+   "keyword": "Werwulf",
+   "score": 19.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 32,
+     "score": 38.0,
+     "contribution": 19.0
+    }
+   ],
+   "rank": 45,
+   "prevRank": 31
+  },
+  {
+   "key": "2027fifawomensworldcup",
+   "keyword": "2027 FIFA Women's World Cup",
+   "score": 18.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 33,
+     "score": 36.0,
+     "contribution": 18.0
+    }
+   ],
+   "rank": 46,
    "prevRank": null
   },
   {
@@ -962,8 +2894,59 @@
      "contribution": 17.5
     }
    ],
-   "rank": 14,
+   "rank": 47,
    "prevRank": null
+  },
+  {
+   "key": "bigwalk",
+   "keyword": "Big Walk",
+   "score": 17.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 34,
+     "score": 34.0,
+     "contribution": 17.0
+    }
+   ],
+   "rank": 48,
+   "prevRank": null
+  },
+  {
+   "key": "maatrubhumimaywarrestinpeace",
+   "keyword": "Maatrubhumi: May War Rest in Peace",
+   "score": 16.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 35,
+     "score": 32.0,
+     "contribution": 16.0
+    }
+   ],
+   "rank": 49,
+   "prevRank": 16
+  },
+  {
+   "key": "2026israelilegislativeelection",
+   "keyword": "2026 Israeli legislative election",
+   "score": 15.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 36,
+     "score": 30.0,
+     "contribution": 15.0
+    }
+   ],
+   "rank": 50,
+   "prevRank": 29
   },
   {
    "key": "nebraskavolleyballschedule",
@@ -979,7 +2962,41 @@
      "contribution": 15.0
     }
    ],
-   "rank": 15,
+   "rank": 51,
+   "prevRank": null
+  },
+  {
+   "key": "navipillay",
+   "keyword": "Navi Pillay",
+   "score": 14.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 37,
+     "score": 28.0,
+     "contribution": 14.0
+    }
+   ],
+   "rank": 52,
+   "prevRank": 35
+  },
+  {
+   "key": "thesimpsonshitrun",
+   "keyword": "The Simpsons: Hit & Run",
+   "score": 13.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 38,
+     "score": 26.0,
+     "contribution": 13.0
+    }
+   ],
+   "rank": 53,
    "prevRank": null
   },
   {
@@ -996,7 +3013,41 @@
      "contribution": 12.5
     }
    ],
-   "rank": 16,
+   "rank": 54,
+   "prevRank": null
+  },
+  {
+   "key": "bioshock",
+   "keyword": "BioShock",
+   "score": 12.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 39,
+     "score": 24.0,
+     "contribution": 12.0
+    }
+   ],
+   "rank": 55,
+   "prevRank": null
+  },
+  {
+   "key": "thegameawardforgameoftheyear",
+   "keyword": "The Game Award for Game of the Year",
+   "score": 11.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 40,
+     "score": 22.0,
+     "contribution": 11.0
+    }
+   ],
+   "rank": 56,
    "prevRank": null
   },
   {
@@ -1013,8 +3064,59 @@
      "contribution": 10.0
     }
    ],
-   "rank": 17,
+   "rank": 57,
    "prevRank": null
+  },
+  {
+   "key": "israel",
+   "keyword": "Israel",
+   "score": 10.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 41,
+     "score": 20.0,
+     "contribution": 10.0
+    }
+   ],
+   "rank": 58,
+   "prevRank": 38
+  },
+  {
+   "key": "wrestlepalooza",
+   "keyword": "Wrestlepalooza",
+   "score": 9.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 42,
+     "score": 18.0,
+     "contribution": 9.0
+    }
+   ],
+   "rank": 59,
+   "prevRank": null
+  },
+  {
+   "key": "jamesrothschild",
+   "keyword": "James Rothschild",
+   "score": 8.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 43,
+     "score": 16.0,
+     "contribution": 8.0
+    }
+   ],
+   "rank": 60,
+   "prevRank": 20
   },
   {
    "key": "wladimirklitschko",
@@ -1030,7 +3132,41 @@
      "contribution": 7.5
     }
    ],
-   "rank": 18,
+   "rank": 61,
+   "prevRank": null
+  },
+  {
+   "key": "biggbosshinditvseriesseason20",
+   "keyword": "Bigg Boss (Hindi TV series) season 20",
+   "score": 7.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 44,
+     "score": 14.0,
+     "contribution": 7.0
+    }
+   ],
+   "rank": 62,
+   "prevRank": null
+  },
+  {
+   "key": "oleksandrusyk",
+   "keyword": "Oleksandr Usyk",
+   "score": 6.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 45,
+     "score": 12.0,
+     "contribution": 6.0
+    }
+   ],
+   "rank": 63,
    "prevRank": null
   },
   {
@@ -1047,7 +3183,58 @@
      "contribution": 5.0
     }
    ],
-   "rank": 19,
+   "rank": 64,
+   "prevRank": null
+  },
+  {
+   "key": "priscillachan",
+   "keyword": "Priscilla Chan",
+   "score": 5.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 46,
+     "score": 10.0,
+     "contribution": 5.0
+    }
+   ],
+   "rank": 65,
+   "prevRank": null
+  },
+  {
+   "key": "oliviadean",
+   "keyword": "Olivia Dean",
+   "score": 4.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 47,
+     "score": 8.0,
+     "contribution": 4.0
+    }
+   ],
+   "rank": 66,
+   "prevRank": null
+  },
+  {
+   "key": "camerondiaz",
+   "keyword": "Cameron Diaz",
+   "score": 3.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 48,
+     "score": 6.0,
+     "contribution": 3.0
+    }
+   ],
+   "rank": 67,
    "prevRank": null
   },
   {
@@ -1064,11 +3251,45 @@
      "contribution": 2.5
     }
    ],
-   "rank": 20,
+   "rank": 68,
+   "prevRank": null
+  },
+  {
+   "key": "2027pdcworlddartschampionship",
+   "keyword": "2027 PDC World Darts Championship",
+   "score": 2.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 49,
+     "score": 4.0,
+     "contribution": 2.0
+    }
+   ],
+   "rank": 69,
+   "prevRank": null
+  },
+  {
+   "key": "thegameawards2025",
+   "keyword": "The Game Awards 2025",
+   "score": 1.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 50,
+     "score": 2.0,
+     "contribution": 1.0
+    }
+   ],
+   "rank": 70,
    "prevRank": null
   }
  ],
  "hasPrevious": true,
- "isPartial": true,
- "generatedAt": "2026-12-12T02:27:35Z"
+ "isPartial": false,
+ "generatedAt": "2026-12-12T16:50:14Z"
 }
