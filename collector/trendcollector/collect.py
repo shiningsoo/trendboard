@@ -28,6 +28,8 @@ from .util import (FetchError, iso_z, month_key, month_range, parse_iso_z, prev_
 DEFAULT_CONFIG = Path(__file__).resolve().parent.parent / "config.json"
 WIKIPEDIA_LOOKBACK_DAYS = 7  # 매 실행마다 최근 7일 중 비어 있는(실패·대기) 날을 다시 채운다
 WIKIPEDIA_REQUEST_GAP = 1.0  # 위키미디어 API 요청 간격(초) — 429 방지
+WIKIPEDIA_PENDING_DAYS = 2   # 이보다 오래된 날짜의 404는 '집계 대기'가 아니라 일시 오류로 본다
+WIKIPEDIA_REPAIR_PER_RUN = 6  # 7일보다 오래된 빈 날짜를 실행마다 몇 개까지 다시 채울지
 
 
 def warn(msg: str) -> None:
@@ -135,8 +137,9 @@ def collect_region(ctx: Context, region: dict) -> date:
     if ctx.should_fetch("wikipedia"):
         utc_today = ctx.now.date()
         span = max(WIKIPEDIA_LOOKBACK_DAYS, ctx.args.backfill_days)
-        for i in range(span, 0, -1):
-            d = utc_today - timedelta(days=i)
+        dates = [utc_today - timedelta(days=i) for i in range(span, 0, -1)]
+        dates = wikipedia_repair_dates(ctx, code, utc_today, set(dates)) + dates
+        for d in dates:
             key = d.isoformat()
             doc = ensure_blocks(store.load(code, "daily", key) or new_daily(code, key), ctx.source_ids)
             block = block_of(doc, "wikipedia")
@@ -144,6 +147,9 @@ def collect_region(ctx: Context, region: dict) -> date:
                 continue
             try:
                 new_block = wikipedia.build_block(region["wikipediaProject"], d, ctx.now_iso)
+                if new_block["status"] == "pending" and (utc_today - d).days > WIKIPEDIA_PENDING_DAYS:
+                    # 오래된 날짜인데 404 → 위키미디어 일시 오류. 오류로 표시하고 다음 실행 때 다시 채운다.
+                    raise FetchError("위키미디어 응답 없음(404) — 다음 실행 때 다시 시도")
                 doc["sources"][doc["sources"].index(block)] = new_block
                 log(f"- {code}/wikipedia {key}: {new_block['status']} 후보 {len(new_block.get('candidates', []))}건")
             except (FetchError, ValueError) as e:
@@ -151,6 +157,23 @@ def collect_region(ctx: Context, region: dict) -> date:
             store.put(doc)
             time.sleep(WIKIPEDIA_REQUEST_GAP)
     return today
+
+
+def wikipedia_repair_dates(ctx: Context, code: str, utc_today: date, skip: set[date]) -> list[date]:
+    """최근 7일 범위 밖에서 위키백과가 비어 있는(오류·대기) 날짜를 오래된 순으로 몇 개 고른다."""
+    oldest = (utc_today - timedelta(days=int(ctx.cfg.get("recomputeDays", 45)))).isoformat()
+    out = []
+    for key in sorted(ctx.store.keys(code, "daily")):
+        d = date.fromisoformat(key)
+        if key < oldest or d in skip or d >= utc_today:
+            continue
+        doc = ctx.store.load(code, "daily", key)
+        wb = next((b for b in doc["sources"] if b["id"] == "wikipedia"), None)
+        if wb is not None and wb.get("status") in ("error", "pending"):
+            out.append(d)
+        if len(out) >= WIKIPEDIA_REPAIR_PER_RUN:
+            break
+    return out
 
 
 def wikipedia_history(store: Store, code: str, key: str) -> list[dict]:
