@@ -1,0 +1,83 @@
+name: 트렌드 수집
+
+on:
+  schedule:
+    - cron: "17 * * * *" # 매시 17분 (정각 혼잡 회피)
+  workflow_dispatch:
+    inputs:
+      backfill_days:
+        description: "위키백과 과거 데이터 백필 일수 (최초 실행 시 35 권장, 0=안 함)"
+        required: false
+        default: "0"
+      full_recompute:
+        description: "전체 기간 다시 집계 (설정·점수 방식 변경 후)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: collect-trends
+  cancel-in-progress: false
+
+env:
+  DATA_BRANCH: trend-data
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: 앱/수집기 코드 체크아웃
+        uses: actions/checkout@v4
+        with:
+          path: app
+
+      - name: 데이터 브랜치 체크아웃 (없으면 생성)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          REMOTE="https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          if git ls-remote --exit-code --heads "$REMOTE" "$DATA_BRANCH" >/dev/null 2>&1; then
+            git clone --depth 1 --branch "$DATA_BRANCH" "$REMOTE" data
+          else
+            mkdir data
+            git -C data init -b "$DATA_BRANCH"
+            git -C data remote add origin "$REMOTE"
+            printf '# TrendBoard 데이터\n\n이 브랜치는 GitHub Actions가 자동으로 갱신합니다. 직접 수정하지 마세요.\n' > data/README.md
+          fi
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 수집 실행
+        working-directory: app/collector
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          COLLECTOR_CONTACT_URL: https://github.com/${{ github.repository }}
+          BACKFILL_DAYS: ${{ inputs.backfill_days || '0' }}
+          FULL_RECOMPUTE: ${{ inputs.full_recompute && '--full-recompute' || '' }}
+        run: |
+          python -m unittest discover -s tests -t . -q
+          python -m trendcollector --out "$GITHUB_WORKSPACE/data" --backfill-days "$BACKFILL_DAYS" $FULL_RECOMPUTE
+
+      - name: 변경분 커밋·푸시
+        working-directory: data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "변경 없음"
+            exit 0
+          fi
+          git commit -q -m "데이터 수집 $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3; do
+            if git push origin "HEAD:$DATA_BRANCH"; then exit 0; fi
+            echo "푸시 실패, 재시도 $i"
+            git pull --rebase --depth 50 origin "$DATA_BRANCH" || true
+            sleep 5
+          done
+          exit 1

@@ -1,0 +1,28 @@
+{
+  "topN": 50,
+  "combinedTopN": 100,
+  "recomputeDays": 45,
+  "regions": [
+    {
+      "code": "KR",
+      "name": "대한민국",
+      "timezone": "Asia/Seoul",
+      "googleTrendsGeo": "KR",
+      "wikipediaProject": "ko.wikipedia",
+      "youtubeRegion": "KR"
+    },
+    {
+      "code": "US",
+      "name": "미국",
+      "timezone": "America/New_York",
+      "googleTrendsGeo": "US",
+      "wikipediaProject": "en.wikipedia",
+      "youtubeRegion": "US"
+    }
+  ],
+  "sources": {
+    "google_trends": { "enabled": true, "weight": 1.0 },
+    "wikipedia": { "enabled": true, "weight": 1.0 },
+    "youtube": { "enabled": true, "weight": 0.0, "requiresEnv": "YOUTUBE_API_KEY" }
+  }
+}

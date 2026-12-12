@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:ht="https://trends.google.com/trending/rss" version="2.0">
+  <channel>
+    <title>Daily Search Trends</title>
+    <item>
+      <title>테스트 키워드</title>
+      <ht:approx_traffic>2,000+</ht:approx_traffic>
+      <pubDate>Fri, 11 Dec 2026 16:00:00 -0800</pubDate>
+      <ht:picture>https://example.com/a.jpg</ht:picture>
+      <ht:news_item>
+        <ht:news_item_title>테스트 뉴스 1</ht:news_item_title>
+        <ht:news_item_url>https://news.example.com/1</ht:news_item_url>
+        <ht:news_item_source>news.example.com</ht:news_item_source>
+      </ht:news_item>
+      <ht:news_item>
+        <ht:news_item_title>테스트 뉴스 2</ht:news_item_title>
+        <ht:news_item_url>https://news.example.com/2</ht:news_item_url>
+      </ht:news_item>
+    </item>
+    <item>
+      <title>Second Topic</title>
+      <ht:approx_traffic>20K+</ht:approx_traffic>
+    </item>
+    <item>
+      <title>소량</title>
+      <ht:approx_traffic>100+</ht:approx_traffic>
+    </item>
+  </channel>
+</rss>
