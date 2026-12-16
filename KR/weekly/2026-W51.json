@@ -6,21 +6,23 @@
  "start": "2026-12-14",
  "end": "2026-12-20",
  "isPartial": true,
- "generatedAt": "2026-12-16T04:17:37Z",
+ "generatedAt": "2026-12-16T15:56:33Z",
  "days": [
   "2026-12-14",
   "2026-12-15",
-  "2026-12-16"
+  "2026-12-16",
+  "2026-12-17"
  ],
  "partialDays": [
-  "2026-12-16"
+  "2026-12-16",
+  "2026-12-17"
  ],
  "sources": [
   {
    "id": "google_trends",
    "status": "ok",
    "message": null,
-   "updatedAt": "2026-12-16T04:17:37Z",
+   "updatedAt": "2026-12-16T15:56:33Z",
    "items": [
     {
      "key": "네이버페이",
@@ -48,7 +50,7 @@
        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSvuuAvannW3Y4qwHQVpf68C-vTJjJ__jDsqH8AH_sCMIeMq075kQFonEA81OU"
       }
      ],
-     "score": 33.33,
+     "score": 25.0,
      "bestRank": 1,
      "days": 1,
      "metric": 2000,
@@ -81,7 +83,7 @@
        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT_sl-SFdaDjQmBR7FHNK0hf_KJRWXOb9tOpOupmqBzzlkW3Q7aRLsH2n8QQfg"
       }
      ],
-     "score": 33.33,
+     "score": 25.0,
      "bestRank": 1,
      "days": 1,
      "metric": 2000,
@@ -114,12 +116,45 @@
        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6WRqHgX_Ka6jpQk2Yp15Ia6GdwlnNhXOpCXGSjpNnM2t5532rQAErYIlh60c"
       }
      ],
-     "score": 33.33,
+     "score": 25.0,
      "bestRank": 1,
      "days": 1,
      "metric": 10000,
      "metricText": "검색 누적 10,000+",
      "rank": 3
+    },
+    {
+     "key": "압구정현대3차아파트",
+     "match": "압구정현대3차아파트",
+     "keyword": "압구정 현대 3 차 아파트",
+     "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=KR&q=%EC%95%95%EA%B5%AC%EC%A0%95%20%ED%98%84%EB%8C%80%203%20%EC%B0%A8%20%EC%95%84%ED%8C%8C%ED%8A%B8",
+     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQGuMGhs9ZER7DrL93AUZ3TZBsBde9vA_mNA9nNoSaN8w0wKVqkLp3v3_2Ph_c",
+     "news": [
+      {
+       "title": "[장혜원의 부동산현장] 압구정 38억·아리팍 48억…강남 부촌 덮친 ‘급급매’",
+       "url": "https://m.ekn.kr/view.php?key=20261215020163445",
+       "source": "에너지경제신문",
+       "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQGuMGhs9ZER7DrL93AUZ3TZBsBde9vA_mNA9nNoSaN8w0wKVqkLp3v3_2Ph_c"
+      },
+      {
+       "title": "60억 하던 아파트가 40억…마음 상한 집주인들 급기야 [현장+]",
+       "url": "https://www.hankyung.com/article/2026121141226",
+       "source": "한국경제",
+       "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQM988t4zkP3TAQSnPBJn5Z6Vw7cn8_5-hmstwsTQHX3LJjHQZPWHvbbhXgNgs"
+      },
+      {
+       "title": "63억 찍었던 반포 '아리팍'이 45억…세금 부담에 호가 뚝",
+       "url": "https://www.newsis.com/view/NISX20261214_0003908438",
+       "source": "뉴시스",
+       "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSfL_QK5GkkesS6AX8eTbddt8PK3lWNIjusGqoxqW14V5UvXEACyUOsJ93jc5A"
+      }
+     ],
+     "score": 25.0,
+     "bestRank": 1,
+     "days": 1,
+     "metric": 2000,
+     "metricText": "검색 누적 2,000+",
+     "rank": 4
     },
     {
      "key": "방학역",
@@ -147,12 +182,45 @@
        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSG8VeH2wKvxVx2vuvh5pJnzTcbklbYUaWFSkcE4uuwECIPJgGDhnFh6CopjYs"
       }
      ],
-     "score": 31.67,
+     "score": 23.75,
      "bestRank": 2,
      "days": 1,
      "metric": 2000,
      "metricText": "검색 누적 2,000+",
-     "rank": 4
+     "rank": 5
+    },
+    {
+     "key": "대학",
+     "match": "대학",
+     "keyword": "대학",
+     "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=KR&q=%EB%8C%80%ED%95%99",
+     "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS2AbyZPHJXsNaLb8obBIxTLFAxmAlKMoH4baX6wDFiOxgWMvBhWK3JRUfCWng",
+     "news": [
+      {
+       "title": "교육부, 내년 'AI 기본교육과정 개발' 참여대학 20곳 추가 선정",
+       "url": "https://stock.mk.co.kr/news/view/1218315",
+       "source": "매일경제 마켓",
+       "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS2AbyZPHJXsNaLb8obBIxTLFAxmAlKMoH4baX6wDFiOxgWMvBhWK3JRUfCWng"
+      },
+      {
+       "title": "대학생 구독료 부담 없이 생성형 AI 이용··· ‘대학생 AI 공동구독 지원사업’ 추진 : 네이버 블로그",
+       "url": "https://blog.naver.com/PostView.naver?blogId=mcst_pr&logNo=224517255192&redirect=Dlog",
+       "source": "Naver Blog",
+       "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR6XL9Zd1DpRHfnPvU4EpP1pkWebcz1BQEvXQ8QL_NeVC5S8m7YLfKXeO36jG8"
+      },
+      {
+       "title": "교육부, 문과·예체능 AI 교육에 132억원 투입…지원 대학 40곳으로 확대",
+       "url": "https://www.jemin.com/news/articleView.html?idxno=852231",
+       "source": "제민일보",
+       "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTqg1yKxQeAl4v-lrgyAl-zrdadRMxIwPkFGhMxSCCFXitEOvgb4dt93cCobns"
+      }
+     ],
+     "score": 22.5,
+     "bestRank": 2,
+     "days": 1,
+     "metric": 1000,
+     "metricText": "검색 누적 1,000+",
+     "rank": 6
     },
     {
      "key": "루이바오",
@@ -180,12 +248,12 @@
        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNQjP7imxm7tqt2jXs1BhqnDOnLyYvUf8_A9GCE2X9YbHk34lltqF-gwl7OR0"
       }
      ],
-     "score": 30.0,
+     "score": 22.5,
      "bestRank": 2,
      "days": 1,
      "metric": 1000,
      "metricText": "검색 누적 1,000+",
-     "rank": 5
+     "rank": 7
     },
     {
      "key": "최형우",
@@ -213,12 +281,12 @@
        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTzhJrm2AfJLOPM2C0Una5dVCu8RV1tC5g9fXfXRo6aY5hs2ImnoH48nZMnNgo"
       }
      ],
-     "score": 30.0,
+     "score": 22.5,
      "bestRank": 2,
      "days": 1,
      "metric": 2000,
      "metricText": "검색 누적 2,000+",
-     "rank": 6
+     "rank": 8
     },
     {
      "key": "ลาดบของครสตลพาเลซพบแมนย",
@@ -246,12 +314,12 @@
        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTGJfpfXR4WAHhPD3HearRLays46uMIo9Do5_YZPiCKLVI0w3TmoTZ6GWm6OfI"
       }
      ],
-     "score": 30.0,
+     "score": 22.5,
      "bestRank": 3,
      "days": 1,
      "metric": 1000,
      "metricText": "검색 누적 1,000+",
-     "rank": 7
+     "rank": 9
     },
     {
      "key": "스페인u17축구국가대표팀",
@@ -279,12 +347,12 @@
        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSpIvO8R7rL383wBkjgpTQB-NuzjG0j1hzDD99juvDy01CeuTrqM-FzLa70OBI"
       }
      ],
-     "score": 28.33,
+     "score": 21.25,
      "bestRank": 4,
      "days": 1,
      "metric": 1000,
      "metricText": "검색 누적 1,000+",
-     "rank": 8
+     "rank": 10
     },
     {
      "key": "둠스데이",
@@ -312,12 +380,45 @@
        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ9NQ3thJ5aRP75obwuQDp62q6RlWfStUUKJcRtP32Pg7xrrOJkxXJbRwnYqDE"
       }
      ],
-     "score": 26.67,
+     "score": 20.0,
      "bestRank": 3,
      "days": 1,
      "metric": 500,
      "metricText": "검색 누적 500+",
-     "rank": 9
+     "rank": 11
+    },
+    {
+     "key": "서유정",
+     "match": "서유정",
+     "keyword": "서유정",
+     "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=KR&q=%EC%84%9C%EC%9C%A0%EC%A0%95",
+     "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTXSt0TNShmMpt08OI49Wfvm8z-RUH9YaR5OkQ6g60Xwp3qRwZsSN9vlEqyLu4",
+     "news": [
+      {
+       "title": "‘50세 싱글맘’ 서유정 눈물 “홀로 육아…힘들다 버겁다”",
+       "url": "https://sports.donga.com/ent/article/all/20261216/135209982/1",
+       "source": "스포츠동아",
+       "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTXSt0TNShmMpt08OI49Wfvm8z-RUH9YaR5OkQ6g60Xwp3qRwZsSN9vlEqyLu4"
+      },
+      {
+       "title": "'50세 싱글맘' 서유정 \"육아는 가족이 함께 해야..매일같이 혼자\"[핫피플]",
+       "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/16/GQ3DQYLEGM2TSMRZMRQTGNTFMM/",
+       "source": "Chosunbiz",
+       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-7aqWHViBAJeRl8yF4J8BF__8Q1MAZ7RhULL7FBM2d-upevNrQaFzng0h3Ls"
+      },
+      {
+       "title": "'50세 싱글맘' 서유정 \"육아는 가족과 함께 해야 한다더니…\"",
+       "url": "https://mobile.newsis.com/view.html?ar_id=NISX20261216_0003911069",
+       "source": "뉴시스",
+       "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSMy8rK1QRPpwVT-lO08scoRpGI6aNZKsUu2yZutOsTXmYpeSfA5rsTiaiVycg"
+      }
+     ],
+     "score": 20.0,
+     "bestRank": 3,
+     "days": 1,
+     "metric": 500,
+     "metricText": "검색 누적 500+",
+     "rank": 12
     },
     {
      "key": "현대싼타페",
@@ -345,12 +446,12 @@
        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTh79kCpXRfFr_t6ySDI-pq2acM4KMZtelEDgjgA0vb4G8UcRtgLbEIYwlz5hQ"
       }
      ],
-     "score": 26.67,
+     "score": 20.0,
      "bestRank": 3,
      "days": 1,
      "metric": 2000,
      "metricText": "검색 누적 2,000+",
-     "rank": 10
+     "rank": 13
     },
     {
      "key": "앨리스황",
@@ -378,12 +479,12 @@
        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQR2LtWysai-4yESsyEA6uNEbJbXYbPMnfhT9p3Ns3EPhwM6q_Sf-_Z3SK6wjw"
       }
      ],
-     "score": 26.67,
+     "score": 20.0,
      "bestRank": 5,
      "days": 1,
      "metric": 1000,
      "metricText": "검색 누적 1,000+",
-     "rank": 11
+     "rank": 14
     },
     {
      "key": "조명우",
@@ -411,12 +512,12 @@
        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsZaDfffxYfcYm-_-Sq3g3pmqWtQch5lv9zfIWCeAJEBgoAONvAmr5dkUGqtw"
       }
      ],
-     "score": 25.0,
+     "score": 18.75,
      "bestRank": 6,
      "days": 1,
      "metric": 1000,
      "metricText": "검색 누적 1,000+",
-     "rank": 12
+     "rank": 15
     },
     {
      "key": "sk하이닉스자사주매입종료와최근코스피하락원인및전망에대해알려줘",
@@ -424,12 +525,45 @@
      "keyword": "sk하이닉스 자사주 매입 종료와 최근 코스피 하락 원인 및 전망에 대해 알려줘",
      "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=KR&q=sk%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%20%EC%9E%90%EC%82%AC%EC%A3%BC%20%EB%A7%A4%EC%9E%85%20%EC%A2%85%EB%A3%8C%EC%99%80%20%EC%B5%9C%EA%B7%BC%20%EC%BD%94%EC%8A%A4%ED%94%BC%20%ED%95%98%EB%9D%BD%20%EC%9B%90%EC%9D%B8%20%EB%B0%8F%20%EC%A0%84%EB%A7%9D%EC%97%90%20%EB%8C%80%ED%95%B4%20%EC%95%8C%EB%A0%A4%EC%A4%98",
      "news": [],
-     "score": 23.33,
+     "score": 17.5,
      "bestRank": 4,
      "days": 1,
      "metric": 500,
      "metricText": "검색 누적 500+",
-     "rank": 13
+     "rank": 16
+    },
+    {
+     "key": "이재명",
+     "match": "이재명",
+     "keyword": "이재명",
+     "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=KR&q=%EC%9D%B4%EC%9E%AC%EB%AA%85",
+     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQbnGJCCkM73V4tfvkxdJWaAUH-vz3Aue4b3pmlhhbX0dIh54VkbEbUpyT__pQ",
+     "news": [
+      {
+       "title": "대통령 20%대 지지율 잇따라‥여당 \"국민들 따끔한 질책\"",
+       "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10001097_37004.html",
+       "source": "MBC 뉴스",
+       "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQbnGJCCkM73V4tfvkxdJWaAUH-vz3Aue4b3pmlhhbX0dIh54VkbEbUpyT__pQ"
+      },
+      {
+       "title": "[양상훈 칼럼] 尹과 점점 같아지는 李",
+       "url": "https://www.chosun.com/opinion/column/2026/12/16/KLM2BCIATZA53FTJNF265UNXYQ/",
+       "source": "조선일보",
+       "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRnOIUsUdcbAS2ajQOVoBS7wxiLzuYOBZ5STLOUNweuFYgwYe9pqObdRZv5iBc"
+      },
+      {
+       "title": "‘바닥이 안 보인다’, 이재명 정부 레임덕 위기···“대통령 스타일·국정기조 전환해야”",
+       "url": "https://www.khan.co.kr/article/202612161755001",
+       "source": "경향신문",
+       "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTsYBBLCYmu8J3jT4sKwHUQoeA3PW6YOzauTAaI6PFT7AMZymPeXIA1F6eyxII"
+      }
+     ],
+     "score": 17.5,
+     "bestRank": 4,
+     "days": 1,
+     "metric": 500,
+     "metricText": "검색 누적 500+",
+     "rank": 17
     },
     {
      "key": "평가",
@@ -457,12 +591,12 @@
        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRBHKwWhnuJ7BK5gn8T8Uh19kpckL7kRBYB8jBsoXy7yz8f_zYzerAI8HXG9Z8"
       }
      ],
-     "score": 23.33,
+     "score": 17.5,
      "bestRank": 4,
      "days": 1,
      "metric": 500,
      "metricText": "검색 누적 500+",
-     "rank": 14
+     "rank": 18
     },
     {
      "key": "madridvsosasuna",
@@ -490,12 +624,12 @@
        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRHCoVJvVj9aGPuXyPjDrxDhOfyjQZ7Om7Bphe3rtlk95gVoUt-mGAUkg7FZN4"
       }
      ],
-     "score": 23.33,
+     "score": 17.5,
      "bestRank": 7,
      "days": 1,
      "metric": 500,
      "metricText": "검색 누적 500+",
-     "rank": 15
+     "rank": 19
     },
     {
      "key": "신인감독김연경",
@@ -523,12 +657,12 @@
        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRJpaADHKBWkDs_K64tDtBEGioNYoJQOMspXIovznDYmYItbUtaIQe7ONNXLgA"
       }
      ],
-     "score": 21.67,
+     "score": 16.25,
      "bestRank": 8,
      "days": 1,
      "metric": 500,
      "metricText": "검색 누적 500+",
-     "rank": 16
+     "rank": 20
     },
     {
      "key": "dl그룹",
@@ -556,12 +690,12 @@
        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbVoaquSkTc1mwn_DVDSQrlV9gAeAjFqGMJvoGJGJ16K-ucDfNmEidHCDp8zA"
       }
      ],
-     "score": 20.0,
+     "score": 15.0,
      "bestRank": 5,
      "days": 1,
      "metric": 200,
      "metricText": "검색 누적 200+",
-     "rank": 17
+     "rank": 21
     },
     {
      "key": "ssc나폴리",
@@ -589,12 +723,45 @@
        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFkJa3sLsyPh8G3FUorHH0VgR_Ci9jCeAR5Jq5t6srnQL_z3-0bffz6TxWoP0"
       }
      ],
-     "score": 20.0,
+     "score": 15.0,
      "bestRank": 5,
      "days": 1,
      "metric": 200,
      "metricText": "검색 누적 200+",
-     "rank": 18
+     "rank": 22
+    },
+    {
+     "key": "너구리",
+     "match": "너구리",
+     "keyword": "너구리",
+     "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=KR&q=%EB%84%88%EA%B5%AC%EB%A6%AC",
+     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTbXffEylaBKplwFnLcLEia2zXs2aB2h30X4Tlqnm3y6cNk0MXpHt6s9R3XKWQ",
+     "news": [
+      {
+       "title": "너구리 중성화시키고 유해동물 지정 건의?",
+       "url": "https://edata.ekn.kr/article/view/ekn202612090013",
+       "source": "기후에너지데이터뱅크",
+       "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTbXffEylaBKplwFnLcLEia2zXs2aB2h30X4Tlqnm3y6cNk0MXpHt6s9R3XKWQ"
+      },
+      {
+       "title": "‘너구리 비상’ 송도… 공원-아파트 곳곳 출몰",
+       "url": "https://www.donga.com/news/Society/article/all/20261214/135199235/2",
+       "source": "동아일보",
+       "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQcEve6jeUzeqt0CC1LmD1y8DVm0A_C4D9w-1Iw7KXPSd8v8Q3sCyi95znl8lw"
+      },
+      {
+       "title": "양산 도심 너구리 출몰 잇따라…개선충 감염 주의",
+       "url": "https://www.yangsanilbo.com/news/articleView.html?idxno=129532",
+       "source": "양산신문",
+       "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSfou3IHh98ud6vpUapFvzfuSUoWyoSULSgjb6cXhf2eDiGjcwENK-xS6S3QUw"
+      }
+     ],
+     "score": 15.0,
+     "bestRank": 5,
+     "days": 1,
+     "metric": 200,
+     "metricText": "검색 누적 200+",
+     "rank": 23
     },
     {
      "key": "icccwcqualifiersplayoff",
@@ -622,12 +789,12 @@
        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSx6M0mKozBN8t1ZhSzHDDhs2fUO5yg_Hq-j_wnAf7G4A9jNVUM-PEdchGjHa4"
       }
      ],
-     "score": 20.0,
+     "score": 15.0,
      "bestRank": 9,
      "days": 1,
      "metric": 500,
      "metricText": "검색 누적 500+",
-     "rank": 19
+     "rank": 24
     },
     {
      "key": "래미안원베일리",
@@ -655,12 +822,12 @@
        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR1p2BoAJ3-5kIRCkEd8JlbEhvUSmIPMIqUZH7274236hhj6yGtywWvwk5HwAI"
       }
      ],
-     "score": 18.33,
+     "score": 13.75,
      "bestRank": 10,
      "days": 1,
      "metric": 500,
      "metricText": "검색 누적 500+",
-     "rank": 20
+     "rank": 25
     },
     {
      "key": "노동자",
@@ -688,12 +855,45 @@
        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcStdoaRwEwGHuROkuMuhALlNOzDzg7o9A1dE7F74KpA4DW03QdRTvH5sFSvXEU"
       }
      ],
-     "score": 16.67,
+     "score": 12.5,
      "bestRank": 6,
      "days": 1,
      "metric": 200,
      "metricText": "검색 누적 200+",
-     "rank": 21
+     "rank": 26
+    },
+    {
+     "key": "배두나",
+     "match": "배두나",
+     "keyword": "배두나",
+     "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=KR&q=%EB%B0%B0%EB%91%90%EB%82%98",
+     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcs7bD6VrCzavfuUwGyTgrK9GxDjS60E9jrvQhUswwwXwmMpH0vYQ80ns54X0",
+     "news": [
+      {
+       "title": "배두나 \"한물 갔으니 시집이나 가라\" 막말에 충격... \"내 안목 의심해\"(유퀴즈)",
+       "url": "https://www.chosun.com/entertainments/broadcast/2026/12/16/GE3WCY3CMRRDGZBVMZQWMNZQG4/",
+       "source": "조선일보",
+       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcs7bD6VrCzavfuUwGyTgrK9GxDjS60E9jrvQhUswwwXwmMpH0vYQ80ns54X0"
+      },
+      {
+       "title": "“배우로 한물 갔으니 시집이나 가라” 배두나, 할리우드 진출 전 상처 고백",
+       "url": "https://www.mk.co.kr/news/broadcasting-service/12236090",
+       "source": "매일경제",
+       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjsc9kL_PHGOSU30YOe0yfgBdxmzN6HaKPy-xm2Apmkbdr-G1XO0nrTm5wCbE"
+      },
+      {
+       "title": "배두나, “한물갔으니 결혼이나 해라” 상처 고백",
+       "url": "https://www.gukjenews.com/news/articleView.html?idxno=3784172",
+       "source": "국제뉴스",
+       "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRk3CpywfimRoYAz4OKD7ijcy6wL9n9iGSdNS_MwtHooyytbMkCG17RInIgp4c"
+      }
+     ],
+     "score": 12.5,
+     "bestRank": 6,
+     "days": 1,
+     "metric": 200,
+     "metricText": "검색 누적 200+",
+     "rank": 27
     },
     {
      "key": "위스키",
@@ -721,12 +921,12 @@
        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ9zDOcST3ly_lomfSbkzCc2kpS-V5Ad5m5OlDdkDVcIrRJDK-O6UV41Alcs3A"
       }
      ],
-     "score": 16.67,
+     "score": 12.5,
      "bestRank": 6,
      "days": 1,
      "metric": 200,
      "metricText": "검색 누적 200+",
-     "rank": 22
+     "rank": 28
     },
     {
      "key": "реалмадридосасуна",
@@ -754,12 +954,12 @@
        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaezBv_0kY8poI7tKv06Mx1Hl4la2vVShY_YQwUTccqCk7G5AI1h6PB1JzNHM"
       }
      ],
-     "score": 16.67,
+     "score": 12.5,
      "bestRank": 11,
      "days": 1,
      "metric": 200,
      "metricText": "검색 누적 200+",
-     "rank": 23
+     "rank": 29
     },
     {
      "key": "버스",
@@ -787,12 +987,45 @@
        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSaZpspQdNpqo-coAf9XHalJmv1S4PCU9jgmKnQzsY8te18VEXIKb6YPir0yZU"
       }
      ],
-     "score": 15.0,
+     "score": 11.25,
      "bestRank": 12,
      "days": 1,
      "metric": 200,
      "metricText": "검색 누적 200+",
-     "rank": 24
+     "rank": 30
+    },
+    {
+     "key": "비야디",
+     "match": "비야디",
+     "keyword": "비야디",
+     "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=KR&q=%EB%B9%84%EC%95%BC%EB%94%94",
+     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQiAaC1f8YSDjTtwVtZ95bVxsFpbJoih4mAEvCi8E3wQrCr99rw2I1GSDkVBfs",
+     "news": [
+      {
+       "title": "美의회 中자동차 빗장에 비야디 공장 기로…\"1천명 고용 어쩌나\"",
+       "url": "https://www.yna.co.kr/view/AKR20261215146700009",
+       "source": "연합뉴스",
+       "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQiAaC1f8YSDjTtwVtZ95bVxsFpbJoih4mAEvCi8E3wQrCr99rw2I1GSDkVBfs"
+      },
+      {
+       "title": "中 빗장 강화하는 美·EU…추격 시간 확보한 K-車·배터리 - 경제 | 기사",
+       "url": "https://news.tf.co.kr/read/economy/2401438.htm",
+       "source": "더팩트",
+       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMsoDG7SSICBRpDG-WoSJ5uRGC4CNRL2R6XDTmZBbjp5-dL0JFSBnSz3Df-8Y"
+      },
+      {
+       "title": "[중국 특징주] \"중국차 금지법\" 미 하원 통과…BYD 버스 공장 '불똥'",
+       "url": "https://www.newspim.com/news/view/20261215000694",
+       "source": "뉴스핌",
+       "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSz_HMrGY0R6DG1BEIw7MNAPIxDEJJSKB31bwvXKAX-nXxHWIuR9_Vg6V6Uf-o"
+      }
+     ],
+     "score": 10.0,
+     "bestRank": 7,
+     "days": 1,
+     "metric": 200,
+     "metricText": "검색 누적 200+",
+     "rank": 31
     },
     {
      "key": "삼현",
@@ -820,12 +1053,12 @@
        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTpM7MHm1KylaIFeSKwdTTjUAvGF3jvHTAD0LuTjKmjCz5y8kEY44OABkpZroE"
       }
      ],
-     "score": 13.33,
+     "score": 10.0,
      "bestRank": 7,
      "days": 1,
      "metric": 200,
      "metricText": "검색 누적 200+",
-     "rank": 25
+     "rank": 32
     },
     {
      "key": "윤상도",
@@ -853,12 +1086,12 @@
        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzwggaVJmx1wORGYZg3K9e-ZyznP27HwKpPTznQIvGLU4FL0EBGn7XjSK8hQU"
       }
      ],
-     "score": 13.33,
+     "score": 10.0,
      "bestRank": 7,
      "days": 1,
      "metric": 200,
      "metricText": "검색 누적 200+",
-     "rank": 26
+     "rank": 33
     },
     {
      "key": "신탁",
@@ -886,12 +1119,12 @@
        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRDN-yCKxJoDYbHkLojBRZJ-0I1QgNTZ2w0NFPab-u2IE4-tQd5x37Le5ERNo"
       }
      ],
-     "score": 13.33,
+     "score": 10.0,
      "bestRank": 13,
      "days": 1,
      "metric": 200,
      "metricText": "검색 누적 200+",
-     "rank": 27
+     "rank": 34
     },
     {
      "key": "프리미어리그순위",
@@ -919,12 +1152,12 @@
        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4PBkjzhpKMJPxgyZI54TlmOT2x1GD2VTWPd0TttNpRkCru_OJa_WlHLzBDPU"
       }
      ],
-     "score": 11.67,
+     "score": 8.75,
      "bestRank": 14,
      "days": 1,
      "metric": 200,
      "metricText": "검색 누적 200+",
-     "rank": 28
+     "rank": 35
     },
     {
      "key": "장윤기",
@@ -952,12 +1185,12 @@
        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSh-UKletPUFm6fJBerSwxvjBy8AhgTppF_yFEuaFxpr-AKjtGskmagG0dEPwg"
       }
      ],
-     "score": 10.0,
+     "score": 7.5,
      "bestRank": 8,
      "days": 1,
      "metric": 200,
      "metricText": "검색 누적 200+",
-     "rank": 29
+     "rank": 36
     },
     {
      "key": "전략적팀전투",
@@ -965,12 +1198,45 @@
      "keyword": "전략적 팀 전투",
      "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=KR&q=%EC%A0%84%EB%9E%B5%EC%A0%81%20%ED%8C%80%20%EC%A0%84%ED%88%AC",
      "news": [],
-     "score": 10.0,
+     "score": 7.5,
      "bestRank": 8,
      "days": 1,
      "metric": 200,
      "metricText": "검색 누적 200+",
-     "rank": 30
+     "rank": 37
+    },
+    {
+     "key": "정유미",
+     "match": "정유미",
+     "keyword": "정유미",
+     "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=KR&q=%EC%A0%95%EC%9C%A0%EB%AF%B8",
+     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHVA5ApLqRBfJzJR474Fp1iVA1glRDzDZWuvKRUyok39CIHMIiqRsou7H3pT0",
+     "news": [
+      {
+       "title": "정유미, 왼손 약지 반지 ♥강타와 '커플링'이었다..\"7년 열애, 결혼설 사실무근\" [공식입장]",
+       "url": "https://www.chosun.com/entertainments/broadcast/2026/12/16/GQ4WGZBWHBSTCNZRMZQTONLCMY/",
+       "source": "조선일보",
+       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHVA5ApLqRBfJzJR474Fp1iVA1glRDzDZWuvKRUyok39CIHMIiqRsou7H3pT0"
+      },
+      {
+       "title": "\"강타와 결혼해?\" 정유미 왼손 약지에 반지가…소속사 \"예전부터 착용\"",
+       "url": "https://www.mt.co.kr/entertainment/2026/12/16/2026121620242566837",
+       "source": "머니투데이",
+       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQT435VkWrS7kFFLrpq2-7liox1dygb43GuSna-2V_igvZWKQLWQ8J98K3FITw"
+      },
+      {
+       "title": "‘7년째 장기 연애’ 정유미-강타, 또 결혼설 불거져",
+       "url": "https://www.donga.com/news/Culture/article/all/20261216/135214009/2",
+       "source": "동아일보",
+       "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQJ5K6Ku1bUlZvbdIHhLiMnaroUfuByxmCS7l-x3OsCBONTWlgtJLFS1XLnHIA"
+      }
+     ],
+     "score": 7.5,
+     "bestRank": 8,
+     "days": 1,
+     "metric": 200,
+     "metricText": "검색 누적 200+",
+     "rank": 38
     },
     {
      "key": "bias",
@@ -998,12 +1264,12 @@
        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6dyTQT9v4yOcCMEek4ZwJE9VY2ZWyuGRBKiCqN0NNzmNrMHvBl4f0jr4m7T8"
       }
      ],
-     "score": 10.0,
+     "score": 7.5,
      "bestRank": 15,
      "days": 1,
      "metric": 200,
      "metricText": "검색 누적 200+",
-     "rank": 31
+     "rank": 39
     },
     {
      "key": "mbc가요대제전",
@@ -1031,12 +1297,12 @@
        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT-knYhW8UL60Ec3s_uXUPPU3SKvaBnG5W1Snj0T8916gYiKSolWH3HghX9NOs"
       }
      ],
-     "score": 8.33,
+     "score": 6.25,
      "bestRank": 16,
      "days": 1,
      "metric": 200,
      "metricText": "검색 누적 200+",
-     "rank": 32
+     "rank": 40
     },
     {
      "key": "김건모",
@@ -1064,12 +1330,45 @@
        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRkSPoyklGQ0yJ5IFxWnkFEG84JIU3OKuE3GjP7nYv5SO-B1aCfW3JVUph-Inw"
       }
      ],
-     "score": 6.67,
+     "score": 5.0,
      "bestRank": 9,
      "days": 1,
      "metric": 100,
      "metricText": "검색 누적 100+",
-     "rank": 33
+     "rank": 41
+    },
+    {
+     "key": "양현종",
+     "match": "양현종",
+     "keyword": "양현종",
+     "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=KR&q=%EC%96%91%ED%98%84%EC%A2%85",
+     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtdOEOTxDa8e4SlkVjiU5Q2NNpF0RCgXmwB-EA2EqlHPiQXUETjMiUDIhPzws",
+     "news": [
+      {
+       "title": "“20초 남기고 600만 달러 더”…류현진이 밝힌 다저스 협상 비화",
+       "url": "https://www.mk.co.kr/news/hot-issues/12234487",
+       "source": "매일경제",
+       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtdOEOTxDa8e4SlkVjiU5Q2NNpF0RCgXmwB-EA2EqlHPiQXUETjMiUDIhPzws"
+      },
+      {
+       "title": "'라디오스타' 오늘(16일) 야구 특집⋯류현진ㆍ윤석민ㆍ황재균ㆍ양현종 출연",
+       "url": "https://www.etoday.co.kr/news/view/2661844",
+       "source": "이투데이",
+       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaQQX_PnWOfiAvOG__hLBxAYTVrQW1whwGhvr-Xnh5n7uw4hfQWztBTZM_RBg"
+      },
+      {
+       "title": "결혼 11년 차 양현종, 아내 정라헬 향한 사랑꾼 면모",
+       "url": "https://www.gukjenews.com/news/articleView.html?idxno=3784231",
+       "source": "국제뉴스",
+       "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQkDf_Jj7QbQlQLQU6sgMQ4BkSOYc21wz94QYfS9NTdh8FtGeOxWCeAalrAf3A"
+      }
+     ],
+     "score": 5.0,
+     "bestRank": 9,
+     "days": 1,
+     "metric": 100,
+     "metricText": "검색 누적 100+",
+     "rank": 42
     },
     {
      "key": "절대평가",
@@ -1097,12 +1396,12 @@
        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGDpVDxwqAYzmXAu0X7e8iZZ2kxDvp69kmK1fXukGs5EgLyWptX7zR-DUkctI"
       }
      ],
-     "score": 6.67,
+     "score": 5.0,
      "bestRank": 9,
      "days": 1,
      "metric": 200,
      "metricText": "검색 누적 200+",
-     "rank": 34
+     "rank": 43
     },
     {
      "key": "전기",
@@ -1130,12 +1429,12 @@
        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRmXgKVrX5QIV-GzBsQ9ePUHWqtnY-474g-WS1atvg4wuz18PiAgPjVbU0Y4R8"
       }
      ],
-     "score": 6.67,
+     "score": 5.0,
      "bestRank": 17,
      "days": 1,
      "metric": 200,
      "metricText": "검색 누적 200+",
-     "rank": 35
+     "rank": 44
     },
     {
      "key": "laliga",
@@ -1163,12 +1462,12 @@
        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOVlDH0-daM2_veJr0hlkAbq4zTMjVKM9MTB8ag6hdn2ZTmPFoDMbUNOl7a1s"
       }
      ],
-     "score": 5.0,
+     "score": 3.75,
      "bestRank": 18,
      "days": 1,
      "metric": 100,
      "metricText": "검색 누적 100+",
-     "rank": 36
+     "rank": 45
     },
     {
      "key": "대한민국국무총리",
@@ -1196,12 +1495,12 @@
        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRJcVkrXFDfMJ0jnrILqGDo1tRfSBKNAF1Vyh3U7gpBvTobYf9ExNNTjdIivVY"
       }
      ],
-     "score": 3.33,
+     "score": 2.5,
      "bestRank": 10,
      "days": 1,
      "metric": 100,
      "metricText": "검색 누적 100+",
-     "rank": 37
+     "rank": 46
     },
     {
      "key": "엔드게임",
@@ -1229,12 +1528,45 @@
        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIPRZ4UEGrcIZ5X_n0MbTw3vCrr_zNWmsBYItuJWLVsf1czwggfXXwH9FWs6Y"
       }
      ],
-     "score": 3.33,
+     "score": 2.5,
      "bestRank": 10,
      "days": 1,
      "metric": 100,
      "metricText": "검색 누적 100+",
-     "rank": 38
+     "rank": 47
+    },
+    {
+     "key": "진중권",
+     "match": "진중권",
+     "keyword": "진중권",
+     "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=KR&q=%EC%A7%84%EC%A4%91%EA%B6%8C",
+     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSZjc4Dvq0q3nxGvysPZTJchM_PgvfOTibvLck727HQ_B4HtL00ZMBWSpafp30",
+     "news": [
+      {
+       "title": "진중권 “李정권은 진보 아니고 양아치들”",
+       "url": "https://www.munhwa.com/article/11639028",
+       "source": "문화일보",
+       "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSZjc4Dvq0q3nxGvysPZTJchM_PgvfOTibvLck727HQ_B4HtL00ZMBWSpafp30"
+      },
+      {
+       "title": "‘대북송금 수사’ 박상용, 대통령 명의 면직 통지서 받아 “끝까지 싸울 것”",
+       "url": "https://weekly.chosun.com/news/articleView.html?idxno=60796",
+       "source": "주간조선",
+       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-LGIjzl31W2AyucBv7RTPkYciQZUm8zIFIqofq2S07A5d8z8Z-zgawmIB-Hs"
+      },
+      {
+       "title": "박상용, 면직 당일 조작기소특검법 헌법소원…\"평등권 위반\"(종합)",
+       "url": "https://www.yna.co.kr/view/AKR20261216168851004",
+       "source": "연합뉴스",
+       "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ_F647-zqQbOcopzTYpbZbhz-52bxdrHeELOt4b9oIf-SlprhnoUeoaYlxk_E"
+      }
+     ],
+     "score": 2.5,
+     "bestRank": 10,
+     "days": 1,
+     "metric": 100,
+     "metricText": "검색 누적 100+",
+     "rank": 48
     },
     {
      "key": "문형배",
@@ -1262,12 +1594,12 @@
        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT7MF-GB80myxyrqHa3JYpZUshwknW6IH_QtDHXWEjak2xWorT1niDdU3UWjT4"
       }
      ],
-     "score": 3.33,
+     "score": 2.5,
      "bestRank": 19,
      "days": 1,
      "metric": 100,
      "metricText": "검색 누적 100+",
-     "rank": 39
+     "rank": 49
     },
     {
      "key": "주제무리뉴",
@@ -1295,19 +1627,19 @@
        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT60fiGZaJNsVNIyGwI8rXS3y9nerrbjK_EJVu9C1wKU-Ur4Zw7b1lo3A6GEv8"
       }
      ],
-     "score": 1.67,
+     "score": 1.25,
      "bestRank": 20,
      "days": 1,
      "metric": 100,
      "metricText": "검색 누적 100+",
-     "rank": 40
+     "rank": 50
     }
    ]
   },
   {
    "id": "wikipedia",
    "status": "ok",
-   "message": "3일 중 2일 수집",
+   "message": "4일 중 2일 수집",
    "updatedAt": "2026-12-16T04:17:37Z",
    "items": [
     {
@@ -1946,6 +2278,7 @@
    "series": [
     50.0,
     50.0,
+    0.0,
     0.0
    ],
    "rank": 1,
@@ -1969,6 +2302,7 @@
    "series": [
     49.0,
     48.0,
+    0.0,
     0.0
    ],
    "rank": 2,
@@ -1992,39 +2326,11 @@
    "series": [
     47.0,
     46.0,
+    0.0,
     0.0
    ],
    "rank": 3,
    "prevRank": 6
-  },
-  {
-   "key": "세븐",
-   "keyword": "세븐",
-   "score": 45.67,
-   "days": 2,
-   "bestRank": 1,
-   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRsLQcavHxvF0_COR1SRTwEuDv0_YapJPri1mivSbgAN8Ggkv61_GDAHOgRhJo",
-   "sources": [
-    {
-     "id": "wikipedia",
-     "rank": 15,
-     "score": 58.0,
-     "contribution": 29.0
-    },
-    {
-     "id": "google_trends",
-     "rank": 3,
-     "score": 33.33,
-     "contribution": 16.67
-    }
-   ],
-   "series": [
-    94.0,
-    14.0,
-    0.0
-   ],
-   "rank": 4,
-   "prevRank": null
   },
   {
    "key": "이혜영",
@@ -2044,9 +2350,10 @@
    "series": [
     45.0,
     45.0,
+    0.0,
     0.0
    ],
-   "rank": 5,
+   "rank": 4,
    "prevRank": null
   },
   {
@@ -2067,9 +2374,10 @@
    "series": [
     46.0,
     42.0,
+    0.0,
     0.0
    ],
-   "rank": 6,
+   "rank": 5,
    "prevRank": null
   },
   {
@@ -2090,10 +2398,41 @@
    "series": [
     38.0,
     47.0,
+    0.0,
+    0.0
+   ],
+   "rank": 6,
+   "prevRank": 3
+  },
+  {
+   "key": "세븐",
+   "keyword": "세븐",
+   "score": 41.5,
+   "days": 2,
+   "bestRank": 1,
+   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRsLQcavHxvF0_COR1SRTwEuDv0_YapJPri1mivSbgAN8Ggkv61_GDAHOgRhJo",
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 15,
+     "score": 58.0,
+     "contribution": 29.0
+    },
+    {
+     "id": "google_trends",
+     "rank": 3,
+     "score": 25.0,
+     "contribution": 12.5
+    }
+   ],
+   "series": [
+    94.0,
+    14.0,
+    0.0,
     0.0
    ],
    "rank": 7,
-   "prevRank": 3
+   "prevRank": null
   },
   {
    "key": "전용기",
@@ -2113,6 +2452,7 @@
    "series": [
     37.0,
     43.0,
+    0.0,
     0.0
    ],
    "rank": 8,
@@ -2136,6 +2476,7 @@
    "series": [
     36.0,
     39.0,
+    0.0,
     0.0
    ],
    "rank": 9,
@@ -2159,6 +2500,7 @@
    "series": [
     35.0,
     28.0,
+    0.0,
     0.0
    ],
    "rank": 10,
@@ -2182,6 +2524,7 @@
    "series": [
     29.0,
     32.0,
+    0.0,
     0.0
    ],
    "rank": 11,
@@ -2205,6 +2548,7 @@
    "series": [
     32.0,
     29.0,
+    0.0,
     0.0
    ],
    "rank": 12,
@@ -2228,6 +2572,7 @@
    "series": [
     22.0,
     37.0,
+    0.0,
     0.0
    ],
    "rank": 13,
@@ -2251,6 +2596,7 @@
    "series": [
     23.0,
     36.0,
+    0.0,
     0.0
    ],
    "rank": 14,
@@ -2274,6 +2620,7 @@
    "series": [
     25.0,
     34.0,
+    0.0,
     0.0
    ],
    "rank": 15,
@@ -2282,7 +2629,7 @@
   {
    "key": "문형배",
    "keyword": "문형배",
-   "score": 27.17,
+   "score": 26.75,
    "days": 2,
    "bestRank": 12,
    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBp9aobuorpBJfzsajX7JH90pqUxnXfuiEPICgZ7O50NYl55wmUQK7kxLJgdc",
@@ -2295,14 +2642,15 @@
     },
     {
      "id": "google_trends",
-     "rank": 39,
-     "score": 3.33,
-     "contribution": 1.67
+     "rank": 49,
+     "score": 2.5,
+     "contribution": 1.25
     }
    ],
    "series": [
     15.0,
     41.0,
+    0.0,
     0.0
    ],
    "rank": 16,
@@ -2326,6 +2674,7 @@
    "series": [
     9.0,
     44.0,
+    0.0,
     0.0
    ],
    "rank": 17,
@@ -2349,6 +2698,7 @@
    "series": [
     33.0,
     20.0,
+    0.0,
     0.0
    ],
    "rank": 18,
@@ -2372,6 +2722,7 @@
    "series": [
     0.0,
     49.0,
+    0.0,
     0.0
    ],
    "rank": 19,
@@ -2394,6 +2745,7 @@
    ],
    "series": [
     48.0,
+    0.0,
     0.0,
     0.0
    ],
@@ -2418,10 +2770,41 @@
    "series": [
     14.0,
     33.0,
+    0.0,
     0.0
    ],
    "rank": 21,
    "prevRank": 57
+  },
+  {
+   "key": "이재명",
+   "keyword": "이재명",
+   "score": 22.25,
+   "days": 2,
+   "bestRank": 4,
+   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQbnGJCCkM73V4tfvkxdJWaAUH-vz3Aue4b3pmlhhbX0dIh54VkbEbUpyT__pQ",
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 40,
+     "score": 27.0,
+     "contribution": 13.5
+    },
+    {
+     "id": "google_trends",
+     "rank": 17,
+     "score": 17.5,
+     "contribution": 8.75
+    }
+   ],
+   "series": [
+    0.0,
+    27.0,
+    0.0,
+    35.0
+   ],
+   "rank": 22,
+   "prevRank": 25
   },
   {
    "key": "송혜교",
@@ -2441,9 +2824,10 @@
    "series": [
     20.0,
     24.0,
+    0.0,
     0.0
    ],
-   "rank": 22,
+   "rank": 23,
    "prevRank": 45
   },
   {
@@ -2464,9 +2848,10 @@
    "series": [
     18.0,
     25.0,
+    0.0,
     0.0
    ],
-   "rank": 23,
+   "rank": 24,
    "prevRank": null
   },
   {
@@ -2487,9 +2872,10 @@
    "series": [
     43.0,
     0.0,
+    0.0,
     0.0
    ],
-   "rank": 24,
+   "rank": 25,
    "prevRank": null
   },
   {
@@ -2510,9 +2896,10 @@
    "series": [
     42.0,
     0.0,
+    0.0,
     0.0
    ],
-   "rank": 25,
+   "rank": 26,
    "prevRank": null
   },
   {
@@ -2533,9 +2920,10 @@
    "series": [
     41.0,
     0.0,
+    0.0,
     0.0
    ],
-   "rank": 26,
+   "rank": 27,
    "prevRank": 11
   },
   {
@@ -2556,9 +2944,10 @@
    "series": [
     0.0,
     40.0,
+    0.0,
     0.0
    ],
-   "rank": 27,
+   "rank": 28,
    "prevRank": 54
   },
   {
@@ -2579,9 +2968,10 @@
    "series": [
     40.0,
     0.0,
+    0.0,
     0.0
    ],
-   "rank": 28,
+   "rank": 29,
    "prevRank": 100
   },
   {
@@ -2602,9 +2992,10 @@
    "series": [
     17.0,
     22.0,
+    0.0,
     0.0
    ],
-   "rank": 29,
+   "rank": 30,
    "prevRank": 91
   },
   {
@@ -2625,9 +3016,10 @@
    "series": [
     39.0,
     0.0,
+    0.0,
     0.0
    ],
-   "rank": 30,
+   "rank": 31,
    "prevRank": null
   },
   {
@@ -2648,9 +3040,10 @@
    "series": [
     0.0,
     38.0,
+    0.0,
     0.0
    ],
-   "rank": 31,
+   "rank": 32,
    "prevRank": null
   },
   {
@@ -2671,9 +3064,10 @@
    "series": [
     0.0,
     35.0,
+    0.0,
     0.0
    ],
-   "rank": 32,
+   "rank": 33,
    "prevRank": null
   },
   {
@@ -2694,55 +3088,10 @@
    "series": [
     34.0,
     0.0,
-    0.0
-   ],
-   "rank": 33,
-   "prevRank": null
-  },
-  {
-   "key": "네이버페이",
-   "keyword": "네이버페이",
-   "score": 16.67,
-   "days": 1,
-   "bestRank": 1,
-   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTAXfcOUlQFyweyJTichoTSNImTPKEZa-e8G9R1w5c3HUvxhusmFaCFOChUkmw",
-   "sources": [
-    {
-     "id": "google_trends",
-     "rank": 1,
-     "score": 33.33,
-     "contribution": 16.67
-    }
-   ],
-   "series": [
     0.0,
-    50.0,
     0.0
    ],
    "rank": 34,
-   "prevRank": null
-  },
-  {
-   "key": "서울지하철2호선",
-   "keyword": "서울 지하철 2호선",
-   "score": 16.67,
-   "days": 1,
-   "bestRank": 1,
-   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ364mT5DTBKX1xlQ6NmkjM5uJYZrZM0h7irLtE0FDdcA1derob3Z-0JyOLqFQ",
-   "sources": [
-    {
-     "id": "google_trends",
-     "rank": 2,
-     "score": 33.33,
-     "contribution": 16.67
-    }
-   ],
-   "series": [
-    0.0,
-    0.0,
-    50.0
-   ],
-   "rank": 35,
    "prevRank": null
   },
   {
@@ -2763,33 +3112,11 @@
    "series": [
     30.0,
     3.0,
-    0.0
-   ],
-   "rank": 36,
-   "prevRank": 29
-  },
-  {
-   "key": "방학역",
-   "keyword": "방학역",
-   "score": 15.83,
-   "days": 1,
-   "bestRank": 5,
-   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTDzMvSUCm9Bsxx-R-tRYH6gblHEs8_baxMZgaXYaEG5trpwZl3LfiZqb-p-EM",
-   "sources": [
-    {
-     "id": "google_trends",
-     "rank": 4,
-     "score": 31.67,
-     "contribution": 15.83
-    }
-   ],
-   "series": [
-    47.5,
     0.0,
     0.0
    ],
-   "rank": 37,
-   "prevRank": null
+   "rank": 35,
+   "prevRank": 29
   },
   {
    "key": "모두아이",
@@ -2809,9 +3136,10 @@
    "series": [
     0.0,
     31.0,
+    0.0,
     0.0
    ],
-   "rank": 38,
+   "rank": 36,
    "prevRank": null
   },
   {
@@ -2832,78 +3160,10 @@
    "series": [
     31.0,
     0.0,
-    0.0
-   ],
-   "rank": 39,
-   "prevRank": null
-  },
-  {
-   "key": "최형우",
-   "keyword": "최형우",
-   "score": 15.0,
-   "days": 1,
-   "bestRank": 2,
-   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRyVBq2EEFq_qnGibp-ntbC7NddfncVw_BpLekoW3wgh1bqKqCS2JcY3MrkltA",
-   "sources": [
-    {
-     "id": "google_trends",
-     "rank": 6,
-     "score": 30.0,
-     "contribution": 15.0
-    }
-   ],
-   "series": [
-    0.0,
-    0.0,
-    45.0
-   ],
-   "rank": 40,
-   "prevRank": null
-  },
-  {
-   "key": "루이바오",
-   "keyword": "루이바오",
-   "score": 15.0,
-   "days": 1,
-   "bestRank": 7,
-   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSMST8AYW7rxbiETjssX1pCieVzmuVR1VCTbiK6ytLPrBbE9oOwQVxRD3Lqk4M",
-   "sources": [
-    {
-     "id": "google_trends",
-     "rank": 5,
-     "score": 30.0,
-     "contribution": 15.0
-    }
-   ],
-   "series": [
-    0.0,
-    45.0,
-    0.0
-   ],
-   "rank": 41,
-   "prevRank": null
-  },
-  {
-   "key": "ลาดบของครสตลพาเลซพบแมนย",
-   "keyword": "ลำดับของ คริสตัลพาเลซ พบ แมนยู",
-   "score": 15.0,
-   "days": 1,
-   "bestRank": 8,
-   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTXvqWdEOY6LbOz2lcYCTr68MRwVvjD9oMLZVQTMlb6A6nPPEEVw_s9Hrk4zng",
-   "sources": [
-    {
-     "id": "google_trends",
-     "rank": 7,
-     "score": 30.0,
-     "contribution": 15.0
-    }
-   ],
-   "series": [
-    45.0,
     0.0,
     0.0
    ],
-   "rank": 42,
+   "rank": 37,
    "prevRank": null
   },
   {
@@ -2924,32 +3184,10 @@
    "series": [
     0.0,
     30.0,
-    0.0
-   ],
-   "rank": 43,
-   "prevRank": null
-  },
-  {
-   "key": "스페인u17축구국가대표팀",
-   "keyword": "스페인 u-17 축구 국가대표팀",
-   "score": 14.17,
-   "days": 1,
-   "bestRank": 11,
-   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRKXUFLKIz2ugt9x8Ej4iBYq3cDg-B6U5CkU-gCqZgEFka8D_i00vJvriG8SSY",
-   "sources": [
-    {
-     "id": "google_trends",
-     "rank": 8,
-     "score": 28.33,
-     "contribution": 14.17
-    }
-   ],
-   "series": [
-    42.5,
     0.0,
     0.0
    ],
-   "rank": 44,
+   "rank": 38,
    "prevRank": null
   },
   {
@@ -2970,33 +3208,11 @@
    "series": [
     28.0,
     0.0,
-    0.0
-   ],
-   "rank": 45,
-   "prevRank": 17
-  },
-  {
-   "key": "이재명",
-   "keyword": "이재명",
-   "score": 13.5,
-   "days": 1,
-   "bestRank": 29,
-   "image": null,
-   "sources": [
-    {
-     "id": "wikipedia",
-     "rank": 40,
-     "score": 27.0,
-     "contribution": 13.5
-    }
-   ],
-   "series": [
     0.0,
-    27.0,
     0.0
    ],
-   "rank": 46,
-   "prevRank": 25
+   "rank": 39,
+   "prevRank": 17
   },
   {
    "key": "리메이저스",
@@ -3016,78 +3232,10 @@
    "series": [
     27.0,
     0.0,
-    0.0
-   ],
-   "rank": 47,
-   "prevRank": null
-  },
-  {
-   "key": "현대싼타페",
-   "keyword": "현대 싼타페",
-   "score": 13.33,
-   "days": 1,
-   "bestRank": 3,
-   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSNZqfXKJ4at_e8PeSA_dyrlCkgu3NBev-pUURfhv-HrsCZXf6AdPDyItIZt_o",
-   "sources": [
-    {
-     "id": "google_trends",
-     "rank": 10,
-     "score": 26.67,
-     "contribution": 13.33
-    }
-   ],
-   "series": [
-    0.0,
-    0.0,
-    40.0
-   ],
-   "rank": 48,
-   "prevRank": null
-  },
-  {
-   "key": "둠스데이",
-   "keyword": "둠스데이",
-   "score": 13.33,
-   "days": 1,
-   "bestRank": 13,
-   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSdIFi2nJGaSziXtxvx6Dx_P-O6ib0TrT9E8s0R9UexEEjncGM4sIxBeM_r0mA",
-   "sources": [
-    {
-     "id": "google_trends",
-     "rank": 9,
-     "score": 26.67,
-     "contribution": 13.33
-    }
-   ],
-   "series": [
-    0.0,
-    40.0,
-    0.0
-   ],
-   "rank": 49,
-   "prevRank": null
-  },
-  {
-   "key": "앨리스황",
-   "keyword": "앨리스 황",
-   "score": 13.33,
-   "days": 1,
-   "bestRank": 14,
-   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSRj2_Z2yXiMopzqFxBkMicaMFYI5fKJXXPQGt58INSvHGHcxZNUqLgWNkCk-k",
-   "sources": [
-    {
-     "id": "google_trends",
-     "rank": 11,
-     "score": 26.67,
-     "contribution": 13.33
-    }
-   ],
-   "series": [
-    40.0,
     0.0,
     0.0
    ],
-   "rank": 50,
+   "rank": 40,
    "prevRank": null
   },
   {
@@ -3108,9 +3256,10 @@
    "series": [
     0.0,
     26.0,
+    0.0,
     0.0
    ],
-   "rank": 51,
+   "rank": 41,
    "prevRank": null
   },
   {
@@ -3131,9 +3280,10 @@
    "series": [
     26.0,
     0.0,
+    0.0,
     0.0
    ],
-   "rank": 52,
+   "rank": 42,
    "prevRank": 62
   },
   {
@@ -3154,32 +3304,82 @@
    "series": [
     8.0,
     17.0,
+    0.0,
     0.0
    ],
-   "rank": 53,
+   "rank": 43,
    "prevRank": null
   },
   {
-   "key": "조명우",
-   "keyword": "조명우",
+   "key": "네이버페이",
+   "keyword": "네이버페이",
    "score": 12.5,
    "days": 1,
-   "bestRank": 18,
-   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRCv-sNny4GIJBubxbs6biLO2DZFXLcnEHCLXeyECZ3RT0P1FPrSOObABsdSiA",
+   "bestRank": 1,
+   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTAXfcOUlQFyweyJTichoTSNImTPKEZa-e8G9R1w5c3HUvxhusmFaCFOChUkmw",
    "sources": [
     {
      "id": "google_trends",
-     "rank": 12,
+     "rank": 1,
      "score": 25.0,
      "contribution": 12.5
     }
    ],
    "series": [
-    37.5,
+    0.0,
+    50.0,
     0.0,
     0.0
    ],
-   "rank": 54,
+   "rank": 44,
+   "prevRank": null
+  },
+  {
+   "key": "서울지하철2호선",
+   "keyword": "서울 지하철 2호선",
+   "score": 12.5,
+   "days": 1,
+   "bestRank": 1,
+   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ364mT5DTBKX1xlQ6NmkjM5uJYZrZM0h7irLtE0FDdcA1derob3Z-0JyOLqFQ",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 2,
+     "score": 25.0,
+     "contribution": 12.5
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    50.0,
+    0.0
+   ],
+   "rank": 45,
+   "prevRank": null
+  },
+  {
+   "key": "압구정현대3차아파트",
+   "keyword": "압구정 현대 3 차 아파트",
+   "score": 12.5,
+   "days": 1,
+   "bestRank": 1,
+   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQGuMGhs9ZER7DrL93AUZ3TZBsBde9vA_mNA9nNoSaN8w0wKVqkLp3v3_2Ph_c",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 4,
+     "score": 25.0,
+     "contribution": 12.5
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    50.0
+   ],
+   "rank": 46,
    "prevRank": null
   },
   {
@@ -3200,78 +3400,34 @@
    "series": [
     24.0,
     0.0,
+    0.0,
     0.0
    ],
-   "rank": 55,
+   "rank": 47,
    "prevRank": 48
   },
   {
-   "key": "sk하이닉스자사주매입종료와최근코스피하락원인및전망에대해알려줘",
-   "keyword": "sk하이닉스 자사주 매입 종료와 최근 코스피 하락 원인 및 전망에 대해 알려줘",
-   "score": 11.67,
+   "key": "방학역",
+   "keyword": "방학역",
+   "score": 11.88,
    "days": 1,
-   "bestRank": 4,
-   "image": null,
+   "bestRank": 5,
+   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTDzMvSUCm9Bsxx-R-tRYH6gblHEs8_baxMZgaXYaEG5trpwZl3LfiZqb-p-EM",
    "sources": [
     {
      "id": "google_trends",
-     "rank": 13,
-     "score": 23.33,
-     "contribution": 11.67
+     "rank": 5,
+     "score": 23.75,
+     "contribution": 11.88
     }
    ],
    "series": [
+    47.5,
     0.0,
-    0.0,
-    35.0
-   ],
-   "rank": 56,
-   "prevRank": null
-  },
-  {
-   "key": "평가",
-   "keyword": "평가",
-   "score": 11.67,
-   "days": 1,
-   "bestRank": 20,
-   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTtIHEZ6m4rFA8I2xO597I6ShcsL5PamxTTHjdDnrEdF9ZZJfZer5s2hhB1Nlg",
-   "sources": [
-    {
-     "id": "google_trends",
-     "rank": 14,
-     "score": 23.33,
-     "contribution": 11.67
-    }
-   ],
-   "series": [
-    0.0,
-    35.0,
-    0.0
-   ],
-   "rank": 57,
-   "prevRank": null
-  },
-  {
-   "key": "madridvsosasuna",
-   "keyword": "madrid vs osasuna",
-   "score": 11.67,
-   "days": 1,
-   "bestRank": 21,
-   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcScY2tH2HEjz6DxMDpiguF-vjwrS53q96EASjCHi4an5FuhcM51uScVFwA_JlM",
-   "sources": [
-    {
-     "id": "google_trends",
-     "rank": 15,
-     "score": 23.33,
-     "contribution": 11.67
-    }
-   ],
-   "series": [
-    35.0,
     0.0,
     0.0
    ],
-   "rank": 58,
+   "rank": 48,
    "prevRank": null
   },
   {
@@ -3292,32 +3448,130 @@
    "series": [
     0.0,
     23.0,
-    0.0
-   ],
-   "rank": 59,
-   "prevRank": null
-  },
-  {
-   "key": "신인감독김연경",
-   "keyword": "신인감독 김연경",
-   "score": 10.83,
-   "days": 1,
-   "bestRank": 25,
-   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSwlJD8HEDt6lBMDagPxnvEwgBX5J_kF9WKwrWEZj7L0ZyfoARHoEFE0sRvliI",
-   "sources": [
-    {
-     "id": "google_trends",
-     "rank": 16,
-     "score": 21.67,
-     "contribution": 10.83
-    }
-   ],
-   "series": [
-    32.5,
     0.0,
     0.0
    ],
-   "rank": 60,
+   "rank": 49,
+   "prevRank": null
+  },
+  {
+   "key": "대학",
+   "keyword": "대학",
+   "score": 11.25,
+   "days": 1,
+   "bestRank": 2,
+   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS2AbyZPHJXsNaLb8obBIxTLFAxmAlKMoH4baX6wDFiOxgWMvBhWK3JRUfCWng",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 6,
+     "score": 22.5,
+     "contribution": 11.25
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    45.0
+   ],
+   "rank": 50,
+   "prevRank": null
+  },
+  {
+   "key": "최형우",
+   "keyword": "최형우",
+   "score": 11.25,
+   "days": 1,
+   "bestRank": 2,
+   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRyVBq2EEFq_qnGibp-ntbC7NddfncVw_BpLekoW3wgh1bqKqCS2JcY3MrkltA",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 8,
+     "score": 22.5,
+     "contribution": 11.25
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    45.0,
+    0.0
+   ],
+   "rank": 51,
+   "prevRank": null
+  },
+  {
+   "key": "루이바오",
+   "keyword": "루이바오",
+   "score": 11.25,
+   "days": 1,
+   "bestRank": 7,
+   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSMST8AYW7rxbiETjssX1pCieVzmuVR1VCTbiK6ytLPrBbE9oOwQVxRD3Lqk4M",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 7,
+     "score": 22.5,
+     "contribution": 11.25
+    }
+   ],
+   "series": [
+    0.0,
+    45.0,
+    0.0,
+    0.0
+   ],
+   "rank": 52,
+   "prevRank": null
+  },
+  {
+   "key": "ลาดบของครสตลพาเลซพบแมนย",
+   "keyword": "ลำดับของ คริสตัลพาเลซ พบ แมนยู",
+   "score": 11.25,
+   "days": 1,
+   "bestRank": 8,
+   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTXvqWdEOY6LbOz2lcYCTr68MRwVvjD9oMLZVQTMlb6A6nPPEEVw_s9Hrk4zng",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 9,
+     "score": 22.5,
+     "contribution": 11.25
+    }
+   ],
+   "series": [
+    45.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rank": 53,
+   "prevRank": null
+  },
+  {
+   "key": "스페인u17축구국가대표팀",
+   "keyword": "스페인 u-17 축구 국가대표팀",
+   "score": 10.62,
+   "days": 1,
+   "bestRank": 11,
+   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRKXUFLKIz2ugt9x8Ej4iBYq3cDg-B6U5CkU-gCqZgEFka8D_i00vJvriG8SSY",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 10,
+     "score": 21.25,
+     "contribution": 10.62
+    }
+   ],
+   "series": [
+    42.5,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rank": 54,
    "prevRank": null
   },
   {
@@ -3338,9 +3592,10 @@
    "series": [
     5.0,
     16.0,
+    0.0,
     0.0
    ],
-   "rank": 61,
+   "rank": 55,
    "prevRank": null
   },
   {
@@ -3361,9 +3616,10 @@
    "series": [
     0.0,
     21.0,
+    0.0,
     0.0
    ],
-   "rank": 62,
+   "rank": 56,
    "prevRank": null
   },
   {
@@ -3384,22 +3640,23 @@
    "series": [
     21.0,
     0.0,
+    0.0,
     0.0
    ],
-   "rank": 63,
+   "rank": 57,
    "prevRank": null
   },
   {
-   "key": "ssc나폴리",
-   "keyword": "ssc 나폴리",
+   "key": "서유정",
+   "keyword": "서유정",
    "score": 10.0,
    "days": 1,
-   "bestRank": 5,
-   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw",
+   "bestRank": 3,
+   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTXSt0TNShmMpt08OI49Wfvm8z-RUH9YaR5OkQ6g60Xwp3qRwZsSN9vlEqyLu4",
    "sources": [
     {
      "id": "google_trends",
-     "rank": 18,
+     "rank": 12,
      "score": 20.0,
      "contribution": 10.0
     }
@@ -3407,55 +3664,82 @@
    "series": [
     0.0,
     0.0,
-    30.0
+    0.0,
+    40.0
    ],
-   "rank": 64,
+   "rank": 58,
    "prevRank": null
   },
   {
-   "key": "dl그룹",
-   "keyword": "dl그룹",
+   "key": "현대싼타페",
+   "keyword": "현대 싼타페",
    "score": 10.0,
    "days": 1,
-   "bestRank": 25,
-   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR9ciGZeg5EfMq2Kwvo_rzDg0UxxfyOvr3C6o21Zqkl2mgpjUfPieVZKYVjtzg",
+   "bestRank": 3,
+   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSNZqfXKJ4at_e8PeSA_dyrlCkgu3NBev-pUURfhv-HrsCZXf6AdPDyItIZt_o",
    "sources": [
     {
      "id": "google_trends",
-     "rank": 17,
+     "rank": 13,
      "score": 20.0,
      "contribution": 10.0
     }
    ],
    "series": [
     0.0,
-    30.0,
+    0.0,
+    40.0,
     0.0
    ],
-   "rank": 65,
+   "rank": 59,
    "prevRank": null
   },
   {
-   "key": "icccwcqualifiersplayoff",
-   "keyword": "icc cwc qualifiers playoff",
+   "key": "둠스데이",
+   "keyword": "둠스데이",
    "score": 10.0,
    "days": 1,
-   "bestRank": 28,
-   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRvqAeE8LeiJAIS_skMOb1MMCkw3Dv6VoN1Np_YWpDQVMuGwCd9iDv8AZioA3k",
+   "bestRank": 13,
+   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSdIFi2nJGaSziXtxvx6Dx_P-O6ib0TrT9E8s0R9UexEEjncGM4sIxBeM_r0mA",
    "sources": [
     {
      "id": "google_trends",
-     "rank": 19,
+     "rank": 11,
      "score": 20.0,
      "contribution": 10.0
     }
    ],
    "series": [
-    30.0,
+    0.0,
+    40.0,
     0.0,
     0.0
    ],
-   "rank": 66,
+   "rank": 60,
+   "prevRank": null
+  },
+  {
+   "key": "앨리스황",
+   "keyword": "앨리스 황",
+   "score": 10.0,
+   "days": 1,
+   "bestRank": 14,
+   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSRj2_Z2yXiMopzqFxBkMicaMFYI5fKJXXPQGt58INSvHGHcxZNUqLgWNkCk-k",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 14,
+     "score": 20.0,
+     "contribution": 10.0
+    }
+   ],
+   "series": [
+    40.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rank": 61,
    "prevRank": null
   },
   {
@@ -3476,9 +3760,10 @@
    "series": [
     0.0,
     19.0,
+    0.0,
     0.0
    ],
-   "rank": 67,
+   "rank": 62,
    "prevRank": null
   },
   {
@@ -3499,33 +3784,35 @@
    "series": [
     19.0,
     0.0,
-    0.0
-   ],
-   "rank": 68,
-   "prevRank": 8
-  },
-  {
-   "key": "래미안원베일리",
-   "keyword": "래미안원베일리",
-   "score": 9.17,
-   "days": 1,
-   "bestRank": 32,
-   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSC_BzQPS18dW2o7Q-ev2UEj9CfDFwZHpJadFzk6u4_3WJm6EWyMQRF8jZ9isg",
-   "sources": [
-    {
-     "id": "google_trends",
-     "rank": 20,
-     "score": 18.33,
-     "contribution": 9.17
-    }
-   ],
-   "series": [
-    27.5,
     0.0,
     0.0
    ],
-   "rank": 69,
-   "prevRank": 81
+   "rank": 63,
+   "prevRank": 8
+  },
+  {
+   "key": "조명우",
+   "keyword": "조명우",
+   "score": 9.38,
+   "days": 1,
+   "bestRank": 18,
+   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRCv-sNny4GIJBubxbs6biLO2DZFXLcnEHCLXeyECZ3RT0P1FPrSOObABsdSiA",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 15,
+     "score": 18.75,
+     "contribution": 9.38
+    }
+   ],
+   "series": [
+    37.5,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rank": 64,
+   "prevRank": null
   },
   {
    "key": "이윤정",
@@ -3545,10 +3832,83 @@
    "series": [
     0.0,
     18.0,
+    0.0,
     0.0
    ],
-   "rank": 70,
+   "rank": 65,
    "prevRank": 56
+  },
+  {
+   "key": "sk하이닉스자사주매입종료와최근코스피하락원인및전망에대해알려줘",
+   "keyword": "sk하이닉스 자사주 매입 종료와 최근 코스피 하락 원인 및 전망에 대해 알려줘",
+   "score": 8.75,
+   "days": 1,
+   "bestRank": 4,
+   "image": null,
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 16,
+     "score": 17.5,
+     "contribution": 8.75
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    35.0,
+    0.0
+   ],
+   "rank": 66,
+   "prevRank": null
+  },
+  {
+   "key": "평가",
+   "keyword": "평가",
+   "score": 8.75,
+   "days": 1,
+   "bestRank": 20,
+   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTtIHEZ6m4rFA8I2xO597I6ShcsL5PamxTTHjdDnrEdF9ZZJfZer5s2hhB1Nlg",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 18,
+     "score": 17.5,
+     "contribution": 8.75
+    }
+   ],
+   "series": [
+    0.0,
+    35.0,
+    0.0,
+    0.0
+   ],
+   "rank": 67,
+   "prevRank": null
+  },
+  {
+   "key": "madridvsosasuna",
+   "keyword": "madrid vs osasuna",
+   "score": 8.75,
+   "days": 1,
+   "bestRank": 21,
+   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcScY2tH2HEjz6DxMDpiguF-vjwrS53q96EASjCHi4an5FuhcM51uScVFwA_JlM",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 19,
+     "score": 17.5,
+     "contribution": 8.75
+    }
+   ],
+   "series": [
+    35.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rank": 68,
+   "prevRank": null
   },
   {
    "key": "대한민국제23대국회의원선거",
@@ -3568,78 +3928,34 @@
    "series": [
     7.0,
     10.0,
-    0.0
-   ],
-   "rank": 71,
-   "prevRank": null
-  },
-  {
-   "key": "위스키",
-   "keyword": "위스키",
-   "score": 8.33,
-   "days": 1,
-   "bestRank": 6,
-   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS3Dy6iuQS_UkXu5yZcwcqlX9Rs8QiUgxnhYfKHXXehTMYio_xSsq8K6GJbM6g",
-   "sources": [
-    {
-     "id": "google_trends",
-     "rank": 22,
-     "score": 16.67,
-     "contribution": 8.33
-    }
-   ],
-   "series": [
-    0.0,
-    0.0,
-    25.0
-   ],
-   "rank": 72,
-   "prevRank": null
-  },
-  {
-   "key": "노동자",
-   "keyword": "노동자",
-   "score": 8.33,
-   "days": 1,
-   "bestRank": 31,
-   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTUzV3-Wyb5FwCBOVUQ5Pk2bW83HpXuIxWN0aEglyhz2QvzxNE6Tvj_g7wafs4",
-   "sources": [
-    {
-     "id": "google_trends",
-     "rank": 21,
-     "score": 16.67,
-     "contribution": 8.33
-    }
-   ],
-   "series": [
-    0.0,
-    25.0,
-    0.0
-   ],
-   "rank": 73,
-   "prevRank": null
-  },
-  {
-   "key": "реалмадридосасуна",
-   "keyword": "реал мадрид – осасуна",
-   "score": 8.33,
-   "days": 1,
-   "bestRank": 35,
-   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRSXIUELhJ5XJm2NjpeUwnqB17QJIQummPEb3LbMof9pJ_byI5KNVEXSIIsSSE",
-   "sources": [
-    {
-     "id": "google_trends",
-     "rank": 23,
-     "score": 16.67,
-     "contribution": 8.33
-    }
-   ],
-   "series": [
-    25.0,
     0.0,
     0.0
    ],
-   "rank": 74,
+   "rank": 69,
+   "prevRank": null
+  },
+  {
+   "key": "신인감독김연경",
+   "keyword": "신인감독 김연경",
+   "score": 8.12,
+   "days": 1,
+   "bestRank": 25,
+   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSwlJD8HEDt6lBMDagPxnvEwgBX5J_kF9WKwrWEZj7L0ZyfoARHoEFE0sRvliI",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 20,
+     "score": 16.25,
+     "contribution": 8.12
+    }
+   ],
+   "series": [
+    32.5,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rank": 70,
    "prevRank": null
   },
   {
@@ -3660,18 +3976,91 @@
    "series": [
     16.0,
     0.0,
+    0.0,
     0.0
    ],
-   "rank": 75,
+   "rank": 71,
    "prevRank": 38
   },
   {
-   "key": "버스",
-   "keyword": "버스",
+   "key": "ssc나폴리",
+   "keyword": "ssc 나폴리",
    "score": 7.5,
    "days": 1,
-   "bestRank": 39,
-   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRgqOb1vIEK92oN8w_plwThxTcbzuw4xnqA7E3kQzmIaPGAxV0C1auKZBH3nL4",
+   "bestRank": 5,
+   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 22,
+     "score": 15.0,
+     "contribution": 7.5
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    30.0,
+    0.0
+   ],
+   "rank": 72,
+   "prevRank": null
+  },
+  {
+   "key": "너구리",
+   "keyword": "너구리",
+   "score": 7.5,
+   "days": 1,
+   "bestRank": 5,
+   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTbXffEylaBKplwFnLcLEia2zXs2aB2h30X4Tlqnm3y6cNk0MXpHt6s9R3XKWQ",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 23,
+     "score": 15.0,
+     "contribution": 7.5
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    30.0
+   ],
+   "rank": 73,
+   "prevRank": null
+  },
+  {
+   "key": "dl그룹",
+   "keyword": "dl그룹",
+   "score": 7.5,
+   "days": 1,
+   "bestRank": 25,
+   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR9ciGZeg5EfMq2Kwvo_rzDg0UxxfyOvr3C6o21Zqkl2mgpjUfPieVZKYVjtzg",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 21,
+     "score": 15.0,
+     "contribution": 7.5
+    }
+   ],
+   "series": [
+    0.0,
+    30.0,
+    0.0,
+    0.0
+   ],
+   "rank": 74,
+   "prevRank": null
+  },
+  {
+   "key": "icccwcqualifiersplayoff",
+   "keyword": "icc cwc qualifiers playoff",
+   "score": 7.5,
+   "days": 1,
+   "bestRank": 28,
+   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRvqAeE8LeiJAIS_skMOb1MMCkw3Dv6VoN1Np_YWpDQVMuGwCd9iDv8AZioA3k",
    "sources": [
     {
      "id": "google_trends",
@@ -3681,11 +4070,12 @@
     }
    ],
    "series": [
-    22.5,
+    30.0,
+    0.0,
     0.0,
     0.0
    ],
-   "rank": 76,
+   "rank": 75,
    "prevRank": null
   },
   {
@@ -3706,9 +4096,10 @@
    "series": [
     0.0,
     15.0,
+    0.0,
     0.0
    ],
-   "rank": 77,
+   "rank": 76,
    "prevRank": 19
   },
   {
@@ -3729,79 +4120,35 @@
    "series": [
     15.0,
     0.0,
+    0.0,
     0.0
    ],
-   "rank": 78,
+   "rank": 77,
    "prevRank": null
   },
   {
-   "key": "윤상도",
-   "keyword": "윤상도",
-   "score": 6.67,
+   "key": "래미안원베일리",
+   "keyword": "래미안원베일리",
+   "score": 6.88,
    "days": 1,
-   "bestRank": 7,
-   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRM45dZ4kiD7lY7ruEQFt39qd2vRIrFHIvhTf7TIdliNq4PmXCZaXfqtgIUwiE",
-   "sources": [
-    {
-     "id": "google_trends",
-     "rank": 26,
-     "score": 13.33,
-     "contribution": 6.67
-    }
-   ],
-   "series": [
-    0.0,
-    0.0,
-    20.0
-   ],
-   "rank": 79,
-   "prevRank": null
-  },
-  {
-   "key": "삼현",
-   "keyword": "삼현",
-   "score": 6.67,
-   "days": 1,
-   "bestRank": 38,
-   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSN8NIiyo8bFNkl3yYHwp5VRkkyM6x0Mwk1oIr6wElJeLsGZrnIugc7nD8g6p0",
+   "bestRank": 32,
+   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSC_BzQPS18dW2o7Q-ev2UEj9CfDFwZHpJadFzk6u4_3WJm6EWyMQRF8jZ9isg",
    "sources": [
     {
      "id": "google_trends",
      "rank": 25,
-     "score": 13.33,
-     "contribution": 6.67
+     "score": 13.75,
+     "contribution": 6.88
     }
    ],
    "series": [
+    27.5,
     0.0,
-    20.0,
-    0.0
-   ],
-   "rank": 80,
-   "prevRank": null
-  },
-  {
-   "key": "신탁",
-   "keyword": "신탁",
-   "score": 6.67,
-   "days": 1,
-   "bestRank": 43,
-   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTlTVqb5QzhebWTgvIjomix-OSwS2A4zShzh4x499IyPdgql3TB3BmeaIhSIs4",
-   "sources": [
-    {
-     "id": "google_trends",
-     "rank": 27,
-     "score": 13.33,
-     "contribution": 6.67
-    }
-   ],
-   "series": [
-    20.0,
     0.0,
     0.0
    ],
-   "rank": 81,
-   "prevRank": null
+   "rank": 78,
+   "prevRank": 81
   },
   {
    "key": "국민방송",
@@ -3821,9 +4168,10 @@
    "series": [
     0.0,
     13.0,
+    0.0,
     0.0
    ],
-   "rank": 82,
+   "rank": 79,
    "prevRank": null
   },
   {
@@ -3844,9 +4192,106 @@
    "series": [
     13.0,
     0.0,
+    0.0,
+    0.0
+   ],
+   "rank": 80,
+   "prevRank": null
+  },
+  {
+   "key": "배두나",
+   "keyword": "배두나",
+   "score": 6.25,
+   "days": 1,
+   "bestRank": 6,
+   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcs7bD6VrCzavfuUwGyTgrK9GxDjS60E9jrvQhUswwwXwmMpH0vYQ80ns54X0",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 27,
+     "score": 12.5,
+     "contribution": 6.25
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    25.0
+   ],
+   "rank": 81,
+   "prevRank": null
+  },
+  {
+   "key": "위스키",
+   "keyword": "위스키",
+   "score": 6.25,
+   "days": 1,
+   "bestRank": 6,
+   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS3Dy6iuQS_UkXu5yZcwcqlX9Rs8QiUgxnhYfKHXXehTMYio_xSsq8K6GJbM6g",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 28,
+     "score": 12.5,
+     "contribution": 6.25
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    25.0,
+    0.0
+   ],
+   "rank": 82,
+   "prevRank": null
+  },
+  {
+   "key": "노동자",
+   "keyword": "노동자",
+   "score": 6.25,
+   "days": 1,
+   "bestRank": 31,
+   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTUzV3-Wyb5FwCBOVUQ5Pk2bW83HpXuIxWN0aEglyhz2QvzxNE6Tvj_g7wafs4",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 26,
+     "score": 12.5,
+     "contribution": 6.25
+    }
+   ],
+   "series": [
+    0.0,
+    25.0,
+    0.0,
     0.0
    ],
    "rank": 83,
+   "prevRank": null
+  },
+  {
+   "key": "реалмадридосасуна",
+   "keyword": "реал мадрид – осасуна",
+   "score": 6.25,
+   "days": 1,
+   "bestRank": 35,
+   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRSXIUELhJ5XJm2NjpeUwnqB17QJIQummPEb3LbMof9pJ_byI5KNVEXSIIsSSE",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 29,
+     "score": 12.5,
+     "contribution": 6.25
+    }
+   ],
+   "series": [
+    25.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rank": 84,
    "prevRank": null
   },
   {
@@ -3867,9 +4312,10 @@
    "series": [
     0.0,
     12.0,
+    0.0,
     0.0
    ],
-   "rank": 84,
+   "rank": 85,
    "prevRank": null
   },
   {
@@ -3890,32 +4336,34 @@
    "series": [
     12.0,
     0.0,
-    0.0
-   ],
-   "rank": 85,
-   "prevRank": 51
-  },
-  {
-   "key": "프리미어리그순위",
-   "keyword": "프리미어리그 순위",
-   "score": 5.83,
-   "days": 1,
-   "bestRank": 46,
-   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-AjRxURTIhp3EODGIJ9TZ3Hagp22uO2i8WLbAXi3dED5vWnEtdK_Elx0dlX4",
-   "sources": [
-    {
-     "id": "google_trends",
-     "rank": 28,
-     "score": 11.67,
-     "contribution": 5.83
-    }
-   ],
-   "series": [
-    17.5,
     0.0,
     0.0
    ],
    "rank": 86,
+   "prevRank": 51
+  },
+  {
+   "key": "버스",
+   "keyword": "버스",
+   "score": 5.62,
+   "days": 1,
+   "bestRank": 39,
+   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRgqOb1vIEK92oN8w_plwThxTcbzuw4xnqA7E3kQzmIaPGAxV0C1auKZBH3nL4",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 30,
+     "score": 11.25,
+     "contribution": 5.62
+    }
+   ],
+   "series": [
+    22.5,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rank": 87,
    "prevRank": null
   },
   {
@@ -3936,9 +4384,10 @@
    "series": [
     0.0,
     11.0,
+    0.0,
     0.0
    ],
-   "rank": 87,
+   "rank": 88,
    "prevRank": null
   },
   {
@@ -3959,64 +4408,19 @@
    "series": [
     11.0,
     0.0,
+    0.0,
     0.0
-   ],
-   "rank": 88,
-   "prevRank": null
-  },
-  {
-   "key": "전략적팀전투",
-   "keyword": "전략적 팀 전투",
-   "score": 5.0,
-   "days": 1,
-   "bestRank": 8,
-   "image": null,
-   "sources": [
-    {
-     "id": "google_trends",
-     "rank": 30,
-     "score": 10.0,
-     "contribution": 5.0
-    }
-   ],
-   "series": [
-    0.0,
-    0.0,
-    15.0
    ],
    "rank": 89,
    "prevRank": null
   },
   {
-   "key": "장윤기",
-   "keyword": "장윤기",
+   "key": "비야디",
+   "keyword": "비야디",
    "score": 5.0,
    "days": 1,
-   "bestRank": 44,
-   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJSXwV3bEzlVi578lEV4PJmIJfm8ETlkHL30-b2D0RP6DcbX3lKhjskS-S8iI",
-   "sources": [
-    {
-     "id": "google_trends",
-     "rank": 29,
-     "score": 10.0,
-     "contribution": 5.0
-    }
-   ],
-   "series": [
-    0.0,
-    15.0,
-    0.0
-   ],
-   "rank": 90,
-   "prevRank": null
-  },
-  {
-   "key": "bias",
-   "keyword": "bias",
-   "score": 5.0,
-   "days": 1,
-   "bestRank": 50,
-   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ4UZzG5xwtzdz0Ad8WBoyH4MKCvRQeGSMdeupG2BChn0Yp90FtL5-NgrZEsgA",
+   "bestRank": 7,
+   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQiAaC1f8YSDjTtwVtZ95bVxsFpbJoih4mAEvCi8E3wQrCr99rw2I1GSDkVBfs",
    "sources": [
     {
      "id": "google_trends",
@@ -4026,11 +4430,84 @@
     }
    ],
    "series": [
-    15.0,
     0.0,
+    0.0,
+    0.0,
+    20.0
+   ],
+   "rank": 90,
+   "prevRank": null
+  },
+  {
+   "key": "윤상도",
+   "keyword": "윤상도",
+   "score": 5.0,
+   "days": 1,
+   "bestRank": 7,
+   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRM45dZ4kiD7lY7ruEQFt39qd2vRIrFHIvhTf7TIdliNq4PmXCZaXfqtgIUwiE",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 33,
+     "score": 10.0,
+     "contribution": 5.0
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    20.0,
     0.0
    ],
    "rank": 91,
+   "prevRank": null
+  },
+  {
+   "key": "삼현",
+   "keyword": "삼현",
+   "score": 5.0,
+   "days": 1,
+   "bestRank": 38,
+   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSN8NIiyo8bFNkl3yYHwp5VRkkyM6x0Mwk1oIr6wElJeLsGZrnIugc7nD8g6p0",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 32,
+     "score": 10.0,
+     "contribution": 5.0
+    }
+   ],
+   "series": [
+    0.0,
+    20.0,
+    0.0,
+    0.0
+   ],
+   "rank": 92,
+   "prevRank": null
+  },
+  {
+   "key": "신탁",
+   "keyword": "신탁",
+   "score": 5.0,
+   "days": 1,
+   "bestRank": 43,
+   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTlTVqb5QzhebWTgvIjomix-OSwS2A4zShzh4x499IyPdgql3TB3BmeaIhSIs4",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 34,
+     "score": 10.0,
+     "contribution": 5.0
+    }
+   ],
+   "series": [
+    20.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rank": 93,
    "prevRank": null
   },
   {
@@ -4051,32 +4528,34 @@
    "series": [
     0.0,
     9.0,
-    0.0
-   ],
-   "rank": 92,
-   "prevRank": null
-  },
-  {
-   "key": "mbc가요대제전",
-   "keyword": "mbc 가요대제전",
-   "score": 4.17,
-   "days": 1,
-   "bestRank": 54,
-   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQb3QH30bbSxQqClmdzXXo3mjk2kXNdW2CJlYfj89PK4mc1ElzbDhPzUaNdOFY",
-   "sources": [
-    {
-     "id": "google_trends",
-     "rank": 32,
-     "score": 8.33,
-     "contribution": 4.17
-    }
-   ],
-   "series": [
-    12.5,
     0.0,
     0.0
    ],
-   "rank": 93,
+   "rank": 94,
+   "prevRank": null
+  },
+  {
+   "key": "프리미어리그순위",
+   "keyword": "프리미어리그 순위",
+   "score": 4.38,
+   "days": 1,
+   "bestRank": 46,
+   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-AjRxURTIhp3EODGIJ9TZ3Hagp22uO2i8WLbAXi3dED5vWnEtdK_Elx0dlX4",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 35,
+     "score": 8.75,
+     "contribution": 4.38
+    }
+   ],
+   "series": [
+    17.5,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rank": 95,
    "prevRank": null
   },
   {
@@ -4097,148 +4576,107 @@
    "series": [
     0.0,
     8.0,
+    0.0,
     0.0
    ],
-   "rank": 94,
+   "rank": 96,
    "prevRank": 41
   },
   {
-   "key": "가족관계증명서",
-   "keyword": "가족관계증명서",
-   "score": 3.5,
+   "key": "전략적팀전투",
+   "keyword": "전략적 팀 전투",
+   "score": 3.75,
    "days": 1,
-   "bestRank": 53,
+   "bestRank": 8,
    "image": null,
    "sources": [
     {
-     "id": "wikipedia",
-     "rank": null,
-     "score": 7.0,
-     "contribution": 3.5
-    }
-   ],
-   "series": [
-    0.0,
-    7.0,
-    0.0
-   ],
-   "rank": 95,
-   "prevRank": null
-  },
-  {
-   "key": "김건모",
-   "keyword": "김건모",
-   "score": 3.33,
-   "days": 1,
-   "bestRank": 9,
-   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR_J4rcT_lJrdQphsiMRODf3KCVTeqSgvqzSpgvPpSvsFyFl-jti-ORRmIFqHs",
-   "sources": [
-    {
      "id": "google_trends",
-     "rank": 33,
-     "score": 6.67,
-     "contribution": 3.33
+     "rank": 37,
+     "score": 7.5,
+     "contribution": 3.75
     }
    ],
    "series": [
     0.0,
     0.0,
-    10.0
-   ],
-   "rank": 96,
-   "prevRank": null
-  },
-  {
-   "key": "절대평가",
-   "keyword": "절대 평가",
-   "score": 3.33,
-   "days": 1,
-   "bestRank": 50,
-   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfr9kiT0WrIe6iG_gVfMiki5W5t8jHAg0NWQyE7R38twdcSVHy3ScL4PstbWA",
-   "sources": [
-    {
-     "id": "google_trends",
-     "rank": 34,
-     "score": 6.67,
-     "contribution": 3.33
-    }
-   ],
-   "series": [
-    0.0,
-    10.0,
+    15.0,
     0.0
    ],
    "rank": 97,
    "prevRank": null
   },
   {
-   "key": "전기",
-   "keyword": "전기",
-   "score": 3.33,
+   "key": "정유미",
+   "keyword": "정유미",
+   "score": 3.75,
    "days": 1,
-   "bestRank": 57,
-   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR18BDoc8MhzowqJy0r6t3qs5jaHzGapc1UoMtko26n2JgNM0EFzDKPjCxUuhY",
+   "bestRank": 8,
+   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHVA5ApLqRBfJzJR474Fp1iVA1glRDzDZWuvKRUyok39CIHMIiqRsou7H3pT0",
    "sources": [
     {
      "id": "google_trends",
-     "rank": 35,
-     "score": 6.67,
-     "contribution": 3.33
+     "rank": 38,
+     "score": 7.5,
+     "contribution": 3.75
     }
    ],
    "series": [
-    10.0,
     0.0,
-    0.0
+    0.0,
+    0.0,
+    15.0
    ],
    "rank": 98,
    "prevRank": null
   },
   {
-   "key": "ᅵ",
-   "keyword": "ㅣ",
-   "score": 3.0,
+   "key": "장윤기",
+   "keyword": "장윤기",
+   "score": 3.75,
    "days": 1,
-   "bestRank": 54,
-   "image": null,
+   "bestRank": 44,
+   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJSXwV3bEzlVi578lEV4PJmIJfm8ETlkHL30-b2D0RP6DcbX3lKhjskS-S8iI",
    "sources": [
     {
-     "id": "wikipedia",
-     "rank": null,
-     "score": 6.0,
-     "contribution": 3.0
+     "id": "google_trends",
+     "rank": 36,
+     "score": 7.5,
+     "contribution": 3.75
     }
    ],
    "series": [
     0.0,
-    6.0,
+    15.0,
+    0.0,
     0.0
    ],
    "rank": 99,
    "prevRank": null
   },
   {
-   "key": "지예은",
-   "keyword": "지예은",
-   "score": 3.0,
+   "key": "bias",
+   "keyword": "bias",
+   "score": 3.75,
    "days": 1,
-   "bestRank": 62,
-   "image": null,
+   "bestRank": 50,
+   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ4UZzG5xwtzdz0Ad8WBoyH4MKCvRQeGSMdeupG2BChn0Yp90FtL5-NgrZEsgA",
    "sources": [
     {
-     "id": "wikipedia",
-     "rank": null,
-     "score": 6.0,
-     "contribution": 3.0
+     "id": "google_trends",
+     "rank": 39,
+     "score": 7.5,
+     "contribution": 3.75
     }
    ],
    "series": [
-    6.0,
+    15.0,
+    0.0,
     0.0,
     0.0
    ],
    "rank": 100,
-   "prevRank": 77
+   "prevRank": null
   }
  ],
  "hasPrevious": true
