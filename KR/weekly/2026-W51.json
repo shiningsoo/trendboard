@@ -6,7 +6,7 @@
  "start": "2026-12-14",
  "end": "2026-12-20",
  "isPartial": true,
- "generatedAt": "2026-12-20T06:14:28Z",
+ "generatedAt": "2026-12-20T12:14:05Z",
  "days": [
   "2026-12-14",
   "2026-12-15",
@@ -24,7 +24,7 @@
    "id": "google_trends",
    "status": "ok",
    "message": null,
-   "updatedAt": "2026-12-20T06:14:28Z",
+   "updatedAt": "2026-12-20T12:14:05Z",
    "items": [
     {
      "key": "현대싼타페",
@@ -297,6 +297,39 @@
      "rank": 8
     },
     {
+     "key": "주식",
+     "match": "주식",
+     "keyword": "주식",
+     "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=KR&q=%EC%A3%BC%EC%8B%9D",
+     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbyzEjo4jMXjfIYKlBycWI1TyeZ3TJYv3xM1v1xDnRuF05kVQwNs63fIGsh3Q",
+     "news": [
+      {
+       "title": "“250만원 따고 500만원 잃었는데 세금 내라고요?”…서학개미, 稅 덜 내는법",
+       "url": "https://www.mk.co.kr/news/stock/12238539",
+       "source": "매일경제",
+       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbyzEjo4jMXjfIYKlBycWI1TyeZ3TJYv3xM1v1xDnRuF05kVQwNs63fIGsh3Q"
+      },
+      {
+       "title": "\"12월 지나면 늦어요\"…이렇게 해야 앉아서 돈 번다 [고정삼의 절세GPT]",
+       "url": "https://www.hankyung.com/article/2026121892196",
+       "source": "한국경제",
+       "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTYNQQ64HmhmBY2CtKBenKTiayQrPnX21FdonIQnOXcjhzNy1OZ-EXmtzZdRiM"
+      },
+      {
+       "title": "둘다 주식으로 천만원 벌었는데…넌 세금 0원, 난 165만원! 왜 이런거야? [‘주린이’ 1억 벌기 프로젝트]",
+       "url": "https://mbiz.heraldcorp.com/article/10971658",
+       "source": "헤럴드경제",
+       "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTcFzCUr8i6emATNyqJhNkYFAJ5IPrAwASAba0InyPIqfUw3c90gLHz_F5QVVA"
+      }
+     ],
+     "score": 13.99,
+     "bestRank": 2,
+     "days": 1,
+     "metric": 10000,
+     "metricText": "검색 누적 10,000+",
+     "rank": 9
+    },
+    {
      "key": "금",
      "match": "금",
      "keyword": "금",
@@ -327,7 +360,7 @@
      "days": 1,
      "metric": 5000,
      "metricText": "검색 누적 5,000+",
-     "rank": 9
+     "rank": 10
     },
     {
      "key": "weather",
@@ -360,39 +393,6 @@
      "days": 1,
      "metric": 2000,
      "metricText": "검색 누적 2,000+",
-     "rank": 10
-    },
-    {
-     "key": "주식",
-     "match": "주식",
-     "keyword": "주식",
-     "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=KR&q=%EC%A3%BC%EC%8B%9D",
-     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbyzEjo4jMXjfIYKlBycWI1TyeZ3TJYv3xM1v1xDnRuF05kVQwNs63fIGsh3Q",
-     "news": [
-      {
-       "title": "“250만원 따고 500만원 잃었는데 세금 내라고요?”…서학개미, 稅 덜 내는법",
-       "url": "https://www.mk.co.kr/news/stock/12238539",
-       "source": "매일경제",
-       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbyzEjo4jMXjfIYKlBycWI1TyeZ3TJYv3xM1v1xDnRuF05kVQwNs63fIGsh3Q"
-      },
-      {
-       "title": "\"12월 지나면 늦어요\"…이렇게 해야 앉아서 돈 번다 [고정삼의 절세GPT]",
-       "url": "https://www.hankyung.com/article/2026121892196",
-       "source": "한국경제",
-       "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTYNQQ64HmhmBY2CtKBenKTiayQrPnX21FdonIQnOXcjhzNy1OZ-EXmtzZdRiM"
-      },
-      {
-       "title": "둘다 주식으로 천만원 벌었는데…넌 세금 0원, 난 165만원! 왜 이런거야? [‘주린이’ 1억 벌기 프로젝트]",
-       "url": "https://mbiz.heraldcorp.com/article/10971658",
-       "source": "헤럴드경제",
-       "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTcFzCUr8i6emATNyqJhNkYFAJ5IPrAwASAba0InyPIqfUw3c90gLHz_F5QVVA"
-      }
-     ],
-     "score": 13.92,
-     "bestRank": 2,
-     "days": 1,
-     "metric": 10000,
-     "metricText": "검색 누적 10,000+",
      "rank": 11
     },
     {
@@ -429,6 +429,45 @@
      "rank": 12
     },
     {
+     "key": "맨시티대헐시티",
+     "match": "맨시티대헐시티",
+     "keyword": "맨 시티 대 헐 시티",
+     "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=KR&q=%EB%A7%A8%20%EC%8B%9C%ED%8B%B0%20%EB%8C%80%20%ED%97%90%20%EC%8B%9C%ED%8B%B0",
+     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTlAj8Di-gtjpgqjfwQ643czZh8d-QGEyhl4AvXcikBlPCbeZE9K45gXex9NLQ",
+     "news": [
+      {
+       "title": "‘홀란드 멀티골’ 맨시티, 헐 시티 2-1 제압…아스널 승점 3점 차 추격",
+       "url": "https://www.jemin.com/news/articleView.html?idxno=853371",
+       "source": "제민일보",
+       "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTlAj8Di-gtjpgqjfwQ643czZh8d-QGEyhl4AvXcikBlPCbeZE9K45gXex9NLQ"
+      },
+      {
+       "title": "마레스카, 헐 시티전 앞두고 부상 현황 전해",
+       "url": "https://kr.mancity.com/news/mens/manchester-city-v-hull-city-enzo-maresca-provides-injury-update-63933197",
+       "source": "Manchester City FC",
+       "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQAS1kl7gl9fs2B5HNF6fhzQzRqF6eacJmQf7PklTA0J4jPILe91q54eykwBjA"
+      },
+      {
+       "title": "선발 라인업 맨체스터 시티 대 헐 시티: 팀 소식·부상자 명단 | 프리미어리그",
+       "url": "https://m.dongqiudi.com/ko/lineups/54483778",
+       "source": "懂球帝",
+       "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT2HzMib7QxR2QXziWw6Qk9GauGi2snNzyEI_O6-GSmS3A80EcEpzPORQ0yJ2g"
+      },
+      {
+       "title": "Premier League: Haaland heads Man City ahead against Hull and Bournemouth lead",
+       "url": "https://www.bbc.com/sport/football/live/cqz0k1zdl9v7t",
+       "source": "BBC",
+       "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQLSLhS1LbQe1pxA4fsKmMWTE-wsPS4jtcDpt_cfgemGZSd0AeEVOKr4Lum-uk"
+      }
+     ],
+     "score": 13.7,
+     "bestRank": 3,
+     "days": 1,
+     "metric": 5000,
+     "metricText": "검색 누적 5,000+",
+     "rank": 13
+    },
+    {
      "key": "대진연",
      "match": "대진연",
      "keyword": "대진연",
@@ -459,7 +498,7 @@
      "days": 1,
      "metric": 2000,
      "metricText": "검색 누적 2,000+",
-     "rank": 13
+     "rank": 14
     },
     {
      "key": "방학역",
@@ -492,7 +531,7 @@
      "days": 1,
      "metric": 2000,
      "metricText": "검색 누적 2,000+",
-     "rank": 14
+     "rank": 15
     },
     {
      "key": "우리은행해킹",
@@ -525,45 +564,6 @@
      "days": 1,
      "metric": 2000,
      "metricText": "검색 누적 2,000+",
-     "rank": 15
-    },
-    {
-     "key": "맨시티대헐시티",
-     "match": "맨시티대헐시티",
-     "keyword": "맨 시티 대 헐 시티",
-     "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=KR&q=%EB%A7%A8%20%EC%8B%9C%ED%8B%B0%20%EB%8C%80%20%ED%97%90%20%EC%8B%9C%ED%8B%B0",
-     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTlAj8Di-gtjpgqjfwQ643czZh8d-QGEyhl4AvXcikBlPCbeZE9K45gXex9NLQ",
-     "news": [
-      {
-       "title": "‘홀란드 멀티골’ 맨시티, 헐 시티 2-1 제압…아스널 승점 3점 차 추격",
-       "url": "https://www.jemin.com/news/articleView.html?idxno=853371",
-       "source": "제민일보",
-       "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTlAj8Di-gtjpgqjfwQ643czZh8d-QGEyhl4AvXcikBlPCbeZE9K45gXex9NLQ"
-      },
-      {
-       "title": "마레스카, 헐 시티전 앞두고 부상 현황 전해",
-       "url": "https://kr.mancity.com/news/mens/manchester-city-v-hull-city-enzo-maresca-provides-injury-update-63933197",
-       "source": "Manchester City FC",
-       "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQAS1kl7gl9fs2B5HNF6fhzQzRqF6eacJmQf7PklTA0J4jPILe91q54eykwBjA"
-      },
-      {
-       "title": "선발 라인업 맨체스터 시티 대 헐 시티: 팀 소식·부상자 명단 | 프리미어리그",
-       "url": "https://m.dongqiudi.com/ko/lineups/54483778",
-       "source": "懂球帝",
-       "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT2HzMib7QxR2QXziWw6Qk9GauGi2snNzyEI_O6-GSmS3A80EcEpzPORQ0yJ2g"
-      },
-      {
-       "title": "Premier League: Haaland heads Man City ahead against Hull and Bournemouth lead",
-       "url": "https://www.bbc.com/sport/football/live/cqz0k1zdl9v7t",
-       "source": "BBC",
-       "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQLSLhS1LbQe1pxA4fsKmMWTE-wsPS4jtcDpt_cfgemGZSd0AeEVOKr4Lum-uk"
-      }
-     ],
-     "score": 13.55,
-     "bestRank": 3,
-     "days": 1,
-     "metric": 5000,
-     "metricText": "검색 누적 5,000+",
      "rank": 16
     },
     {
@@ -600,6 +600,27 @@
      "rank": 17
     },
     {
+     "key": "치지직",
+     "match": "치지직",
+     "keyword": "치지직",
+     "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=KR&q=%EC%B9%98%EC%A7%80%EC%A7%81",
+     "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSzl2eww2ZBYUaxqd4ua4kpDq5jLzRJiaQWXdmgUjXGViVGW1gnCNRpCzKrFCw",
+     "news": [
+      {
+       "title": "북항 돔 경기장, 쇼핑몰과 콘서트장까지 품을까",
+       "url": "https://www.sisamagazine.co.kr/hot/8d51d0ff-4669-4297-a0be-da0743c8e5c9",
+       "source": "시사매거진",
+       "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSzl2eww2ZBYUaxqd4ua4kpDq5jLzRJiaQWXdmgUjXGViVGW1gnCNRpCzKrFCw"
+      }
+     ],
+     "score": 13.41,
+     "bestRank": 4,
+     "days": 1,
+     "metric": 5000,
+     "metricText": "검색 누적 5,000+",
+     "rank": 18
+    },
+    {
      "key": "토마스프랑크",
      "match": "토마스프랑크",
      "keyword": "토마스 프랑크",
@@ -630,7 +651,7 @@
      "days": 1,
      "metric": 2000,
      "metricText": "검색 누적 2,000+",
-     "rank": 18
+     "rank": 19
     },
     {
      "key": "대학",
@@ -663,39 +684,6 @@
      "days": 1,
      "metric": 1000,
      "metricText": "검색 누적 1,000+",
-     "rank": 19
-    },
-    {
-     "key": "이영애",
-     "match": "이영애",
-     "keyword": "이영애",
-     "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=KR&q=%EC%9D%B4%EC%98%81%EC%95%A0",
-     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIpbsq04anguSX4zrw-60p0Njqn-UGYr-_8GONRWwhSKH2Ro05zax0je_M8hw",
-     "news": [
-      {
-       "title": "이영애, 55세 안 믿기는 초미니 '영애씨'…'산소 같은 여자'의 반전",
-       "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/19/GY4WEZRVGZTGIOJTGVRGCYZVHE/",
-       "source": "Chosunbiz",
-       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIpbsq04anguSX4zrw-60p0Njqn-UGYr-_8GONRWwhSKH2Ro05zax0je_M8hw"
-      },
-      {
-       "title": "55세 이영애, 미니스커트 입고 각선미 과시…미모도 몸매도 여신",
-       "url": "https://www.donga.com/news/Entertainment/article/all/20261219/135229849/1",
-       "source": "동아일보",
-       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvNYI5Esq8jVfjEGZoTPLowFRfgaHln0ob9hem9lIp0uvL3d4nep1ahvDqD2s"
-      },
-      {
-       "title": "55세 이영애, 가죽 미니스커트로 뽐낸 각선미…조깅 통한 관리도 주목",
-       "url": "https://www.newsis.com/view/NISX20261219_0003915881",
-       "source": "뉴시스",
-       "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSTlqiy9Hi42OU5a9u6cWFHI1RJdsIJB3evTlzBPd6cZbmFXkC2ICwg3Jupiyc"
-      }
-     ],
-     "score": 13.19,
-     "bestRank": 4,
-     "days": 1,
-     "metric": 2000,
-     "metricText": "검색 누적 2,000+",
      "rank": 20
     },
     {
@@ -732,6 +720,39 @@
      "rank": 21
     },
     {
+     "key": "이영애",
+     "match": "이영애",
+     "keyword": "이영애",
+     "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=KR&q=%EC%9D%B4%EC%98%81%EC%95%A0",
+     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIpbsq04anguSX4zrw-60p0Njqn-UGYr-_8GONRWwhSKH2Ro05zax0je_M8hw",
+     "news": [
+      {
+       "title": "이영애, 55세 안 믿기는 초미니 '영애씨'…'산소 같은 여자'의 반전",
+       "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/19/GY4WEZRVGZTGIOJTGVRGCYZVHE/",
+       "source": "Chosunbiz",
+       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIpbsq04anguSX4zrw-60p0Njqn-UGYr-_8GONRWwhSKH2Ro05zax0je_M8hw"
+      },
+      {
+       "title": "55세 이영애, 미니스커트 입고 각선미 과시…미모도 몸매도 여신",
+       "url": "https://www.donga.com/news/Entertainment/article/all/20261219/135229849/1",
+       "source": "동아일보",
+       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvNYI5Esq8jVfjEGZoTPLowFRfgaHln0ob9hem9lIp0uvL3d4nep1ahvDqD2s"
+      },
+      {
+       "title": "55세 이영애, 가죽 미니스커트로 뽐낸 각선미…조깅 통한 관리도 주목",
+       "url": "https://www.newsis.com/view/NISX20261219_0003915881",
+       "source": "뉴시스",
+       "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSTlqiy9Hi42OU5a9u6cWFHI1RJdsIJB3evTlzBPd6cZbmFXkC2ICwg3Jupiyc"
+      }
+     ],
+     "score": 13.12,
+     "bestRank": 5,
+     "days": 1,
+     "metric": 2000,
+     "metricText": "검색 누적 2,000+",
+     "rank": 22
+    },
+    {
      "key": "마이크론테크놀로지",
      "match": "마이크론테크놀로지",
      "keyword": "마이크론 테크놀로지",
@@ -762,7 +783,7 @@
      "days": 1,
      "metric": 2000,
      "metricText": "검색 누적 2,000+",
-     "rank": 22
+     "rank": 23
     },
     {
      "key": "루이바오",
@@ -795,7 +816,7 @@
      "days": 1,
      "metric": 1000,
      "metricText": "검색 누적 1,000+",
-     "rank": 23
+     "rank": 24
     },
     {
      "key": "최형우",
@@ -828,7 +849,7 @@
      "days": 1,
      "metric": 2000,
      "metricText": "검색 누적 2,000+",
-     "rank": 24
+     "rank": 25
     },
     {
      "key": "ลาดบของครสตลพาเลซพบแมนย",
@@ -861,7 +882,7 @@
      "days": 1,
      "metric": 1000,
      "metricText": "검색 누적 1,000+",
-     "rank": 25
+     "rank": 26
     },
     {
      "key": "공공기관지방이전",
@@ -894,7 +915,7 @@
      "days": 1,
      "metric": 1000,
      "metricText": "검색 누적 1,000+",
-     "rank": 26
+     "rank": 27
     },
     {
      "key": "굿파트너",
@@ -927,7 +948,7 @@
      "days": 1,
      "metric": 1000,
      "metricText": "검색 누적 1,000+",
-     "rank": 27
+     "rank": 28
     },
     {
      "key": "saintpierremilizac대psg",
@@ -955,12 +976,12 @@
        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQh7pZ2Vq-wzbQHamz11Zr4grwIXVv5sK1Atm9fD43FswNByjnYIM2IHh_vGqs"
       }
      ],
-     "score": 12.82,
-     "bestRank": 5,
+     "score": 12.83,
+     "bestRank": 6,
      "days": 1,
      "metric": 2000,
      "metricText": "검색 누적 2,000+",
-     "rank": 28
+     "rank": 29
     },
     {
      "key": "운세",
@@ -993,7 +1014,7 @@
      "days": 1,
      "metric": 2000,
      "metricText": "검색 누적 2,000+",
-     "rank": 29
+     "rank": 30
     },
     {
      "key": "조갑제",
@@ -1026,7 +1047,73 @@
      "days": 1,
      "metric": 1000,
      "metricText": "검색 누적 1,000+",
-     "rank": 30
+     "rank": 31
+    },
+    {
+     "key": "김연경",
+     "match": "김연경",
+     "keyword": "김연경",
+     "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=KR&q=%EA%B9%80%EC%97%B0%EA%B2%BD",
+     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQfJ0BEW3yX41NtioZ18-wbZXNziohEeMIFuiBHI4hfCQnQhk2ZKX2myqJuwiI",
+     "news": [
+      {
+       "title": "김연경 우려가 현실로?…새 기준 따르면 한 번뿐인 FA 기회 47.4% 사라진다 [발리볼 비키니]",
+       "url": "https://www.donga.com/news/Sports/article/all/20261218/135222998/1",
+       "source": "동아일보",
+       "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQfJ0BEW3yX41NtioZ18-wbZXNziohEeMIFuiBHI4hfCQnQhk2ZKX2myqJuwiI"
+      },
+      {
+       "title": "김연경, KOVO 샐러리캡·FA 개편 연일 비판…\"연봉 어디까지 낮추나\"",
+       "url": "https://www.jemin.com/news/articleView.html?idxno=853404",
+       "source": "제민일보",
+       "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSIdZXD7jXUl8LvXSaTrsegm46-ZmdzqjGWyNNjP67eKrec2yNDNuGEoJnlGz8"
+      },
+      {
+       "title": "새로운 변화와 새로운 시작! 26-27시즌 여자 프로배구🏐 : 네이버 블로그",
+       "url": "https://blog.naver.com/mcstkorea/224509809877?fromRss=true&trackingCode=rss",
+       "source": "Naver Blog",
+       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSmbvE2LCtP3ouY5KnfEv4JcNqnb7Aic5zgIPeeCuO2lC937lKMed-WOuvA6Y"
+      }
+     ],
+     "score": 12.54,
+     "bestRank": 7,
+     "days": 1,
+     "metric": 2000,
+     "metricText": "검색 누적 2,000+",
+     "rank": 32
+    },
+    {
+     "key": "편의점",
+     "match": "편의점",
+     "keyword": "편의점",
+     "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=KR&q=%ED%8E%B8%EC%9D%98%EC%A0%90",
+     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwM92Ed32dFvTYEm6zAtvbENzQ2s7-AXr0cJUJaX23girimuTwf5kzLk6ijXM",
+     "news": [
+      {
+       "title": "편의점 라면 먹고 다이소 쇼핑하고…외국인 관광객 18조원 긁었다",
+       "url": "https://www.mk.co.kr/news/business/12237906",
+       "source": "매일경제",
+       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwM92Ed32dFvTYEm6zAtvbENzQ2s7-AXr0cJUJaX23girimuTwf5kzLk6ijXM"
+      },
+      {
+       "title": "“한국 오면 꼭 들른다” 외국인들 캐리어 꽉 채워 가더니…매출 폭증한 CU",
+       "url": "https://www.sedaily.com/article/20128477",
+       "source": "서울경제",
+       "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT3EXGT6qkke-1jkW8pdRRKbld3Fo2laWxmgI-r487cL28qDKyt0CytDH622Ow"
+      },
+      {
+       "title": "국내 소비 둔화와 CU 외국인 매출 역대 최대까지 이시각 주요뉴스",
+       "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450100",
+       "source": "연합인포맥스",
+       "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQj7XOvGSCz1HVYyTN3U2smSj6y7PpMNtQ6WfokGYVfO4mzwiDmHF7biAvXTVM"
+      }
+     ],
+     "score": 12.51,
+     "bestRank": 27,
+     "days": 2,
+     "metric": 400,
+     "metricText": "검색 누적 400+",
+     "rank": 33
     },
     {
      "key": "손새은",
@@ -1059,7 +1146,7 @@
      "days": 1,
      "metric": 1000,
      "metricText": "검색 누적 1,000+",
-     "rank": 31
+     "rank": 34
     },
     {
      "key": "임금",
@@ -1092,40 +1179,7 @@
      "days": 1,
      "metric": 2000,
      "metricText": "검색 누적 2,000+",
-     "rank": 32
-    },
-    {
-     "key": "김연경",
-     "match": "김연경",
-     "keyword": "김연경",
-     "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=KR&q=%EA%B9%80%EC%97%B0%EA%B2%BD",
-     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQfJ0BEW3yX41NtioZ18-wbZXNziohEeMIFuiBHI4hfCQnQhk2ZKX2myqJuwiI",
-     "news": [
-      {
-       "title": "김연경 우려가 현실로?…새 기준 따르면 한 번뿐인 FA 기회 47.4% 사라진다 [발리볼 비키니]",
-       "url": "https://www.donga.com/news/Sports/article/all/20261218/135222998/1",
-       "source": "동아일보",
-       "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQfJ0BEW3yX41NtioZ18-wbZXNziohEeMIFuiBHI4hfCQnQhk2ZKX2myqJuwiI"
-      },
-      {
-       "title": "김연경, KOVO 샐러리캡·FA 개편 연일 비판…\"연봉 어디까지 낮추나\"",
-       "url": "https://www.jemin.com/news/articleView.html?idxno=853404",
-       "source": "제민일보",
-       "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSIdZXD7jXUl8LvXSaTrsegm46-ZmdzqjGWyNNjP67eKrec2yNDNuGEoJnlGz8"
-      },
-      {
-       "title": "새로운 변화와 새로운 시작! 26-27시즌 여자 프로배구🏐 : 네이버 블로그",
-       "url": "https://blog.naver.com/mcstkorea/224509809877?fromRss=true&trackingCode=rss",
-       "source": "Naver Blog",
-       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSmbvE2LCtP3ouY5KnfEv4JcNqnb7Aic5zgIPeeCuO2lC937lKMed-WOuvA6Y"
-      }
-     ],
-     "score": 12.45,
-     "bestRank": 6,
-     "days": 1,
-     "metric": 2000,
-     "metricText": "검색 누적 2,000+",
-     "rank": 33
+     "rank": 35
     },
     {
      "key": "두산베어스",
@@ -1158,40 +1212,40 @@
      "days": 1,
      "metric": 1000,
      "metricText": "검색 누적 1,000+",
-     "rank": 34
+     "rank": 36
     },
     {
-     "key": "편의점",
-     "match": "편의점",
-     "keyword": "편의점",
-     "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=KR&q=%ED%8E%B8%EC%9D%98%EC%A0%90",
-     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwM92Ed32dFvTYEm6zAtvbENzQ2s7-AXr0cJUJaX23girimuTwf5kzLk6ijXM",
+     "key": "바르셀로나대레알소시에다드",
+     "match": "바르셀로나대레알소시에다드",
+     "keyword": "바르셀로나 대 레알 소시에다드",
+     "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=KR&q=%EB%B0%94%EB%A5%B4%EC%85%80%EB%A1%9C%EB%82%98%20%EB%8C%80%20%EB%A0%88%EC%95%8C%20%EC%86%8C%EC%8B%9C%EC%97%90%EB%8B%A4%EB%93%9C",
+     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQNTm0cwuSH73Jd5VzhFuyzVz3RVXkpCZten-lFCqVxb6GGkTL6e9WGo0iYiNI",
      "news": [
       {
-       "title": "편의점 라면 먹고 다이소 쇼핑하고…외국인 관광객 18조원 긁었다",
-       "url": "https://www.mk.co.kr/news/business/12237906",
-       "source": "매일경제",
-       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwM92Ed32dFvTYEm6zAtvbENzQ2s7-AXr0cJUJaX23girimuTwf5kzLk6ijXM"
+       "title": "바르셀로나 vs 레알 소시에다드 경기 예측: 홈팀이 연승 행진을 이어갈 수 있을까?",
+       "url": "https://www.vietnam.vn/ko/nhan-dinh-barcelona-vs-real-sociedad-chu-nha-noi-dai-mach-thang-hoa",
+       "source": "Vietnam.vn",
+       "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQNTm0cwuSH73Jd5VzhFuyzVz3RVXkpCZten-lFCqVxb6GGkTL6e9WGo0iYiNI"
       },
       {
-       "title": "“한국 오면 꼭 들른다” 외국인들 캐리어 꽉 채워 가더니…매출 폭증한 CU",
-       "url": "https://www.sedaily.com/article/20128477",
-       "source": "서울경제",
-       "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT3EXGT6qkke-1jkW8pdRRKbld3Fo2laWxmgI-r487cL28qDKyt0CytDH622Ow"
+       "title": "진정한 남자의 팀으로 우뚝!' 52경기 연속 '無 무승부' FC바르셀로나, 134년 만에 유럽 5대 리그 신기록 경신",
+       "url": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/%E1%84%8C%E1%85%B5%E1%86%AB%E1%84%8C%E1%85%A5%E1%86%BC%E1%84%92%E1%85%A1%E1%86%AB-%E1%84%82%E1%85%A1%E1%86%B7%E1%84%8C%E1%85%A1%E1%84%8B%E1%85%B4-%E1%84%90%E1%85%B5%E1%86%B7%E1%84%8B%E1%85%B3%E1%84%85%E1%85%A9-%E1%84%8B%E1%85%AE%E1%84%84%E1%85%AE%E1%86%A8--52%E1%84%80%E1%85%A7%E1%86%BC%E1%84%80%E1%85%B5-%E1%84%8B%E1%85%A7%E1%86%AB%E1%84%89%E1%85%A9%E1%86%A8-%E7%84%A1-%E1%84%86%E1%85%AE%E1%84%89%E1%85%B3%E1%86%BC%E1%84%87%E1%85%AE-fc%E1%84%87%E1%85%A1%E1%84%85%E1%85%B3%E1%84%89%E1%85%A6%E1%86%AF%E1%84%85%E1%85%A9%E1%84%82%E1%85%A1-134%E1%84%82%E1%85%A7%E1%86%AB-%E1%84%86%E1%85%A1%E1%86%AB%E1%84%8B%E1%85%A6-%E1%84%8B%E1%85%B2%E1%84%85%E1%85%A5%E1%86%B8-5%E1%84%83%E1%85%A2-%E1%84%85%E1%85%B5%E1%84%80%E1%85%B3-%E1%84%89%E1%85%B5%E1%86%AB%E1%84%80%E1%85%B5%E1%84%85%E1%85%A9%E1%86%A8-%E1%84%80%E1%85%A7%E1%86%BC%E1%84%89%E1%85%B5%E1%86%AB/blt63a20467a60a3e22",
+       "source": "Goal.com",
+       "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRQT-Y05k2JhPEy2RYI_8YaYEMJCZW4icwlIFjqEZyttMSDcqQxoSYwQlDlmlQ"
       },
       {
-       "title": "국내 소비 둔화와 CU 외국인 매출 역대 최대까지 이시각 주요뉴스",
-       "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450100",
-       "source": "연합인포맥스",
-       "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQj7XOvGSCz1HVYyTN3U2smSj6y7PpMNtQ6WfokGYVfO4mzwiDmHF7biAvXTVM"
+       "title": "이강인 첫 시즌 우승 완전히 물 건너갔나...'ATM와 승점 14점 차' 바르셀로나 사령탑 \"정말 잘하고 있지만, 아직 결정된 것 없다\" 방심도 안 한다",
+       "url": "https://www.interfootball.co.kr/news/articleView.html?idxno=700574",
+       "source": "인터풋볼",
+       "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSE8FrMu_1G44lXDbr_k4YP9IF_N_hpifs0-KuqzXbgtjmKClp_QEWkM6hKGTU"
       }
      ],
      "score": 12.24,
-     "bestRank": 24,
-     "days": 2,
-     "metric": 400,
-     "metricText": "검색 누적 400+",
-     "rank": 35
+     "bestRank": 8,
+     "days": 1,
+     "metric": 2000,
+     "metricText": "검색 누적 2,000+",
+     "rank": 37
     },
     {
      "key": "잠수함",
@@ -1224,7 +1278,7 @@
      "days": 1,
      "metric": 2000,
      "metricText": "검색 누적 2,000+",
-     "rank": 36
+     "rank": 38
     },
     {
      "key": "스페인u17축구국가대표팀",
@@ -1257,7 +1311,7 @@
      "days": 1,
      "metric": 1000,
      "metricText": "검색 누적 1,000+",
-     "rank": 37
+     "rank": 39
     },
     {
      "key": "005930",
@@ -1270,40 +1324,7 @@
      "days": 1,
      "metric": 1000,
      "metricText": "검색 누적 1,000+",
-     "rank": 38
-    },
-    {
-     "key": "바르셀로나대레알소시에다드",
-     "match": "바르셀로나대레알소시에다드",
-     "keyword": "바르셀로나 대 레알 소시에다드",
-     "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=KR&q=%EB%B0%94%EB%A5%B4%EC%85%80%EB%A1%9C%EB%82%98%20%EB%8C%80%20%EB%A0%88%EC%95%8C%20%EC%86%8C%EC%8B%9C%EC%97%90%EB%8B%A4%EB%93%9C",
-     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQNTm0cwuSH73Jd5VzhFuyzVz3RVXkpCZten-lFCqVxb6GGkTL6e9WGo0iYiNI",
-     "news": [
-      {
-       "title": "바르셀로나 vs 레알 소시에다드 경기 예측: 홈팀이 연승 행진을 이어갈 수 있을까?",
-       "url": "https://www.vietnam.vn/ko/nhan-dinh-barcelona-vs-real-sociedad-chu-nha-noi-dai-mach-thang-hoa",
-       "source": "Vietnam.vn",
-       "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQNTm0cwuSH73Jd5VzhFuyzVz3RVXkpCZten-lFCqVxb6GGkTL6e9WGo0iYiNI"
-      },
-      {
-       "title": "진정한 남자의 팀으로 우뚝!' 52경기 연속 '無 무승부' FC바르셀로나, 134년 만에 유럽 5대 리그 신기록 경신",
-       "url": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/%E1%84%8C%E1%85%B5%E1%86%AB%E1%84%8C%E1%85%A5%E1%86%BC%E1%84%92%E1%85%A1%E1%86%AB-%E1%84%82%E1%85%A1%E1%86%B7%E1%84%8C%E1%85%A1%E1%84%8B%E1%85%B4-%E1%84%90%E1%85%B5%E1%86%B7%E1%84%8B%E1%85%B3%E1%84%85%E1%85%A9-%E1%84%8B%E1%85%AE%E1%84%84%E1%85%AE%E1%86%A8--52%E1%84%80%E1%85%A7%E1%86%BC%E1%84%80%E1%85%B5-%E1%84%8B%E1%85%A7%E1%86%AB%E1%84%89%E1%85%A9%E1%86%A8-%E7%84%A1-%E1%84%86%E1%85%AE%E1%84%89%E1%85%B3%E1%86%BC%E1%84%87%E1%85%AE-fc%E1%84%87%E1%85%A1%E1%84%85%E1%85%B3%E1%84%89%E1%85%A6%E1%86%AF%E1%84%85%E1%85%A9%E1%84%82%E1%85%A1-134%E1%84%82%E1%85%A7%E1%86%AB-%E1%84%86%E1%85%A1%E1%86%AB%E1%84%8B%E1%85%A6-%E1%84%8B%E1%85%B2%E1%84%85%E1%85%A5%E1%86%B8-5%E1%84%83%E1%85%A2-%E1%84%85%E1%85%B5%E1%84%80%E1%85%B3-%E1%84%89%E1%85%B5%E1%86%AB%E1%84%80%E1%85%B5%E1%84%85%E1%85%A9%E1%86%A8-%E1%84%80%E1%85%A7%E1%86%BC%E1%84%89%E1%85%B5%E1%86%AB/blt63a20467a60a3e22",
-       "source": "Goal.com",
-       "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRQT-Y05k2JhPEy2RYI_8YaYEMJCZW4icwlIFjqEZyttMSDcqQxoSYwQlDlmlQ"
-      },
-      {
-       "title": "이강인 첫 시즌 우승 완전히 물 건너갔나...'ATM와 승점 14점 차' 바르셀로나 사령탑 \"정말 잘하고 있지만, 아직 결정된 것 없다\" 방심도 안 한다",
-       "url": "https://www.interfootball.co.kr/news/articleView.html?idxno=700574",
-       "source": "인터풋볼",
-       "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSE8FrMu_1G44lXDbr_k4YP9IF_N_hpifs0-KuqzXbgtjmKClp_QEWkM6hKGTU"
-      }
-     ],
-     "score": 12.09,
-     "bestRank": 7,
-     "days": 1,
-     "metric": 2000,
-     "metricText": "검색 누적 2,000+",
-     "rank": 39
+     "rank": 40
     },
     {
      "key": "오은영",
@@ -1336,7 +1357,40 @@
      "days": 1,
      "metric": 1000,
      "metricText": "검색 누적 1,000+",
-     "rank": 40
+     "rank": 41
+    },
+    {
+     "key": "키움히어로즈",
+     "match": "키움히어로즈",
+     "keyword": "키움 히어로즈",
+     "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=KR&q=%ED%82%A4%EC%9B%80%20%ED%9E%88%EC%96%B4%EB%A1%9C%EC%A6%88",
+     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTihHaM4OUHtxHibYYVxY0NfONfh_bFf8_7wmCjgNBHD9ZO6yoztEHQfYlc9X0",
+     "news": [
+      {
+       "title": "KIA 구애 속 김호령의 추운 겨울…소속팀 언제 찾을까",
+       "url": "https://www.yna.co.kr/view/MYH20261219011500038",
+       "source": "연합뉴스",
+       "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTihHaM4OUHtxHibYYVxY0NfONfh_bFf8_7wmCjgNBHD9ZO6yoztEHQfYlc9X0"
+      },
+      {
+       "title": "'44억과 67억 사이' 34세 중견수 기준선은 나왔다…'C등급 매력까지' KIA 잔류? 전격 이적?",
+       "url": "https://www.chosun.com/sports/baseball/2026/12/20/GM2WINZRGAZDCMRYMVSTCN3GGY/",
+       "source": "조선일보",
+       "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRRmka4VI9rHEQBdrdYI_heNY3JwVaO_7L1h8Re4lrZ1iL0SKsabDUy-n-X3w0"
+      },
+      {
+       "title": "‘홍창기 100억 영입’ KIA, 설마 ‘4년 연속 꼴찌’ 키움에 김호령 뺏기나…아직 ‘마지막 약속’ 남았다",
+       "url": "https://www.mt.co.kr/sports/2026/12/20/202612200137776184O",
+       "source": "머니투데이",
+       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTH2hc26d4p2g3ShXudj7eRfguBYyu-h5xiZ1Wxnt71OUf0uu7MK4SuASqoSrI"
+      }
+     ],
+     "score": 11.95,
+     "bestRank": 9,
+     "days": 1,
+     "metric": 2000,
+     "metricText": "검색 누적 2,000+",
+     "rank": 42
     },
     {
      "key": "규탄",
@@ -1369,7 +1423,7 @@
      "days": 1,
      "metric": 1000,
      "metricText": "검색 누적 1,000+",
-     "rank": 41
+     "rank": 43
     },
     {
      "key": "2030년fifa월드컵",
@@ -1402,40 +1456,7 @@
      "days": 1,
      "metric": 1000,
      "metricText": "검색 누적 1,000+",
-     "rank": 42
-    },
-    {
-     "key": "키움히어로즈",
-     "match": "키움히어로즈",
-     "keyword": "키움 히어로즈",
-     "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=KR&q=%ED%82%A4%EC%9B%80%20%ED%9E%88%EC%96%B4%EB%A1%9C%EC%A6%88",
-     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTihHaM4OUHtxHibYYVxY0NfONfh_bFf8_7wmCjgNBHD9ZO6yoztEHQfYlc9X0",
-     "news": [
-      {
-       "title": "KIA 구애 속 김호령의 추운 겨울…소속팀 언제 찾을까",
-       "url": "https://www.yna.co.kr/view/MYH20261219011500038",
-       "source": "연합뉴스",
-       "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTihHaM4OUHtxHibYYVxY0NfONfh_bFf8_7wmCjgNBHD9ZO6yoztEHQfYlc9X0"
-      },
-      {
-       "title": "'44억과 67억 사이' 34세 중견수 기준선은 나왔다…'C등급 매력까지' KIA 잔류? 전격 이적?",
-       "url": "https://www.chosun.com/sports/baseball/2026/12/20/GM2WINZRGAZDCMRYMVSTCN3GGY/",
-       "source": "조선일보",
-       "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRRmka4VI9rHEQBdrdYI_heNY3JwVaO_7L1h8Re4lrZ1iL0SKsabDUy-n-X3w0"
-      },
-      {
-       "title": "‘홍창기 100억 영입’ KIA, 설마 ‘4년 연속 꼴찌’ 키움에 김호령 뺏기나…아직 ‘마지막 약속’ 남았다",
-       "url": "https://www.mt.co.kr/sports/2026/12/20/202612200137776184O",
-       "source": "머니투데이",
-       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTH2hc26d4p2g3ShXudj7eRfguBYyu-h5xiZ1Wxnt71OUf0uu7MK4SuASqoSrI"
-      }
-     ],
-     "score": 11.72,
-     "bestRank": 8,
-     "days": 1,
-     "metric": 2000,
-     "metricText": "검색 누적 2,000+",
-     "rank": 43
+     "rank": 44
     },
     {
      "key": "정청래",
@@ -1468,7 +1489,73 @@
      "days": 1,
      "metric": 1000,
      "metricText": "검색 누적 1,000+",
-     "rank": 44
+     "rank": 45
+    },
+    {
+     "key": "북한이탈주민",
+     "match": "북한이탈주민",
+     "keyword": "북한이탈주민",
+     "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=KR&q=%EB%B6%81%ED%95%9C%EC%9D%B4%ED%83%88%EC%A3%BC%EB%AF%BC",
+     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1_UGaqg3TC9ugl13gCAvDgVwNg4BBnYxxIhREBk-irK4JXQJWjMHcYJ0eLuA",
+     "news": [
+      {
+       "title": "전용기 의원 '2026 국정감사 우수의원' 선정",
+       "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1339787",
+       "source": "인천일보",
+       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1_UGaqg3TC9ugl13gCAvDgVwNg4BBnYxxIhREBk-irK4JXQJWjMHcYJ0eLuA"
+      },
+      {
+       "title": "김주영 국회의원, 6년 연속 국정감사 우수 의원 선정",
+       "url": "https://www.kyeonggi.com/article/20261220580090",
+       "source": "경기일보",
+       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRy9bonTwJQZrTvIJ7Ahr8fhst-ZsTXDzzYqV7ei11pLlBxKk-ujHRrVPcXPFw"
+      },
+      {
+       "title": "정진욱, 민주당 국감 우수의원 3년 연속 선정",
+       "url": "https://view.asiae.co.kr/article/2026122010413653713",
+       "source": "아시아경제",
+       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSY6hXmpeAFIYVmaBCTjoAaKtQt9dBBkZUKqVFUZVR3GVf7hvRpn2VozpM2lls"
+      }
+     ],
+     "score": 11.66,
+     "bestRank": 10,
+     "days": 1,
+     "metric": 2000,
+     "metricText": "검색 누적 2,000+",
+     "rank": 46
+    },
+    {
+     "key": "트레킹",
+     "match": "트레킹",
+     "keyword": "트레킹",
+     "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=KR&q=%ED%8A%B8%EB%A0%88%ED%82%B9",
+     "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSEYGx3KvJy5pVQtNJ7C-gjvEED9ETbcV54-Z82Z47aZSf9Z3QB8ykEKk5DfoA",
+     "news": [
+      {
+       "title": "\"유리 바닥 아래 파도가?\"… 2030 친구들 주말 코스로 '대박' 난 출렁다리",
+       "url": "https://www.tourtoctoc.com/news/articleView.html?idxno=13576",
+       "source": "여행톡톡",
+       "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSEYGx3KvJy5pVQtNJ7C-gjvEED9ETbcV54-Z82Z47aZSf9Z3QB8ykEKk5DfoA"
+      },
+      {
+       "title": "\"배 타야 볼 수 있던 풍경, 이제 걸어서 본다\"… 기암괴석 이어지는 겨울 트레킹 명소",
+       "url": "https://www.balpumnews.com/travel/samcheok-coastal-trail",
+       "source": "발품뉴스",
+       "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSBGYfMPp5jNTeeqtEAq4ZJqJ0BfomCkZ4h3TGVx0KaoZgyCXpzVlg2bDACB3c"
+      },
+      {
+       "title": "\"발아래로 푸른 동해가 펼쳐져요\"… 56m 투명 바닥 구간 품은 출렁다리 시니어 국내여행지",
+       "url": "https://www.balpumnews.com/travel/samcheok-chogok-yonggul-chotdaebawi-trail",
+       "source": "발품뉴스",
+       "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQR7cJSti45R9ubEGNu2GKe7UPEqgGg4rc6-sWLmCgjXZr86OuFs-I_vF6rZP4"
+      }
+     ],
+     "score": 11.63,
+     "bestRank": 15,
+     "days": 2,
+     "metric": 1100,
+     "metricText": "검색 누적 1,100+",
+     "rank": 47
     },
     {
      "key": "김병주",
@@ -1501,7 +1588,7 @@
      "days": 1,
      "metric": 1000,
      "metricText": "검색 누적 1,000+",
-     "rank": 45
+     "rank": 48
     },
     {
      "key": "둠스데이",
@@ -1534,7 +1621,7 @@
      "days": 1,
      "metric": 500,
      "metricText": "검색 누적 500+",
-     "rank": 46
+     "rank": 49
     },
     {
      "key": "앨리스황",
@@ -1567,105 +1654,6 @@
      "days": 1,
      "metric": 1000,
      "metricText": "검색 누적 1,000+",
-     "rank": 47
-    },
-    {
-     "key": "indianationalcricketteamvssrilankanationalcricketteam",
-     "match": "indianationalcricketteamvssrilankanationalcricketteam",
-     "keyword": "india national cricket team vs sri lanka national cricket team",
-     "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=KR&q=india%20national%20cricket%20team%20vs%20sri%20lanka%20national%20cricket%20team",
-     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLYa1suKSC_KD37612JrVfTx08BgeT2plzpaUiU9UG4qNkz2W8dV2yA3T0HCk",
-     "news": [
-      {
-       "title": "Ind vs SL 2nd ODI LIVE - Rohit's 179, defensive bowling levels the series",
-       "url": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-2nd-odi-1529236/live-match-blog",
-       "source": "Cricinfo",
-       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLYa1suKSC_KD37612JrVfTx08BgeT2plzpaUiU9UG4qNkz2W8dV2yA3T0HCk"
-      },
-      {
-       "title": "Rohit Sharma’s 179-run masterclass powers India to 96-run win over Sri Lanka in Bengaluru",
-       "url": "https://www.mangaloretoday.com/headlines/Rohit-Sharma-rsquo-s-179-run-masterclass-powers-India-to-96-run-win-over-Sri-Lanka-in-Bengaluru.html",
-       "source": "Mangalore Today",
-       "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQRNRgmHM_1V6Zwv7Z6eLOYK_t0ufYr3KTPRTkYhZD--WfL6Ij2tDEbJSzMMZw"
-      },
-      {
-       "title": "Cricbuzz Comm Box: Rohit and Gill put on a show!",
-       "url": "https://www.cricbuzz.com/cricket-videos/224226/cricbuzz-comm-box-rohit-and-gill-put-on-a-show!",
-       "source": "Cricbuzz",
-       "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTMzlE0R5lRRQ35SJkoppj45I0BStWvCV_I3klYEFWffq0WMnAS0EE-mtJIfaA"
-      }
-     ],
-     "score": 11.43,
-     "bestRank": 9,
-     "days": 1,
-     "metric": 1000,
-     "metricText": "검색 누적 1,000+",
-     "rank": 48
-    },
-    {
-     "key": "아들",
-     "match": "아들",
-     "keyword": "아들",
-     "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=KR&q=%EC%95%84%EB%93%A4",
-     "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR5Y1sQFjxWYTf1KTlOq_Hfz3fJC0VNXhB6ik8U8D7vHPbiIHKPs3WQIDk9O6A",
-     "news": [
-      {
-       "title": "‘유동근♥전인화’ 아들, 택배 상하차까지…“부모에 손 벌리기 싫어”",
-       "url": "https://www.mk.co.kr/news/hot-issues/12237420",
-       "source": "매일경제",
-       "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR5Y1sQFjxWYTf1KTlOq_Hfz3fJC0VNXhB6ik8U8D7vHPbiIHKPs3WQIDk9O6A"
-      },
-      {
-       "title": "전인화 아들 유지상 “식당·상하차 알바까지”…부모 이름 숨기고 홀로선 이유",
-       "url": "https://www.donga.com/news/Culture/article/all/20261218/135223802/2",
-       "source": "동아일보",
-       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvBGKxRDyVJcN9fRZowgSRQvsLkBNqyEWFFZd19qXKS2fKAuD94amHYhnNve8"
-      },
-      {
-       "title": "전인화, 유동근 반찬 투정 고쳤다 \"3일 동안 요리 파업\"",
-       "url": "https://www.newsis.com/view/NISX20261218_0003914581",
-       "source": "뉴시스",
-       "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRpzrn743-mfTT5pyYciDUXJEXzyfwvMt7z-Op3shK85prplr9CaGfR9BqSezg"
-      }
-     ],
-     "score": 11.43,
-     "bestRank": 11,
-     "days": 1,
-     "metric": 500,
-     "metricText": "검색 누적 500+",
-     "rank": 49
-    },
-    {
-     "key": "북한이탈주민",
-     "match": "북한이탈주민",
-     "keyword": "북한이탈주민",
-     "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=KR&q=%EB%B6%81%ED%95%9C%EC%9D%B4%ED%83%88%EC%A3%BC%EB%AF%BC",
-     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1_UGaqg3TC9ugl13gCAvDgVwNg4BBnYxxIhREBk-irK4JXQJWjMHcYJ0eLuA",
-     "news": [
-      {
-       "title": "전용기 의원 '2026 국정감사 우수의원' 선정",
-       "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1339787",
-       "source": "인천일보",
-       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1_UGaqg3TC9ugl13gCAvDgVwNg4BBnYxxIhREBk-irK4JXQJWjMHcYJ0eLuA"
-      },
-      {
-       "title": "김주영 국회의원, 6년 연속 국정감사 우수 의원 선정",
-       "url": "https://www.kyeonggi.com/article/20261220580090",
-       "source": "경기일보",
-       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRy9bonTwJQZrTvIJ7Ahr8fhst-ZsTXDzzYqV7ei11pLlBxKk-ujHRrVPcXPFw"
-      },
-      {
-       "title": "정진욱, 민주당 국감 우수의원 3년 연속 선정",
-       "url": "https://view.asiae.co.kr/article/2026122010413653713",
-       "source": "아시아경제",
-       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSY6hXmpeAFIYVmaBCTjoAaKtQt9dBBkZUKqVFUZVR3GVf7hvRpn2VozpM2lls"
-      }
-     ],
-     "score": 11.36,
-     "bestRank": 9,
-     "days": 1,
-     "metric": 2000,
-     "metricText": "검색 누적 2,000+",
      "rank": 50
     }
    ]
@@ -4200,6 +4188,33 @@
    "prevRank": null
   },
   {
+   "key": "주식",
+   "keyword": "주식",
+   "score": 7.0,
+   "days": 1,
+   "bestRank": 2,
+   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbyzEjo4jMXjfIYKlBycWI1TyeZ3TJYv3xM1v1xDnRuF05kVQwNs63fIGsh3Q",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 9,
+     "score": 13.99,
+     "contribution": 7.0
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    48.98
+   ],
+   "rank": 70,
+   "prevRank": null
+  },
+  {
    "key": "홍익표",
    "keyword": "홍익표",
    "score": 7.0,
@@ -4223,7 +4238,7 @@
     0.0,
     0.0
    ],
-   "rank": 70,
+   "rank": 71,
    "prevRank": null
   },
   {
@@ -4250,7 +4265,7 @@
     42.0,
     0.0
    ],
-   "rank": 71,
+   "rank": 72,
    "prevRank": null
   },
   {
@@ -4263,7 +4278,7 @@
    "sources": [
     {
      "id": "google_trends",
-     "rank": 9,
+     "rank": 10,
      "score": 13.98,
      "contribution": 6.99
     }
@@ -4276,33 +4291,6 @@
     48.94,
     0.0,
     0.0
-   ],
-   "rank": 72,
-   "prevRank": null
-  },
-  {
-   "key": "주식",
-   "keyword": "주식",
-   "score": 6.96,
-   "days": 1,
-   "bestRank": 2,
-   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbyzEjo4jMXjfIYKlBycWI1TyeZ3TJYv3xM1v1xDnRuF05kVQwNs63fIGsh3Q",
-   "sources": [
-    {
-     "id": "google_trends",
-     "rank": 11,
-     "score": 13.92,
-     "contribution": 6.96
-    }
-   ],
-   "series": [
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    48.72
    ],
    "rank": 73,
    "prevRank": null
@@ -4317,7 +4305,7 @@
    "sources": [
     {
      "id": "google_trends",
-     "rank": 10,
+     "rank": 11,
      "score": 13.93,
      "contribution": 6.96
     }
@@ -4362,6 +4350,33 @@
    "prevRank": null
   },
   {
+   "key": "맨시티대헐시티",
+   "keyword": "맨 시티 대 헐 시티",
+   "score": 6.85,
+   "days": 1,
+   "bestRank": 3,
+   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTlAj8Di-gtjpgqjfwQ643czZh8d-QGEyhl4AvXcikBlPCbeZE9K45gXex9NLQ",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 13,
+     "score": 13.7,
+     "contribution": 6.85
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    47.96
+   ],
+   "rank": 76,
+   "prevRank": null
+  },
+  {
    "key": "대진연",
    "keyword": "대진연",
    "score": 6.84,
@@ -4371,7 +4386,7 @@
    "sources": [
     {
      "id": "google_trends",
-     "rank": 13,
+     "rank": 14,
      "score": 13.68,
      "contribution": 6.84
     }
@@ -4385,7 +4400,7 @@
     0.0,
     0.0
    ],
-   "rank": 76,
+   "rank": 77,
    "prevRank": null
   },
   {
@@ -4412,7 +4427,7 @@
     0.0,
     0.0
    ],
-   "rank": 77,
+   "rank": 78,
    "prevRank": 11
   },
   {
@@ -4439,7 +4454,7 @@
     0.0,
     0.0
    ],
-   "rank": 78,
+   "rank": 79,
    "prevRank": null
   },
   {
@@ -4472,7 +4487,7 @@
     0.0,
     0.0
    ],
-   "rank": 79,
+   "rank": 80,
    "prevRank": null
   },
   {
@@ -4485,7 +4500,7 @@
    "sources": [
     {
      "id": "google_trends",
-     "rank": 14,
+     "rank": 15,
      "score": 13.57,
      "contribution": 6.79
     }
@@ -4499,7 +4514,7 @@
     0.0,
     0.0
    ],
-   "rank": 80,
+   "rank": 81,
    "prevRank": null
   },
   {
@@ -4512,7 +4527,7 @@
    "sources": [
     {
      "id": "google_trends",
-     "rank": 15,
+     "rank": 16,
      "score": 13.57,
      "contribution": 6.79
     }
@@ -4526,22 +4541,22 @@
     0.0,
     0.0
    ],
-   "rank": 81,
+   "rank": 82,
    "prevRank": null
   },
   {
-   "key": "맨시티대헐시티",
-   "keyword": "맨 시티 대 헐 시티",
-   "score": 6.78,
+   "key": "치지직",
+   "keyword": "치지직",
+   "score": 6.71,
    "days": 1,
-   "bestRank": 3,
-   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTlAj8Di-gtjpgqjfwQ643czZh8d-QGEyhl4AvXcikBlPCbeZE9K45gXex9NLQ",
+   "bestRank": 4,
+   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSzl2eww2ZBYUaxqd4ua4kpDq5jLzRJiaQWXdmgUjXGViVGW1gnCNRpCzKrFCw",
    "sources": [
     {
      "id": "google_trends",
-     "rank": 16,
-     "score": 13.55,
-     "contribution": 6.78
+     "rank": 18,
+     "score": 13.41,
+     "contribution": 6.71
     }
    ],
    "series": [
@@ -4551,9 +4566,9 @@
     0.0,
     0.0,
     0.0,
-    47.44
+    46.94
    ],
-   "rank": 82,
+   "rank": 83,
    "prevRank": null
   },
   {
@@ -4580,7 +4595,7 @@
     47.0,
     0.0
    ],
-   "rank": 83,
+   "rank": 84,
    "prevRank": null
   },
   {
@@ -4593,7 +4608,7 @@
    "sources": [
     {
      "id": "google_trends",
-     "rank": 18,
+     "rank": 19,
      "score": 13.37,
      "contribution": 6.69
     }
@@ -4607,7 +4622,7 @@
     0.0,
     0.0
    ],
-   "rank": 84,
+   "rank": 85,
    "prevRank": null
   },
   {
@@ -4634,7 +4649,7 @@
     0.0,
     0.0
    ],
-   "rank": 85,
+   "rank": 86,
    "prevRank": null
   },
   {
@@ -4647,7 +4662,7 @@
    "sources": [
     {
      "id": "google_trends",
-     "rank": 19,
+     "rank": 20,
      "score": 13.21,
      "contribution": 6.61
     }
@@ -4660,33 +4675,6 @@
     0.0,
     0.0,
     0.0
-   ],
-   "rank": 86,
-   "prevRank": null
-  },
-  {
-   "key": "이영애",
-   "keyword": "이영애",
-   "score": 6.59,
-   "days": 1,
-   "bestRank": 4,
-   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIpbsq04anguSX4zrw-60p0Njqn-UGYr-_8GONRWwhSKH2Ro05zax0je_M8hw",
-   "sources": [
-    {
-     "id": "google_trends",
-     "rank": 20,
-     "score": 13.19,
-     "contribution": 6.59
-    }
-   ],
-   "series": [
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    46.16
    ],
    "rank": 87,
    "prevRank": null
@@ -4719,6 +4707,33 @@
    "prevRank": null
   },
   {
+   "key": "이영애",
+   "keyword": "이영애",
+   "score": 6.56,
+   "days": 1,
+   "bestRank": 5,
+   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIpbsq04anguSX4zrw-60p0Njqn-UGYr-_8GONRWwhSKH2Ro05zax0je_M8hw",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 22,
+     "score": 13.12,
+     "contribution": 6.56
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    45.92
+   ],
+   "rank": 89,
+   "prevRank": null
+  },
+  {
    "key": "마이크론테크놀로지",
    "keyword": "마이크론 테크놀로지",
    "score": 6.53,
@@ -4728,7 +4743,7 @@
    "sources": [
     {
      "id": "google_trends",
-     "rank": 22,
+     "rank": 23,
      "score": 13.07,
      "contribution": 6.53
     }
@@ -4742,7 +4757,7 @@
     0.0,
     0.0
    ],
-   "rank": 89,
+   "rank": 90,
    "prevRank": null
   },
   {
@@ -4769,7 +4784,7 @@
     30.0,
     0.0
    ],
-   "rank": 90,
+   "rank": 91,
    "prevRank": null
   },
   {
@@ -4796,7 +4811,7 @@
     0.0,
     0.0
    ],
-   "rank": 91,
+   "rank": 92,
    "prevRank": null
   },
   {
@@ -4823,7 +4838,7 @@
     0.0,
     0.0
    ],
-   "rank": 92,
+   "rank": 93,
    "prevRank": null
   },
   {
@@ -4850,7 +4865,7 @@
     39.0,
     0.0
    ],
-   "rank": 93,
+   "rank": 94,
    "prevRank": null
   },
   {
@@ -4863,7 +4878,7 @@
    "sources": [
     {
      "id": "google_trends",
-     "rank": 23,
+     "rank": 24,
      "score": 12.86,
      "contribution": 6.43
     }
@@ -4877,7 +4892,7 @@
     0.0,
     0.0
    ],
-   "rank": 94,
+   "rank": 95,
    "prevRank": null
   },
   {
@@ -4890,7 +4905,7 @@
    "sources": [
     {
      "id": "google_trends",
-     "rank": 25,
+     "rank": 26,
      "score": 12.86,
      "contribution": 6.43
     }
@@ -4904,7 +4919,7 @@
     0.0,
     0.0
    ],
-   "rank": 95,
+   "rank": 96,
    "prevRank": null
   },
   {
@@ -4917,7 +4932,7 @@
    "sources": [
     {
      "id": "google_trends",
-     "rank": 24,
+     "rank": 25,
      "score": 12.86,
      "contribution": 6.43
     }
@@ -4931,7 +4946,7 @@
     0.0,
     0.0
    ],
-   "rank": 96,
+   "rank": 97,
    "prevRank": null
   },
   {
@@ -4944,7 +4959,7 @@
    "sources": [
     {
      "id": "google_trends",
-     "rank": 27,
+     "rank": 28,
      "score": 12.86,
      "contribution": 6.43
     }
@@ -4958,7 +4973,7 @@
     45.0,
     0.0
    ],
-   "rank": 97,
+   "rank": 98,
    "prevRank": null
   },
   {
@@ -4971,7 +4986,7 @@
    "sources": [
     {
      "id": "google_trends",
-     "rank": 26,
+     "rank": 27,
      "score": 12.86,
      "contribution": 6.43
     }
@@ -4985,7 +5000,7 @@
     0.0,
     0.0
    ],
-   "rank": 98,
+   "rank": 99,
    "prevRank": null
   },
   {
@@ -4993,13 +5008,13 @@
    "keyword": "saint-pierre milizac 대 psg",
    "score": 6.41,
    "days": 1,
-   "bestRank": 5,
+   "bestRank": 6,
    "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA",
    "sources": [
     {
      "id": "google_trends",
-     "rank": 28,
-     "score": 12.82,
+     "rank": 29,
+     "score": 12.83,
      "contribution": 6.41
     }
    ],
@@ -5010,34 +5025,7 @@
     0.0,
     0.0,
     0.0,
-    44.87
-   ],
-   "rank": 99,
-   "prevRank": null
-  },
-  {
-   "key": "운세",
-   "keyword": "운세",
-   "score": 6.38,
-   "days": 1,
-   "bestRank": 14,
-   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSEdaDVAygwZ99w7_5gZVCYalQXBa5pdOvHwqs-HpDryUAExt1R0zk-sHWX3LA",
-   "sources": [
-    {
-     "id": "google_trends",
-     "rank": 29,
-     "score": 12.77,
-     "contribution": 6.38
-    }
-   ],
-   "series": [
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    44.68,
-    0.0,
-    0.0
+    44.9
    ],
    "rank": 100,
    "prevRank": null
