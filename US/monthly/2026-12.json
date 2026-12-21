@@ -6,7 +6,7 @@
  "start": "2026-12-01",
  "end": "2026-12-31",
  "isPartial": true,
- "generatedAt": "2026-12-21T01:14:09Z",
+ "generatedAt": "2026-12-21T07:15:28Z",
  "days": [
   "2026-12-01",
   "2026-12-02",
@@ -27,17 +27,19 @@
   "2026-12-17",
   "2026-12-18",
   "2026-12-19",
-  "2026-12-20"
+  "2026-12-20",
+  "2026-12-21"
  ],
  "partialDays": [
-  "2026-12-20"
+  "2026-12-20",
+  "2026-12-21"
  ],
  "sources": [
   {
    "id": "google_trends",
    "status": "ok",
-   "message": "20일 중 10일 수집",
-   "updatedAt": "2026-12-21T01:14:09Z",
+   "message": "21일 중 11일 수집",
+   "updatedAt": "2026-12-21T07:15:28Z",
    "items": [
     {
      "key": "wsl",
@@ -65,7 +67,7 @@
        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTB298xi-z4dJl8xjIxuSdBxXe531SrH1eYrGAk9w1ci8LNGS0y2kPo6vnPzcI"
       }
      ],
-     "score": 13.8,
+     "score": 12.55,
      "bestRank": 14,
      "days": 2,
      "metric": 1000,
@@ -98,7 +100,7 @@
        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR3rxlFcYwazcBf7kv1tw_jQLfbRuDDXE5zjSs3vyuR9P16i5W0pC-rKILPQOc"
       }
      ],
-     "score": 13.0,
+     "score": 11.82,
      "bestRank": 5,
      "days": 2,
      "metric": 2200,
@@ -131,7 +133,7 @@
        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTQUJTjhWme3YV_kRad-LSlfBRwNP3thm4RWLtYSfVUdwwKYFs-MScsMDd7VEA"
       }
      ],
-     "score": 10.0,
+     "score": 9.09,
      "bestRank": 1,
      "days": 1,
      "metric": 2000,
@@ -164,7 +166,7 @@
        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_ezaOG33bqup7Zt8llkRYUe1rUViATTr_S05JTXziPUlWGtx1ZC8gsLCaWNY"
       }
      ],
-     "score": 10.0,
+     "score": 9.09,
      "bestRank": 1,
      "days": 1,
      "metric": 10000,
@@ -197,12 +199,45 @@
        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTFb_30mZfVnfXiPjLYUFNl4eQdyEJxkC4WjqOEfgsSlThwNurTojrFYvHNnvE"
       }
      ],
-     "score": 10.0,
+     "score": 9.09,
      "bestRank": 1,
      "days": 1,
      "metric": 5000,
      "metricText": "검색 누적 5,000+",
      "rank": 5
+    },
+    {
+     "key": "openaiagents",
+     "match": "openaiagents",
+     "keyword": "openai agents",
+     "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=US&q=openai%20agents",
+     "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQWbqXqyMEppyl80GAOhptWMp1k5-KSpJ9g2Oqg8S-ZhZJVnEl5vOas_20puXw",
+     "news": [
+      {
+       "title": "OpenAI says it cut off an experimental AI model after agents held virtual wedding",
+       "url": "https://www.cnn.com/2026/12/21/business/openai-agents-experimental-model-hnk",
+       "source": "CNN",
+       "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQWbqXqyMEppyl80GAOhptWMp1k5-KSpJ9g2Oqg8S-ZhZJVnEl5vOas_20puXw"
+      },
+      {
+       "title": "OpenAI Halts Experimental AI After Agents Pursue Own Goals",
+       "url": "https://www.bloomberg.com/news/newsletters/2026-12-21/openai-halts-experimental-ai-after-agents-pursue-own-goals",
+       "source": "Bloomberg.com",
+       "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR6xswOPWfMBF-LRTrhKUDSAw23uYu_Xz-8PMfRluSU2p1yvifR0ejKRrFD-4s"
+      },
+      {
+       "title": "OpenAI halts experiment after AI agents pursue own goals including group wedding",
+       "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+       "source": "Reuters",
+       "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRPlvoHpRkC5lK_zXJAHo1ogYiEUlPxuux74-CmwK17fsY2IFaiIv3mAblBHMA"
+      }
+     ],
+     "score": 9.09,
+     "bestRank": 1,
+     "days": 1,
+     "metric": 2000,
+     "metricText": "검색 누적 2,000+",
+     "rank": 6
     },
     {
      "key": "prairieviewvsscstate",
@@ -230,12 +265,12 @@
        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQRabzGkCDJAYYsVu1nMOVIKoV2_N9EeSsZ1wMYt8pL48H22dDe0oUJgyDHyV4"
       }
      ],
-     "score": 10.0,
+     "score": 9.09,
      "bestRank": 1,
      "days": 1,
      "metric": 2000,
      "metricText": "검색 누적 2,000+",
-     "rank": 6
+     "rank": 7
     },
     {
      "key": "psgvsmamelodisundowns",
@@ -263,12 +298,12 @@
        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT18x1JrgyngpZJyyjX6KgG8TYYNkQuvt8UBNaLEqrzt0VJA769qCtPwiYImbk"
       }
      ],
-     "score": 10.0,
+     "score": 9.09,
      "bestRank": 1,
      "days": 1,
      "metric": 20000,
      "metricText": "검색 누적 20,000+",
-     "rank": 7
+     "rank": 8
     },
     {
      "key": "raidersnflstandings",
@@ -296,12 +331,12 @@
        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR-VwGBK943o_CYRcrP8qWmy8yztgSj84Q8aUhAZLSwwVQ8efdoh56NJMB1SeA"
       }
      ],
-     "score": 10.0,
+     "score": 9.09,
      "bestRank": 1,
      "days": 1,
      "metric": 200000,
      "metricText": "검색 누적 200,000+",
-     "rank": 8
+     "rank": 9
     },
     {
      "key": "tammybruce",
@@ -329,12 +364,12 @@
        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR-XNJGAIvo2sJNsvYKvIC2EgCUcME_dSG6igX2KdW4mcPskSyuO-xAP5cksNQ"
       }
      ],
-     "score": 10.0,
+     "score": 9.09,
      "bestRank": 1,
      "days": 1,
      "metric": 10000,
      "metricText": "검색 누적 10,000+",
-     "rank": 9
+     "rank": 10
     },
     {
      "key": "weathernearme",
@@ -362,12 +397,12 @@
        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTYNw7Kf60l0b5KTAim2EsrjJzqqJw98Q6eQxYTubR76BHMtc4tNCEbZxrqetY"
       }
      ],
-     "score": 10.0,
+     "score": 9.09,
      "bestRank": 1,
      "days": 1,
      "metric": 5000,
      "metricText": "검색 누적 5,000+",
-     "rank": 10
+     "rank": 11
     },
     {
      "key": "whitecaps",
@@ -395,12 +430,12 @@
        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ69XSCHNAghMgX4ogvVMrgTd2kUkoOoEJD7z55CjBO0M4_h9-mr-nTPnuiORw"
       }
      ],
-     "score": 10.0,
+     "score": 9.09,
      "bestRank": 1,
      "days": 1,
      "metric": 50000,
      "metricText": "검색 누적 50,000+",
-     "rank": 11
+     "rank": 12
     },
     {
      "key": "zachcharbonnet",
@@ -428,12 +463,12 @@
        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTjsRtVssEAXY4I_lMA7wQhPgpZF6qApl2p-GaDsWipss0kcSAeITXQ6iGBDUc"
       }
      ],
-     "score": 10.0,
+     "score": 9.09,
      "bestRank": 1,
      "days": 1,
      "metric": 20000,
      "metricText": "검색 누적 20,000+",
-     "rank": 12
+     "rank": 13
     },
     {
      "key": "cincinnativsalabama",
@@ -461,12 +496,12 @@
        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRSFaI2FLo7n3oHF6aM1czKjRSy8KhCdHuzVpC1efGkIUIQ_5abVvptU8Hk-N4"
       }
      ],
-     "score": 9.8,
+     "score": 8.91,
      "bestRank": 2,
      "days": 1,
      "metric": 5000,
      "metricText": "검색 누적 5,000+",
-     "rank": 13
+     "rank": 14
     },
     {
      "key": "ferrisstatefootball",
@@ -494,12 +529,12 @@
        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQWMMWzCi-ADFrKjyG4zE0oYQU6ThaTDbO7bBR7UAwiHKFXvbJTUVC7Jfk3bZc"
       }
      ],
-     "score": 9.8,
+     "score": 8.91,
      "bestRank": 2,
      "days": 1,
      "metric": 10000,
      "metricText": "검색 누적 10,000+",
-     "rank": 14
+     "rank": 15
     },
     {
      "key": "snowstormweatherforecast",
@@ -527,12 +562,12 @@
        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNZKvXCYSjR23uyNyHIBrVzV3r_coKWOw2TBxyf57hF19nyEntg57lIQahCjA"
       }
      ],
-     "score": 9.8,
+     "score": 8.91,
      "bestRank": 2,
      "days": 1,
      "metric": 20000,
      "metricText": "검색 누적 20,000+",
-     "rank": 15
+     "rank": 16
     },
     {
      "key": "avengersdoomsdaypostcreditscene",
@@ -560,12 +595,12 @@
        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSwHh5fQb3IxCEQ0HjwGxvwhJ3nQXnuyZwOn5fNPj-VAaAZyuC7dAcT8LjLOPo"
       }
      ],
-     "score": 9.75,
+     "score": 8.86,
      "bestRank": 2,
      "days": 1,
      "metric": 5000,
      "metricText": "검색 누적 5,000+",
-     "rank": 16
+     "rank": 17
     },
     {
      "key": "alfayhavsalnassr",
@@ -593,12 +628,12 @@
        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSJsSJ_UeK7XfFld2Rz9YwBT6_ys-gVwF6ByVw0yA-U9LcwuQ7C8Tr2Is1fJBk"
       }
      ],
-     "score": 9.67,
+     "score": 8.79,
      "bestRank": 2,
      "days": 1,
      "metric": 2000,
      "metricText": "검색 누적 2,000+",
-     "rank": 17
+     "rank": 18
     },
     {
      "key": "nflstandingscowboys",
@@ -626,12 +661,12 @@
        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRtjY2zlFbM76F6gdJ1ig2RX3teC_w9_eDvO3-ewn-6lWu64uFM7wGlX1G5Iho"
       }
      ],
-     "score": 9.6,
+     "score": 8.73,
      "bestRank": 3,
      "days": 1,
      "metric": 20000,
      "metricText": "검색 누적 20,000+",
-     "rank": 18
+     "rank": 19
     },
     {
      "key": "princewilliam",
@@ -659,12 +694,12 @@
        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZuLvlobenO47VV--wRV5kZ5CPujSbkVqPBkb3Mvg4xojESJgun__jYAIA7bM"
       }
      ],
-     "score": 9.6,
+     "score": 8.73,
      "bestRank": 3,
      "days": 1,
      "metric": 5000,
      "metricText": "검색 누적 5,000+",
-     "rank": 19
+     "rank": 20
     },
     {
      "key": "weatherforecastsnowstorm",
@@ -692,12 +727,12 @@
        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSwpR3jlqo8WBo-jbkLYsWaKD9gD0zadUAjuaBlvBvrt6eoqpQgvUYbXAL5-x0"
       }
      ],
-     "score": 9.6,
+     "score": 8.73,
      "bestRank": 3,
      "days": 1,
      "metric": 10000,
      "metricText": "검색 누적 10,000+",
-     "rank": 20
+     "rank": 21
     },
     {
      "key": "fitness",
@@ -725,12 +760,12 @@
        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQt9L9j8jIiZc-JGd_iG81qX3VqXhbqgoh5PGwuSGi3rjuVC5MaeeFk7FkAgTI"
       }
      ],
-     "score": 9.5,
+     "score": 8.64,
      "bestRank": 2,
      "days": 1,
      "metric": 2000,
      "metricText": "검색 누적 2,000+",
-     "rank": 21
+     "rank": 22
     },
     {
      "key": "hacker",
@@ -758,12 +793,12 @@
        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR1gOSLoDCrcAEmr_QXIt7JvBQ5d_A4nM4ryglRWESB90cZp2Ss5hSCtp900RU"
       }
      ],
-     "score": 9.5,
+     "score": 8.64,
      "bestRank": 2,
      "days": 1,
      "metric": 2000,
      "metricText": "검색 누적 2,000+",
-     "rank": 22
+     "rank": 23
     },
     {
      "key": "mikeevans",
@@ -791,12 +826,12 @@
        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3fZjqlOlHoe2D1-0R4-iVt7WZuYp3SVxwpVSF3Uvn9pOxJbbKA4KSbljDG_Q"
       }
      ],
-     "score": 9.5,
+     "score": 8.64,
      "bestRank": 2,
      "days": 1,
      "metric": 10000,
      "metricText": "검색 누적 10,000+",
-     "rank": 23
+     "rank": 24
     },
     {
      "key": "indianationalcricketteamvssrilankanationalcricketteam",
@@ -824,12 +859,12 @@
        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTj0ZCwwXR-RX59dl3eG5tK69ThfC19OcYm52zZ9T_0-2K2aQT_VoYiK5H-dyc"
       }
      ],
-     "score": 9.5,
+     "score": 8.64,
      "bestRank": 3,
      "days": 1,
      "metric": 5000,
      "metricText": "검색 누적 5,000+",
-     "rank": 24
+     "rank": 25
     },
     {
      "key": "christmasstormforecast",
@@ -857,12 +892,12 @@
        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7uGORiJqJL5IOgfqIUiRbVf3srgPa50rtY9xoz4sLmknBUeLOUSvGVI0rJJU"
       }
      ],
-     "score": 9.4,
+     "score": 8.55,
      "bestRank": 4,
      "days": 1,
      "metric": 10000,
      "metricText": "검색 누적 10,000+",
-     "rank": 25
+     "rank": 26
     },
     {
      "key": "dannyramirez",
@@ -890,12 +925,12 @@
        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJdvLJOHQA4siVUgsxBv8hJZRWksMpNzqRh8zIM0QBFcxBNRSoKPX2w3nwgYI"
       }
      ],
-     "score": 9.4,
+     "score": 8.55,
      "bestRank": 4,
      "days": 1,
      "metric": 10000,
      "metricText": "검색 누적 10,000+",
-     "rank": 26
+     "rank": 27
     },
     {
      "key": "netflix",
@@ -923,12 +958,12 @@
        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTZEm1mre4nZFE-BAy1TUynCFpAAoL89zr-azbh5zzfEFvRWdIWUL2qTFvTm64"
       }
      ],
-     "score": 9.4,
+     "score": 8.55,
      "bestRank": 4,
      "days": 1,
      "metric": 2000,
      "metricText": "검색 누적 2,000+",
-     "rank": 27
+     "rank": 28
     },
     {
      "key": "newyorkrangers",
@@ -956,12 +991,12 @@
        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqa_J45JwlEAjNVxmLZ98rbmzfGSv7hkGgCfTDcmXnIcjVbj62E4PSePMhJAQ"
       }
      ],
-     "score": 9.33,
+     "score": 8.48,
      "bestRank": 3,
      "days": 1,
      "metric": 2000,
      "metricText": "검색 누적 2,000+",
-     "rank": 28
+     "rank": 29
     },
     {
      "key": "supreme",
@@ -989,12 +1024,12 @@
        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2HJ_yVQj_VgkUX7xwLZLoFz9Kc6R6poRe43oQxzTMgOt_Dsf8ob_64aTAqpM"
       }
      ],
-     "score": 9.25,
+     "score": 8.41,
      "bestRank": 4,
      "days": 1,
      "metric": 5000,
      "metricText": "검색 누적 5,000+",
-     "rank": 29
+     "rank": 30
     },
     {
      "key": "bayernmunichvssvwerderbremenstandings",
@@ -1022,12 +1057,12 @@
        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7ecwlMKL1anOhACnB_v85lRNMcyQMWxKkJzKIeALoSC0OxRiIXhT2IE-WTGQ"
       }
      ],
-     "score": 9.2,
+     "score": 8.36,
      "bestRank": 5,
      "days": 1,
      "metric": 2000,
      "metricText": "검색 누적 2,000+",
-     "rank": 30
+     "rank": 31
     },
     {
      "key": "flamesvspanthers",
@@ -1055,12 +1090,12 @@
        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ9ZHzQ8OVZeVt4kiGTo5aw92kOZtcOLwrufDf4lJO-ut7QTQpQ3ueO6x5aVC4"
       }
      ],
-     "score": 9.2,
+     "score": 8.36,
      "bestRank": 5,
      "days": 1,
      "metric": 2000,
      "metricText": "검색 누적 2,000+",
-     "rank": 31
+     "rank": 32
     },
     {
      "key": "nflstandingsrams",
@@ -1088,12 +1123,12 @@
        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTlck73SMMCUSrZZe5MBvck9kWzVbJYTVkHDlDiHCHsglA7y-8GKEYgCgn9ukE"
       }
      ],
-     "score": 9.2,
+     "score": 8.36,
      "bestRank": 5,
      "days": 1,
      "metric": 10000,
      "metricText": "검색 누적 10,000+",
-     "rank": 32
+     "rank": 33
     },
     {
      "key": "rorymcilroy",
@@ -1121,12 +1156,12 @@
        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTia-RSoMJw_nQvWFYyPYBCVeV8K9Vj4uJg9vruBuLWW5TYAd5KsishF6dKC1g"
       }
      ],
-     "score": 9.1,
+     "score": 8.27,
      "bestRank": 16,
      "days": 2,
      "metric": 1000,
      "metricText": "검색 누적 1,000+",
-     "rank": 33
+     "rank": 34
     },
     {
      "key": "benaffleckjennifergarnersamuel",
@@ -1154,12 +1189,45 @@
        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzcGAZxqT1z6cW9oDR9fNg7Vf7Xw91eUiYYBUYVfshqb1ACzHozWoZ16yNKQs"
       }
      ],
-     "score": 9.0,
+     "score": 8.18,
      "bestRank": 2,
      "days": 1,
      "metric": 1000,
      "metricText": "검색 누적 1,000+",
-     "rank": 34
+     "rank": 35
+    },
+    {
+     "key": "doomsdayexplained",
+     "match": "doomsdayexplained",
+     "keyword": "doomsday explained",
+     "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=US&q=doomsday%20explained",
+     "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT3dJV1Le1JEjhWb_BTeHYefj2Wx1BSfEK_uDme-jPeS7XPxtUyYo4KbpA8es0",
+     "news": [
+      {
+       "title": "Theater Re-Creates Avengers Doomsday Post-Credits Amid Disney Backlash",
+       "url": "https://www.hollywoodreporter.com/movies/movie-news/fake-avengers-doomsday-post-credits-scene-disney-backlash-1236781028/",
+       "source": "The Hollywood Reporter",
+       "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT3dJV1Le1JEjhWb_BTeHYefj2Wx1BSfEK_uDme-jPeS7XPxtUyYo4KbpA8es0"
+      },
+      {
+       "title": "Disney's Infinity Vision Is The Only Good Thing To Come Out Of Avengers: Doomsday",
+       "url": "https://www.engadget.com/2351268/disney-infinity-vision-is-the-only-good-thing-to-come-out-of-avengers-doomsday/",
+       "source": "Engadget",
+       "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQyLtGDMxMl86N8I5xtsXVgN97Ps3_-9sKbu1aY_lzL1O6lH6icnn8F6Gjqtf0"
+      },
+      {
+       "title": "The ‘Avengers: Doomsday’ Ending Is So Nonsensical It May Qualify As Emotional Abuse",
+       "url": "https://www.esquire.com/entertainment/movies/a74743414/avengers-doomsday-ending-explained/",
+       "source": "Esquire",
+       "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQKXE4B6HXaKChQZLYIAQ6ZXdFwsgn1xAOA7Ke2SozB_hHO78yfObJxoIPgiE0"
+      }
+     ],
+     "score": 8.18,
+     "bestRank": 2,
+     "days": 1,
+     "metric": 1000,
+     "metricText": "검색 누적 1,000+",
+     "rank": 36
     },
     {
      "key": "youngstownstvssdstate",
@@ -1187,12 +1255,12 @@
        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTKxpWxb-nCRqD4KPxEmMgHbbLl1pgaHYdQ8bkmClfb7cpqlGDMZJtsTV3TtdE"
       }
      ],
-     "score": 9.0,
+     "score": 8.18,
      "bestRank": 2,
      "days": 1,
      "metric": 2000,
      "metricText": "검색 누적 2,000+",
-     "rank": 35
+     "rank": 37
     },
     {
      "key": "anthonyjoshuawife",
@@ -1220,12 +1288,12 @@
        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRpwMPussh7cYlGzJ8grKPSbo_99SfovwRFadsULgOiJKkAek-w2Xajkki3Uco"
       }
      ],
-     "score": 9.0,
+     "score": 8.18,
      "bestRank": 3,
      "days": 1,
      "metric": 1000,
      "metricText": "검색 누적 1,000+",
-     "rank": 36
+     "rank": 38
     },
     {
      "key": "chicagoweathersnowfall",
@@ -1253,12 +1321,12 @@
        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSnG7aCUfQycJAIdMiCYL4Q3UJiJANTJrYGJuyO3tAS1tpiEP204Y9v5kqJPqI"
       }
      ],
-     "score": 9.0,
+     "score": 8.18,
      "bestRank": 3,
      "days": 1,
      "metric": 1000,
      "metricText": "검색 누적 1,000+",
-     "rank": 37
+     "rank": 39
     },
     {
      "key": "mickjaggersnl",
@@ -1286,12 +1354,12 @@
        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQpB-DNzAV0dcCJ5PpGljgCW_plNwpT5ZJrcTgYpW2VSyAy2zJbWN0uIt_xroc"
       }
      ],
-     "score": 9.0,
+     "score": 8.18,
      "bestRank": 3,
      "days": 1,
      "metric": 2000,
      "metricText": "검색 누적 2,000+",
-     "rank": 38
+     "rank": 40
     },
     {
      "key": "nasdaqcomposite",
@@ -1319,12 +1387,12 @@
        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT6Cbofc_7ZUkny-l9IUstU7UtjOjuBwk2CUdCb0aB2VfvFv3KcEXuWCZtVp-A"
       }
      ],
-     "score": 9.0,
+     "score": 8.18,
      "bestRank": 4,
      "days": 1,
      "metric": 1000,
      "metricText": "검색 누적 1,000+",
-     "rank": 39
+     "rank": 41
     },
     {
      "key": "cfpschedule",
@@ -1352,12 +1420,12 @@
        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcwOjuCg9gQHzE1QIIyIwOntGP9VRrRCz8lRex9gwi7bRbFZDWWN7A2-eQUMQ"
       }
      ],
-     "score": 9.0,
+     "score": 8.18,
      "bestRank": 6,
      "days": 1,
      "metric": 2000,
      "metricText": "검색 누적 2,000+",
-     "rank": 40
+     "rank": 42
     },
     {
      "key": "lionsschedule",
@@ -1385,12 +1453,12 @@
        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTVjMWjjyFSe6Na82VcYz2znHTJZGpQ2_MgQ4yOpY42grvj_7FEvWQRFmESlp8"
       }
      ],
-     "score": 9.0,
+     "score": 8.18,
      "bestRank": 6,
      "days": 1,
      "metric": 5000,
      "metricText": "검색 누적 5,000+",
-     "rank": 41
+     "rank": 43
     },
     {
      "key": "ljphillipsjr",
@@ -1418,12 +1486,12 @@
        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR_CsENVu2zsc4PBwTiZVZcrOJYCoPKIjjdxM2rQnoxLWUdcOlypyhXH9v_z1w"
       }
      ],
-     "score": 9.0,
+     "score": 8.18,
      "bestRank": 6,
      "days": 1,
      "metric": 2000,
      "metricText": "검색 누적 2,000+",
-     "rank": 42
+     "rank": 44
     },
     {
      "key": "archiemanning",
@@ -1451,12 +1519,12 @@
        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQtHhiJ1j24F1w9Pv7yWQ8nnN87lbxbi24zjOx4HnJ_bTCpKcN4klDOHUk2kkk"
       }
      ],
-     "score": 8.8,
+     "score": 8.0,
      "bestRank": 7,
      "days": 1,
      "metric": 2000,
      "metricText": "검색 누적 2,000+",
-     "rank": 43
+     "rank": 45
     },
     {
      "key": "chimcbridehawaiifive0actor",
@@ -1484,12 +1552,12 @@
        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQVJdSu9WIMtP_zkuR3uJZN8jxSUN0jgPuLP-xIMimdi5iZlgskRB2wpOxdf9Q"
       }
      ],
-     "score": 8.8,
+     "score": 8.0,
      "bestRank": 7,
      "days": 1,
      "metric": 2000,
      "metricText": "검색 누적 2,000+",
-     "rank": 44
+     "rank": 46
     },
     {
      "key": "newzealandvsaustralia",
@@ -1517,12 +1585,12 @@
        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTLT2OGRLsVgfsxTprZbWO5dV7QicDkLy3dWU0H7lbJvYIGVq44YZYgzcqgRwA"
       }
      ],
-     "score": 8.8,
+     "score": 8.0,
      "bestRank": 7,
      "days": 1,
      "metric": 2000,
      "metricText": "검색 누적 2,000+",
-     "rank": 45
+     "rank": 47
     },
     {
      "key": "chipotle",
@@ -1550,12 +1618,12 @@
        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRtIsNGTQsyWYT4RQ3_Cr78yPFSWcGo_oD-MC-fljW2qBvf36-kQ72nWglHPgI"
       }
      ],
-     "score": 8.75,
+     "score": 7.95,
      "bestRank": 6,
      "days": 1,
      "metric": 1000,
      "metricText": "검색 누적 1,000+",
-     "rank": 46
+     "rank": 48
     },
     {
      "key": "lameloball",
@@ -1583,12 +1651,12 @@
        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR-MMOnojtSXjV5I1ypuEYh8yHKqupjiCUK03MrZ2-Ibz_YT1ispRSFtxtD-B8"
       }
      ],
-     "score": 8.67,
+     "score": 7.88,
      "bestRank": 5,
      "days": 1,
      "metric": 1000,
      "metricText": "검색 누적 1,000+",
-     "rank": 47
+     "rank": 49
     },
     {
      "key": "flyers",
@@ -1616,73 +1684,7 @@
        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWwk2BGDeDJ07Zih1NNhBy20p34Bav8FBJbYe7Jytw8gGuBdT1DoUFY0ghoc4"
       }
      ],
-     "score": 8.6,
-     "bestRank": 8,
-     "days": 1,
-     "metric": 2000,
-     "metricText": "검색 누적 2,000+",
-     "rank": 48
-    },
-    {
-     "key": "madduxmadseninjury",
-     "match": "madduxmadseninjury",
-     "keyword": "maddux madsen injury",
-     "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=US&q=maddux%20madsen%20injury",
-     "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSs17XDpahv6CQJj9H33h6tKBVsXquaNGC-neHyZr4RGn779ZslkOReaI3M4Ag",
-     "news": [
-      {
-       "title": "Maddux Madsen injury updates: Boise State QB heads to tent in CFP with apparent head injury",
-       "url": "https://www.usatoday.com/story/sports/ncaaf/pac12/2026/12/19/maddux-madsen-injury-latest-updates-head-boise-state-qb-concussion-cfp/93312744007/",
-       "source": "USA Today",
-       "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSs17XDpahv6CQJj9H33h6tKBVsXquaNGC-neHyZr4RGn779ZslkOReaI3M4Ag"
-      },
-      {
-       "title": "Maddux Madsen injury update: Latest news on Boise State football star in CFP vs Texas",
-       "url": "https://www.thebiglead.com/maddux-madsen-injury-update-latest-news-boise-state-football-cfp-texas/",
-       "source": "The Big Lead",
-       "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRabYYlT6s4TMuWHOYZigWHe3Edso16N9KiC6upbhu804cyhEyjKgNWjKePCgg"
-      },
-      {
-       "title": "Get to Know Boise State QB Maddux Madsen’s Wife",
-       "url": "https://www.yahoo.com/lifestyle/family-relationships/articles/know-boise-state-qb-maddux-190021863.html",
-       "source": "Yahoo",
-       "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQnXJl3qKwPmVY0vGExV43FKTXbWoSEwDkEg50lXICHW9Trk_ox4MH6WmsM1V0"
-      }
-     ],
-     "score": 8.6,
-     "bestRank": 8,
-     "days": 1,
-     "metric": 2000,
-     "metricText": "검색 누적 2,000+",
-     "rank": 49
-    },
-    {
-     "key": "smiths",
-     "match": "smiths",
-     "keyword": "smiths",
-     "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=US&q=smiths",
-     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSfupJCS3uoOXJ3Yn-fDNBcFvb-nMTugUPUArXRymZUkafLk0MNM2XTrrXF08",
-     "news": [
-      {
-       "title": "Tom Brady says one NFL team has a sneaky good home-field advantage late in the season and he might be right",
-       "url": "https://www.cbssports.com/nfl/news/tom-brady-miami-dolphins-home-field-advantage/",
-       "source": "CBS Sports",
-       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSfupJCS3uoOXJ3Yn-fDNBcFvb-nMTugUPUArXRymZUkafLk0MNM2XTrrXF08"
-      },
-      {
-       "title": "Tom Brady Showed Off New 'Climax Voice' During Eagles-Seahawks",
-       "url": "https://sports.yahoo.com/nfl/articles/tom-brady-showed-off-climax-012000502.html",
-       "source": "Yahoo Sports",
-       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFnIUKBojU3zvvKVdYm9RoPMWNGzeKM5ifR9vWPc7_WERjbNV_Xn1POXJdPDU"
-      },
-      {
-       "title": "Fox producer isn’t discouraging Tom Brady from making noises",
-       "url": "https://awfulannouncing.com/fox/richie-zyontz-tom-brady-noises.html",
-       "source": "Awful Announcing",
-       "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSN_oj0I-uFrdWp7LR-Nw16LaOzfFZW2_YzlZ9aJc82c4El-yF5fXmYFxwPP8M"
-      }
-     ],
-     "score": 8.6,
+     "score": 7.82,
      "bestRank": 8,
      "days": 1,
      "metric": 2000,
@@ -1694,8 +1696,8 @@
   {
    "id": "wikipedia",
    "status": "ok",
-   "message": "20일 중 19일 수집",
-   "updatedAt": "2026-12-21T01:14:09Z",
+   "message": "21일 중 19일 수집",
+   "updatedAt": "2026-12-21T07:15:28Z",
    "items": [
     {
      "key": "ramayana~2026film",
@@ -2340,6 +2342,7 @@
     43.0,
     43.0,
     37.0,
+    0.0,
     0.0
    ],
    "rank": 1,
@@ -2380,6 +2383,7 @@
     25.0,
     8.0,
     0.0,
+    0.0,
     0.0
    ],
    "rank": 2,
@@ -2417,6 +2421,7 @@
     45.0,
     48.0,
     42.0,
+    0.0,
     0.0,
     0.0,
     0.0,
@@ -2460,6 +2465,7 @@
     49.0,
     48.0,
     47.0,
+    0.0,
     0.0
    ],
    "rank": 4,
@@ -2500,6 +2506,7 @@
     48.0,
     50.0,
     50.0,
+    0.0,
     0.0
    ],
    "rank": 5,
@@ -2537,6 +2544,7 @@
     0.0,
     42.0,
     14.0,
+    0.0,
     0.0,
     0.0,
     0.0,
@@ -2580,6 +2588,7 @@
     0.0,
     0.0,
     0.0,
+    0.0,
     0.0
    ],
    "rank": 7,
@@ -2611,6 +2620,7 @@
     41.0,
     33.0,
     1.0,
+    0.0,
     0.0,
     0.0,
     0.0,
@@ -2660,6 +2670,7 @@
     35.0,
     31.0,
     14.0,
+    0.0,
     0.0
    ],
    "rank": 9,
@@ -2700,6 +2711,7 @@
     40.0,
     42.0,
     33.0,
+    0.0,
     0.0
    ],
    "rank": 10,
@@ -2736,6 +2748,7 @@
     33.0,
     35.0,
     10.0,
+    0.0,
     0.0,
     0.0,
     0.0,
@@ -2780,6 +2793,7 @@
     29.0,
     25.0,
     11.0,
+    0.0,
     0.0
    ],
    "rank": 12,
@@ -2809,6 +2823,7 @@
     50.0,
     46.0,
     34.0,
+    0.0,
     0.0,
     0.0,
     0.0,
@@ -2860,6 +2875,7 @@
     0.0,
     0.0,
     0.0,
+    0.0,
     0.0
    ],
    "rank": 14,
@@ -2900,6 +2916,7 @@
     19.0,
     14.0,
     26.0,
+    0.0,
     0.0
    ],
    "rank": 15,
@@ -2940,6 +2957,7 @@
     50.0,
     49.0,
     48.0,
+    0.0,
     0.0
    ],
    "rank": 16,
@@ -2948,7 +2966,7 @@
   {
    "key": "anyataylorjoy",
    "keyword": "anya taylor joy",
-   "score": 11.78,
+   "score": 11.59,
    "days": 8,
    "bestRank": 19,
    "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRLVmbdvZHpdk0R8VbW8joKcLUp8fNTA6BP-vN154nfjnnF1Wk7wh8HAkpyp1o",
@@ -2962,8 +2980,8 @@
     {
      "id": "google_trends",
      "rank": null,
-     "score": 4.2,
-     "contribution": 2.1
+     "score": 3.82,
+     "contribution": 1.91
     }
    ],
    "series": [
@@ -2986,7 +3004,8 @@
     28.0,
     41.0,
     27.0,
-    21.0
+    21.0,
+    0.0
    ],
    "rank": 17,
    "prevRank": null
@@ -3026,6 +3045,7 @@
     0.0,
     0.0,
     0.0,
+    0.0,
     0.0
    ],
    "rank": 18,
@@ -3052,6 +3072,7 @@
     46.0,
     40.0,
     27.0,
+    0.0,
     0.0,
     0.0,
     0.0,
@@ -3106,6 +3127,7 @@
     0.0,
     0.0,
     0.0,
+    0.0,
     0.0
    ],
    "rank": 20,
@@ -3146,6 +3168,7 @@
     32.0,
     40.0,
     38.0,
+    0.0,
     0.0
    ],
    "rank": 21,
@@ -3175,6 +3198,7 @@
     31.0,
     20.0,
     6.0,
+    0.0,
     0.0,
     0.0,
     0.0,
@@ -3226,6 +3250,7 @@
     0.0,
     0.0,
     0.0,
+    0.0,
     0.0
    ],
    "rank": 23,
@@ -3266,6 +3291,7 @@
     47.0,
     45.0,
     25.0,
+    0.0,
     0.0
    ],
    "rank": 24,
@@ -3295,6 +3321,7 @@
     45.0,
     36.0,
     22.0,
+    0.0,
     0.0,
     0.0,
     0.0,
@@ -3346,6 +3373,7 @@
     0.0,
     0.0,
     0.0,
+    0.0,
     0.0
    ],
    "rank": 26,
@@ -3375,6 +3403,7 @@
     19.0,
     17.0,
     10.0,
+    0.0,
     0.0,
     0.0,
     0.0,
@@ -3426,6 +3455,7 @@
     0.0,
     0.0,
     0.0,
+    0.0,
     0.0
    ],
    "rank": 28,
@@ -3466,6 +3496,7 @@
     0.0,
     0.0,
     0.0,
+    0.0,
     0.0
    ],
    "rank": 29,
@@ -3495,6 +3526,7 @@
     42.0,
     31.0,
     27.0,
+    0.0,
     0.0,
     0.0,
     0.0,
@@ -3546,6 +3578,7 @@
     0.0,
     34.0,
     17.0,
+    0.0,
     0.0
    ],
    "rank": 31,
@@ -3571,6 +3604,7 @@
     47.0,
     42.0,
     4.0,
+    0.0,
     0.0,
     0.0,
     0.0,
@@ -3626,6 +3660,7 @@
     0.0,
     0.0,
     0.0,
+    0.0,
     0.0
    ],
    "rank": 33,
@@ -3662,6 +3697,7 @@
     0.0,
     34.0,
     11.0,
+    0.0,
     0.0,
     0.0,
     0.0,
@@ -3706,6 +3742,7 @@
     38.0,
     33.0,
     18.0,
+    0.0,
     0.0
    ],
    "rank": 35,
@@ -3746,6 +3783,7 @@
     31.0,
     37.0,
     24.0,
+    0.0,
     0.0
    ],
    "rank": 36,
@@ -3776,6 +3814,7 @@
     25.0,
     20.0,
     8.0,
+    0.0,
     0.0,
     0.0,
     0.0,
@@ -3826,49 +3865,10 @@
     0.0,
     0.0,
     0.0,
+    0.0,
     0.0
    ],
    "rank": 38,
-   "prevRank": null
-  },
-  {
-   "key": "wsl",
-   "keyword": "wsl",
-   "score": 6.9,
-   "days": 2,
-   "bestRank": 28,
-   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRB-s4CibjDyz0kxPZRSjulUgDNPRpPOvupqzc72AbvDnwUmzR1cL86uf7US80",
-   "sources": [
-    {
-     "id": "google_trends",
-     "rank": 1,
-     "score": 13.8,
-     "contribution": 6.9
-    }
-   ],
-   "series": [
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    32.0,
-    37.0,
-    0.0
-   ],
-   "rank": 39,
    "prevRank": null
   },
   {
@@ -3906,9 +3906,10 @@
     24.0,
     38.0,
     30.0,
+    0.0,
     0.0
    ],
-   "rank": 40,
+   "rank": 39,
    "prevRank": null
   },
   {
@@ -3946,9 +3947,10 @@
     0.0,
     0.0,
     0.0,
+    0.0,
     0.0
    ],
-   "rank": 41,
+   "rank": 40,
    "prevRank": null
   },
   {
@@ -3986,9 +3988,10 @@
     0.0,
     0.0,
     0.0,
+    0.0,
     0.0
    ],
-   "rank": 42,
+   "rank": 41,
    "prevRank": null
   },
   {
@@ -4026,9 +4029,10 @@
     0.0,
     0.0,
     0.0,
+    0.0,
     0.0
    ],
-   "rank": 43,
+   "rank": 42,
    "prevRank": null
   },
   {
@@ -4066,9 +4070,10 @@
     0.0,
     0.0,
     0.0,
+    0.0,
     0.0
    ],
-   "rank": 44,
+   "rank": 43,
    "prevRank": null
   },
   {
@@ -4106,9 +4111,10 @@
     13.0,
     16.0,
     0.0,
+    0.0,
     0.0
    ],
-   "rank": 45,
+   "rank": 44,
    "prevRank": null
   },
   {
@@ -4146,9 +4152,10 @@
     0.0,
     0.0,
     0.0,
+    0.0,
     0.0
    ],
-   "rank": 46,
+   "rank": 45,
    "prevRank": null
   },
   {
@@ -4186,9 +4193,10 @@
     0.0,
     0.0,
     0.0,
+    0.0,
     0.0
    ],
-   "rank": 47,
+   "rank": 46,
    "prevRank": null
   },
   {
@@ -4226,49 +4234,10 @@
     0.0,
     0.0,
     0.0,
-    0.0
-   ],
-   "rank": 48,
-   "prevRank": null
-  },
-  {
-   "key": "bowlgamestoday",
-   "keyword": "bowl games today",
-   "score": 6.5,
-   "days": 2,
-   "bestRank": 10,
-   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR5ZzArRuNzONvo8vaHGmNbVLQX9UgvylwmeRUq_OkEmKGPu-U24gfjXP8GDXY",
-   "sources": [
-    {
-     "id": "google_trends",
-     "rank": 2,
-     "score": 13.0,
-     "contribution": 6.5
-    }
-   ],
-   "series": [
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    20.0,
-    45.0,
-    0.0,
     0.0,
     0.0
    ],
-   "rank": 49,
+   "rank": 47,
    "prevRank": null
   },
   {
@@ -4306,9 +4275,10 @@
     0.0,
     0.0,
     0.0,
+    0.0,
     0.0
    ],
-   "rank": 50,
+   "rank": 48,
    "prevRank": null
   },
   {
@@ -4346,9 +4316,51 @@
     0.0,
     0.0,
     0.0,
+    0.0,
     0.0
    ],
-   "rank": 51,
+   "rank": 49,
+   "prevRank": null
+  },
+  {
+   "key": "wsl",
+   "keyword": "wsl",
+   "score": 6.27,
+   "days": 2,
+   "bestRank": 28,
+   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRB-s4CibjDyz0kxPZRSjulUgDNPRpPOvupqzc72AbvDnwUmzR1cL86uf7US80",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 1,
+     "score": 12.55,
+     "contribution": 6.27
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    32.0,
+    37.0,
+    0.0,
+    0.0
+   ],
+   "rank": 50,
    "prevRank": null
   },
   {
@@ -4386,9 +4398,10 @@
     0.0,
     0.0,
     0.0,
+    0.0,
     0.0
    ],
-   "rank": 52,
+   "rank": 51,
    "prevRank": 72
   },
   {
@@ -4426,9 +4439,10 @@
     0.0,
     0.0,
     0.0,
+    0.0,
     0.0
    ],
-   "rank": 53,
+   "rank": 52,
    "prevRank": null
   },
   {
@@ -4466,30 +4480,25 @@
     0.0,
     0.0,
     0.0,
+    0.0,
     0.0
    ],
-   "rank": 54,
+   "rank": 53,
    "prevRank": null
   },
   {
-   "key": "zachcharbonnet",
-   "keyword": "zach charbonnet",
-   "score": 5.95,
+   "key": "bowlgamestoday",
+   "keyword": "bowl games today",
+   "score": 5.91,
    "days": 2,
-   "bestRank": 2,
-   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSv_oBEU7sjIJcXzcGvARD5H9Yn58PNsb5LR4oLmhyXTT6noeh8P1B8qibSBYU",
+   "bestRank": 10,
+   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR5ZzArRuNzONvo8vaHGmNbVLQX9UgvylwmeRUq_OkEmKGPu-U24gfjXP8GDXY",
    "sources": [
     {
      "id": "google_trends",
-     "rank": 12,
-     "score": 10.0,
-     "contribution": 5.0
-    },
-    {
-     "id": "wikipedia",
-     "rank": null,
-     "score": 1.89,
-     "contribution": 0.95
+     "rank": 2,
+     "score": 11.82,
+     "contribution": 5.91
     }
    ],
    "series": [
@@ -4500,7 +4509,6 @@
     0.0,
     0.0,
     0.0,
-    18.0,
     0.0,
     0.0,
     0.0,
@@ -4509,12 +4517,14 @@
     0.0,
     0.0,
     0.0,
+    20.0,
+    45.0,
     0.0,
     0.0,
-    50.0,
+    0.0,
     0.0
    ],
-   "rank": 55,
+   "rank": 54,
    "prevRank": null
   },
   {
@@ -4552,9 +4562,10 @@
     0.0,
     0.0,
     0.0,
+    0.0,
     0.0
    ],
-   "rank": 56,
+   "rank": 55,
    "prevRank": null
   },
   {
@@ -4591,6 +4602,54 @@
     0.0,
     0.0,
     0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rank": 56,
+   "prevRank": null
+  },
+  {
+   "key": "zachcharbonnet",
+   "keyword": "zach charbonnet",
+   "score": 5.5,
+   "days": 2,
+   "bestRank": 2,
+   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSv_oBEU7sjIJcXzcGvARD5H9Yn58PNsb5LR4oLmhyXTT6noeh8P1B8qibSBYU",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 13,
+     "score": 9.09,
+     "contribution": 4.55
+    },
+    {
+     "id": "wikipedia",
+     "rank": null,
+     "score": 1.89,
+     "contribution": 0.95
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    18.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    50.0,
     0.0,
     0.0
    ],
@@ -4632,6 +4691,7 @@
     0.0,
     0.0,
     0.0,
+    0.0,
     0.0
    ],
    "rank": 58,
@@ -4658,6 +4718,7 @@
     36.0,
     46.0,
     17.0,
+    0.0,
     0.0,
     0.0,
     0.0,
@@ -4712,6 +4773,7 @@
     0.0,
     0.0,
     0.0,
+    0.0,
     0.0
    ],
    "rank": 60,
@@ -4752,55 +4814,10 @@
     26.0,
     35.0,
     16.0,
+    0.0,
     0.0
    ],
    "rank": 61,
-   "prevRank": null
-  },
-  {
-   "key": "alleong",
-   "keyword": "Al Leong",
-   "score": 5.11,
-   "days": 2,
-   "bestRank": 1,
-   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrImZk_s1a_wwEVtlFVFmJ2jPIhm-C30wV5ZvH_NTdCRu9F4zp0KJAVFGU9L0",
-   "sources": [
-    {
-     "id": "google_trends",
-     "rank": null,
-     "score": 8.0,
-     "contribution": 4.0
-    },
-    {
-     "id": "wikipedia",
-     "rank": null,
-     "score": 2.21,
-     "contribution": 1.11
-    }
-   ],
-   "series": [
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    50.0,
-    11.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "rank": 62,
    "prevRank": null
   },
   {
@@ -4838,9 +4855,10 @@
     14.0,
     23.0,
     31.0,
+    0.0,
     0.0
    ],
-   "rank": 63,
+   "rank": 62,
    "prevRank": null
   },
   {
@@ -4878,529 +4896,10 @@
     0.0,
     0.0,
     0.0,
-    0.0
-   ],
-   "rank": 64,
-   "prevRank": null
-  },
-  {
-   "key": "baylorscheierman",
-   "keyword": "baylor scheierman",
-   "score": 5.0,
-   "days": 1,
-   "bestRank": 1,
-   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQB9m1yxsnz3Uf0ADBGG-lNNwP4GGdz1QshA6cwosVPzdBkVB_MSIg8eJ0DoaA",
-   "sources": [
-    {
-     "id": "google_trends",
-     "rank": 3,
-     "score": 10.0,
-     "contribution": 5.0
-    }
-   ],
-   "series": [
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    50.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
     0.0,
     0.0
    ],
-   "rank": 65,
-   "prevRank": null
-  },
-  {
-   "key": "blackhawksvssenators",
-   "keyword": "blackhawks vs senators",
-   "score": 5.0,
-   "days": 1,
-   "bestRank": 1,
-   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSmL7pwNdfW4Dn_MCqIMIeF-SZoJH_KwpPrwoO-z5YY2pdSN8rnhQQAfsX2Zks",
-   "sources": [
-    {
-     "id": "google_trends",
-     "rank": 4,
-     "score": 10.0,
-     "contribution": 5.0
-    }
-   ],
-   "series": [
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    50.0,
-    0.0,
-    0.0
-   ],
-   "rank": 66,
-   "prevRank": null
-  },
-  {
-   "key": "raidersnflstandings",
-   "keyword": "raiders nfl standings",
-   "score": 5.0,
-   "days": 1,
-   "bestRank": 1,
-   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSm7NPeIbGooTnJtsOoi6fI_bakEpHQs2gta-ohai-J0pcE1vkQc_x1dypfxcc",
-   "sources": [
-    {
-     "id": "google_trends",
-     "rank": 8,
-     "score": 10.0,
-     "contribution": 5.0
-    }
-   ],
-   "series": [
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    50.0
-   ],
-   "rank": 67,
-   "prevRank": null
-  },
-  {
-   "key": "nuggets",
-   "keyword": "nuggets",
-   "score": 5.0,
-   "days": 1,
-   "bestRank": 2,
-   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlMWZsHpB6v_fCw06UJ_UqawA3LDA7wk0cG8XCBzVDAuQLHN0mPxdC1GI7OD8",
-   "sources": [
-    {
-     "id": "google_trends",
-     "rank": 5,
-     "score": 10.0,
-     "contribution": 5.0
-    }
-   ],
-   "series": [
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    50.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "rank": 68,
-   "prevRank": null
-  },
-  {
-   "key": "psgvsmamelodisundowns",
-   "keyword": "psg vs mamelodi sundowns",
-   "score": 5.0,
-   "days": 1,
-   "bestRank": 2,
-   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrQaGFtS25n-3-sP_-UU2rhCIn6eMN-wEuew-iJKplGnjum2Qm4jhMiCwO8Io",
-   "sources": [
-    {
-     "id": "google_trends",
-     "rank": 7,
-     "score": 10.0,
-     "contribution": 5.0
-    }
-   ],
-   "series": [
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    50.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "rank": 69,
-   "prevRank": null
-  },
-  {
-   "key": "tammybruce",
-   "keyword": "tammy bruce",
-   "score": 5.0,
-   "days": 1,
-   "bestRank": 2,
-   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTdsdvrYdARRZwaj0yr7lHszJFK76ntdu3wPwUtxWG7QHh3-CaQofPreIWytsw",
-   "sources": [
-    {
-     "id": "google_trends",
-     "rank": 9,
-     "score": 10.0,
-     "contribution": 5.0
-    }
-   ],
-   "series": [
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    50.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "rank": 70,
-   "prevRank": null
-  },
-  {
-   "key": "weathernearme",
-   "keyword": "weather near me",
-   "score": 5.0,
-   "days": 1,
-   "bestRank": 2,
-   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSvPtIyJG5TiBInUovMS4cVPKKYV34RJMUb0CSul9k2Snea6ll0Qu7-kDMy2Rg",
-   "sources": [
-    {
-     "id": "google_trends",
-     "rank": 10,
-     "score": 10.0,
-     "contribution": 5.0
-    }
-   ],
-   "series": [
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    50.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "rank": 71,
-   "prevRank": null
-  },
-  {
-   "key": "whitecaps",
-   "keyword": "whitecaps",
-   "score": 5.0,
-   "days": 1,
-   "bestRank": 2,
-   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjUovrPoiQoTpwGziZASdD6KT5z0HQov16GyxZX2ZKlrrbHhnmT7N27ao93cg",
-   "sources": [
-    {
-     "id": "google_trends",
-     "rank": 11,
-     "score": 10.0,
-     "contribution": 5.0
-    }
-   ],
-   "series": [
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    50.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "rank": 72,
-   "prevRank": null
-  },
-  {
-   "key": "prairieviewvsscstate",
-   "keyword": "prairie view vs sc state",
-   "score": 5.0,
-   "days": 1,
-   "bestRank": 3,
-   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQrou_fOP_S_DBgw8PVQhFQtlSFam01nSQImkymtnZKa9PnwBxHQquGb-LlLUI",
-   "sources": [
-    {
-     "id": "google_trends",
-     "rank": 6,
-     "score": 10.0,
-     "contribution": 5.0
-    }
-   ],
-   "series": [
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    50.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "rank": 73,
-   "prevRank": null
-  },
-  {
-   "key": "snowstormweatherforecast",
-   "keyword": "snow storm weather forecast",
-   "score": 4.9,
-   "days": 1,
-   "bestRank": 2,
-   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRg2B5wy8Y83h9NHbAZo8p1YAt4pWSEaEvPi_iz91z29HtovRJ5MIIXwNMnqu8",
-   "sources": [
-    {
-     "id": "google_trends",
-     "rank": 15,
-     "score": 9.8,
-     "contribution": 4.9
-    }
-   ],
-   "series": [
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    49.0
-   ],
-   "rank": 74,
-   "prevRank": null
-  },
-  {
-   "key": "ferrisstatefootball",
-   "keyword": "ferris state football",
-   "score": 4.9,
-   "days": 1,
-   "bestRank": 3,
-   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRiSBB5MCI9CO-uJkErlKsg_RDg2MJEh1S4RFcAE4K4KeqxbqFyo6HV9BmylsM",
-   "sources": [
-    {
-     "id": "google_trends",
-     "rank": 14,
-     "score": 9.8,
-     "contribution": 4.9
-    }
-   ],
-   "series": [
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    49.0,
-    0.0
-   ],
-   "rank": 75,
-   "prevRank": null
-  },
-  {
-   "key": "cincinnativsalabama",
-   "keyword": "cincinnati vs alabama",
-   "score": 4.9,
-   "days": 1,
-   "bestRank": 4,
-   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXNZf9D7qK3FF5qSczifeUzntm45qFBpIBxZwiFwc8EY6zdNxHCoThAw5Dp7k",
-   "sources": [
-    {
-     "id": "google_trends",
-     "rank": 13,
-     "score": 9.8,
-     "contribution": 4.9
-    }
-   ],
-   "series": [
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    49.0,
-    0.0,
-    0.0
-   ],
-   "rank": 76,
-   "prevRank": null
-  },
-  {
-   "key": "avengersdoomsdaypostcreditscene",
-   "keyword": "avengers doomsday post credit scene",
-   "score": 4.88,
-   "days": 1,
-   "bestRank": 4,
-   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGCzqfH2ki-EoUrRQtQ5MJkIty1aolKfawx604n98_AEDLzqxAv3576T7CWP4",
-   "sources": [
-    {
-     "id": "google_trends",
-     "rank": 16,
-     "score": 9.75,
-     "contribution": 4.88
-    }
-   ],
-   "series": [
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    48.75,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "rank": 77,
+   "rank": 63,
    "prevRank": null
   },
   {
@@ -5438,9 +4937,10 @@
     8.0,
     0.0,
     0.0,
+    0.0,
     0.0
    ],
-   "rank": 78,
+   "rank": 64,
    "prevRank": null
   },
   {
@@ -5478,169 +4978,10 @@
     0.0,
     46.0,
     46.0,
-    0.0
-   ],
-   "rank": 79,
-   "prevRank": null
-  },
-  {
-   "key": "alfayhavsalnassr",
-   "keyword": "al-fayha vs al-nassr",
-   "score": 4.83,
-   "days": 1,
-   "bestRank": 4,
-   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw",
-   "sources": [
-    {
-     "id": "google_trends",
-     "rank": 17,
-     "score": 9.67,
-     "contribution": 4.83
-    }
-   ],
-   "series": [
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    48.34,
-    0.0,
-    0.0,
     0.0,
     0.0
    ],
-   "rank": 80,
-   "prevRank": null
-  },
-  {
-   "key": "nflstandingscowboys",
-   "keyword": "nfl standings cowboys",
-   "score": 4.8,
-   "days": 1,
-   "bestRank": 3,
-   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCuGUaJE89rCjdNGpiC5_YtkD2WU-6OdsC9CZPPQFTlNQ7bspfZ4PUuLBJ6YQ",
-   "sources": [
-    {
-     "id": "google_trends",
-     "rank": 18,
-     "score": 9.6,
-     "contribution": 4.8
-    }
-   ],
-   "series": [
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    48.0
-   ],
-   "rank": 81,
-   "prevRank": null
-  },
-  {
-   "key": "princewilliam",
-   "keyword": "prince william",
-   "score": 4.8,
-   "days": 1,
-   "bestRank": 6,
-   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTIrOH_AOAQwDuQ_S-PwBWj0P6Jg0LV10o7BiK-WMiGdtuhxC-rHcxV6DKUKJs",
-   "sources": [
-    {
-     "id": "google_trends",
-     "rank": 19,
-     "score": 9.6,
-     "contribution": 4.8
-    }
-   ],
-   "series": [
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    48.0,
-    0.0,
-    0.0
-   ],
-   "rank": 82,
-   "prevRank": null
-  },
-  {
-   "key": "weatherforecastsnowstorm",
-   "keyword": "weather forecast snow storm",
-   "score": 4.8,
-   "days": 1,
-   "bestRank": 6,
-   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRg2B5wy8Y83h9NHbAZo8p1YAt4pWSEaEvPi_iz91z29HtovRJ5MIIXwNMnqu8",
-   "sources": [
-    {
-     "id": "google_trends",
-     "rank": 20,
-     "score": 9.6,
-     "contribution": 4.8
-    }
-   ],
-   "series": [
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    48.0,
-    0.0
-   ],
-   "rank": 83,
+   "rank": 65,
    "prevRank": null
   },
   {
@@ -5678,24 +5019,31 @@
     44.0,
     47.0,
     0.0,
+    0.0,
     0.0
    ],
-   "rank": 84,
+   "rank": 66,
    "prevRank": null
   },
   {
-   "key": "fitness",
-   "keyword": "fitness",
+   "key": "alleong",
+   "keyword": "Al Leong",
    "score": 4.75,
-   "days": 1,
-   "bestRank": 5,
-   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRd_M0zU4ojyMDbA8SECBkdSS9G2UYbQIS1zUC4Fb2I9dus4kF-CypsaoCzVJ8",
+   "days": 2,
+   "bestRank": 1,
+   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrImZk_s1a_wwEVtlFVFmJ2jPIhm-C30wV5ZvH_NTdCRu9F4zp0KJAVFGU9L0",
    "sources": [
     {
      "id": "google_trends",
-     "rank": 21,
-     "score": 9.5,
-     "contribution": 4.75
+     "rank": null,
+     "score": 7.27,
+     "contribution": 3.64
+    },
+    {
+     "id": "wikipedia",
+     "rank": null,
+     "score": 2.21,
+     "contribution": 1.11
     }
    ],
    "series": [
@@ -5710,47 +5058,8 @@
     0.0,
     0.0,
     0.0,
-    0.0,
-    0.0,
-    0.0,
-    47.5,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "rank": 85,
-   "prevRank": null
-  },
-  {
-   "key": "hacker",
-   "keyword": "hacker",
-   "score": 4.75,
-   "days": 1,
-   "bestRank": 5,
-   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTyOjzqkL4rm0KrtbV6O5GgCyOL-_THKsp7ICZG-xgJDHGoJooloaxP3C-lhM",
-   "sources": [
-    {
-     "id": "google_trends",
-     "rank": 22,
-     "score": 9.5,
-     "contribution": 4.75
-    }
-   ],
-   "series": [
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    47.5,
-    0.0,
+    50.0,
+    11.0,
     0.0,
     0.0,
     0.0,
@@ -5760,87 +5069,7 @@
     0.0,
     0.0
    ],
-   "rank": 86,
-   "prevRank": null
-  },
-  {
-   "key": "mikeevans",
-   "keyword": "mike evans",
-   "score": 4.75,
-   "days": 1,
-   "bestRank": 5,
-   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRxXAIAPX0RZOOPRT2H_0GRlwuMMDumtXe2bKDK32KXLdnAkvhjtgULMErYb1Q",
-   "sources": [
-    {
-     "id": "google_trends",
-     "rank": 23,
-     "score": 9.5,
-     "contribution": 4.75
-    }
-   ],
-   "series": [
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    47.5,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "rank": 87,
-   "prevRank": null
-  },
-  {
-   "key": "indianationalcricketteamvssrilankanationalcricketteam",
-   "keyword": "india national cricket team vs sri lanka national cricket team",
-   "score": 4.75,
-   "days": 1,
-   "bestRank": 6,
-   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQBfg6OZ3RbgeUjOfjCjSp5PedcCAAStaLA14kzEQRDkqAU_aNYrOvF15uA4MM",
-   "sources": [
-    {
-     "id": "google_trends",
-     "rank": 24,
-     "score": 9.5,
-     "contribution": 4.75
-    }
-   ],
-   "series": [
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    47.5,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "rank": 88,
+   "rank": 67,
    "prevRank": null
   },
   {
@@ -5878,9 +5107,10 @@
     0.0,
     0.0,
     0.0,
+    0.0,
     0.0
    ],
-   "rank": 89,
+   "rank": 68,
    "prevRank": null
   },
   {
@@ -5918,9 +5148,10 @@
     27.0,
     39.0,
     23.0,
+    0.0,
     0.0
    ],
-   "rank": 90,
+   "rank": 69,
    "prevRank": null
   },
   {
@@ -5958,129 +5189,10 @@
     46.0,
     44.0,
     0.0,
-    0.0
-   ],
-   "rank": 91,
-   "prevRank": null
-  },
-  {
-   "key": "dannyramirez",
-   "keyword": "danny ramirez",
-   "score": 4.7,
-   "days": 1,
-   "bestRank": 4,
-   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXzLL6GA8opCTjV7T4B084rVkrvvpr_7uIq5QV79cHLKd_e6hf2DaRrjYdnjE",
-   "sources": [
-    {
-     "id": "google_trends",
-     "rank": 26,
-     "score": 9.4,
-     "contribution": 4.7
-    }
-   ],
-   "series": [
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    47.0
-   ],
-   "rank": 92,
-   "prevRank": null
-  },
-  {
-   "key": "christmasstormforecast",
-   "keyword": "christmas storm forecast",
-   "score": 4.7,
-   "days": 1,
-   "bestRank": 7,
-   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT5Ywc296-eOfUXL2cHmJNI6atwflPBwTYGbutng2KRYgVv6pgVEdXgQnd7sWI",
-   "sources": [
-    {
-     "id": "google_trends",
-     "rank": 25,
-     "score": 9.4,
-     "contribution": 4.7
-    }
-   ],
-   "series": [
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    47.0,
-    0.0
-   ],
-   "rank": 93,
-   "prevRank": null
-  },
-  {
-   "key": "netflix",
-   "keyword": "netflix",
-   "score": 4.7,
-   "days": 1,
-   "bestRank": 8,
-   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQQCVxKw4O2hAYpkN5CX17uStXbhBDzlWHU4Nkm649oBsufMOghgKAy_klqZuc",
-   "sources": [
-    {
-     "id": "google_trends",
-     "rank": 27,
-     "score": 9.4,
-     "contribution": 4.7
-    }
-   ],
-   "series": [
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    47.0,
     0.0,
     0.0
    ],
-   "rank": 94,
+   "rank": 70,
    "prevRank": null
   },
   {
@@ -6118,95 +5230,10 @@
     0.0,
     0.0,
     0.0,
-    0.0
-   ],
-   "rank": 95,
-   "prevRank": null
-  },
-  {
-   "key": "newyorkrangers",
-   "keyword": "new york rangers",
-   "score": 4.67,
-   "days": 1,
-   "bestRank": 7,
-   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRN_OQkDE5HfMHEiWcVQ0_4Tl-zEWXeJJBIxzIaDHuOVJbrFEx_zFO5_27ZivI",
-   "sources": [
-    {
-     "id": "google_trends",
-     "rank": 28,
-     "score": 9.33,
-     "contribution": 4.67
-    }
-   ],
-   "series": [
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    46.66,
-    0.0,
-    0.0,
     0.0,
     0.0
    ],
-   "rank": 96,
-   "prevRank": null
-  },
-  {
-   "key": "markzuckerberg",
-   "keyword": "Mark Zuckerberg",
-   "score": 4.66,
-   "days": 2,
-   "bestRank": 28,
-   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSip8wKR2hstmlzCG_R7vqA_OVcRaa87FqihpSP6X1V3xemQqq9hTR8-BaYyAA",
-   "sources": [
-    {
-     "id": "google_trends",
-     "rank": null,
-     "score": 7.0,
-     "contribution": 3.5
-    },
-    {
-     "id": "wikipedia",
-     "rank": null,
-     "score": 2.32,
-     "contribution": 1.16
-    }
-   ],
-   "series": [
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    35.0,
-    22.0,
-    0.0,
-    0.0
-   ],
-   "rank": 97,
+   "rank": 71,
    "prevRank": null
   },
   {
@@ -6244,9 +5271,10 @@
     0.0,
     0.0,
     0.0,
+    0.0,
     0.0
    ],
-   "rank": 98,
+   "rank": 72,
    "prevRank": null
   },
   {
@@ -6284,24 +5312,107 @@
     0.0,
     0.0,
     0.0,
+    0.0,
     0.0
    ],
-   "rank": 99,
+   "rank": 73,
    "prevRank": null
   },
   {
-   "key": "supreme",
-   "keyword": "supreme",
-   "score": 4.62,
+   "key": "susanbuffett",
+   "keyword": "Susan Buffett",
+   "score": 4.58,
+   "days": 2,
+   "bestRank": 5,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": null,
+     "score": 9.16,
+     "contribution": 4.58
+    }
+   ],
+   "series": [
+    0.0,
+    46.0,
+    41.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rank": 74,
+   "prevRank": null
+  },
+  {
+   "key": "baylorscheierman",
+   "keyword": "baylor scheierman",
+   "score": 4.55,
    "days": 1,
-   "bestRank": 8,
-   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQuOOQ8krYJ0laP3QUOVaPSf1IcseRXnipWXzYRH4G72qb7bCbKHBIpGSo5Z8A",
+   "bestRank": 1,
+   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQB9m1yxsnz3Uf0ADBGG-lNNwP4GGdz1QshA6cwosVPzdBkVB_MSIg8eJ0DoaA",
    "sources": [
     {
      "id": "google_trends",
-     "rank": 29,
-     "score": 9.25,
-     "contribution": 4.62
+     "rank": 3,
+     "score": 9.09,
+     "contribution": 4.55
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    50.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rank": 75,
+   "prevRank": null
+  },
+  {
+   "key": "blackhawksvssenators",
+   "keyword": "blackhawks vs senators",
+   "score": 4.55,
+   "days": 1,
+   "bestRank": 1,
+   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSmL7pwNdfW4Dn_MCqIMIeF-SZoJH_KwpPrwoO-z5YY2pdSN8rnhQQAfsX2Zks",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 4,
+     "score": 9.09,
+     "contribution": 4.55
     }
    ],
    "series": [
@@ -6321,7 +5432,998 @@
     0.0,
     0.0,
     0.0,
-    46.25,
+    0.0,
+    50.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rank": 76,
+   "prevRank": null
+  },
+  {
+   "key": "openaiagents",
+   "keyword": "openai agents",
+   "score": 4.55,
+   "days": 1,
+   "bestRank": 1,
+   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQWbqXqyMEppyl80GAOhptWMp1k5-KSpJ9g2Oqg8S-ZhZJVnEl5vOas_20puXw",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 6,
+     "score": 9.09,
+     "contribution": 4.55
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    50.0
+   ],
+   "rank": 77,
+   "prevRank": null
+  },
+  {
+   "key": "raidersnflstandings",
+   "keyword": "raiders nfl standings",
+   "score": 4.55,
+   "days": 1,
+   "bestRank": 1,
+   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSm7NPeIbGooTnJtsOoi6fI_bakEpHQs2gta-ohai-J0pcE1vkQc_x1dypfxcc",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 9,
+     "score": 9.09,
+     "contribution": 4.55
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    50.0,
+    0.0
+   ],
+   "rank": 78,
+   "prevRank": null
+  },
+  {
+   "key": "nuggets",
+   "keyword": "nuggets",
+   "score": 4.55,
+   "days": 1,
+   "bestRank": 2,
+   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlMWZsHpB6v_fCw06UJ_UqawA3LDA7wk0cG8XCBzVDAuQLHN0mPxdC1GI7OD8",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 5,
+     "score": 9.09,
+     "contribution": 4.55
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    50.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rank": 79,
+   "prevRank": null
+  },
+  {
+   "key": "psgvsmamelodisundowns",
+   "keyword": "psg vs mamelodi sundowns",
+   "score": 4.55,
+   "days": 1,
+   "bestRank": 2,
+   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrQaGFtS25n-3-sP_-UU2rhCIn6eMN-wEuew-iJKplGnjum2Qm4jhMiCwO8Io",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 8,
+     "score": 9.09,
+     "contribution": 4.55
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    50.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rank": 80,
+   "prevRank": null
+  },
+  {
+   "key": "tammybruce",
+   "keyword": "tammy bruce",
+   "score": 4.55,
+   "days": 1,
+   "bestRank": 2,
+   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTdsdvrYdARRZwaj0yr7lHszJFK76ntdu3wPwUtxWG7QHh3-CaQofPreIWytsw",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 10,
+     "score": 9.09,
+     "contribution": 4.55
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    50.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rank": 81,
+   "prevRank": null
+  },
+  {
+   "key": "weathernearme",
+   "keyword": "weather near me",
+   "score": 4.55,
+   "days": 1,
+   "bestRank": 2,
+   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSvPtIyJG5TiBInUovMS4cVPKKYV34RJMUb0CSul9k2Snea6ll0Qu7-kDMy2Rg",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 11,
+     "score": 9.09,
+     "contribution": 4.55
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    50.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rank": 82,
+   "prevRank": null
+  },
+  {
+   "key": "whitecaps",
+   "keyword": "whitecaps",
+   "score": 4.55,
+   "days": 1,
+   "bestRank": 2,
+   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjUovrPoiQoTpwGziZASdD6KT5z0HQov16GyxZX2ZKlrrbHhnmT7N27ao93cg",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 12,
+     "score": 9.09,
+     "contribution": 4.55
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    50.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rank": 83,
+   "prevRank": null
+  },
+  {
+   "key": "prairieviewvsscstate",
+   "keyword": "prairie view vs sc state",
+   "score": 4.55,
+   "days": 1,
+   "bestRank": 3,
+   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQrou_fOP_S_DBgw8PVQhFQtlSFam01nSQImkymtnZKa9PnwBxHQquGb-LlLUI",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 7,
+     "score": 9.09,
+     "contribution": 4.55
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    50.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rank": 84,
+   "prevRank": null
+  },
+  {
+   "key": "zendaya",
+   "keyword": "Zendaya",
+   "score": 4.53,
+   "days": 7,
+   "bestRank": 25,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": null,
+     "score": 9.05,
+     "contribution": 4.53
+    }
+   ],
+   "series": [
+    0.0,
+    7.0,
+    11.0,
+    26.0,
+    2.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    25.0,
+    6.0,
+    0.0,
+    0.0,
+    9.0,
+    0.0,
+    0.0
+   ],
+   "rank": 85,
+   "prevRank": null
+  },
+  {
+   "key": "buckyirving",
+   "keyword": "Bucky Irving",
+   "score": 4.47,
+   "days": 2,
+   "bestRank": 8,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": null,
+     "score": 8.95,
+     "contribution": 4.47
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    46.0,
+    39.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rank": 86,
+   "prevRank": null
+  },
+  {
+   "key": "snowstormweatherforecast",
+   "keyword": "snow storm weather forecast",
+   "score": 4.45,
+   "days": 1,
+   "bestRank": 2,
+   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRg2B5wy8Y83h9NHbAZo8p1YAt4pWSEaEvPi_iz91z29HtovRJ5MIIXwNMnqu8",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 16,
+     "score": 8.91,
+     "contribution": 4.45
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    49.0,
+    0.0
+   ],
+   "rank": 87,
+   "prevRank": null
+  },
+  {
+   "key": "ferrisstatefootball",
+   "keyword": "ferris state football",
+   "score": 4.45,
+   "days": 1,
+   "bestRank": 3,
+   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRiSBB5MCI9CO-uJkErlKsg_RDg2MJEh1S4RFcAE4K4KeqxbqFyo6HV9BmylsM",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 15,
+     "score": 8.91,
+     "contribution": 4.45
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    49.0,
+    0.0,
+    0.0
+   ],
+   "rank": 88,
+   "prevRank": null
+  },
+  {
+   "key": "cincinnativsalabama",
+   "keyword": "cincinnati vs alabama",
+   "score": 4.45,
+   "days": 1,
+   "bestRank": 4,
+   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXNZf9D7qK3FF5qSczifeUzntm45qFBpIBxZwiFwc8EY6zdNxHCoThAw5Dp7k",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 14,
+     "score": 8.91,
+     "contribution": 4.45
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    49.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rank": 89,
+   "prevRank": null
+  },
+  {
+   "key": "avengersdoomsdaypostcreditscene",
+   "keyword": "avengers doomsday post credit scene",
+   "score": 4.43,
+   "days": 1,
+   "bestRank": 4,
+   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGCzqfH2ki-EoUrRQtQ5MJkIty1aolKfawx604n98_AEDLzqxAv3576T7CWP4",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 17,
+     "score": 8.86,
+     "contribution": 4.43
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    48.75,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rank": 90,
+   "prevRank": null
+  },
+  {
+   "key": "alfayhavsalnassr",
+   "keyword": "al-fayha vs al-nassr",
+   "score": 4.39,
+   "days": 1,
+   "bestRank": 4,
+   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 18,
+     "score": 8.79,
+     "contribution": 4.39
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    48.34,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rank": 91,
+   "prevRank": null
+  },
+  {
+   "key": "hunterschafer",
+   "keyword": "Hunter Schafer",
+   "score": 4.37,
+   "days": 3,
+   "bestRank": 15,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": null,
+     "score": 8.74,
+     "contribution": 4.37
+    }
+   ],
+   "series": [
+    36.0,
+    28.0,
+    19.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rank": 92,
+   "prevRank": 12
+  },
+  {
+   "key": "nflstandingscowboys",
+   "keyword": "nfl standings cowboys",
+   "score": 4.36,
+   "days": 1,
+   "bestRank": 3,
+   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCuGUaJE89rCjdNGpiC5_YtkD2WU-6OdsC9CZPPQFTlNQ7bspfZ4PUuLBJ6YQ",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 19,
+     "score": 8.73,
+     "contribution": 4.36
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    48.0,
+    0.0
+   ],
+   "rank": 93,
+   "prevRank": null
+  },
+  {
+   "key": "princewilliam",
+   "keyword": "prince william",
+   "score": 4.36,
+   "days": 1,
+   "bestRank": 6,
+   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTIrOH_AOAQwDuQ_S-PwBWj0P6Jg0LV10o7BiK-WMiGdtuhxC-rHcxV6DKUKJs",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 20,
+     "score": 8.73,
+     "contribution": 4.36
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    48.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rank": 94,
+   "prevRank": null
+  },
+  {
+   "key": "weatherforecastsnowstorm",
+   "keyword": "weather forecast snow storm",
+   "score": 4.36,
+   "days": 1,
+   "bestRank": 6,
+   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRg2B5wy8Y83h9NHbAZo8p1YAt4pWSEaEvPi_iz91z29HtovRJ5MIIXwNMnqu8",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 21,
+     "score": 8.73,
+     "contribution": 4.36
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    48.0,
+    0.0,
+    0.0
+   ],
+   "rank": 95,
+   "prevRank": null
+  },
+  {
+   "key": "markzuckerberg",
+   "keyword": "Mark Zuckerberg",
+   "score": 4.34,
+   "days": 2,
+   "bestRank": 28,
+   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSip8wKR2hstmlzCG_R7vqA_OVcRaa87FqihpSP6X1V3xemQqq9hTR8-BaYyAA",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": null,
+     "score": 6.36,
+     "contribution": 3.18
+    },
+    {
+     "id": "wikipedia",
+     "rank": null,
+     "score": 2.32,
+     "contribution": 1.16
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    35.0,
+    22.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rank": 96,
+   "prevRank": null
+  },
+  {
+   "key": "fitness",
+   "keyword": "fitness",
+   "score": 4.32,
+   "days": 1,
+   "bestRank": 5,
+   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRd_M0zU4ojyMDbA8SECBkdSS9G2UYbQIS1zUC4Fb2I9dus4kF-CypsaoCzVJ8",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 22,
+     "score": 8.64,
+     "contribution": 4.32
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    47.5,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rank": 97,
+   "prevRank": null
+  },
+  {
+   "key": "hacker",
+   "keyword": "hacker",
+   "score": 4.32,
+   "days": 1,
+   "bestRank": 5,
+   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTyOjzqkL4rm0KrtbV6O5GgCyOL-_THKsp7ICZG-xgJDHGoJooloaxP3C-lhM",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 23,
+     "score": 8.64,
+     "contribution": 4.32
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    47.5,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rank": 98,
+   "prevRank": null
+  },
+  {
+   "key": "mikeevans",
+   "keyword": "mike evans",
+   "score": 4.32,
+   "days": 1,
+   "bestRank": 5,
+   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRxXAIAPX0RZOOPRT2H_0GRlwuMMDumtXe2bKDK32KXLdnAkvhjtgULMErYb1Q",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 24,
+     "score": 8.64,
+     "contribution": 4.32
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    47.5,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rank": 99,
+   "prevRank": null
+  },
+  {
+   "key": "indianationalcricketteamvssrilankanationalcricketteam",
+   "keyword": "india national cricket team vs sri lanka national cricket team",
+   "score": 4.32,
+   "days": 1,
+   "bestRank": 6,
+   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQBfg6OZ3RbgeUjOfjCjSp5PedcCAAStaLA14kzEQRDkqAU_aNYrOvF15uA4MM",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 25,
+     "score": 8.64,
+     "contribution": 4.32
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    47.5,
+    0.0,
     0.0,
     0.0,
     0.0
