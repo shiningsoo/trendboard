@@ -6,7 +6,7 @@
  "start": "2026-12-01",
  "end": "2026-12-31",
  "isPartial": true,
- "generatedAt": "2026-12-25T10:21:32Z",
+ "generatedAt": "2026-12-25T17:41:23Z",
  "days": [
   "2026-12-01",
   "2026-12-02",
@@ -42,8 +42,41 @@
    "id": "google_trends",
    "status": "ok",
    "message": "25일 중 15일 수집",
-   "updatedAt": "2026-12-25T10:21:32Z",
+   "updatedAt": "2026-12-25T17:41:23Z",
    "items": [
+    {
+     "key": "abc",
+     "match": "abc",
+     "keyword": "abc",
+     "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=US&q=abc",
+     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRL3uq_InfL4aIl8jFPXnzpCVOcMG21pAtPeyg02JiiVGO8Myp2JBAqzUKlpmA",
+     "news": [
+      {
+       "title": "For Pilot Who Fled to Russia, a Life of Puzzling Turns",
+       "url": "https://www.nytimes.com/2026/12/24/us/us-pilot-defected-russia-andrew-mahn.html",
+       "source": "The New York Times",
+       "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRL3uq_InfL4aIl8jFPXnzpCVOcMG21pAtPeyg02JiiVGO8Myp2JBAqzUKlpmA"
+      },
+      {
+       "title": "American fugitive on the run from FBI says he fled to Russia seeking protection",
+       "url": "https://abcnews.com/US/andrew-mahn-claims-whistleblower-after-escaping-small-plane/story?id=139165232",
+       "source": "ABC News - Breaking News, Latest News and Videos",
+       "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRcE7ppNowX8MdJ6DQBA3hBIQmBxbnxBiaUC-vjjz3Q-b-TqbmdV_1Pv7iJY88"
+      },
+      {
+       "title": "Andrew Mahn tells ABC News he's in Russia to 'receive protection' amid new investigation",
+       "url": "https://www.wmur.com/article/andrew-mahn-russia-pilot-abc-interview/74789698",
+       "source": "WMUR",
+       "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcThgKOhPhkPo7i9pO34jbF45g4LlUuZkmHkKU8Otk-2GQHtFc-TSo4iqebFXSw"
+      }
+     ],
+     "score": 11.67,
+     "bestRank": 4,
+     "days": 2,
+     "metric": 6000,
+     "metricText": "검색 누적 6,000+",
+     "rank": 1
+    },
     {
      "key": "coach",
      "match": "coach",
@@ -71,11 +104,11 @@
       }
      ],
      "score": 10.17,
-     "bestRank": 3,
+     "bestRank": 5,
      "days": 2,
      "metric": 3000,
      "metricText": "검색 누적 3,000+",
-     "rank": 1
+     "rank": 2
     },
     {
      "key": "wsl",
@@ -108,7 +141,7 @@
      "days": 2,
      "metric": 1000,
      "metricText": "검색 누적 1,000+",
-     "rank": 2
+     "rank": 3
     },
     {
      "key": "bowlgamestoday",
@@ -141,7 +174,7 @@
      "days": 2,
      "metric": 2200,
      "metricText": "검색 누적 2,200+",
-     "rank": 3
+     "rank": 4
     },
     {
      "key": "history",
@@ -169,12 +202,45 @@
        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNVS1WqPEOgIGkpAA6qULMKQzhfPy7yk778VULKie5Qc7BMt6jTdc6vEmhRxA"
       }
      ],
-     "score": 8.33,
-     "bestRank": 4,
+     "score": 8.0,
+     "bestRank": 8,
      "days": 2,
      "metric": 700,
      "metricText": "검색 누적 700+",
-     "rank": 4
+     "rank": 5
+    },
+    {
+     "key": "benihana",
+     "match": "benihana",
+     "keyword": "benihana",
+     "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=US&q=benihana",
+     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-FsqyiAElRLRN-C3q4EdDeHAeniEwXCNuQWeTmlMcbpfxBepsaSBYFTdBT-Q",
+     "news": [
+      {
+       "title": "Benihana to open new fast casual concept in California mall",
+       "url": "https://www.sfgate.com/food/article/california-benihana-express-22594064.php",
+       "source": "SFGATE",
+       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-FsqyiAElRLRN-C3q4EdDeHAeniEwXCNuQWeTmlMcbpfxBepsaSBYFTdBT-Q"
+      },
+      {
+       "title": "Benihana opens fast-casual spinoff in downtown Baltimore",
+       "url": "https://www.bizjournals.com/baltimore/news/2026/12/23/benihana-express-opens-stk-pratt-street.html",
+       "source": "The Business Journals",
+       "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ86hVeydjSL8-G4TZi1lt6v6oTuvxN7M_IrZ7sqLMnpFilMG4gwqydm0ujH3M"
+      },
+      {
+       "title": "Benihana Is Betting Customers Want Its Food Without the Hibachi Show",
+       "url": "https://www.today.com/food/restaurants/benihana-express-fast-casual-launch-rcna615834",
+       "source": "TODAY.com",
+       "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQcNXMdpBpz5n1YFKcKlouBIPHQuOD9cy09NQ-3HZsvv-QRlfX-DZABC7800Hk"
+      }
+     ],
+     "score": 7.17,
+     "bestRank": 6,
+     "days": 2,
+     "metric": 2200,
+     "metricText": "검색 누적 2,200+",
+     "rank": 6
     },
     {
      "key": "alahlivsalnassr",
@@ -207,7 +273,7 @@
      "days": 1,
      "metric": 20000,
      "metricText": "검색 누적 20,000+",
-     "rank": 5
+     "rank": 7
     },
     {
      "key": "baylorscheierman",
@@ -240,7 +306,7 @@
      "days": 1,
      "metric": 2000,
      "metricText": "검색 누적 2,000+",
-     "rank": 6
+     "rank": 8
     },
     {
      "key": "blackhawksvssenators",
@@ -273,40 +339,7 @@
      "days": 1,
      "metric": 10000,
      "metricText": "검색 누적 10,000+",
-     "rank": 7
-    },
-    {
-     "key": "colstonloveland",
-     "match": "colstonloveland",
-     "keyword": "colston loveland",
-     "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=US&q=colston%20loveland",
-     "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRIn7dSLB0HaB19JEXj0V7czmr2ypKIIy73MgMXIxdWJswarfuwE-_W2Pp0JTE",
-     "news": [
-      {
-       "title": "Bears TE Colston Loveland set to return Christmas Day against Packers",
-       "url": "https://www.espn.com/nfl/story/_/id/50875118/bears-colston-loveland-set-return-christmas-day-vs-packers",
-       "source": "ESPN",
-       "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRIn7dSLB0HaB19JEXj0V7czmr2ypKIIy73MgMXIxdWJswarfuwE-_W2Pp0JTE"
-      },
-      {
-       "title": "Cronin on Bears injuries ahead of Christmas matchup vs. Packers | 'GMFB'",
-       "url": "https://www.nfl.com/videos/cronin-on-bears-injuries-ahead-of-christmas-matchup-vs-packers-gmfb",
-       "source": "NFL.com",
-       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1GChz_iXCKfJSOYcmWVKbG4efQgdqgRmkj3Se9lC1veijdAy1RodJ8SeP_uk"
-      },
-      {
-       "title": "Colston Loveland (knee) cleared to play in Week 16",
-       "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-24/colston-loveland-knee-cleared-to-play-in-week-16",
-       "source": "NBC Sports",
-       "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQgtvNsatS6m5nxtOYcV7z-h59v-FzClPBG4TSDhbeDQMuduhWPJAPAZr_Igl8"
-      }
-     ],
-     "score": 6.67,
-     "bestRank": 1,
-     "days": 1,
-     "metric": 5000,
-     "metricText": "검색 누적 5,000+",
-     "rank": 8
+     "rank": 9
     },
     {
      "key": "elonmusk",
@@ -339,7 +372,7 @@
      "days": 1,
      "metric": 20000,
      "metricText": "검색 누적 20,000+",
-     "rank": 9
+     "rank": 10
     },
     {
      "key": "johnwayne",
@@ -372,7 +405,40 @@
      "days": 1,
      "metric": 2000,
      "metricText": "검색 누적 2,000+",
-     "rank": 10
+     "rank": 11
+    },
+    {
+     "key": "nfl",
+     "match": "nfl",
+     "keyword": "nfl",
+     "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=US&q=nfl",
+     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSSyrBabJ29DLRWKynANUEzG8VcmHuw6fkqEwcbhuoF6fIm1VrUQKjUcjoX9bU",
+     "news": [
+      {
+       "title": "Zach Ertz gets no targets, denied shot at Eagles record in likely home finale",
+       "url": "https://www.espn.com/nfl/story/_/id/50877228/zach-ertz-gets-no-targets-stays-one-catch-shy-eagles-mark",
+       "source": "ESPN",
+       "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSSyrBabJ29DLRWKynANUEzG8VcmHuw6fkqEwcbhuoF6fIm1VrUQKjUcjoX9bU"
+      },
+      {
+       "title": "No targets, no club record for Zach Ertz. Nick Sirianni takes 'full responsibility' for all-time Eagle's snub.",
+       "url": "https://www.nfl.com/news/no-targets-no-club-record-for-zach-ertz-nick-sirianni-takes-full-responsibility-for-all-time-eagle-s-snub",
+       "source": "NFL.com",
+       "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTvolvnRTsk10XH8Cmvc4QlZECaxmLB1qZ55GtUrQ451UIGrAeqbKfw1OFTID0"
+      },
+      {
+       "title": "Tony Gonzalez Rips Sirianni's Eagles Over Ertz's 0 Targets With Chance to Set Record in Home Finale",
+       "url": "https://bleacherreport.com/articles/25548849-tony-gonzalez-rips-siriannis-eagles-over-ertzs-0-targets-chance-set-record-home-finale",
+       "source": "Bleacher Report",
+       "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRoZ2nY6pPzfDUT2_DdnseZIyO4-8pXfyaPHCWxyU3OlyHqxACutkBl6RR9Tx8"
+      }
+     ],
+     "score": 6.67,
+     "bestRank": 1,
+     "days": 1,
+     "metric": 200000,
+     "metricText": "검색 누적 200,000+",
+     "rank": 12
     },
     {
      "key": "nuggets",
@@ -405,7 +471,7 @@
      "days": 1,
      "metric": 5000,
      "metricText": "검색 누적 5,000+",
-     "rank": 11
+     "rank": 13
     },
     {
      "key": "prairieviewvsscstate",
@@ -438,7 +504,7 @@
      "days": 1,
      "metric": 2000,
      "metricText": "검색 누적 2,000+",
-     "rank": 12
+     "rank": 14
     },
     {
      "key": "psgvsmamelodisundowns",
@@ -471,7 +537,7 @@
      "days": 1,
      "metric": 20000,
      "metricText": "검색 누적 20,000+",
-     "rank": 13
+     "rank": 15
     },
     {
      "key": "raidersnflstandings",
@@ -504,7 +570,7 @@
      "days": 1,
      "metric": 200000,
      "metricText": "검색 누적 200,000+",
-     "rank": 14
+     "rank": 16
     },
     {
      "key": "samneill",
@@ -537,7 +603,7 @@
      "days": 1,
      "metric": 10000,
      "metricText": "검색 누적 10,000+",
-     "rank": 15
+     "rank": 17
     },
     {
      "key": "tammybruce",
@@ -570,7 +636,7 @@
      "days": 1,
      "metric": 10000,
      "metricText": "검색 누적 10,000+",
-     "rank": 16
+     "rank": 18
     },
     {
      "key": "weathernearme",
@@ -603,7 +669,7 @@
      "days": 1,
      "metric": 5000,
      "metricText": "검색 누적 5,000+",
-     "rank": 17
+     "rank": 19
     },
     {
      "key": "whitecaps",
@@ -636,7 +702,7 @@
      "days": 1,
      "metric": 50000,
      "metricText": "검색 누적 50,000+",
-     "rank": 18
+     "rank": 20
     },
     {
      "key": "zachcharbonnet",
@@ -669,7 +735,7 @@
      "days": 1,
      "metric": 20000,
      "metricText": "검색 누적 20,000+",
-     "rank": 19
+     "rank": 21
     },
     {
      "key": "cincinnativsalabama",
@@ -702,7 +768,7 @@
      "days": 1,
      "metric": 5000,
      "metricText": "검색 누적 5,000+",
-     "rank": 20
+     "rank": 22
     },
     {
      "key": "ferrisstatefootball",
@@ -735,7 +801,7 @@
      "days": 1,
      "metric": 10000,
      "metricText": "검색 누적 10,000+",
-     "rank": 21
+     "rank": 23
     },
     {
      "key": "snowstormweatherforecast",
@@ -768,7 +834,7 @@
      "days": 1,
      "metric": 20000,
      "metricText": "검색 누적 20,000+",
-     "rank": 22
+     "rank": 24
     },
     {
      "key": "avengersdoomsdaypostcreditscene",
@@ -801,7 +867,7 @@
      "days": 1,
      "metric": 5000,
      "metricText": "검색 누적 5,000+",
-     "rank": 23
+     "rank": 25
     },
     {
      "key": "spcx",
@@ -834,7 +900,7 @@
      "days": 1,
      "metric": 10000,
      "metricText": "검색 누적 10,000+",
-     "rank": 24
+     "rank": 26
     },
     {
      "key": "trabzonsporvssebatgençlikspor",
@@ -867,7 +933,7 @@
      "days": 1,
      "metric": 2000,
      "metricText": "검색 누적 2,000+",
-     "rank": 25
+     "rank": 27
     },
     {
      "key": "utsavsairforce",
@@ -900,7 +966,7 @@
      "days": 1,
      "metric": 10000,
      "metricText": "검색 누적 10,000+",
-     "rank": 26
+     "rank": 28
     },
     {
      "key": "alfayhavsalnassr",
@@ -933,7 +999,7 @@
      "days": 1,
      "metric": 2000,
      "metricText": "검색 누적 2,000+",
-     "rank": 27
+     "rank": 29
     },
     {
      "key": "knicksvscavaliers",
@@ -966,7 +1032,7 @@
      "days": 1,
      "metric": 20000,
      "metricText": "검색 누적 20,000+",
-     "rank": 28
+     "rank": 30
     },
     {
      "key": "nflstandingscowboys",
@@ -999,7 +1065,7 @@
      "days": 1,
      "metric": 20000,
      "metricText": "검색 누적 20,000+",
-     "rank": 29
+     "rank": 31
     },
     {
      "key": "princewilliam",
@@ -1032,7 +1098,7 @@
      "days": 1,
      "metric": 5000,
      "metricText": "검색 누적 5,000+",
-     "rank": 30
+     "rank": 32
     },
     {
      "key": "weatherforecastsnowstorm",
@@ -1065,7 +1131,40 @@
      "days": 1,
      "metric": 10000,
      "metricText": "검색 누적 10,000+",
-     "rank": 31
+     "rank": 33
+    },
+    {
+     "key": "colstonloveland",
+     "match": "colstonloveland",
+     "keyword": "colston loveland",
+     "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=US&q=colston%20loveland",
+     "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRIn7dSLB0HaB19JEXj0V7czmr2ypKIIy73MgMXIxdWJswarfuwE-_W2Pp0JTE",
+     "news": [
+      {
+       "title": "Bears TE Colston Loveland set to return Christmas Day against Packers",
+       "url": "https://www.espn.com/nfl/story/_/id/50875118/bears-colston-loveland-set-return-christmas-day-vs-packers",
+       "source": "ESPN",
+       "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRIn7dSLB0HaB19JEXj0V7czmr2ypKIIy73MgMXIxdWJswarfuwE-_W2Pp0JTE"
+      },
+      {
+       "title": "Cronin on Bears injuries ahead of Christmas matchup vs. Packers | 'GMFB'",
+       "url": "https://www.nfl.com/videos/cronin-on-bears-injuries-ahead-of-christmas-matchup-vs-packers-gmfb",
+       "source": "NFL.com",
+       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1GChz_iXCKfJSOYcmWVKbG4efQgdqgRmkj3Se9lC1veijdAy1RodJ8SeP_uk"
+      },
+      {
+       "title": "Colston Loveland (knee) cleared to play in Week 16",
+       "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-24/colston-loveland-knee-cleared-to-play-in-week-16",
+       "source": "NBC Sports",
+       "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQgtvNsatS6m5nxtOYcV7z-h59v-FzClPBG4TSDhbeDQMuduhWPJAPAZr_Igl8"
+      }
+     ],
+     "score": 6.33,
+     "bestRank": 2,
+     "days": 1,
+     "metric": 5000,
+     "metricText": "검색 누적 5,000+",
+     "rank": 34
     },
     {
      "key": "fitness",
@@ -1098,7 +1197,7 @@
      "days": 1,
      "metric": 2000,
      "metricText": "검색 누적 2,000+",
-     "rank": 32
+     "rank": 35
     },
     {
      "key": "hacker",
@@ -1131,7 +1230,7 @@
      "days": 1,
      "metric": 2000,
      "metricText": "검색 누적 2,000+",
-     "rank": 33
+     "rank": 36
     },
     {
      "key": "mikeevans",
@@ -1164,7 +1263,7 @@
      "days": 1,
      "metric": 10000,
      "metricText": "검색 누적 10,000+",
-     "rank": 34
+     "rank": 37
     },
     {
      "key": "broncosschedule",
@@ -1197,7 +1296,7 @@
      "days": 1,
      "metric": 5000,
      "metricText": "검색 누적 5,000+",
-     "rank": 35
+     "rank": 38
     },
     {
      "key": "indianationalcricketteamvssrilankanationalcricketteam",
@@ -1230,7 +1329,7 @@
      "days": 1,
      "metric": 5000,
      "metricText": "검색 누적 5,000+",
-     "rank": 36
+     "rank": 39
     },
     {
      "key": "nuggetsvslakers",
@@ -1263,7 +1362,7 @@
      "days": 1,
      "metric": 10000,
      "metricText": "검색 누적 10,000+",
-     "rank": 37
+     "rank": 40
     },
     {
      "key": "subway",
@@ -1296,7 +1395,7 @@
      "days": 1,
      "metric": 2000,
      "metricText": "검색 누적 2,000+",
-     "rank": 38
+     "rank": 41
     },
     {
      "key": "christmasstormforecast",
@@ -1329,7 +1428,7 @@
      "days": 1,
      "metric": 10000,
      "metricText": "검색 누적 10,000+",
-     "rank": 39
+     "rank": 42
     },
     {
      "key": "dannyramirez",
@@ -1362,7 +1461,7 @@
      "days": 1,
      "metric": 10000,
      "metricText": "검색 누적 10,000+",
-     "rank": 40
+     "rank": 43
     },
     {
      "key": "netflix",
@@ -1395,7 +1494,7 @@
      "days": 1,
      "metric": 2000,
      "metricText": "검색 누적 2,000+",
-     "rank": 41
+     "rank": 44
     },
     {
      "key": "76ersvshornets",
@@ -1428,7 +1527,7 @@
      "days": 1,
      "metric": 10000,
      "metricText": "검색 누적 10,000+",
-     "rank": 42
+     "rank": 45
     },
     {
      "key": "newyorkrangers",
@@ -1461,7 +1560,7 @@
      "days": 1,
      "metric": 2000,
      "metricText": "검색 누적 2,000+",
-     "rank": 43
+     "rank": 46
     },
     {
      "key": "hotel",
@@ -1494,7 +1593,7 @@
      "days": 1,
      "metric": 5000,
      "metricText": "검색 누적 5,000+",
-     "rank": 44
+     "rank": 47
     },
     {
      "key": "marketclosetoday",
@@ -1527,7 +1626,7 @@
      "days": 1,
      "metric": 1000,
      "metricText": "검색 누적 1,000+",
-     "rank": 45
+     "rank": 48
     },
     {
      "key": "robinhood",
@@ -1560,7 +1659,7 @@
      "days": 1,
      "metric": 5000,
      "metricText": "검색 누적 5,000+",
-     "rank": 46
+     "rank": 49
     },
     {
      "key": "supreme",
@@ -1593,105 +1692,6 @@
      "days": 1,
      "metric": 5000,
      "metricText": "검색 누적 5,000+",
-     "rank": 47
-    },
-    {
-     "key": "bayernmunichvssvwerderbremenstandings",
-     "match": "bayernmunichvssvwerderbremenstandings",
-     "keyword": "bayern munich vs sv werder bremen standings",
-     "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=US&q=bayern%20munich%20vs%20sv%20werder%20bremen%20standings",
-     "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTnu5tN_EqSAeSD5JLAyHt6pLCccaU1maa2LHoffF7wePDiLV6xhjikHPlkz_Q",
-     "news": [
-      {
-       "title": "Live ticker: FC Bayern vs. Bremen - Bundesliga 26/27",
-       "url": "https://fcbayern.com/en/matches/profis/bundesliga/2026-2027/fc-bayern-muenchen-sv-werder-bremen-19-12-2026/liveticker",
-       "source": "FC Bayern",
-       "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTnu5tN_EqSAeSD5JLAyHt6pLCccaU1maa2LHoffF7wePDiLV6xhjikHPlkz_Q"
-      },
-      {
-       "title": "Zadrazil and Bayern's women break the men's unbeaten record",
-       "url": "https://www.tufutbolero.com/en/news/zadrazil-and-bayern-s-women-break-the-men-s-unbeaten-record-a30bc6",
-       "source": "Tu Futbolero",
-       "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQdP3GfmY8U2szWknVzNGLwH9tQp03zpSYQvFwpy1HBzr_Nm944oyETCID6z5o"
-      },
-      {
-       "title": "Bavaria's women's team tops the men's incredible record",
-       "url": "https://www.bluewin.ch/en/sport/football/womens-football/bavaria-s-women-s-team-tops-the-men-s-incredible-record-li.3708419",
-       "source": "blue News",
-       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7ecwlMKL1anOhACnB_v85lRNMcyQMWxKkJzKIeALoSC0OxRiIXhT2IE-WTGQ"
-      }
-     ],
-     "score": 6.13,
-     "bestRank": 5,
-     "days": 1,
-     "metric": 2000,
-     "metricText": "검색 누적 2,000+",
-     "rank": 48
-    },
-    {
-     "key": "flamesvspanthers",
-     "match": "flamesvspanthers",
-     "keyword": "flames vs panthers",
-     "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=US&q=flames%20vs%20panthers",
-     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtlZWU9UlgU_M2ivJapjJvARReyO_D7wzWSo0bLumct7Vl-s5Bjr3YJ1pESlc",
-     "news": [
-      {
-       "title": "Flames at Panthers projected lineups",
-       "url": "https://www.nhl.com/news/calgary-flames-florida-panthers-game-preview-december-19-2026",
-       "source": "NHL.com",
-       "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtlZWU9UlgU_M2ivJapjJvARReyO_D7wzWSo0bLumct7Vl-s5Bjr3YJ1pESlc"
-      },
-      {
-       "title": "Calgary Flames vs Florida Panthers Prediction, Picks & Odds | 19 Dec 2026",
-       "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/calgary-flames-vs-florida-panthers-prediction-odds-2026-12-19/",
-       "source": "Sportsgambler",
-       "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQAwQZkjE87ApqJpcinTi7W2IdqlxNudnkPDWIWvHzoiZK6gcuRCwnUYUZyUGg"
-      },
-      {
-       "title": "Friday Clowder Chat: Panthers Open Forum",
-       "url": "https://www.litterboxcats.com/florida-panthers-friday-clowder-chat-prospects-nhl-2/",
-       "source": "Litter Box Cats",
-       "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ9ZHzQ8OVZeVt4kiGTo5aw92kOZtcOLwrufDf4lJO-ut7QTQpQ3ueO6x5aVC4"
-      }
-     ],
-     "score": 6.13,
-     "bestRank": 5,
-     "days": 1,
-     "metric": 2000,
-     "metricText": "검색 누적 2,000+",
-     "rank": 49
-    },
-    {
-     "key": "nflstandingsrams",
-     "match": "nflstandingsrams",
-     "keyword": "nfl standings rams",
-     "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=US&q=nfl%20standings%20rams",
-     "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTLox4ETNPqaPz1uGRQ4nUEkqXiiHvoWxnET7piO-TCgMgWN8Mw0b0dCABaGgI",
-     "news": [
-      {
-       "title": "Where are the Rams in the NFC Wild Card standings after Week 15?",
-       "url": "https://www.turfshowtimes.com/los-angeles-rams-nfl-playoffs/157814/rams-playoff-picture-updating-nfc-wild-card-standings-week-15",
-       "source": "Turf Show Times",
-       "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTLox4ETNPqaPz1uGRQ4nUEkqXiiHvoWxnET7piO-TCgMgWN8Mw0b0dCABaGgI"
-      },
-      {
-       "title": "Can the Rams still make the playoffs? Week 15 playoff picture for LA",
-       "url": "https://www.usatoday.com/story/sports/nfl/rams/2026/12/20/rams-nfl-playoff-picture-week-15/93322241007/",
-       "source": "USA Today",
-       "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTwXG2SyQOvRp6F9YBOI1NbVzahbfb7U7DRQNlHOL6_GwKhZshpKUh7PtZKIHo"
-      },
-      {
-       "title": "NFL Wake-up Call: The ‘best team in the NFL’ showed its stuff in Week 14 - The Athletic",
-       "url": "https://www.nytimes.com/athletic/7862124/2026/12/14/nfl-week-14-takeaways-winners-losers/",
-       "source": "The New York Times",
-       "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTlck73SMMCUSrZZe5MBvck9kWzVbJYTVkHDlDiHCHsglA7y-8GKEYgCgn9ukE"
-      }
-     ],
-     "score": 6.13,
-     "bestRank": 5,
-     "days": 1,
-     "metric": 10000,
-     "metricText": "검색 누적 10,000+",
      "rank": 50
     }
    ]
@@ -3510,7 +3510,7 @@
     },
     {
      "id": "google_trends",
-     "rank": 10,
+     "rank": 11,
      "score": 6.67,
      "contribution": 3.33
     }
@@ -4401,6 +4401,51 @@
    "prevRank": null
   },
   {
+   "key": "abc",
+   "keyword": "abc",
+   "score": 5.83,
+   "days": 2,
+   "bestRank": 4,
+   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRL3uq_InfL4aIl8jFPXnzpCVOcMG21pAtPeyg02JiiVGO8Myp2JBAqzUKlpmA",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 1,
+     "score": 11.67,
+     "contribution": 5.83
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    45.0,
+    42.5
+   ],
+   "rank": 47,
+   "prevRank": null
+  },
+  {
    "key": "eamonnholmes",
    "keyword": "Eamonn Holmes",
    "score": 5.79,
@@ -4442,7 +4487,7 @@
     0.0,
     0.0
    ],
-   "rank": 47,
+   "rank": 48,
    "prevRank": null
   },
   {
@@ -4487,7 +4532,7 @@
     0.0,
     0.0
    ],
-   "rank": 48,
+   "rank": 49,
    "prevRank": null
   },
   {
@@ -4532,7 +4577,7 @@
     0.0,
     0.0
    ],
-   "rank": 49,
+   "rank": 50,
    "prevRank": null
   },
   {
@@ -4577,7 +4622,7 @@
     0.0,
     0.0
    ],
-   "rank": 50,
+   "rank": 51,
    "prevRank": null
   },
   {
@@ -4622,7 +4667,7 @@
     0.0,
     0.0
    ],
-   "rank": 51,
+   "rank": 52,
    "prevRank": null
   },
   {
@@ -4667,7 +4712,7 @@
     0.0,
     0.0
    ],
-   "rank": 52,
+   "rank": 53,
    "prevRank": null
   },
   {
@@ -4680,7 +4725,7 @@
    "sources": [
     {
      "id": "google_trends",
-     "rank": 15,
+     "rank": 17,
      "score": 6.67,
      "contribution": 3.33
     },
@@ -4718,7 +4763,7 @@
     0.0,
     0.0
    ],
-   "rank": 53,
+   "rank": 54,
    "prevRank": null
   },
   {
@@ -4763,7 +4808,7 @@
     0.0,
     0.0
    ],
-   "rank": 54,
+   "rank": 55,
    "prevRank": null
   },
   {
@@ -4814,7 +4859,7 @@
     0.0,
     0.0
    ],
-   "rank": 55,
+   "rank": 56,
    "prevRank": null
   },
   {
@@ -4859,7 +4904,7 @@
     0.0,
     0.0
    ],
-   "rank": 56,
+   "rank": 57,
    "prevRank": null
   },
   {
@@ -4904,7 +4949,7 @@
     0.0,
     0.0
    ],
-   "rank": 57,
+   "rank": 58,
    "prevRank": null
   },
   {
@@ -4949,7 +4994,7 @@
     0.0,
     0.0
    ],
-   "rank": 58,
+   "rank": 59,
    "prevRank": null
   },
   {
@@ -4994,7 +5039,7 @@
     0.0,
     0.0
    ],
-   "rank": 59,
+   "rank": 60,
    "prevRank": null
   },
   {
@@ -5039,7 +5084,7 @@
     0.0,
     0.0
    ],
-   "rank": 60,
+   "rank": 61,
    "prevRank": null
   },
   {
@@ -5084,7 +5129,7 @@
     0.0,
     0.0
    ],
-   "rank": 61,
+   "rank": 62,
    "prevRank": null
   },
   {
@@ -5129,7 +5174,7 @@
     0.0,
     0.0
    ],
-   "rank": 62,
+   "rank": 63,
    "prevRank": null
   },
   {
@@ -5137,12 +5182,12 @@
    "keyword": "coach",
    "score": 5.08,
    "days": 2,
-   "bestRank": 3,
+   "bestRank": 5,
    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9ZxkNlPrjlE2XpM1Oug4oSdG_CxTm8Utp0SLC7-TZ0s2-VeyMj09ReRozB2I",
    "sources": [
     {
      "id": "google_trends",
-     "rank": 1,
+     "rank": 2,
      "score": 10.17,
      "contribution": 5.08
     }
@@ -5174,7 +5219,7 @@
     0.0,
     40.0
    ],
-   "rank": 63,
+   "rank": 64,
    "prevRank": null
   },
   {
@@ -5219,7 +5264,7 @@
     0.0,
     0.0
    ],
-   "rank": 64,
+   "rank": 65,
    "prevRank": null
   },
   {
@@ -5264,7 +5309,7 @@
     0.0,
     0.0
    ],
-   "rank": 65,
+   "rank": 66,
    "prevRank": 72
   },
   {
@@ -5309,7 +5354,7 @@
     0.0,
     0.0
    ],
-   "rank": 66,
+   "rank": 67,
    "prevRank": null
   },
   {
@@ -5354,7 +5399,7 @@
     0.0,
     0.0
    ],
-   "rank": 67,
+   "rank": 68,
    "prevRank": null
   },
   {
@@ -5399,7 +5444,7 @@
     0.0,
     0.0
    ],
-   "rank": 68,
+   "rank": 69,
    "prevRank": null
   },
   {
@@ -5412,7 +5457,7 @@
    "sources": [
     {
      "id": "google_trends",
-     "rank": 2,
+     "rank": 3,
      "score": 9.2,
      "contribution": 4.6
     }
@@ -5444,7 +5489,7 @@
     0.0,
     0.0
    ],
-   "rank": 69,
+   "rank": 70,
    "prevRank": null
   },
   {
@@ -5489,7 +5534,7 @@
     0.0,
     0.0
    ],
-   "rank": 70,
+   "rank": 71,
    "prevRank": null
   },
   {
@@ -5534,7 +5579,7 @@
     0.0,
     0.0
    ],
-   "rank": 71,
+   "rank": 72,
    "prevRank": null
   },
   {
@@ -5579,7 +5624,7 @@
     0.0,
     0.0
    ],
-   "rank": 72,
+   "rank": 73,
    "prevRank": null
   },
   {
@@ -5592,7 +5637,7 @@
    "sources": [
     {
      "id": "google_trends",
-     "rank": 3,
+     "rank": 4,
      "score": 8.67,
      "contribution": 4.33
     }
@@ -5624,7 +5669,7 @@
     0.0,
     0.0
    ],
-   "rank": 73,
+   "rank": 74,
    "prevRank": null
   },
   {
@@ -5669,7 +5714,7 @@
     0.0,
     0.0
    ],
-   "rank": 74,
+   "rank": 75,
    "prevRank": null
   },
   {
@@ -5713,51 +5758,6 @@
     50.0,
     50.0,
     0.0
-   ],
-   "rank": 75,
-   "prevRank": null
-  },
-  {
-   "key": "history",
-   "keyword": "history",
-   "score": 4.17,
-   "days": 2,
-   "bestRank": 4,
-   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSM8EI6tvdA06-LgtPO48f-HosUHQNEhXlj6fjxc9Qt6EQZlahmBGoJPRuVthc",
-   "sources": [
-    {
-     "id": "google_trends",
-     "rank": 4,
-     "score": 8.33,
-     "contribution": 4.17
-    }
-   ],
-   "series": [
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    27.5,
-    35.0
    ],
    "rank": 76,
    "prevRank": null
@@ -5817,7 +5817,7 @@
    "sources": [
     {
      "id": "google_trends",
-     "rank": 19,
+     "rank": 21,
      "score": 6.67,
      "contribution": 3.33
     },
@@ -5904,6 +5904,51 @@
    "prevRank": null
   },
   {
+   "key": "history",
+   "keyword": "history",
+   "score": 4.0,
+   "days": 2,
+   "bestRank": 8,
+   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSM8EI6tvdA06-LgtPO48f-HosUHQNEhXlj6fjxc9Qt6EQZlahmBGoJPRuVthc",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 5,
+     "score": 8.0,
+     "contribution": 4.0
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    27.5,
+    32.5
+   ],
+   "rank": 80,
+   "prevRank": null
+  },
+  {
    "key": "johnmcentee",
    "keyword": "John McEntee",
    "score": 3.96,
@@ -5945,7 +5990,7 @@
     0.0,
     0.0
    ],
-   "rank": 80,
+   "rank": 81,
    "prevRank": null
   },
   {
@@ -5990,7 +6035,7 @@
     9.0,
     0.0
    ],
-   "rank": 81,
+   "rank": 82,
    "prevRank": null
   },
   {
@@ -6035,7 +6080,7 @@
     0.0,
     0.0
    ],
-   "rank": 82,
+   "rank": 83,
    "prevRank": null
   },
   {
@@ -6080,7 +6125,7 @@
     44.0,
     0.0
    ],
-   "rank": 83,
+   "rank": 84,
    "prevRank": null
   },
   {
@@ -6125,7 +6170,7 @@
     45.0,
     0.0
    ],
-   "rank": 84,
+   "rank": 85,
    "prevRank": null
   },
   {
@@ -6170,7 +6215,7 @@
     0.0,
     0.0
    ],
-   "rank": 85,
+   "rank": 86,
    "prevRank": null
   },
   {
@@ -6215,7 +6260,7 @@
     0.0,
     0.0
    ],
-   "rank": 86,
+   "rank": 87,
    "prevRank": null
   },
   {
@@ -6260,7 +6305,7 @@
     0.0,
     0.0
    ],
-   "rank": 87,
+   "rank": 88,
    "prevRank": null
   },
   {
@@ -6305,7 +6350,7 @@
     0.0,
     0.0
    ],
-   "rank": 88,
+   "rank": 89,
    "prevRank": null
   },
   {
@@ -6350,7 +6395,7 @@
     0.0,
     0.0
    ],
-   "rank": 89,
+   "rank": 90,
    "prevRank": null
   },
   {
@@ -6395,7 +6440,7 @@
     0.0,
     0.0
    ],
-   "rank": 90,
+   "rank": 91,
    "prevRank": null
   },
   {
@@ -6440,7 +6485,7 @@
     0.0,
     0.0
    ],
-   "rank": 91,
+   "rank": 92,
    "prevRank": null
   },
   {
@@ -6485,7 +6530,7 @@
     42.0,
     0.0
    ],
-   "rank": 92,
+   "rank": 93,
    "prevRank": null
   },
   {
@@ -6530,7 +6575,7 @@
     0.0,
     0.0
    ],
-   "rank": 93,
+   "rank": 94,
    "prevRank": null
   },
   {
@@ -6575,7 +6620,52 @@
     48.0,
     0.0
    ],
-   "rank": 94,
+   "rank": 95,
+   "prevRank": null
+  },
+  {
+   "key": "benihana",
+   "keyword": "benihana",
+   "score": 3.58,
+   "days": 2,
+   "bestRank": 6,
+   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-FsqyiAElRLRN-C3q4EdDeHAeniEwXCNuQWeTmlMcbpfxBepsaSBYFTdBT-Q",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 6,
+     "score": 7.17,
+     "contribution": 3.58
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    16.25,
+    37.5
+   ],
+   "rank": 96,
    "prevRank": null
   },
   {
@@ -6626,7 +6716,7 @@
     0.0,
     0.0
    ],
-   "rank": 95,
+   "rank": 97,
    "prevRank": null
   },
   {
@@ -6671,7 +6761,7 @@
     0.0,
     0.0
    ],
-   "rank": 96,
+   "rank": 98,
    "prevRank": null
   },
   {
@@ -6716,7 +6806,7 @@
     0.0,
     0.0
    ],
-   "rank": 97,
+   "rank": 99,
    "prevRank": null
   },
   {
@@ -6759,96 +6849,6 @@
     47.0,
     37.0,
     0.0,
-    0.0
-   ],
-   "rank": 98,
-   "prevRank": null
-  },
-  {
-   "key": "hunterschafer",
-   "keyword": "Hunter Schafer",
-   "score": 3.46,
-   "days": 3,
-   "bestRank": 15,
-   "image": null,
-   "sources": [
-    {
-     "id": "wikipedia",
-     "rank": null,
-     "score": 6.92,
-     "contribution": 3.46
-    }
-   ],
-   "series": [
-    36.0,
-    28.0,
-    19.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "rank": 99,
-   "prevRank": 12
-  },
-  {
-   "key": "francesfisher",
-   "keyword": "Frances Fisher",
-   "score": 3.42,
-   "days": 2,
-   "bestRank": 13,
-   "image": null,
-   "sources": [
-    {
-     "id": "wikipedia",
-     "rank": null,
-     "score": 6.83,
-     "contribution": 3.42
-    }
-   ],
-   "series": [
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    44.0,
-    38.0,
     0.0
    ],
    "rank": 100,
