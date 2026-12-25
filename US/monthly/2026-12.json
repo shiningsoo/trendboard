@@ -6,7 +6,7 @@
  "start": "2026-12-01",
  "end": "2026-12-31",
  "isPartial": true,
- "generatedAt": "2026-12-25T17:41:23Z",
+ "generatedAt": "2026-12-25T22:48:32Z",
  "days": [
   "2026-12-01",
   "2026-12-02",
@@ -42,7 +42,7 @@
    "id": "google_trends",
    "status": "ok",
    "message": "25일 중 15일 수집",
-   "updatedAt": "2026-12-25T17:41:23Z",
+   "updatedAt": "2026-12-25T22:48:32Z",
    "items": [
     {
      "key": "abc",
@@ -70,7 +70,7 @@
        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcThgKOhPhkPo7i9pO34jbF45g4LlUuZkmHkKU8Otk-2GQHtFc-TSo4iqebFXSw"
       }
      ],
-     "score": 11.67,
+     "score": 12.0,
      "bestRank": 4,
      "days": 2,
      "metric": 6000,
@@ -103,8 +103,8 @@
        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSxvACnw1lD2Z41cQlDRNgP80_MhNamPbkLVFExkUHDcDYGEguZXLauMyG0uNw"
       }
      ],
-     "score": 10.17,
-     "bestRank": 5,
+     "score": 10.39,
+     "bestRank": 6,
      "days": 2,
      "metric": 3000,
      "metricText": "검색 누적 3,000+",
@@ -202,8 +202,8 @@
        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNVS1WqPEOgIGkpAA6qULMKQzhfPy7yk778VULKie5Qc7BMt6jTdc6vEmhRxA"
       }
      ],
-     "score": 8.0,
-     "bestRank": 8,
+     "score": 7.89,
+     "bestRank": 12,
      "days": 2,
      "metric": 700,
      "metricText": "검색 누적 700+",
@@ -235,8 +235,8 @@
        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQcNXMdpBpz5n1YFKcKlouBIPHQuOD9cy09NQ-3HZsvv-QRlfX-DZABC7800Hk"
       }
      ],
-     "score": 7.17,
-     "bestRank": 6,
+     "score": 7.5,
+     "bestRank": 7,
      "days": 2,
      "metric": 2200,
      "metricText": "검색 누적 2,200+",
@@ -1002,6 +1002,39 @@
      "rank": 29
     },
     {
+     "key": "colstonloveland",
+     "match": "colstonloveland",
+     "keyword": "colston loveland",
+     "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=US&q=colston%20loveland",
+     "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRIn7dSLB0HaB19JEXj0V7czmr2ypKIIy73MgMXIxdWJswarfuwE-_W2Pp0JTE",
+     "news": [
+      {
+       "title": "Bears TE Colston Loveland set to return Christmas Day against Packers",
+       "url": "https://www.espn.com/nfl/story/_/id/50875118/bears-colston-loveland-set-return-christmas-day-vs-packers",
+       "source": "ESPN",
+       "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRIn7dSLB0HaB19JEXj0V7czmr2ypKIIy73MgMXIxdWJswarfuwE-_W2Pp0JTE"
+      },
+      {
+       "title": "Cronin on Bears injuries ahead of Christmas matchup vs. Packers | 'GMFB'",
+       "url": "https://www.nfl.com/videos/cronin-on-bears-injuries-ahead-of-christmas-matchup-vs-packers-gmfb",
+       "source": "NFL.com",
+       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1GChz_iXCKfJSOYcmWVKbG4efQgdqgRmkj3Se9lC1veijdAy1RodJ8SeP_uk"
+      },
+      {
+       "title": "Colston Loveland (knee) cleared to play in Week 16",
+       "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-24/colston-loveland-knee-cleared-to-play-in-week-16",
+       "source": "NBC Sports",
+       "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQgtvNsatS6m5nxtOYcV7z-h59v-FzClPBG4TSDhbeDQMuduhWPJAPAZr_Igl8"
+      }
+     ],
+     "score": 6.44,
+     "bestRank": 2,
+     "days": 1,
+     "metric": 5000,
+     "metricText": "검색 누적 5,000+",
+     "rank": 30
+    },
+    {
      "key": "knicksvscavaliers",
      "match": "knicksvscavaliers",
      "keyword": "knicks vs cavaliers",
@@ -1032,7 +1065,7 @@
      "days": 1,
      "metric": 20000,
      "metricText": "검색 누적 20,000+",
-     "rank": 30
+     "rank": 31
     },
     {
      "key": "nflstandingscowboys",
@@ -1065,7 +1098,7 @@
      "days": 1,
      "metric": 20000,
      "metricText": "검색 누적 20,000+",
-     "rank": 31
+     "rank": 32
     },
     {
      "key": "princewilliam",
@@ -1098,7 +1131,7 @@
      "days": 1,
      "metric": 5000,
      "metricText": "검색 누적 5,000+",
-     "rank": 32
+     "rank": 33
     },
     {
      "key": "weatherforecastsnowstorm",
@@ -1131,39 +1164,6 @@
      "days": 1,
      "metric": 10000,
      "metricText": "검색 누적 10,000+",
-     "rank": 33
-    },
-    {
-     "key": "colstonloveland",
-     "match": "colstonloveland",
-     "keyword": "colston loveland",
-     "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=US&q=colston%20loveland",
-     "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRIn7dSLB0HaB19JEXj0V7czmr2ypKIIy73MgMXIxdWJswarfuwE-_W2Pp0JTE",
-     "news": [
-      {
-       "title": "Bears TE Colston Loveland set to return Christmas Day against Packers",
-       "url": "https://www.espn.com/nfl/story/_/id/50875118/bears-colston-loveland-set-return-christmas-day-vs-packers",
-       "source": "ESPN",
-       "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRIn7dSLB0HaB19JEXj0V7czmr2ypKIIy73MgMXIxdWJswarfuwE-_W2Pp0JTE"
-      },
-      {
-       "title": "Cronin on Bears injuries ahead of Christmas matchup vs. Packers | 'GMFB'",
-       "url": "https://www.nfl.com/videos/cronin-on-bears-injuries-ahead-of-christmas-matchup-vs-packers-gmfb",
-       "source": "NFL.com",
-       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1GChz_iXCKfJSOYcmWVKbG4efQgdqgRmkj3Se9lC1veijdAy1RodJ8SeP_uk"
-      },
-      {
-       "title": "Colston Loveland (knee) cleared to play in Week 16",
-       "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-24/colston-loveland-knee-cleared-to-play-in-week-16",
-       "source": "NBC Sports",
-       "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQgtvNsatS6m5nxtOYcV7z-h59v-FzClPBG4TSDhbeDQMuduhWPJAPAZr_Igl8"
-      }
-     ],
-     "score": 6.33,
-     "bestRank": 2,
-     "days": 1,
-     "metric": 5000,
-     "metricText": "검색 누적 5,000+",
      "rank": 34
     },
     {
@@ -1563,6 +1563,39 @@
      "rank": 46
     },
     {
+     "key": "terremoto",
+     "match": "terremoto",
+     "keyword": "terremoto",
+     "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=US&q=terremoto",
+     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRyxGmereJig_UInOv2BOKI250Gyx4GljQX4ou1nLN0K4YXcEHVMtkiLgCh9lM",
+     "news": [
+      {
+       "title": "Terremoto de magnitud 3.9 cerca de Anchor Point (península de Kenai, Alaska)",
+       "url": "https://www.volcanodiscovery.com/es/sismos/noticias/456959/terremoto-de-magnitud-3-9-cerca-de-anchor-point-peninsula-de-kenai-alaska.html",
+       "source": "Volcano Discovery",
+       "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRyxGmereJig_UInOv2BOKI250Gyx4GljQX4ou1nLN0K4YXcEHVMtkiLgCh9lM"
+      },
+      {
+       "title": "Terremoto moderado mag. 4.0 - 42 km al oeste de Anchor Point, Borough de Península de Kenai, Alaska, Estados Unidos, Thursday 24 Dec 2026 a las 22:12 (GMT -9)",
+       "url": "https://www.volcanodiscovery.com/es/sismos/informe-sismo/23884189/mag3quake-Dec-25-2026-Southern-Alaska.html",
+       "source": "Volcano Discovery",
+       "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRyxGmereJig_UInOv2BOKI250Gyx4GljQX4ou1nLN0K4YXcEHVMtkiLgCh9lM"
+      },
+      {
+       "title": "Moderado sismo de magnitud 4.0 sacude la zona de Anchorage (Alaska)",
+       "url": "https://www.volcanodiscovery.com/es/sismos/noticias/453561/moderado-sismo-de-magnitud-4-0-sacude-la-zona-de-anchorage-alaska.html",
+       "source": "Volcano Discovery",
+       "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcShRKdRlrKZIhFbqhaI2N9lRvvBOCI0MCDm7WXPe2kVWOittS_ChftilaMO_IM"
+      }
+     ],
+     "score": 6.22,
+     "bestRank": 3,
+     "days": 1,
+     "metric": 5000,
+     "metricText": "검색 누적 5,000+",
+     "rank": 47
+    },
+    {
      "key": "hotel",
      "match": "hotel",
      "keyword": "hotel",
@@ -1593,7 +1626,7 @@
      "days": 1,
      "metric": 5000,
      "metricText": "검색 누적 5,000+",
-     "rank": 47
+     "rank": 48
     },
     {
      "key": "marketclosetoday",
@@ -1626,7 +1659,7 @@
      "days": 1,
      "metric": 1000,
      "metricText": "검색 누적 1,000+",
-     "rank": 48
+     "rank": 49
     },
     {
      "key": "robinhood",
@@ -1652,39 +1685,6 @@
        "url": "https://www.forbes.com/sites/alisondurkee/2026/12/22/elon-musks-spacex-shares-hit-trump-accounts-as-universal-basic-income-becomes-a-major-proposal-to-tackle-ai/",
        "source": "Forbes",
        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTX7PiRvYInk1T0OoELB2pGIOvW6i0yHRFyilTC6EOoESnym0cLQTxs944KD9A"
-      }
-     ],
-     "score": 6.17,
-     "bestRank": 4,
-     "days": 1,
-     "metric": 5000,
-     "metricText": "검색 누적 5,000+",
-     "rank": 49
-    },
-    {
-     "key": "supreme",
-     "match": "supreme",
-     "keyword": "supreme",
-     "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=US&q=supreme",
-     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQuOOQ8krYJ0laP3QUOVaPSf1IcseRXnipWXzYRH4G72qb7bCbKHBIpGSo5Z8A",
-     "news": [
-      {
-       "title": "Justices to Hear Appeal of Verdict Against Trump for Defaming E. Jean Carroll",
-       "url": "https://www.nytimes.com/2026/12/16/us/politics/supreme-court-e-jean-carroll-trump.html",
-       "source": "The New York Times",
-       "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQuOOQ8krYJ0laP3QUOVaPSf1IcseRXnipWXzYRH4G72qb7bCbKHBIpGSo5Z8A"
-      },
-      {
-       "title": "Supreme Court to hear Trump's appeal of E. Jean Carroll defamation verdict",
-       "url": "https://www.npr.org/2026/12/16/nx-s1-6081351/e-jean-carroll-trump-defamation-supreme-court",
-       "source": "NPR",
-       "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTLwQYy046ohQ6-rRB8CrTx68f7KX_ewjI0H9NOhbZYVCs_9lr5VV-Gz7z5Rts"
-      },
-      {
-       "title": "Court agrees to decide whether federal government may take President Trump’s place in E. Jean Carroll suit",
-       "url": "https://www.scotusblog.com/2026/12/court-agrees-to-decide-whether-federal-government-may-take-president-trumps-place-in-and-dispose/",
-       "source": "SCOTUSblog",
-       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2HJ_yVQj_VgkUX7xwLZLoFz9Kc6R6poRe43oQxzTMgOt_Dsf8ob_64aTAqpM"
       }
      ],
      "score": 6.17,
@@ -4311,6 +4311,51 @@
    "prevRank": null
   },
   {
+   "key": "abc",
+   "keyword": "abc",
+   "score": 6.0,
+   "days": 2,
+   "bestRank": 4,
+   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRL3uq_InfL4aIl8jFPXnzpCVOcMG21pAtPeyg02JiiVGO8Myp2JBAqzUKlpmA",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 1,
+     "score": 12.0,
+     "contribution": 6.0
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    45.0,
+    45.0
+   ],
+   "rank": 45,
+   "prevRank": null
+  },
+  {
    "key": "michaelcainefilmography",
    "keyword": "Michael Caine filmography",
    "score": 5.92,
@@ -4352,7 +4397,7 @@
     0.0,
     0.0
    ],
-   "rank": 45,
+   "rank": 46,
    "prevRank": null
   },
   {
@@ -4396,51 +4441,6 @@
     0.0,
     0.0,
     0.0
-   ],
-   "rank": 46,
-   "prevRank": null
-  },
-  {
-   "key": "abc",
-   "keyword": "abc",
-   "score": 5.83,
-   "days": 2,
-   "bestRank": 4,
-   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRL3uq_InfL4aIl8jFPXnzpCVOcMG21pAtPeyg02JiiVGO8Myp2JBAqzUKlpmA",
-   "sources": [
-    {
-     "id": "google_trends",
-     "rank": 1,
-     "score": 11.67,
-     "contribution": 5.83
-    }
-   ],
-   "series": [
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    45.0,
-    42.5
    ],
    "rank": 47,
    "prevRank": null
@@ -5088,6 +5088,51 @@
    "prevRank": null
   },
   {
+   "key": "coach",
+   "keyword": "coach",
+   "score": 5.19,
+   "days": 2,
+   "bestRank": 6,
+   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9ZxkNlPrjlE2XpM1Oug4oSdG_CxTm8Utp0SLC7-TZ0s2-VeyMj09ReRozB2I",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 2,
+     "score": 10.39,
+     "contribution": 5.19
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    36.25,
+    0.0,
+    41.66
+   ],
+   "rank": 62,
+   "prevRank": null
+  },
+  {
    "key": "deencastronovo",
    "keyword": "Deen Castronovo",
    "score": 5.17,
@@ -5129,7 +5174,7 @@
     0.0,
     0.0
    ],
-   "rank": 62,
+   "rank": 63,
    "prevRank": null
   },
   {
@@ -5173,51 +5218,6 @@
     24.0,
     0.0,
     0.0
-   ],
-   "rank": 63,
-   "prevRank": null
-  },
-  {
-   "key": "coach",
-   "keyword": "coach",
-   "score": 5.08,
-   "days": 2,
-   "bestRank": 5,
-   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9ZxkNlPrjlE2XpM1Oug4oSdG_CxTm8Utp0SLC7-TZ0s2-VeyMj09ReRozB2I",
-   "sources": [
-    {
-     "id": "google_trends",
-     "rank": 2,
-     "score": 10.17,
-     "contribution": 5.08
-    }
-   ],
-   "series": [
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    36.25,
-    0.0,
-    40.0
    ],
    "rank": 64,
    "prevRank": null
@@ -5904,51 +5904,6 @@
    "prevRank": null
   },
   {
-   "key": "history",
-   "keyword": "history",
-   "score": 4.0,
-   "days": 2,
-   "bestRank": 8,
-   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSM8EI6tvdA06-LgtPO48f-HosUHQNEhXlj6fjxc9Qt6EQZlahmBGoJPRuVthc",
-   "sources": [
-    {
-     "id": "google_trends",
-     "rank": 5,
-     "score": 8.0,
-     "contribution": 4.0
-    }
-   ],
-   "series": [
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    27.5,
-    32.5
-   ],
-   "rank": 80,
-   "prevRank": null
-  },
-  {
    "key": "johnmcentee",
    "keyword": "John McEntee",
    "score": 3.96,
@@ -5990,7 +5945,7 @@
     0.0,
     0.0
    ],
-   "rank": 81,
+   "rank": 80,
    "prevRank": null
   },
   {
@@ -6035,7 +5990,7 @@
     9.0,
     0.0
    ],
-   "rank": 82,
+   "rank": 81,
    "prevRank": null
   },
   {
@@ -6079,6 +6034,51 @@
     0.0,
     0.0,
     0.0
+   ],
+   "rank": 82,
+   "prevRank": null
+  },
+  {
+   "key": "history",
+   "keyword": "history",
+   "score": 3.94,
+   "days": 2,
+   "bestRank": 12,
+   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSM8EI6tvdA06-LgtPO48f-HosUHQNEhXlj6fjxc9Qt6EQZlahmBGoJPRuVthc",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 5,
+     "score": 7.89,
+     "contribution": 3.94
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    27.5,
+    31.66
    ],
    "rank": 83,
    "prevRank": null
@@ -6309,6 +6309,51 @@
    "prevRank": null
   },
   {
+   "key": "benihana",
+   "keyword": "benihana",
+   "score": 3.75,
+   "days": 2,
+   "bestRank": 7,
+   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-FsqyiAElRLRN-C3q4EdDeHAeniEwXCNuQWeTmlMcbpfxBepsaSBYFTdBT-Q",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 6,
+     "score": 7.5,
+     "contribution": 3.75
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    16.25,
+    40.0
+   ],
+   "rank": 89,
+   "prevRank": null
+  },
+  {
    "key": "howardlutnick",
    "keyword": "Howard Lutnick",
    "score": 3.75,
@@ -6350,7 +6395,7 @@
     0.0,
     0.0
    ],
-   "rank": 89,
+   "rank": 90,
    "prevRank": null
   },
   {
@@ -6395,7 +6440,7 @@
     0.0,
     0.0
    ],
-   "rank": 90,
+   "rank": 91,
    "prevRank": null
   },
   {
@@ -6440,7 +6485,7 @@
     0.0,
     0.0
    ],
-   "rank": 91,
+   "rank": 92,
    "prevRank": null
   },
   {
@@ -6485,7 +6530,7 @@
     0.0,
     0.0
    ],
-   "rank": 92,
+   "rank": 93,
    "prevRank": null
   },
   {
@@ -6530,7 +6575,7 @@
     42.0,
     0.0
    ],
-   "rank": 93,
+   "rank": 94,
    "prevRank": null
   },
   {
@@ -6575,7 +6620,7 @@
     0.0,
     0.0
    ],
-   "rank": 94,
+   "rank": 95,
    "prevRank": null
   },
   {
@@ -6619,51 +6664,6 @@
     38.0,
     48.0,
     0.0
-   ],
-   "rank": 95,
-   "prevRank": null
-  },
-  {
-   "key": "benihana",
-   "keyword": "benihana",
-   "score": 3.58,
-   "days": 2,
-   "bestRank": 6,
-   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-FsqyiAElRLRN-C3q4EdDeHAeniEwXCNuQWeTmlMcbpfxBepsaSBYFTdBT-Q",
-   "sources": [
-    {
-     "id": "google_trends",
-     "rank": 6,
-     "score": 7.17,
-     "contribution": 3.58
-    }
-   ],
-   "series": [
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    16.25,
-    37.5
    ],
    "rank": 96,
    "prevRank": null
