@@ -6,7 +6,7 @@
  "start": "2026-12-01",
  "end": "2026-12-31",
  "isPartial": true,
- "generatedAt": "2026-12-25T22:48:32Z",
+ "generatedAt": "2026-12-26T02:56:43Z",
  "days": [
   "2026-12-01",
   "2026-12-02",
@@ -42,7 +42,7 @@
    "id": "google_trends",
    "status": "ok",
    "message": "25일 중 15일 수집",
-   "updatedAt": "2026-12-25T22:48:32Z",
+   "updatedAt": "2026-12-26T02:56:43Z",
    "items": [
     {
      "key": "abc",
@@ -70,7 +70,7 @@
        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcThgKOhPhkPo7i9pO34jbF45g4LlUuZkmHkKU8Otk-2GQHtFc-TSo4iqebFXSw"
       }
      ],
-     "score": 12.0,
+     "score": 12.17,
      "bestRank": 4,
      "days": 2,
      "metric": 6000,
@@ -103,8 +103,8 @@
        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSxvACnw1lD2Z41cQlDRNgP80_MhNamPbkLVFExkUHDcDYGEguZXLauMyG0uNw"
       }
      ],
-     "score": 10.39,
-     "bestRank": 6,
+     "score": 10.5,
+     "bestRank": 7,
      "days": 2,
      "metric": 3000,
      "metricText": "검색 누적 3,000+",
@@ -177,39 +177,6 @@
      "rank": 4
     },
     {
-     "key": "history",
-     "match": "history",
-     "keyword": "history",
-     "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=US&q=history",
-     "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSM8EI6tvdA06-LgtPO48f-HosUHQNEhXlj6fjxc9Qt6EQZlahmBGoJPRuVthc",
-     "news": [
-      {
-       "title": "Rockport artist fights cancer with paint and brushes",
-       "url": "https://www.gloucestertimes.com/news/local_news/rockport-artist-fights-cancer-with-paint-and-brushes/article_b608ed54-2328-46ba-be66-af064a2d18ac.html",
-       "source": "Gloucester Daily Times",
-       "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSM8EI6tvdA06-LgtPO48f-HosUHQNEhXlj6fjxc9Qt6EQZlahmBGoJPRuVthc"
-      },
-      {
-       "title": "Spring eyed for public hearing on significant striped bass permit changes",
-       "url": "https://www.hgazette.com/news/local_news/spring-eyed-for-public-hearing-on-significant-striped-bass-permit-changes/article_01b854c1-3340-54ab-b6a2-8467584abcab.html",
-       "source": "Haverhill Gazette",
-       "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTaBWeUzQFwlqgHz7RQ1FDO_tMry18LPEMiGxcc8Br135bswtLOS2ARMtE5gC0"
-      },
-      {
-       "title": "A water crisis in the Amazon tests Brazil’s reliance on hydropower as data centers expand",
-       "url": "https://www.gloucestertimes.com/news/national_world_news/a-water-crisis-in-the-amazon-tests-brazil-s-reliance-on-hydropower-as-data-centers/article_7ed04472-4453-566d-80de-b476f71bd28b.html",
-       "source": "Gloucester Daily Times",
-       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNVS1WqPEOgIGkpAA6qULMKQzhfPy7yk778VULKie5Qc7BMt6jTdc6vEmhRxA"
-      }
-     ],
-     "score": 7.89,
-     "bestRank": 12,
-     "days": 2,
-     "metric": 700,
-     "metricText": "검색 누적 700+",
-     "rank": 5
-    },
-    {
      "key": "benihana",
      "match": "benihana",
      "keyword": "benihana",
@@ -235,11 +202,44 @@
        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQcNXMdpBpz5n1YFKcKlouBIPHQuOD9cy09NQ-3HZsvv-QRlfX-DZABC7800Hk"
       }
      ],
-     "score": 7.5,
-     "bestRank": 7,
+     "score": 7.67,
+     "bestRank": 8,
      "days": 2,
      "metric": 2200,
      "metricText": "검색 누적 2,200+",
+     "rank": 5
+    },
+    {
+     "key": "history",
+     "match": "history",
+     "keyword": "history",
+     "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=US&q=history",
+     "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSM8EI6tvdA06-LgtPO48f-HosUHQNEhXlj6fjxc9Qt6EQZlahmBGoJPRuVthc",
+     "news": [
+      {
+       "title": "Rockport artist fights cancer with paint and brushes",
+       "url": "https://www.gloucestertimes.com/news/local_news/rockport-artist-fights-cancer-with-paint-and-brushes/article_b608ed54-2328-46ba-be66-af064a2d18ac.html",
+       "source": "Gloucester Daily Times",
+       "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSM8EI6tvdA06-LgtPO48f-HosUHQNEhXlj6fjxc9Qt6EQZlahmBGoJPRuVthc"
+      },
+      {
+       "title": "Spring eyed for public hearing on significant striped bass permit changes",
+       "url": "https://www.hgazette.com/news/local_news/spring-eyed-for-public-hearing-on-significant-striped-bass-permit-changes/article_01b854c1-3340-54ab-b6a2-8467584abcab.html",
+       "source": "Haverhill Gazette",
+       "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTaBWeUzQFwlqgHz7RQ1FDO_tMry18LPEMiGxcc8Br135bswtLOS2ARMtE5gC0"
+      },
+      {
+       "title": "A water crisis in the Amazon tests Brazil’s reliance on hydropower as data centers expand",
+       "url": "https://www.gloucestertimes.com/news/national_world_news/a-water-crisis-in-the-amazon-tests-brazil-s-reliance-on-hydropower-as-data-centers/article_7ed04472-4453-566d-80de-b476f71bd28b.html",
+       "source": "Gloucester Daily Times",
+       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNVS1WqPEOgIGkpAA6qULMKQzhfPy7yk778VULKie5Qc7BMt6jTdc6vEmhRxA"
+      }
+     ],
+     "score": 7.33,
+     "bestRank": 19,
+     "days": 2,
+     "metric": 700,
+     "metricText": "검색 누적 700+",
      "rank": 6
     },
     {
@@ -870,6 +870,39 @@
      "rank": 25
     },
     {
+     "key": "colstonloveland",
+     "match": "colstonloveland",
+     "keyword": "colston loveland",
+     "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=US&q=colston%20loveland",
+     "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRIn7dSLB0HaB19JEXj0V7czmr2ypKIIy73MgMXIxdWJswarfuwE-_W2Pp0JTE",
+     "news": [
+      {
+       "title": "Bears TE Colston Loveland set to return Christmas Day against Packers",
+       "url": "https://www.espn.com/nfl/story/_/id/50875118/bears-colston-loveland-set-return-christmas-day-vs-packers",
+       "source": "ESPN",
+       "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRIn7dSLB0HaB19JEXj0V7czmr2ypKIIy73MgMXIxdWJswarfuwE-_W2Pp0JTE"
+      },
+      {
+       "title": "Cronin on Bears injuries ahead of Christmas matchup vs. Packers | 'GMFB'",
+       "url": "https://www.nfl.com/videos/cronin-on-bears-injuries-ahead-of-christmas-matchup-vs-packers-gmfb",
+       "source": "NFL.com",
+       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1GChz_iXCKfJSOYcmWVKbG4efQgdqgRmkj3Se9lC1veijdAy1RodJ8SeP_uk"
+      },
+      {
+       "title": "Colston Loveland (knee) cleared to play in Week 16",
+       "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-24/colston-loveland-knee-cleared-to-play-in-week-16",
+       "source": "NBC Sports",
+       "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQgtvNsatS6m5nxtOYcV7z-h59v-FzClPBG4TSDhbeDQMuduhWPJAPAZr_Igl8"
+      }
+     ],
+     "score": 6.5,
+     "bestRank": 2,
+     "days": 1,
+     "metric": 5000,
+     "metricText": "검색 누적 5,000+",
+     "rank": 26
+    },
+    {
      "key": "spcx",
      "match": "spcx",
      "keyword": "spcx",
@@ -900,7 +933,7 @@
      "days": 1,
      "metric": 10000,
      "metricText": "검색 누적 10,000+",
-     "rank": 26
+     "rank": 27
     },
     {
      "key": "trabzonsporvssebatgençlikspor",
@@ -933,7 +966,7 @@
      "days": 1,
      "metric": 2000,
      "metricText": "검색 누적 2,000+",
-     "rank": 27
+     "rank": 28
     },
     {
      "key": "utsavsairforce",
@@ -966,7 +999,7 @@
      "days": 1,
      "metric": 10000,
      "metricText": "검색 누적 10,000+",
-     "rank": 28
+     "rank": 29
     },
     {
      "key": "alfayhavsalnassr",
@@ -999,39 +1032,6 @@
      "days": 1,
      "metric": 2000,
      "metricText": "검색 누적 2,000+",
-     "rank": 29
-    },
-    {
-     "key": "colstonloveland",
-     "match": "colstonloveland",
-     "keyword": "colston loveland",
-     "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=US&q=colston%20loveland",
-     "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRIn7dSLB0HaB19JEXj0V7czmr2ypKIIy73MgMXIxdWJswarfuwE-_W2Pp0JTE",
-     "news": [
-      {
-       "title": "Bears TE Colston Loveland set to return Christmas Day against Packers",
-       "url": "https://www.espn.com/nfl/story/_/id/50875118/bears-colston-loveland-set-return-christmas-day-vs-packers",
-       "source": "ESPN",
-       "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRIn7dSLB0HaB19JEXj0V7czmr2ypKIIy73MgMXIxdWJswarfuwE-_W2Pp0JTE"
-      },
-      {
-       "title": "Cronin on Bears injuries ahead of Christmas matchup vs. Packers | 'GMFB'",
-       "url": "https://www.nfl.com/videos/cronin-on-bears-injuries-ahead-of-christmas-matchup-vs-packers-gmfb",
-       "source": "NFL.com",
-       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1GChz_iXCKfJSOYcmWVKbG4efQgdqgRmkj3Se9lC1veijdAy1RodJ8SeP_uk"
-      },
-      {
-       "title": "Colston Loveland (knee) cleared to play in Week 16",
-       "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-24/colston-loveland-knee-cleared-to-play-in-week-16",
-       "source": "NBC Sports",
-       "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQgtvNsatS6m5nxtOYcV7z-h59v-FzClPBG4TSDhbeDQMuduhWPJAPAZr_Igl8"
-      }
-     ],
-     "score": 6.44,
-     "bestRank": 2,
-     "days": 1,
-     "metric": 5000,
-     "metricText": "검색 누적 5,000+",
      "rank": 30
     },
     {
@@ -1398,6 +1398,39 @@
      "rank": 41
     },
     {
+     "key": "terremoto",
+     "match": "terremoto",
+     "keyword": "terremoto",
+     "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=US&q=terremoto",
+     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRyxGmereJig_UInOv2BOKI250Gyx4GljQX4ou1nLN0K4YXcEHVMtkiLgCh9lM",
+     "news": [
+      {
+       "title": "Terremoto de magnitud 3.9 cerca de Anchor Point (península de Kenai, Alaska)",
+       "url": "https://www.volcanodiscovery.com/es/sismos/noticias/456959/terremoto-de-magnitud-3-9-cerca-de-anchor-point-peninsula-de-kenai-alaska.html",
+       "source": "Volcano Discovery",
+       "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRyxGmereJig_UInOv2BOKI250Gyx4GljQX4ou1nLN0K4YXcEHVMtkiLgCh9lM"
+      },
+      {
+       "title": "Terremoto moderado mag. 4.0 - 42 km al oeste de Anchor Point, Borough de Península de Kenai, Alaska, Estados Unidos, Thursday 24 Dec 2026 a las 22:12 (GMT -9)",
+       "url": "https://www.volcanodiscovery.com/es/sismos/informe-sismo/23884189/mag3quake-Dec-25-2026-Southern-Alaska.html",
+       "source": "Volcano Discovery",
+       "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRyxGmereJig_UInOv2BOKI250Gyx4GljQX4ou1nLN0K4YXcEHVMtkiLgCh9lM"
+      },
+      {
+       "title": "Moderado sismo de magnitud 4.0 sacude la zona de Anchorage (Alaska)",
+       "url": "https://www.volcanodiscovery.com/es/sismos/noticias/453561/moderado-sismo-de-magnitud-4-0-sacude-la-zona-de-anchorage-alaska.html",
+       "source": "Volcano Discovery",
+       "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcShRKdRlrKZIhFbqhaI2N9lRvvBOCI0MCDm7WXPe2kVWOittS_ChftilaMO_IM"
+      }
+     ],
+     "score": 6.33,
+     "bestRank": 3,
+     "days": 1,
+     "metric": 5000,
+     "metricText": "검색 누적 5,000+",
+     "rank": 42
+    },
+    {
      "key": "christmasstormforecast",
      "match": "christmasstormforecast",
      "keyword": "christmas storm forecast",
@@ -1428,7 +1461,7 @@
      "days": 1,
      "metric": 10000,
      "metricText": "검색 누적 10,000+",
-     "rank": 42
+     "rank": 43
     },
     {
      "key": "dannyramirez",
@@ -1461,7 +1494,7 @@
      "days": 1,
      "metric": 10000,
      "metricText": "검색 누적 10,000+",
-     "rank": 43
+     "rank": 44
     },
     {
      "key": "netflix",
@@ -1494,7 +1527,7 @@
      "days": 1,
      "metric": 2000,
      "metricText": "검색 누적 2,000+",
-     "rank": 44
+     "rank": 45
     },
     {
      "key": "76ersvshornets",
@@ -1527,7 +1560,7 @@
      "days": 1,
      "metric": 10000,
      "metricText": "검색 누적 10,000+",
-     "rank": 45
+     "rank": 46
     },
     {
      "key": "newyorkrangers",
@@ -1560,39 +1593,6 @@
      "days": 1,
      "metric": 2000,
      "metricText": "검색 누적 2,000+",
-     "rank": 46
-    },
-    {
-     "key": "terremoto",
-     "match": "terremoto",
-     "keyword": "terremoto",
-     "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=US&q=terremoto",
-     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRyxGmereJig_UInOv2BOKI250Gyx4GljQX4ou1nLN0K4YXcEHVMtkiLgCh9lM",
-     "news": [
-      {
-       "title": "Terremoto de magnitud 3.9 cerca de Anchor Point (península de Kenai, Alaska)",
-       "url": "https://www.volcanodiscovery.com/es/sismos/noticias/456959/terremoto-de-magnitud-3-9-cerca-de-anchor-point-peninsula-de-kenai-alaska.html",
-       "source": "Volcano Discovery",
-       "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRyxGmereJig_UInOv2BOKI250Gyx4GljQX4ou1nLN0K4YXcEHVMtkiLgCh9lM"
-      },
-      {
-       "title": "Terremoto moderado mag. 4.0 - 42 km al oeste de Anchor Point, Borough de Península de Kenai, Alaska, Estados Unidos, Thursday 24 Dec 2026 a las 22:12 (GMT -9)",
-       "url": "https://www.volcanodiscovery.com/es/sismos/informe-sismo/23884189/mag3quake-Dec-25-2026-Southern-Alaska.html",
-       "source": "Volcano Discovery",
-       "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRyxGmereJig_UInOv2BOKI250Gyx4GljQX4ou1nLN0K4YXcEHVMtkiLgCh9lM"
-      },
-      {
-       "title": "Moderado sismo de magnitud 4.0 sacude la zona de Anchorage (Alaska)",
-       "url": "https://www.volcanodiscovery.com/es/sismos/noticias/453561/moderado-sismo-de-magnitud-4-0-sacude-la-zona-de-anchorage-alaska.html",
-       "source": "Volcano Discovery",
-       "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcShRKdRlrKZIhFbqhaI2N9lRvvBOCI0MCDm7WXPe2kVWOittS_ChftilaMO_IM"
-      }
-     ],
-     "score": 6.22,
-     "bestRank": 3,
-     "days": 1,
-     "metric": 5000,
-     "metricText": "검색 누적 5,000+",
      "rank": 47
     },
     {
@@ -1700,7 +1700,7 @@
    "id": "wikipedia",
    "status": "ok",
    "message": "25일 중 24일 수집",
-   "updatedAt": "2026-12-25T10:21:32Z",
+   "updatedAt": "2026-12-26T02:56:43Z",
    "items": [
     {
      "key": "ramayana~2026film",
@@ -4313,7 +4313,7 @@
   {
    "key": "abc",
    "keyword": "abc",
-   "score": 6.0,
+   "score": 6.08,
    "days": 2,
    "bestRank": 4,
    "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRL3uq_InfL4aIl8jFPXnzpCVOcMG21pAtPeyg02JiiVGO8Myp2JBAqzUKlpmA",
@@ -4321,8 +4321,8 @@
     {
      "id": "google_trends",
      "rank": 1,
-     "score": 12.0,
-     "contribution": 6.0
+     "score": 12.17,
+     "contribution": 6.08
     }
    ],
    "series": [
@@ -4350,7 +4350,7 @@
     0.0,
     0.0,
     45.0,
-    45.0
+    46.25
    ],
    "rank": 45,
    "prevRank": null
@@ -4953,6 +4953,51 @@
    "prevRank": null
   },
   {
+   "key": "coach",
+   "keyword": "coach",
+   "score": 5.25,
+   "days": 2,
+   "bestRank": 7,
+   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9ZxkNlPrjlE2XpM1Oug4oSdG_CxTm8Utp0SLC7-TZ0s2-VeyMj09ReRozB2I",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 2,
+     "score": 10.5,
+     "contribution": 5.25
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    36.25,
+    0.0,
+    42.5
+   ],
+   "rank": 59,
+   "prevRank": null
+  },
+  {
    "key": "spidermanbrandnewday",
    "keyword": "Spider-Man: Brand New Day",
    "score": 5.21,
@@ -4994,7 +5039,7 @@
     0.0,
     0.0
    ],
-   "rank": 59,
+   "rank": 60,
    "prevRank": null
   },
   {
@@ -5039,7 +5084,7 @@
     0.0,
     0.0
    ],
-   "rank": 60,
+   "rank": 61,
    "prevRank": null
   },
   {
@@ -5083,51 +5128,6 @@
     0.0,
     0.0,
     0.0
-   ],
-   "rank": 61,
-   "prevRank": null
-  },
-  {
-   "key": "coach",
-   "keyword": "coach",
-   "score": 5.19,
-   "days": 2,
-   "bestRank": 6,
-   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9ZxkNlPrjlE2XpM1Oug4oSdG_CxTm8Utp0SLC7-TZ0s2-VeyMj09ReRozB2I",
-   "sources": [
-    {
-     "id": "google_trends",
-     "rank": 2,
-     "score": 10.39,
-     "contribution": 5.19
-    }
-   ],
-   "series": [
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    36.25,
-    0.0,
-    41.66
    ],
    "rank": 62,
    "prevRank": null
@@ -6039,51 +6039,6 @@
    "prevRank": null
   },
   {
-   "key": "history",
-   "keyword": "history",
-   "score": 3.94,
-   "days": 2,
-   "bestRank": 12,
-   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSM8EI6tvdA06-LgtPO48f-HosUHQNEhXlj6fjxc9Qt6EQZlahmBGoJPRuVthc",
-   "sources": [
-    {
-     "id": "google_trends",
-     "rank": 5,
-     "score": 7.89,
-     "contribution": 3.94
-    }
-   ],
-   "series": [
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    27.5,
-    31.66
-   ],
-   "rank": 83,
-   "prevRank": null
-  },
-  {
    "key": "scotteastwood",
    "keyword": "Scott Eastwood",
    "score": 3.83,
@@ -6124,6 +6079,51 @@
     48.0,
     44.0,
     0.0
+   ],
+   "rank": 83,
+   "prevRank": null
+  },
+  {
+   "key": "benihana",
+   "keyword": "benihana",
+   "score": 3.83,
+   "days": 2,
+   "bestRank": 8,
+   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-FsqyiAElRLRN-C3q4EdDeHAeniEwXCNuQWeTmlMcbpfxBepsaSBYFTdBT-Q",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 5,
+     "score": 7.67,
+     "contribution": 3.83
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    16.25,
+    41.25
    ],
    "rank": 84,
    "prevRank": null
@@ -6309,51 +6309,6 @@
    "prevRank": null
   },
   {
-   "key": "benihana",
-   "keyword": "benihana",
-   "score": 3.75,
-   "days": 2,
-   "bestRank": 7,
-   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-FsqyiAElRLRN-C3q4EdDeHAeniEwXCNuQWeTmlMcbpfxBepsaSBYFTdBT-Q",
-   "sources": [
-    {
-     "id": "google_trends",
-     "rank": 6,
-     "score": 7.5,
-     "contribution": 3.75
-    }
-   ],
-   "series": [
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    16.25,
-    40.0
-   ],
-   "rank": 89,
-   "prevRank": null
-  },
-  {
    "key": "howardlutnick",
    "keyword": "Howard Lutnick",
    "score": 3.75,
@@ -6395,7 +6350,7 @@
     0.0,
     0.0
    ],
-   "rank": 90,
+   "rank": 89,
    "prevRank": null
   },
   {
@@ -6440,7 +6395,7 @@
     0.0,
     0.0
    ],
-   "rank": 91,
+   "rank": 90,
    "prevRank": null
   },
   {
@@ -6485,7 +6440,7 @@
     0.0,
     0.0
    ],
-   "rank": 92,
+   "rank": 91,
    "prevRank": null
   },
   {
@@ -6530,7 +6485,7 @@
     0.0,
     0.0
    ],
-   "rank": 93,
+   "rank": 92,
    "prevRank": null
   },
   {
@@ -6574,6 +6529,51 @@
     46.0,
     42.0,
     0.0
+   ],
+   "rank": 93,
+   "prevRank": null
+  },
+  {
+   "key": "history",
+   "keyword": "history",
+   "score": 3.67,
+   "days": 2,
+   "bestRank": 19,
+   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSM8EI6tvdA06-LgtPO48f-HosUHQNEhXlj6fjxc9Qt6EQZlahmBGoJPRuVthc",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 6,
+     "score": 7.33,
+     "contribution": 3.67
+    }
+   ],
+   "series": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    27.5,
+    27.5
    ],
    "rank": 94,
    "prevRank": null
