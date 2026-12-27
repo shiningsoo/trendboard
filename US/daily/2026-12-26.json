@@ -1415,10 +1415,1377 @@
   },
   {
    "id": "wikipedia",
-   "status": "pending",
-   "message": "UTC 기준 하루가 끝난 뒤 집계돼요",
-   "updatedAt": "2026-12-27T00:40:54Z",
-   "items": []
+   "status": "ok",
+   "message": null,
+   "updatedAt": "2026-12-27T07:07:45Z",
+   "candidates": [
+    {
+     "key": "king~2026film",
+     "match": "king",
+     "keyword": "King",
+     "subtitle": "2026 film",
+     "metric": 539928,
+     "url": "https://en.wikipedia.org/wiki/King_(2026_film)"
+    },
+    {
+     "key": "harrypotter~tvseries",
+     "match": "harrypotter",
+     "keyword": "Harry Potter",
+     "subtitle": "TV series",
+     "metric": 534810,
+     "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)"
+    },
+    {
+     "key": "avengersdoomsday",
+     "match": "avengersdoomsday",
+     "keyword": "Avengers: Doomsday",
+     "subtitle": null,
+     "metric": 438750,
+     "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
+    },
+    {
+     "key": "werwulf",
+     "match": "werwulf",
+     "keyword": "Werwulf",
+     "subtitle": null,
+     "metric": 423713,
+     "url": "https://en.wikipedia.org/wiki/Werwulf"
+    },
+    {
+     "key": "clinteastwood",
+     "match": "clinteastwood",
+     "keyword": "Clint Eastwood",
+     "subtitle": null,
+     "metric": 258215,
+     "url": "https://en.wikipedia.org/wiki/Clint_Eastwood"
+    },
+    {
+     "key": "thefurthermisadventuresofcliffbooth",
+     "match": "thefurthermisadventuresofcliffbooth",
+     "keyword": "The Further Mis-Adventures of Cliff Booth",
+     "subtitle": null,
+     "metric": 186628,
+     "url": "https://en.wikipedia.org/wiki/The_Further_Mis-Adventures_of_Cliff_Booth"
+    },
+    {
+     "key": "belpowley",
+     "match": "belpowley",
+     "keyword": "Bel Powley",
+     "subtitle": null,
+     "metric": 164862,
+     "url": "https://en.wikipedia.org/wiki/Bel_Powley"
+    },
+    {
+     "key": "dunepartthree",
+     "match": "dunepartthree",
+     "keyword": "Dune: Part Three",
+     "subtitle": null,
+     "metric": 160919,
+     "url": "https://en.wikipedia.org/wiki/Dune:_Part_Three"
+    },
+    {
+     "key": "boxingday",
+     "match": "boxingday",
+     "keyword": "Boxing Day",
+     "subtitle": null,
+     "metric": 159207,
+     "url": "https://en.wikipedia.org/wiki/Boxing_Day"
+    },
+    {
+     "key": "deathsin2026",
+     "match": "deathsin2026",
+     "keyword": "Deaths in 2026",
+     "subtitle": null,
+     "metric": 140747,
+     "url": "https://en.wikipedia.org/wiki/Deaths_in_2026"
+    },
+    {
+     "key": "aakasamlookatara",
+     "match": "aakasamlookatara",
+     "keyword": "Aakasamlo Oka Tara",
+     "subtitle": null,
+     "metric": 139537,
+     "url": "https://en.wikipedia.org/wiki/Aakasamlo_Oka_Tara"
+    },
+    {
+     "key": "arabellastanton",
+     "match": "arabellastanton",
+     "keyword": "Arabella Stanton",
+     "subtitle": null,
+     "metric": 137024,
+     "url": "https://en.wikipedia.org/wiki/Arabella_Stanton"
+    },
+    {
+     "key": "johnlithgow",
+     "match": "johnlithgow",
+     "keyword": "John Lithgow",
+     "subtitle": null,
+     "metric": 124475,
+     "url": "https://en.wikipedia.org/wiki/John_Lithgow"
+    },
+    {
+     "key": "zakkwylde",
+     "match": "zakkwylde",
+     "keyword": "Zakk Wylde",
+     "subtitle": null,
+     "metric": 123245,
+     "url": "https://en.wikipedia.org/wiki/Zakk_Wylde"
+    },
+    {
+     "key": "ahmeng",
+     "match": "ahmeng",
+     "keyword": "Ah Meng",
+     "subtitle": null,
+     "metric": 121993,
+     "url": "https://en.wikipedia.org/wiki/Ah_Meng"
+    },
+    {
+     "key": "dominicmclaughlin",
+     "match": "dominicmclaughlin",
+     "keyword": "Dominic McLaughlin",
+     "subtitle": null,
+     "metric": 118825,
+     "url": "https://en.wikipedia.org/wiki/Dominic_McLaughlin"
+    },
+    {
+     "key": "nationalpaymentscorporationofindia",
+     "match": "nationalpaymentscorporationofindia",
+     "keyword": "National Payments Corporation of India",
+     "subtitle": null,
+     "metric": 117303,
+     "url": "https://en.wikipedia.org/wiki/National_Payments_Corporation_of_India"
+    },
+    {
+     "key": "iranduvaanam",
+     "match": "iranduvaanam",
+     "keyword": "Irandu Vaanam",
+     "subtitle": null,
+     "metric": 116525,
+     "url": "https://en.wikipedia.org/wiki/Irandu_Vaanam"
+    },
+    {
+     "key": "janetmcteer",
+     "match": "janetmcteer",
+     "keyword": "Janet McTeer",
+     "subtitle": null,
+     "metric": 114112,
+     "url": "https://en.wikipedia.org/wiki/Janet_McTeer"
+    },
+    {
+     "key": "nickfrost",
+     "match": "nickfrost",
+     "keyword": "Nick Frost",
+     "subtitle": null,
+     "metric": 112525,
+     "url": "https://en.wikipedia.org/wiki/Nick_Frost"
+    },
+    {
+     "key": "paapaessiedu",
+     "match": "paapaessiedu",
+     "keyword": "Paapa Essiedu",
+     "subtitle": null,
+     "metric": 111913,
+     "url": "https://en.wikipedia.org/wiki/Paapa_Essiedu"
+    },
+    {
+     "key": "jumanjiopenworld",
+     "match": "jumanjiopenworld",
+     "keyword": "Jumanji: Open World",
+     "subtitle": null,
+     "metric": 102155,
+     "url": "https://en.wikipedia.org/wiki/Jumanji:_Open_World"
+    },
+    {
+     "key": "usshershelwoodywilliams",
+     "match": "usshershelwoodywilliams",
+     "keyword": "USS Hershel \"Woody\" Williams",
+     "subtitle": null,
+     "metric": 101469,
+     "url": "https://en.wikipedia.org/wiki/USS_Hershel_%22Woody%22_Williams"
+    },
+    {
+     "key": "anseladams",
+     "match": "anseladams",
+     "keyword": "Ansel Adams",
+     "subtitle": null,
+     "metric": 95834,
+     "url": "https://en.wikipedia.org/wiki/Ansel_Adams"
+    },
+    {
+     "key": "georgemichael",
+     "match": "georgemichael",
+     "keyword": "George Michael",
+     "subtitle": null,
+     "metric": 95304,
+     "url": "https://en.wikipedia.org/wiki/George_Michael"
+    },
+    {
+     "key": "elizabethdebicki",
+     "match": "elizabethdebicki",
+     "keyword": "Elizabeth Debicki",
+     "subtitle": null,
+     "metric": 93380,
+     "url": "https://en.wikipedia.org/wiki/Elizabeth_Debicki"
+    },
+    {
+     "key": "loxpratt",
+     "match": "loxpratt",
+     "keyword": "Lox Pratt",
+     "subtitle": null,
+     "metric": 92744,
+     "url": "https://en.wikipedia.org/wiki/Lox_Pratt"
+    },
+    {
+     "key": "saturdaynightspecial",
+     "match": "saturdaynightspecial",
+     "keyword": "Saturday night special",
+     "subtitle": null,
+     "metric": 90461,
+     "url": "https://en.wikipedia.org/wiki/Saturday_night_special"
+    },
+    {
+     "key": "macaulayculkin",
+     "match": "macaulayculkin",
+     "keyword": "Macaulay Culkin",
+     "subtitle": null,
+     "metric": 88069,
+     "url": "https://en.wikipedia.org/wiki/Macaulay_Culkin"
+    },
+    {
+     "key": "killingofjonbenétramsey",
+     "match": "killingofjonbenétramsey",
+     "keyword": "Killing of JonBenét Ramsey",
+     "subtitle": null,
+     "metric": 81908,
+     "url": "https://en.wikipedia.org/wiki/Killing_of_JonBen%C3%A9t_Ramsey"
+    },
+    {
+     "key": "danielrigby",
+     "match": "danielrigby",
+     "keyword": "Daniel Rigby",
+     "subtitle": null,
+     "metric": 78440,
+     "url": "https://en.wikipedia.org/wiki/Daniel_Rigby"
+    },
+    {
+     "key": "roberteggers",
+     "match": "roberteggers",
+     "keyword": "Robert Eggers",
+     "subtitle": null,
+     "metric": 77914,
+     "url": "https://en.wikipedia.org/wiki/Robert_Eggers"
+    },
+    {
+     "key": "2026chandigarhmunicipalcorporationelection",
+     "match": "2026chandigarhmunicipalcorporationelection",
+     "keyword": "2026 Chandigarh Municipal Corporation election",
+     "subtitle": null,
+     "metric": 77265,
+     "url": "https://en.wikipedia.org/wiki/2026_Chandigarh_Municipal_Corporation_election"
+    },
+    {
+     "key": "nickcannon",
+     "match": "nickcannon",
+     "keyword": "Nick Cannon",
+     "subtitle": null,
+     "metric": 76698,
+     "url": "https://en.wikipedia.org/wiki/Nick_Cannon"
+    },
+    {
+     "key": "avengerssecretwars",
+     "match": "avengerssecretwars",
+     "keyword": "Avengers: Secret Wars",
+     "subtitle": null,
+     "metric": 70358,
+     "url": "https://en.wikipedia.org/wiki/Avengers:_Secret_Wars"
+    },
+    {
+     "key": "jkrowling",
+     "match": "jkrowling",
+     "keyword": "J. K. Rowling",
+     "subtitle": null,
+     "metric": 69486,
+     "url": "https://en.wikipedia.org/wiki/J._K._Rowling"
+    },
+    {
+     "key": "itsawonderfullife",
+     "match": "itsawonderfullife",
+     "keyword": "It's a Wonderful Life",
+     "subtitle": null,
+     "metric": 67581,
+     "url": "https://en.wikipedia.org/wiki/It%27s_a_Wonderful_Life"
+    },
+    {
+     "key": "raygunn",
+     "match": "raygunn",
+     "keyword": "Ray Gunn",
+     "subtitle": null,
+     "metric": 65356,
+     "url": "https://en.wikipedia.org/wiki/Ray_Gunn"
+    },
+    {
+     "key": "johnnyflynn",
+     "match": "johnnyflynn",
+     "keyword": "Johnny Flynn",
+     "subtitle": null,
+     "metric": 63907,
+     "url": "https://en.wikipedia.org/wiki/Johnny_Flynn"
+    },
+    {
+     "key": "clinteastwoodfilmography",
+     "match": "clinteastwoodfilmography",
+     "keyword": "Clint Eastwood filmography",
+     "subtitle": null,
+     "metric": 63624,
+     "url": "https://en.wikipedia.org/wiki/Clint_Eastwood_filmography"
+    },
+    {
+     "key": "johntuggle",
+     "match": "johntuggle",
+     "keyword": "John Tuggle",
+     "subtitle": null,
+     "metric": 63233,
+     "url": "https://en.wikipedia.org/wiki/John_Tuggle"
+    },
+    {
+     "key": "katherineparkinson",
+     "match": "katherineparkinson",
+     "keyword": "Katherine Parkinson",
+     "subtitle": null,
+     "metric": 63167,
+     "url": "https://en.wikipedia.org/wiki/Katherine_Parkinson"
+    },
+    {
+     "key": "lilycollins",
+     "match": "lilycollins",
+     "keyword": "Lily Collins",
+     "subtitle": null,
+     "metric": 60822,
+     "url": "https://en.wikipedia.org/wiki/Lily_Collins"
+    },
+    {
+     "key": "akanearaki",
+     "match": "akanearaki",
+     "keyword": "Akane Araki",
+     "subtitle": null,
+     "metric": 58829,
+     "url": "https://en.wikipedia.org/wiki/Akane_Araki"
+    },
+    {
+     "key": "jamesstewart",
+     "match": "jamesstewart",
+     "keyword": "James Stewart",
+     "subtitle": null,
+     "metric": 58808,
+     "url": "https://en.wikipedia.org/wiki/James_Stewart"
+    },
+    {
+     "key": "listofmarvelcinematicuniversefilms",
+     "match": "listofmarvelcinematicuniversefilms",
+     "keyword": "List of Marvel Cinematic Universe films",
+     "subtitle": null,
+     "metric": 58575,
+     "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_films"
+    },
+    {
+     "key": "emmawatson",
+     "match": "emmawatson",
+     "keyword": "Emma Watson",
+     "subtitle": null,
+     "metric": 57954,
+     "url": "https://en.wikipedia.org/wiki/Emma_Watson"
+    },
+    {
+     "key": "hailmary~2026film",
+     "match": "hailmary",
+     "keyword": "Hail Mary",
+     "subtitle": "2026 film",
+     "metric": 57258,
+     "url": "https://en.wikipedia.org/wiki/Hail_Mary_(2026_film)"
+    },
+    {
+     "key": "dune~2021film",
+     "match": "dune",
+     "keyword": "Dune",
+     "subtitle": "2021 film",
+     "metric": 56672,
+     "url": "https://en.wikipedia.org/wiki/Dune_(2021_film)"
+    },
+    {
+     "key": "jaxonsmithnjigba",
+     "match": "jaxonsmithnjigba",
+     "keyword": "Jaxon Smith-Njigba",
+     "subtitle": null,
+     "metric": 56309,
+     "url": "https://en.wikipedia.org/wiki/Jaxon_Smith-Njigba"
+    },
+    {
+     "key": "mariahcarey",
+     "match": "mariahcarey",
+     "keyword": "Mariah Carey",
+     "subtitle": null,
+     "metric": 56075,
+     "url": "https://en.wikipedia.org/wiki/Mariah_Carey"
+    },
+    {
+     "key": "alanrickman",
+     "match": "alanrickman",
+     "keyword": "Alan Rickman",
+     "subtitle": null,
+     "metric": 55181,
+     "url": "https://en.wikipedia.org/wiki/Alan_Rickman"
+    },
+    {
+     "key": "homealone",
+     "match": "homealone",
+     "keyword": "Home Alone",
+     "subtitle": null,
+     "metric": 54467,
+     "url": "https://en.wikipedia.org/wiki/Home_Alone"
+    },
+    {
+     "key": "catherineohara",
+     "match": "catherineohara",
+     "keyword": "Catherine O'Hara",
+     "subtitle": null,
+     "metric": 54156,
+     "url": "https://en.wikipedia.org/wiki/Catherine_O%27Hara"
+    },
+    {
+     "key": "julieandrews",
+     "match": "julieandrews",
+     "keyword": "Julie Andrews",
+     "subtitle": null,
+     "metric": 53418,
+     "url": "https://en.wikipedia.org/wiki/Julie_Andrews"
+    },
+    {
+     "key": "sylvesterstallone",
+     "match": "sylvesterstallone",
+     "keyword": "Sylvester Stallone",
+     "subtitle": null,
+     "metric": 53278,
+     "url": "https://en.wikipedia.org/wiki/Sylvester_Stallone"
+    },
+    {
+     "key": "ramayana~2026film",
+     "match": "ramayana",
+     "keyword": "Ramayana",
+     "subtitle": "2026 film",
+     "metric": 53058,
+     "url": "https://en.wikipedia.org/wiki/Ramayana_(2026_film)"
+    },
+    {
+     "key": "brucewillis",
+     "match": "brucewillis",
+     "keyword": "Bruce Willis",
+     "subtitle": null,
+     "metric": 51729,
+     "url": "https://en.wikipedia.org/wiki/Bruce_Willis"
+    },
+    {
+     "key": "cédricdoumbé",
+     "match": "cédricdoumbé",
+     "keyword": "Cédric Doumbé",
+     "subtitle": null,
+     "metric": 50870,
+     "url": "https://en.wikipedia.org/wiki/C%C3%A9dric_Doumb%C3%A9"
+    },
+    {
+     "key": "zairefranklin",
+     "match": "zairefranklin",
+     "keyword": "Zaire Franklin",
+     "subtitle": null,
+     "metric": 50479,
+     "url": "https://en.wikipedia.org/wiki/Zaire_Franklin"
+    },
+    {
+     "key": "scotteastwood",
+     "match": "scotteastwood",
+     "keyword": "Scott Eastwood",
+     "subtitle": null,
+     "metric": 50285,
+     "url": "https://en.wikipedia.org/wiki/Scott_Eastwood"
+    },
+    {
+     "key": "anyataylorjoy",
+     "match": "anyataylorjoy",
+     "keyword": "Anya Taylor-Joy",
+     "subtitle": null,
+     "metric": 50052,
+     "url": "https://en.wikipedia.org/wiki/Anya_Taylor-Joy"
+    },
+    {
+     "key": "thatsnotme~thebeachboyssong",
+     "match": "thatsnotme",
+     "keyword": "That's Not Me",
+     "subtitle": "The Beach Boys song",
+     "metric": 47845,
+     "url": "https://en.wikipedia.org/wiki/That%27s_Not_Me_(The_Beach_Boys_song)"
+    },
+    {
+     "key": "duneparttwo",
+     "match": "duneparttwo",
+     "keyword": "Dune: Part Two",
+     "subtitle": null,
+     "metric": 47793,
+     "url": "https://en.wikipedia.org/wiki/Dune:_Part_Two"
+    },
+    {
+     "key": "aarontaylorjohnson",
+     "match": "aarontaylorjohnson",
+     "keyword": "Aaron Taylor-Johnson",
+     "subtitle": null,
+     "metric": 47570,
+     "url": "https://en.wikipedia.org/wiki/Aaron_Taylor-Johnson"
+    },
+    {
+     "key": "zendaya",
+     "match": "zendaya",
+     "keyword": "Zendaya",
+     "subtitle": null,
+     "metric": 46914,
+     "url": "https://en.wikipedia.org/wiki/Zendaya"
+    },
+    {
+     "key": "lebronjames",
+     "match": "lebronjames",
+     "keyword": "LeBron James",
+     "subtitle": null,
+     "metric": 46266,
+     "url": "https://en.wikipedia.org/wiki/LeBron_James"
+    },
+    {
+     "key": "annasarchive",
+     "match": "annasarchive",
+     "keyword": "Anna's Archive",
+     "subtitle": null,
+     "metric": 45662,
+     "url": "https://en.wikipedia.org/wiki/Anna%27s_Archive"
+    },
+    {
+     "key": "listofhighestgrossingfilms",
+     "match": "listofhighestgrossingfilms",
+     "keyword": "List of highest-grossing films",
+     "subtitle": null,
+     "metric": 45557,
+     "url": "https://en.wikipedia.org/wiki/List_of_highest-grossing_films"
+    },
+    {
+     "key": "kwanzaa",
+     "match": "kwanzaa",
+     "keyword": "Kwanzaa",
+     "subtitle": null,
+     "metric": 45538,
+     "url": "https://en.wikipedia.org/wiki/Kwanzaa"
+    },
+    {
+     "key": "thesoundofmusic~film",
+     "match": "thesoundofmusic",
+     "keyword": "The Sound of Music",
+     "subtitle": "film",
+     "metric": 45461,
+     "url": "https://en.wikipedia.org/wiki/The_Sound_of_Music_(film)"
+    },
+    {
+     "key": "harrypotter~filmseries",
+     "match": "harrypotter",
+     "keyword": "Harry Potter",
+     "subtitle": "film series",
+     "metric": 44921,
+     "url": "https://en.wikipedia.org/wiki/Harry_Potter_(film_series)"
+    },
+    {
+     "key": "harrypotter",
+     "match": "harrypotter",
+     "keyword": "Harry Potter",
+     "subtitle": null,
+     "metric": 44784,
+     "url": "https://en.wikipedia.org/wiki/Harry_Potter"
+    },
+    {
+     "key": "scottcaan",
+     "match": "scottcaan",
+     "keyword": "Scott Caan",
+     "subtitle": null,
+     "metric": 44702,
+     "url": "https://en.wikipedia.org/wiki/Scott_Caan"
+    },
+    {
+     "key": "verity~film",
+     "match": "verity",
+     "keyword": "Verity",
+     "subtitle": "film",
+     "metric": 44696,
+     "url": "https://en.wikipedia.org/wiki/Verity_(film)"
+    },
+    {
+     "key": "nosferatu~2024film",
+     "match": "nosferatu",
+     "keyword": "Nosferatu",
+     "subtitle": "2024 film",
+     "metric": 44577,
+     "url": "https://en.wikipedia.org/wiki/Nosferatu_(2024_film)"
+    },
+    {
+     "key": "theodyssey~2026film",
+     "match": "theodyssey",
+     "keyword": "The Odyssey",
+     "subtitle": "2026 film",
+     "metric": 44497,
+     "url": "https://en.wikipedia.org/wiki/The_Odyssey_(2026_film)"
+    },
+    {
+     "key": "florencepugh",
+     "match": "florencepugh",
+     "keyword": "Florence Pugh",
+     "subtitle": null,
+     "metric": 44429,
+     "url": "https://en.wikipedia.org/wiki/Florence_Pugh"
+    },
+    {
+     "key": "emilyinparis",
+     "match": "emilyinparis",
+     "keyword": "Emily in Paris",
+     "subtitle": null,
+     "metric": 43543,
+     "url": "https://en.wikipedia.org/wiki/Emily_in_Paris"
+    },
+    {
+     "key": "sondralocke",
+     "match": "sondralocke",
+     "keyword": "Sondra Locke",
+     "subtitle": null,
+     "metric": 43272,
+     "url": "https://en.wikipedia.org/wiki/Sondra_Locke"
+    },
+    {
+     "key": "joshallen",
+     "match": "joshallen",
+     "keyword": "Josh Allen",
+     "subtitle": null,
+     "metric": 41997,
+     "url": "https://en.wikipedia.org/wiki/Josh_Allen"
+    },
+    {
+     "key": "warwickdavis",
+     "match": "warwickdavis",
+     "keyword": "Warwick Davis",
+     "subtitle": null,
+     "metric": 41976,
+     "url": "https://en.wikipedia.org/wiki/Warwick_Davis"
+    },
+    {
+     "key": "2026infilm",
+     "match": "2026infilm",
+     "keyword": "2026 in film",
+     "subtitle": null,
+     "metric": 41174,
+     "url": "https://en.wikipedia.org/wiki/2026_in_film"
+    },
+    {
+     "key": "lukethallon",
+     "match": "lukethallon",
+     "keyword": "Luke Thallon",
+     "subtitle": null,
+     "metric": 41010,
+     "url": "https://en.wikipedia.org/wiki/Luke_Thallon"
+    },
+    {
+     "key": "achristmasstory",
+     "match": "achristmasstory",
+     "keyword": "A Christmas Story",
+     "subtitle": null,
+     "metric": 40634,
+     "url": "https://en.wikipedia.org/wiki/A_Christmas_Story"
+    },
+    {
+     "key": "bradpitt",
+     "match": "bradpitt",
+     "keyword": "Brad Pitt",
+     "subtitle": null,
+     "metric": 40143,
+     "url": "https://en.wikipedia.org/wiki/Brad_Pitt"
+    },
+    {
+     "key": "spidermanbrandnewday",
+     "match": "spidermanbrandnewday",
+     "keyword": "Spider-Man: Brand New Day",
+     "subtitle": null,
+     "metric": 39680,
+     "url": "https://en.wikipedia.org/wiki/Spider-Man:_Brand_New_Day"
+    },
+    {
+     "key": "elizabethholmes",
+     "match": "elizabethholmes",
+     "keyword": "Elizabeth Holmes",
+     "subtitle": null,
+     "metric": 39666,
+     "url": "https://en.wikipedia.org/wiki/Elizabeth_Holmes"
+    },
+    {
+     "key": "onceuponatimeinhollywood",
+     "match": "onceuponatimeinhollywood",
+     "keyword": "Once Upon a Time in Hollywood",
+     "subtitle": null,
+     "metric": 39162,
+     "url": "https://en.wikipedia.org/wiki/Once_Upon_a_Time_in_Hollywood"
+    },
+    {
+     "key": "lilyrosedepp",
+     "match": "lilyrosedepp",
+     "keyword": "Lily-Rose Depp",
+     "subtitle": null,
+     "metric": 38864,
+     "url": "https://en.wikipedia.org/wiki/Lily-Rose_Depp"
+    },
+    {
+     "key": "haileesteinfeld",
+     "match": "haileesteinfeld",
+     "keyword": "Hailee Steinfeld",
+     "subtitle": null,
+     "metric": 38206,
+     "url": "https://en.wikipedia.org/wiki/Hailee_Steinfeld"
+    },
+    {
+     "key": "patrickstewart",
+     "match": "patrickstewart",
+     "keyword": "Patrick Stewart",
+     "subtitle": null,
+     "metric": 37636,
+     "url": "https://en.wikipedia.org/wiki/Patrick_Stewart"
+    },
+    {
+     "key": "youtube",
+     "match": "youtube",
+     "keyword": "YouTube",
+     "subtitle": null,
+     "metric": 37441,
+     "url": "https://en.wikipedia.org/wiki/YouTube"
+    },
+    {
+     "key": "hilaryswank",
+     "match": "hilaryswank",
+     "keyword": "Hilary Swank",
+     "subtitle": null,
+     "metric": 37366,
+     "url": "https://en.wikipedia.org/wiki/Hilary_Swank"
+    },
+    {
+     "key": "mrirrelevant~film",
+     "match": "mrirrelevant",
+     "keyword": "Mr. Irrelevant",
+     "subtitle": "film",
+     "metric": 37145,
+     "url": "https://en.wikipedia.org/wiki/Mr._Irrelevant_(film)"
+    },
+    {
+     "key": "timothéechalamet",
+     "match": "timothéechalamet",
+     "keyword": "Timothée Chalamet",
+     "subtitle": null,
+     "metric": 37064,
+     "url": "https://en.wikipedia.org/wiki/Timoth%C3%A9e_Chalamet"
+    },
+    {
+     "key": "loveactually",
+     "match": "loveactually",
+     "keyword": "Love Actually",
+     "subtitle": null,
+     "metric": 36980,
+     "url": "https://en.wikipedia.org/wiki/Love_Actually"
+    },
+    {
+     "key": "veraellen",
+     "match": "veraellen",
+     "keyword": "Vera-Ellen",
+     "subtitle": null,
+     "metric": 36887,
+     "url": "https://en.wikipedia.org/wiki/Vera-Ellen"
+    },
+    {
+     "key": "xhamster",
+     "match": "xhamster",
+     "keyword": "XHamster",
+     "subtitle": null,
+     "metric": 36461,
+     "url": "https://en.wikipedia.org/wiki/XHamster"
+    },
+    {
+     "key": "vrushakarma",
+     "match": "vrushakarma",
+     "keyword": "Vrushakarma",
+     "subtitle": null,
+     "metric": 35877,
+     "url": "https://en.wikipedia.org/wiki/Vrushakarma"
+    }
+   ],
+   "items": [
+    {
+     "key": "king~2026film",
+     "match": "king",
+     "keyword": "King",
+     "subtitle": "2026 film",
+     "metric": 539928,
+     "url": "https://en.wikipedia.org/wiki/King_(2026_film)",
+     "metricText": "조회 539,928회",
+     "rank": 1,
+     "score": 100.0
+    },
+    {
+     "key": "harrypotter~tvseries",
+     "match": "harrypotter",
+     "keyword": "Harry Potter",
+     "subtitle": "TV series",
+     "metric": 534810,
+     "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
+     "metricText": "조회 534,810회",
+     "rank": 2,
+     "score": 98.0
+    },
+    {
+     "key": "werwulf",
+     "match": "werwulf",
+     "keyword": "Werwulf",
+     "subtitle": null,
+     "metric": 423713,
+     "url": "https://en.wikipedia.org/wiki/Werwulf",
+     "metricText": "조회 423,713회",
+     "rank": 3,
+     "score": 96.0
+    },
+    {
+     "key": "clinteastwood",
+     "match": "clinteastwood",
+     "keyword": "Clint Eastwood",
+     "subtitle": null,
+     "metric": 258215,
+     "url": "https://en.wikipedia.org/wiki/Clint_Eastwood",
+     "metricText": "조회 258,215회",
+     "rank": 4,
+     "score": 94.0
+    },
+    {
+     "key": "thefurthermisadventuresofcliffbooth",
+     "match": "thefurthermisadventuresofcliffbooth",
+     "keyword": "The Further Mis-Adventures of Cliff Booth",
+     "subtitle": null,
+     "metric": 186628,
+     "url": "https://en.wikipedia.org/wiki/The_Further_Mis-Adventures_of_Cliff_Booth",
+     "metricText": "조회 186,628회",
+     "rank": 5,
+     "score": 92.0
+    },
+    {
+     "key": "belpowley",
+     "match": "belpowley",
+     "keyword": "Bel Powley",
+     "subtitle": null,
+     "metric": 164862,
+     "url": "https://en.wikipedia.org/wiki/Bel_Powley",
+     "metricText": "조회 164,862회",
+     "rank": 6,
+     "score": 90.0
+    },
+    {
+     "key": "boxingday",
+     "match": "boxingday",
+     "keyword": "Boxing Day",
+     "subtitle": null,
+     "metric": 159207,
+     "url": "https://en.wikipedia.org/wiki/Boxing_Day",
+     "metricText": "조회 159,207회",
+     "rank": 7,
+     "score": 88.0
+    },
+    {
+     "key": "aakasamlookatara",
+     "match": "aakasamlookatara",
+     "keyword": "Aakasamlo Oka Tara",
+     "subtitle": null,
+     "metric": 139537,
+     "url": "https://en.wikipedia.org/wiki/Aakasamlo_Oka_Tara",
+     "metricText": "조회 139,537회",
+     "rank": 8,
+     "score": 86.0
+    },
+    {
+     "key": "arabellastanton",
+     "match": "arabellastanton",
+     "keyword": "Arabella Stanton",
+     "subtitle": null,
+     "metric": 137024,
+     "url": "https://en.wikipedia.org/wiki/Arabella_Stanton",
+     "metricText": "조회 137,024회",
+     "rank": 9,
+     "score": 84.0
+    },
+    {
+     "key": "johnlithgow",
+     "match": "johnlithgow",
+     "keyword": "John Lithgow",
+     "subtitle": null,
+     "metric": 124475,
+     "url": "https://en.wikipedia.org/wiki/John_Lithgow",
+     "metricText": "조회 124,475회",
+     "rank": 10,
+     "score": 82.0
+    },
+    {
+     "key": "zakkwylde",
+     "match": "zakkwylde",
+     "keyword": "Zakk Wylde",
+     "subtitle": null,
+     "metric": 123245,
+     "url": "https://en.wikipedia.org/wiki/Zakk_Wylde",
+     "metricText": "조회 123,245회",
+     "rank": 11,
+     "score": 80.0
+    },
+    {
+     "key": "ahmeng",
+     "match": "ahmeng",
+     "keyword": "Ah Meng",
+     "subtitle": null,
+     "metric": 121993,
+     "url": "https://en.wikipedia.org/wiki/Ah_Meng",
+     "metricText": "조회 121,993회",
+     "rank": 12,
+     "score": 78.0
+    },
+    {
+     "key": "dominicmclaughlin",
+     "match": "dominicmclaughlin",
+     "keyword": "Dominic McLaughlin",
+     "subtitle": null,
+     "metric": 118825,
+     "url": "https://en.wikipedia.org/wiki/Dominic_McLaughlin",
+     "metricText": "조회 118,825회",
+     "rank": 13,
+     "score": 76.0
+    },
+    {
+     "key": "nationalpaymentscorporationofindia",
+     "match": "nationalpaymentscorporationofindia",
+     "keyword": "National Payments Corporation of India",
+     "subtitle": null,
+     "metric": 117303,
+     "url": "https://en.wikipedia.org/wiki/National_Payments_Corporation_of_India",
+     "metricText": "조회 117,303회",
+     "rank": 14,
+     "score": 74.0
+    },
+    {
+     "key": "iranduvaanam",
+     "match": "iranduvaanam",
+     "keyword": "Irandu Vaanam",
+     "subtitle": null,
+     "metric": 116525,
+     "url": "https://en.wikipedia.org/wiki/Irandu_Vaanam",
+     "metricText": "조회 116,525회",
+     "rank": 15,
+     "score": 72.0
+    },
+    {
+     "key": "janetmcteer",
+     "match": "janetmcteer",
+     "keyword": "Janet McTeer",
+     "subtitle": null,
+     "metric": 114112,
+     "url": "https://en.wikipedia.org/wiki/Janet_McTeer",
+     "metricText": "조회 114,112회",
+     "rank": 16,
+     "score": 70.0
+    },
+    {
+     "key": "nickfrost",
+     "match": "nickfrost",
+     "keyword": "Nick Frost",
+     "subtitle": null,
+     "metric": 112525,
+     "url": "https://en.wikipedia.org/wiki/Nick_Frost",
+     "metricText": "조회 112,525회",
+     "rank": 17,
+     "score": 68.0
+    },
+    {
+     "key": "paapaessiedu",
+     "match": "paapaessiedu",
+     "keyword": "Paapa Essiedu",
+     "subtitle": null,
+     "metric": 111913,
+     "url": "https://en.wikipedia.org/wiki/Paapa_Essiedu",
+     "metricText": "조회 111,913회",
+     "rank": 18,
+     "score": 66.0
+    },
+    {
+     "key": "jumanjiopenworld",
+     "match": "jumanjiopenworld",
+     "keyword": "Jumanji: Open World",
+     "subtitle": null,
+     "metric": 102155,
+     "url": "https://en.wikipedia.org/wiki/Jumanji:_Open_World",
+     "metricText": "조회 102,155회",
+     "rank": 19,
+     "score": 64.0
+    },
+    {
+     "key": "usshershelwoodywilliams",
+     "match": "usshershelwoodywilliams",
+     "keyword": "USS Hershel \"Woody\" Williams",
+     "subtitle": null,
+     "metric": 101469,
+     "url": "https://en.wikipedia.org/wiki/USS_Hershel_%22Woody%22_Williams",
+     "metricText": "조회 101,469회",
+     "rank": 20,
+     "score": 62.0
+    },
+    {
+     "key": "georgemichael",
+     "match": "georgemichael",
+     "keyword": "George Michael",
+     "subtitle": null,
+     "metric": 95304,
+     "url": "https://en.wikipedia.org/wiki/George_Michael",
+     "metricText": "조회 95,304회",
+     "rank": 21,
+     "score": 60.0
+    },
+    {
+     "key": "elizabethdebicki",
+     "match": "elizabethdebicki",
+     "keyword": "Elizabeth Debicki",
+     "subtitle": null,
+     "metric": 93380,
+     "url": "https://en.wikipedia.org/wiki/Elizabeth_Debicki",
+     "metricText": "조회 93,380회",
+     "rank": 22,
+     "score": 58.0
+    },
+    {
+     "key": "loxpratt",
+     "match": "loxpratt",
+     "keyword": "Lox Pratt",
+     "subtitle": null,
+     "metric": 92744,
+     "url": "https://en.wikipedia.org/wiki/Lox_Pratt",
+     "metricText": "조회 92,744회",
+     "rank": 23,
+     "score": 56.0
+    },
+    {
+     "key": "saturdaynightspecial",
+     "match": "saturdaynightspecial",
+     "keyword": "Saturday night special",
+     "subtitle": null,
+     "metric": 90461,
+     "url": "https://en.wikipedia.org/wiki/Saturday_night_special",
+     "metricText": "조회 90,461회",
+     "rank": 24,
+     "score": 54.0
+    },
+    {
+     "key": "killingofjonbenétramsey",
+     "match": "killingofjonbenétramsey",
+     "keyword": "Killing of JonBenét Ramsey",
+     "subtitle": null,
+     "metric": 81908,
+     "url": "https://en.wikipedia.org/wiki/Killing_of_JonBen%C3%A9t_Ramsey",
+     "metricText": "조회 81,908회",
+     "rank": 25,
+     "score": 52.0
+    },
+    {
+     "key": "danielrigby",
+     "match": "danielrigby",
+     "keyword": "Daniel Rigby",
+     "subtitle": null,
+     "metric": 78440,
+     "url": "https://en.wikipedia.org/wiki/Daniel_Rigby",
+     "metricText": "조회 78,440회",
+     "rank": 26,
+     "score": 50.0
+    },
+    {
+     "key": "roberteggers",
+     "match": "roberteggers",
+     "keyword": "Robert Eggers",
+     "subtitle": null,
+     "metric": 77914,
+     "url": "https://en.wikipedia.org/wiki/Robert_Eggers",
+     "metricText": "조회 77,914회",
+     "rank": 27,
+     "score": 48.0
+    },
+    {
+     "key": "2026chandigarhmunicipalcorporationelection",
+     "match": "2026chandigarhmunicipalcorporationelection",
+     "keyword": "2026 Chandigarh Municipal Corporation election",
+     "subtitle": null,
+     "metric": 77265,
+     "url": "https://en.wikipedia.org/wiki/2026_Chandigarh_Municipal_Corporation_election",
+     "metricText": "조회 77,265회",
+     "rank": 28,
+     "score": 46.0
+    },
+    {
+     "key": "nickcannon",
+     "match": "nickcannon",
+     "keyword": "Nick Cannon",
+     "subtitle": null,
+     "metric": 76698,
+     "url": "https://en.wikipedia.org/wiki/Nick_Cannon",
+     "metricText": "조회 76,698회",
+     "rank": 29,
+     "score": 44.0
+    },
+    {
+     "key": "avengerssecretwars",
+     "match": "avengerssecretwars",
+     "keyword": "Avengers: Secret Wars",
+     "subtitle": null,
+     "metric": 70358,
+     "url": "https://en.wikipedia.org/wiki/Avengers:_Secret_Wars",
+     "metricText": "조회 70,358회",
+     "rank": 30,
+     "score": 42.0
+    },
+    {
+     "key": "jkrowling",
+     "match": "jkrowling",
+     "keyword": "J. K. Rowling",
+     "subtitle": null,
+     "metric": 69486,
+     "url": "https://en.wikipedia.org/wiki/J._K._Rowling",
+     "metricText": "조회 69,486회",
+     "rank": 31,
+     "score": 40.0
+    },
+    {
+     "key": "itsawonderfullife",
+     "match": "itsawonderfullife",
+     "keyword": "It's a Wonderful Life",
+     "subtitle": null,
+     "metric": 67581,
+     "url": "https://en.wikipedia.org/wiki/It%27s_a_Wonderful_Life",
+     "metricText": "조회 67,581회",
+     "rank": 32,
+     "score": 38.0
+    },
+    {
+     "key": "raygunn",
+     "match": "raygunn",
+     "keyword": "Ray Gunn",
+     "subtitle": null,
+     "metric": 65356,
+     "url": "https://en.wikipedia.org/wiki/Ray_Gunn",
+     "metricText": "조회 65,356회",
+     "rank": 33,
+     "score": 36.0
+    },
+    {
+     "key": "johnnyflynn",
+     "match": "johnnyflynn",
+     "keyword": "Johnny Flynn",
+     "subtitle": null,
+     "metric": 63907,
+     "url": "https://en.wikipedia.org/wiki/Johnny_Flynn",
+     "metricText": "조회 63,907회",
+     "rank": 34,
+     "score": 34.0
+    },
+    {
+     "key": "clinteastwoodfilmography",
+     "match": "clinteastwoodfilmography",
+     "keyword": "Clint Eastwood filmography",
+     "subtitle": null,
+     "metric": 63624,
+     "url": "https://en.wikipedia.org/wiki/Clint_Eastwood_filmography",
+     "metricText": "조회 63,624회",
+     "rank": 35,
+     "score": 32.0
+    },
+    {
+     "key": "johntuggle",
+     "match": "johntuggle",
+     "keyword": "John Tuggle",
+     "subtitle": null,
+     "metric": 63233,
+     "url": "https://en.wikipedia.org/wiki/John_Tuggle",
+     "metricText": "조회 63,233회",
+     "rank": 36,
+     "score": 30.0
+    },
+    {
+     "key": "katherineparkinson",
+     "match": "katherineparkinson",
+     "keyword": "Katherine Parkinson",
+     "subtitle": null,
+     "metric": 63167,
+     "url": "https://en.wikipedia.org/wiki/Katherine_Parkinson",
+     "metricText": "조회 63,167회",
+     "rank": 37,
+     "score": 28.0
+    },
+    {
+     "key": "lilycollins",
+     "match": "lilycollins",
+     "keyword": "Lily Collins",
+     "subtitle": null,
+     "metric": 60822,
+     "url": "https://en.wikipedia.org/wiki/Lily_Collins",
+     "metricText": "조회 60,822회",
+     "rank": 38,
+     "score": 26.0
+    },
+    {
+     "key": "akanearaki",
+     "match": "akanearaki",
+     "keyword": "Akane Araki",
+     "subtitle": null,
+     "metric": 58829,
+     "url": "https://en.wikipedia.org/wiki/Akane_Araki",
+     "metricText": "조회 58,829회",
+     "rank": 39,
+     "score": 24.0
+    },
+    {
+     "key": "jamesstewart",
+     "match": "jamesstewart",
+     "keyword": "James Stewart",
+     "subtitle": null,
+     "metric": 58808,
+     "url": "https://en.wikipedia.org/wiki/James_Stewart",
+     "metricText": "조회 58,808회",
+     "rank": 40,
+     "score": 22.0
+    },
+    {
+     "key": "emmawatson",
+     "match": "emmawatson",
+     "keyword": "Emma Watson",
+     "subtitle": null,
+     "metric": 57954,
+     "url": "https://en.wikipedia.org/wiki/Emma_Watson",
+     "metricText": "조회 57,954회",
+     "rank": 41,
+     "score": 20.0
+    },
+    {
+     "key": "hailmary~2026film",
+     "match": "hailmary",
+     "keyword": "Hail Mary",
+     "subtitle": "2026 film",
+     "metric": 57258,
+     "url": "https://en.wikipedia.org/wiki/Hail_Mary_(2026_film)",
+     "metricText": "조회 57,258회",
+     "rank": 42,
+     "score": 18.0
+    },
+    {
+     "key": "dune~2021film",
+     "match": "dune",
+     "keyword": "Dune",
+     "subtitle": "2021 film",
+     "metric": 56672,
+     "url": "https://en.wikipedia.org/wiki/Dune_(2021_film)",
+     "metricText": "조회 56,672회",
+     "rank": 43,
+     "score": 16.0
+    },
+    {
+     "key": "jaxonsmithnjigba",
+     "match": "jaxonsmithnjigba",
+     "keyword": "Jaxon Smith-Njigba",
+     "subtitle": null,
+     "metric": 56309,
+     "url": "https://en.wikipedia.org/wiki/Jaxon_Smith-Njigba",
+     "metricText": "조회 56,309회",
+     "rank": 44,
+     "score": 14.0
+    },
+    {
+     "key": "mariahcarey",
+     "match": "mariahcarey",
+     "keyword": "Mariah Carey",
+     "subtitle": null,
+     "metric": 56075,
+     "url": "https://en.wikipedia.org/wiki/Mariah_Carey",
+     "metricText": "조회 56,075회",
+     "rank": 45,
+     "score": 12.0
+    },
+    {
+     "key": "alanrickman",
+     "match": "alanrickman",
+     "keyword": "Alan Rickman",
+     "subtitle": null,
+     "metric": 55181,
+     "url": "https://en.wikipedia.org/wiki/Alan_Rickman",
+     "metricText": "조회 55,181회",
+     "rank": 46,
+     "score": 10.0
+    },
+    {
+     "key": "homealone",
+     "match": "homealone",
+     "keyword": "Home Alone",
+     "subtitle": null,
+     "metric": 54467,
+     "url": "https://en.wikipedia.org/wiki/Home_Alone",
+     "metricText": "조회 54,467회",
+     "rank": 47,
+     "score": 8.0
+    },
+    {
+     "key": "catherineohara",
+     "match": "catherineohara",
+     "keyword": "Catherine O'Hara",
+     "subtitle": null,
+     "metric": 54156,
+     "url": "https://en.wikipedia.org/wiki/Catherine_O%27Hara",
+     "metricText": "조회 54,156회",
+     "rank": 48,
+     "score": 6.0
+    },
+    {
+     "key": "julieandrews",
+     "match": "julieandrews",
+     "keyword": "Julie Andrews",
+     "subtitle": null,
+     "metric": 53418,
+     "url": "https://en.wikipedia.org/wiki/Julie_Andrews",
+     "metricText": "조회 53,418회",
+     "rank": 49,
+     "score": 4.0
+    },
+    {
+     "key": "sylvesterstallone",
+     "match": "sylvesterstallone",
+     "keyword": "Sylvester Stallone",
+     "subtitle": null,
+     "metric": 53278,
+     "url": "https://en.wikipedia.org/wiki/Sylvester_Stallone",
+     "metricText": "조회 53,278회",
+     "rank": 50,
+     "score": 2.0
+    }
+   ],
+   "excluded": [
+    "Avengers: Doomsday",
+    "Dune: Part Three",
+    "Deaths in 2026",
+    "Ansel Adams",
+    "Macaulay Culkin",
+    "List of Marvel Cinematic Universe films",
+    "Ramayana",
+    "Anna's Archive",
+    "Spider-Man: Brand New Day",
+    "Elizabeth Holmes",
+    "YouTube"
+   ],
+   "note": "최근 28일 중 70% 이상 상위권이던 상시 인기 문서 11건 제외"
   }
  ],
  "start": "2026-12-26",
@@ -1445,6 +2812,40 @@
    "prevRank": null
   },
   {
+   "key": "king",
+   "keyword": "King",
+   "score": 50.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 1,
+     "score": 100.0,
+     "contribution": 50.0
+    }
+   ],
+   "rank": 2,
+   "prevRank": 2
+  },
+  {
+   "key": "harrypotter",
+   "keyword": "Harry Potter",
+   "score": 49.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 2,
+     "score": 98.0,
+     "contribution": 49.0
+    }
+   ],
+   "rank": 3,
+   "prevRank": 4
+  },
+  {
    "key": "bengalsschedule",
    "keyword": "bengals schedule",
    "score": 48.75,
@@ -1458,8 +2859,25 @@
      "contribution": 48.75
     }
    ],
-   "rank": 2,
+   "rank": 4,
    "prevRank": null
+  },
+  {
+   "key": "werwulf",
+   "keyword": "Werwulf",
+   "score": 48.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 3,
+     "score": 96.0,
+     "contribution": 48.0
+    }
+   ],
+   "rank": 5,
+   "prevRank": 10
   },
   {
    "key": "pistonsvsbulls",
@@ -1475,8 +2893,25 @@
      "contribution": 47.5
     }
    ],
-   "rank": 3,
+   "rank": 6,
    "prevRank": null
+  },
+  {
+   "key": "clinteastwood",
+   "keyword": "Clint Eastwood",
+   "score": 47.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 4,
+     "score": 94.0,
+     "contribution": 47.0
+    }
+   ],
+   "rank": 7,
+   "prevRank": 6
   },
   {
    "key": "sunsvsmavericks",
@@ -1492,8 +2927,42 @@
      "contribution": 46.25
     }
    ],
-   "rank": 4,
+   "rank": 8,
    "prevRank": null
+  },
+  {
+   "key": "thefurthermisadventuresofcliffbooth",
+   "keyword": "The Further Mis-Adventures of Cliff Booth",
+   "score": 46.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 5,
+     "score": 92.0,
+     "contribution": 46.0
+    }
+   ],
+   "rank": 9,
+   "prevRank": 13
+  },
+  {
+   "key": "belpowley",
+   "keyword": "Bel Powley",
+   "score": 45.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 6,
+     "score": 90.0,
+     "contribution": 45.0
+    }
+   ],
+   "rank": 10,
+   "prevRank": 1
   },
   {
    "key": "savseng",
@@ -1509,7 +2978,24 @@
      "contribution": 45.0
     }
    ],
-   "rank": 5,
+   "rank": 11,
+   "prevRank": null
+  },
+  {
+   "key": "boxingday",
+   "keyword": "Boxing Day",
+   "score": 44.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 7,
+     "score": 88.0,
+     "contribution": 44.0
+    }
+   ],
+   "rank": 12,
    "prevRank": null
   },
   {
@@ -1526,8 +3012,25 @@
      "contribution": 43.75
     }
    ],
-   "rank": 6,
+   "rank": 13,
    "prevRank": null
+  },
+  {
+   "key": "aakasamlookatara",
+   "keyword": "Aakasamlo Oka Tara",
+   "score": 43.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 8,
+     "score": 86.0,
+     "contribution": 43.0
+    }
+   ],
+   "rank": 14,
+   "prevRank": 49
   },
   {
    "key": "bestmoviestostreamrightnow",
@@ -1543,8 +3046,25 @@
      "contribution": 42.5
     }
    ],
-   "rank": 7,
+   "rank": 15,
    "prevRank": null
+  },
+  {
+   "key": "arabellastanton",
+   "keyword": "Arabella Stanton",
+   "score": 42.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 9,
+     "score": 84.0,
+     "contribution": 42.0
+    }
+   ],
+   "rank": 16,
+   "prevRank": 51
   },
   {
    "key": "deontaywilder",
@@ -1560,8 +3080,25 @@
      "contribution": 41.25
     }
    ],
-   "rank": 8,
+   "rank": 17,
    "prevRank": null
+  },
+  {
+   "key": "johnlithgow",
+   "keyword": "John Lithgow",
+   "score": 41.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 10,
+     "score": 82.0,
+     "contribution": 41.0
+    }
+   ],
+   "rank": 18,
+   "prevRank": 47
   },
   {
    "key": "nfltonight",
@@ -1577,8 +3114,42 @@
      "contribution": 40.0
     }
    ],
-   "rank": 9,
+   "rank": 19,
    "prevRank": null
+  },
+  {
+   "key": "zakkwylde",
+   "keyword": "Zakk Wylde",
+   "score": 40.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 11,
+     "score": 80.0,
+     "contribution": 40.0
+    }
+   ],
+   "rank": 20,
+   "prevRank": null
+  },
+  {
+   "key": "ahmeng",
+   "keyword": "Ah Meng",
+   "score": 39.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 12,
+     "score": 78.0,
+     "contribution": 39.0
+    }
+   ],
+   "rank": 21,
+   "prevRank": 30
   },
   {
    "key": "anthropicaibiologyhypothesescriticism",
@@ -1594,7 +3165,24 @@
      "contribution": 38.75
     }
    ],
-   "rank": 10,
+   "rank": 22,
+   "prevRank": null
+  },
+  {
+   "key": "dominicmclaughlin",
+   "keyword": "Dominic McLaughlin",
+   "score": 38.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 13,
+     "score": 76.0,
+     "contribution": 38.0
+    }
+   ],
+   "rank": 23,
    "prevRank": null
   },
   {
@@ -1611,8 +3199,25 @@
      "contribution": 37.5
     }
    ],
-   "rank": 11,
+   "rank": 24,
    "prevRank": null
+  },
+  {
+   "key": "nationalpaymentscorporationofindia",
+   "keyword": "National Payments Corporation of India",
+   "score": 37.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 14,
+     "score": 74.0,
+     "contribution": 37.0
+    }
+   ],
+   "rank": 25,
+   "prevRank": 24
   },
   {
    "key": "teddanson",
@@ -1628,7 +3233,24 @@
      "contribution": 36.25
     }
    ],
-   "rank": 12,
+   "rank": 26,
+   "prevRank": null
+  },
+  {
+   "key": "iranduvaanam",
+   "keyword": "Irandu Vaanam",
+   "score": 36.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 15,
+     "score": 72.0,
+     "contribution": 36.0
+    }
+   ],
+   "rank": 27,
    "prevRank": null
   },
   {
@@ -1645,8 +3267,42 @@
      "contribution": 35.0
     }
    ],
-   "rank": 13,
+   "rank": 28,
    "prevRank": null
+  },
+  {
+   "key": "janetmcteer",
+   "keyword": "Janet McTeer",
+   "score": 35.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 16,
+     "score": 70.0,
+     "contribution": 35.0
+    }
+   ],
+   "rank": 29,
+   "prevRank": 56
+  },
+  {
+   "key": "nickfrost",
+   "keyword": "Nick Frost",
+   "score": 34.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 17,
+     "score": 68.0,
+     "contribution": 34.0
+    }
+   ],
+   "rank": 30,
+   "prevRank": 37
   },
   {
    "key": "samajeperine",
@@ -1662,8 +3318,25 @@
      "contribution": 33.75
     }
    ],
-   "rank": 14,
+   "rank": 31,
    "prevRank": null
+  },
+  {
+   "key": "paapaessiedu",
+   "keyword": "Paapa Essiedu",
+   "score": 33.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 18,
+     "score": 66.0,
+     "contribution": 33.0
+    }
+   ],
+   "rank": 32,
+   "prevRank": 86
   },
   {
    "key": "bluejacketsvscapitals",
@@ -1679,8 +3352,25 @@
      "contribution": 32.5
     }
    ],
-   "rank": 15,
+   "rank": 33,
    "prevRank": null
+  },
+  {
+   "key": "jumanjiopenworld",
+   "keyword": "Jumanji: Open World",
+   "score": 32.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 19,
+     "score": 64.0,
+     "contribution": 32.0
+    }
+   ],
+   "rank": 34,
+   "prevRank": 46
   },
   {
    "key": "fredwarner",
@@ -1696,8 +3386,42 @@
      "contribution": 31.25
     }
    ],
-   "rank": 16,
+   "rank": 35,
    "prevRank": null
+  },
+  {
+   "key": "usshershelwoodywilliams",
+   "keyword": "USS Hershel \"Woody\" Williams",
+   "score": 31.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 20,
+     "score": 62.0,
+     "contribution": 31.0
+    }
+   ],
+   "rank": 36,
+   "prevRank": null
+  },
+  {
+   "key": "georgemichael",
+   "keyword": "George Michael",
+   "score": 30.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 21,
+     "score": 60.0,
+     "contribution": 30.0
+    }
+   ],
+   "rank": 37,
+   "prevRank": 15
   },
   {
    "key": "simpleflying",
@@ -1713,8 +3437,25 @@
      "contribution": 30.0
     }
    ],
-   "rank": 17,
+   "rank": 38,
    "prevRank": null
+  },
+  {
+   "key": "elizabethdebicki",
+   "keyword": "Elizabeth Debicki",
+   "score": 29.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 22,
+     "score": 58.0,
+     "contribution": 29.0
+    }
+   ],
+   "rank": 39,
+   "prevRank": 53
   },
   {
    "key": "sportstoday",
@@ -1730,7 +3471,24 @@
      "contribution": 28.75
     }
    ],
-   "rank": 18,
+   "rank": 40,
+   "prevRank": null
+  },
+  {
+   "key": "loxpratt",
+   "keyword": "Lox Pratt",
+   "score": 28.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 23,
+     "score": 56.0,
+     "contribution": 28.0
+    }
+   ],
+   "rank": 41,
    "prevRank": null
   },
   {
@@ -1747,8 +3505,25 @@
      "contribution": 27.5
     }
    ],
-   "rank": 19,
+   "rank": 42,
    "prevRank": null
+  },
+  {
+   "key": "saturdaynightspecial",
+   "keyword": "Saturday night special",
+   "score": 27.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 24,
+     "score": 54.0,
+     "contribution": 27.0
+    }
+   ],
+   "rank": 43,
+   "prevRank": 8
   },
   {
    "key": "erlinghaaland",
@@ -1764,7 +3539,41 @@
      "contribution": 26.25
     }
    ],
-   "rank": 20,
+   "rank": 44,
+   "prevRank": null
+  },
+  {
+   "key": "killingofjonbenétramsey",
+   "keyword": "Killing of JonBenét Ramsey",
+   "score": 26.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 25,
+     "score": 52.0,
+     "contribution": 26.0
+    }
+   ],
+   "rank": 45,
+   "prevRank": null
+  },
+  {
+   "key": "danielrigby",
+   "keyword": "Daniel Rigby",
+   "score": 25.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 26,
+     "score": 50.0,
+     "contribution": 25.0
+    }
+   ],
+   "rank": 46,
    "prevRank": null
   },
   {
@@ -1781,7 +3590,24 @@
      "contribution": 25.0
     }
    ],
-   "rank": 21,
+   "rank": 47,
+   "prevRank": null
+  },
+  {
+   "key": "roberteggers",
+   "keyword": "Robert Eggers",
+   "score": 24.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 27,
+     "score": 48.0,
+     "contribution": 24.0
+    }
+   ],
+   "rank": 48,
    "prevRank": null
   },
   {
@@ -1798,7 +3624,24 @@
      "contribution": 23.75
     }
    ],
-   "rank": 22,
+   "rank": 49,
+   "prevRank": null
+  },
+  {
+   "key": "2026chandigarhmunicipalcorporationelection",
+   "keyword": "2026 Chandigarh Municipal Corporation election",
+   "score": 23.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 28,
+     "score": 46.0,
+     "contribution": 23.0
+    }
+   ],
+   "rank": 50,
    "prevRank": null
   },
   {
@@ -1815,8 +3658,25 @@
      "contribution": 22.5
     }
    ],
-   "rank": 23,
+   "rank": 51,
    "prevRank": null
+  },
+  {
+   "key": "nickcannon",
+   "keyword": "Nick Cannon",
+   "score": 22.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 29,
+     "score": 44.0,
+     "contribution": 22.0
+    }
+   ],
+   "rank": 52,
+   "prevRank": 64
   },
   {
    "key": "clavicular",
@@ -1832,7 +3692,41 @@
      "contribution": 21.25
     }
    ],
-   "rank": 24,
+   "rank": 53,
+   "prevRank": null
+  },
+  {
+   "key": "avengerssecretwars",
+   "keyword": "Avengers: Secret Wars",
+   "score": 21.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 30,
+     "score": 42.0,
+     "contribution": 21.0
+    }
+   ],
+   "rank": 54,
+   "prevRank": 73
+  },
+  {
+   "key": "jkrowling",
+   "keyword": "J. K. Rowling",
+   "score": 20.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 31,
+     "score": 40.0,
+     "contribution": 20.0
+    }
+   ],
+   "rank": 55,
    "prevRank": null
   },
   {
@@ -1849,8 +3743,25 @@
      "contribution": 20.0
     }
    ],
-   "rank": 25,
+   "rank": 56,
    "prevRank": null
+  },
+  {
+   "key": "itsawonderfullife",
+   "keyword": "It's a Wonderful Life",
+   "score": 19.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 32,
+     "score": 38.0,
+     "contribution": 19.0
+    }
+   ],
+   "rank": 57,
+   "prevRank": 19
   },
   {
    "key": "noahjupe",
@@ -1866,8 +3777,25 @@
      "contribution": 18.75
     }
    ],
-   "rank": 26,
+   "rank": 58,
    "prevRank": null
+  },
+  {
+   "key": "raygunn",
+   "keyword": "Ray Gunn",
+   "score": 18.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 33,
+     "score": 36.0,
+     "contribution": 18.0
+    }
+   ],
+   "rank": 59,
+   "prevRank": 79
   },
   {
    "key": "seattlemariners",
@@ -1883,7 +3811,24 @@
      "contribution": 17.5
     }
    ],
-   "rank": 27,
+   "rank": 60,
+   "prevRank": null
+  },
+  {
+   "key": "johnnyflynn",
+   "keyword": "Johnny Flynn",
+   "score": 17.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 34,
+     "score": 34.0,
+     "contribution": 17.0
+    }
+   ],
+   "rank": 61,
    "prevRank": null
   },
   {
@@ -1900,7 +3845,41 @@
      "contribution": 16.25
     }
    ],
-   "rank": 28,
+   "rank": 62,
+   "prevRank": null
+  },
+  {
+   "key": "clinteastwoodfilmography",
+   "keyword": "Clint Eastwood filmography",
+   "score": 16.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 35,
+     "score": 32.0,
+     "contribution": 16.0
+    }
+   ],
+   "rank": 63,
+   "prevRank": 39
+  },
+  {
+   "key": "johntuggle",
+   "keyword": "John Tuggle",
+   "score": 15.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 36,
+     "score": 30.0,
+     "contribution": 15.0
+    }
+   ],
+   "rank": 64,
    "prevRank": null
   },
   {
@@ -1917,7 +3896,24 @@
      "contribution": 15.0
     }
    ],
-   "rank": 29,
+   "rank": 65,
+   "prevRank": null
+  },
+  {
+   "key": "katherineparkinson",
+   "keyword": "Katherine Parkinson",
+   "score": 14.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 37,
+     "score": 28.0,
+     "contribution": 14.0
+    }
+   ],
+   "rank": 66,
    "prevRank": null
   },
   {
@@ -1934,7 +3930,24 @@
      "contribution": 13.75
     }
    ],
-   "rank": 30,
+   "rank": 67,
+   "prevRank": null
+  },
+  {
+   "key": "lilycollins",
+   "keyword": "Lily Collins",
+   "score": 13.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 38,
+     "score": 26.0,
+     "contribution": 13.0
+    }
+   ],
+   "rank": 68,
    "prevRank": null
   },
   {
@@ -1951,7 +3964,24 @@
      "contribution": 12.5
     }
    ],
-   "rank": 31,
+   "rank": 69,
+   "prevRank": null
+  },
+  {
+   "key": "akanearaki",
+   "keyword": "Akane Araki",
+   "score": 12.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 39,
+     "score": 24.0,
+     "contribution": 12.0
+    }
+   ],
+   "rank": 70,
    "prevRank": null
   },
   {
@@ -1968,7 +3998,41 @@
      "contribution": 11.25
     }
    ],
-   "rank": 32,
+   "rank": 71,
+   "prevRank": null
+  },
+  {
+   "key": "jamesstewart",
+   "keyword": "James Stewart",
+   "score": 11.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 40,
+     "score": 22.0,
+     "contribution": 11.0
+    }
+   ],
+   "rank": 72,
+   "prevRank": 32
+  },
+  {
+   "key": "emmawatson",
+   "keyword": "Emma Watson",
+   "score": 10.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 41,
+     "score": 20.0,
+     "contribution": 10.0
+    }
+   ],
+   "rank": 73,
    "prevRank": null
   },
   {
@@ -1985,8 +4049,25 @@
      "contribution": 10.0
     }
    ],
-   "rank": 33,
+   "rank": 74,
    "prevRank": null
+  },
+  {
+   "key": "hailmary",
+   "keyword": "Hail Mary",
+   "score": 9.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 42,
+     "score": 18.0,
+     "contribution": 9.0
+    }
+   ],
+   "rank": 75,
+   "prevRank": 84
   },
   {
    "key": "xrpledger",
@@ -2002,7 +4083,24 @@
      "contribution": 8.75
     }
    ],
-   "rank": 34,
+   "rank": 76,
+   "prevRank": null
+  },
+  {
+   "key": "dune",
+   "keyword": "Dune",
+   "score": 8.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 43,
+     "score": 16.0,
+     "contribution": 8.0
+    }
+   ],
+   "rank": 77,
    "prevRank": null
   },
   {
@@ -2019,7 +4117,24 @@
      "contribution": 7.5
     }
    ],
-   "rank": 35,
+   "rank": 78,
+   "prevRank": null
+  },
+  {
+   "key": "jaxonsmithnjigba",
+   "keyword": "Jaxon Smith-Njigba",
+   "score": 7.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 44,
+     "score": 14.0,
+     "contribution": 7.0
+    }
+   ],
+   "rank": 79,
    "prevRank": null
   },
   {
@@ -2036,8 +4151,25 @@
      "contribution": 6.25
     }
    ],
-   "rank": 36,
+   "rank": 80,
    "prevRank": null
+  },
+  {
+   "key": "mariahcarey",
+   "keyword": "Mariah Carey",
+   "score": 6.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 45,
+     "score": 12.0,
+     "contribution": 6.0
+    }
+   ],
+   "rank": 81,
+   "prevRank": 75
   },
   {
    "key": "acebailey",
@@ -2053,8 +4185,42 @@
      "contribution": 5.0
     }
    ],
-   "rank": 37,
+   "rank": 82,
    "prevRank": null
+  },
+  {
+   "key": "alanrickman",
+   "keyword": "Alan Rickman",
+   "score": 5.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 46,
+     "score": 10.0,
+     "contribution": 5.0
+    }
+   ],
+   "rank": 83,
+   "prevRank": null
+  },
+  {
+   "key": "homealone",
+   "keyword": "Home Alone",
+   "score": 4.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 47,
+     "score": 8.0,
+     "contribution": 4.0
+    }
+   ],
+   "rank": 84,
+   "prevRank": 34
   },
   {
    "key": "antoniowilliams",
@@ -2070,8 +4236,25 @@
      "contribution": 3.75
     }
    ],
-   "rank": 38,
+   "rank": 85,
    "prevRank": null
+  },
+  {
+   "key": "catherineohara",
+   "keyword": "Catherine O'Hara",
+   "score": 3.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 48,
+     "score": 6.0,
+     "contribution": 3.0
+    }
+   ],
+   "rank": 86,
+   "prevRank": 36
   },
   {
    "key": "michaelburry",
@@ -2087,7 +4270,24 @@
      "contribution": 2.5
     }
    ],
-   "rank": 39,
+   "rank": 87,
+   "prevRank": null
+  },
+  {
+   "key": "julieandrews",
+   "keyword": "Julie Andrews",
+   "score": 2.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 49,
+     "score": 4.0,
+     "contribution": 2.0
+    }
+   ],
+   "rank": 88,
    "prevRank": null
   },
   {
@@ -2104,11 +4304,28 @@
      "contribution": 1.25
     }
    ],
-   "rank": 40,
+   "rank": 89,
+   "prevRank": null
+  },
+  {
+   "key": "sylvesterstallone",
+   "keyword": "Sylvester Stallone",
+   "score": 1.0,
+   "days": 1,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 50,
+     "score": 2.0,
+     "contribution": 1.0
+    }
+   ],
+   "rank": 90,
    "prevRank": null
   }
  ],
  "hasPrevious": true,
- "isPartial": true,
- "generatedAt": "2026-12-27T00:40:54Z"
+ "isPartial": false,
+ "generatedAt": "2026-12-27T07:07:45Z"
 }
