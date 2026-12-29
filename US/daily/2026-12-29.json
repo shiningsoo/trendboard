@@ -1,0 +1,554 @@
+{
+ "schemaVersion": 1,
+ "region": "US",
+ "period": "daily",
+ "key": "2026-12-29",
+ "sources": [
+  {
+   "id": "google_trends",
+   "status": "ok",
+   "message": null,
+   "updatedAt": "2026-12-29T08:16:49Z",
+   "items": [
+    {
+     "key": "blue",
+     "match": "blue",
+     "keyword": "blue",
+     "metric": 500,
+     "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=US&q=blue",
+     "firstSeen": "2026-12-29T08:16:49Z",
+     "appearances": 1,
+     "news": [
+      {
+       "title": "Blue Star Donuts closes all four Portland locations after 14 years",
+       "url": "https://www.kgw.com/article/money/business/blue-star-donuts-closes-four-portland-locations/283-b55f4cc1-e3d3-45be-a1f2-d5eaaaf9f0fd",
+       "source": "KGW",
+       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVCJeQfq_U3rZKo-51hFqzIJtiAFGBNfSAxfxs4w5mZwI0t-57NlTmWg_N2ko"
+      },
+      {
+       "title": "Popular donut chain closes all stores after 14 years",
+       "url": "https://finance.yahoo.com/small-business/articles/popular-donut-chain-closes-stores-210000919.html",
+       "source": "Yahoo Finance",
+       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdPhVkOSKkZU-tdNziuoPTV8C9rr8s57eEr5kJC7vffOhy6ipPKLk9nvqNAgk"
+      },
+      {
+       "title": "Blue Star Donuts closes after 14 years of hand-making donuts",
+       "url": "https://katu.com/news/local/blue-star-donuts-closes-after-14-years-of-hand-making-donuts-coffee-portland-oregon-instagram",
+       "source": "KATU",
+       "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQRD19diIGDyQLjEkmKLDNBqgjlaZVXex_2Rxnpzn63kjehYCu-tEkpBIxKM9E"
+      }
+     ],
+     "metricText": "검색 500+",
+     "lastSeen": "2026-12-29T08:16:49Z",
+     "startedAt": "2026-12-29T07:30:00Z",
+     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVCJeQfq_U3rZKo-51hFqzIJtiAFGBNfSAxfxs4w5mZwI0t-57NlTmWg_N2ko",
+     "rank": 1,
+     "score": 100.0
+    },
+    {
+     "key": "sfweather",
+     "match": "sfweather",
+     "keyword": "sf weather",
+     "metric": 200,
+     "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=US&q=sf%20weather",
+     "firstSeen": "2026-12-29T08:16:49Z",
+     "appearances": 1,
+     "news": [
+      {
+       "title": "Storm live updates: Flood Watch in effect for entire Bay Area; Blizzard Warning for Sierra Nevada",
+       "url": "https://abc7news.com/live-updates/bay-area-weather-live-updates-flood-watch-effect-entire-region-storm-dump-several-feet-snow-sierra-nevada/20202007/",
+       "source": "ABC7 Bay Area",
+       "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSgTZhk-DuPRuA_uIfQl-oIfUwzA-4fawftRzkYiAUIPYFnB4-21NC_q4SjJ6A"
+      },
+      {
+       "title": "Bay Area braces for week of damaging winds, heavy rain and more flooding",
+       "url": "https://www.nbcbayarea.com/news/local/new-bay-area-storm-series-flooding-monday-tuesday/4196329/",
+       "source": "NBC Bay Area",
+       "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQEyCn9hkXBHSex20rQs1dKuTSrWP0KtMFTLdudSa_5pX7HEE07rZ_TWtfUjgk"
+      },
+      {
+       "title": "Bay Area storm updates: Heavy rain expected through New Year’s Day",
+       "url": "https://www.ktvu.com/live-blog/news/live-updates-heavy-storm-bay-area-through-new-years-day",
+       "source": "KTVU",
+       "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSyrg2TNQiDt3AUuqhHbM0qz9sq7NWDRLhH3yJZSZjHMhNZ4zDfHAvvwEDDQSc"
+      }
+     ],
+     "metricText": "검색 200+",
+     "lastSeen": "2026-12-29T08:16:49Z",
+     "startedAt": "2026-12-29T07:30:00Z",
+     "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSgTZhk-DuPRuA_uIfQl-oIfUwzA-4fawftRzkYiAUIPYFnB4-21NC_q4SjJ6A",
+     "rank": 2,
+     "score": 90.0
+    },
+    {
+     "key": "2026movies",
+     "match": "2026movies",
+     "keyword": "2026 movies",
+     "metric": 100,
+     "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=US&q=2026%20movies",
+     "firstSeen": "2026-12-29T08:16:49Z",
+     "appearances": 1,
+     "news": [
+      {
+       "title": "The best films of 2026 … you might not have seen",
+       "url": "https://www.theguardian.com/culture/2026/dec/28/best-films-2026-you-might-not-have-seen",
+       "source": "The Guardian",
+       "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSiomSNjRrP9_N2lZ-_Ic0U1zKX1v0xlwiE7eQWZsoCzQw7GYOy3Mr4FE2Wj6M"
+      },
+      {
+       "title": "The Ryan Gosling Hit That Showed That Old-Fashioned Stardom Could Still Launch a Movie Into the Stratosphere",
+       "url": "https://slate.com/culture/2026/12/project-hail-mary-ryan-gosling-movie-box-office-doomsday.html",
+       "source": "Slate",
+       "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRyyLzfsctFselMLIG_BJaJgOXQkLOg5UiB0WW5UCy2XiF6FspESkm7HcdTtUs"
+      },
+      {
+       "title": "The year in review: 2026's most popular movies, music, and more",
+       "url": "https://www.cbsnews.com/news/the-year-in-review-2026-most-popular-movies-music-and-more/",
+       "source": "CBS News",
+       "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSm7CybQvymrMX5ige43Mx7F6W3URtNE8nGRxUYDnQrXqAcLMVLy5yRFYh5ybU"
+      }
+     ],
+     "metricText": "검색 100+",
+     "lastSeen": "2026-12-29T08:16:49Z",
+     "startedAt": "2026-12-29T07:20:00Z",
+     "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSiomSNjRrP9_N2lZ-_Ic0U1zKX1v0xlwiE7eQWZsoCzQw7GYOy3Mr4FE2Wj6M",
+     "rank": 3,
+     "score": 80.0
+    },
+    {
+     "key": "alilarter",
+     "match": "alilarter",
+     "keyword": "ali larter",
+     "metric": 100,
+     "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=US&q=ali%20larter",
+     "firstSeen": "2026-12-29T08:16:49Z",
+     "appearances": 1,
+     "news": [
+      {
+       "title": "When does Season 3 of ‘Landman’ start? New season release date update",
+       "url": "https://decider.com/2026/12/26/landman-season-3-release-date-start-new-season-return/",
+       "source": "Decider",
+       "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS1252s9Sbs5KHHMpvn7vRlJx16kmH2gJHje8hr8Q_i_7HJ1HvNfCcfHL1Q5zk"
+      },
+      {
+       "title": "‘Landman’ Season 3 Officially Confirms Changes to Its Star-Studded Cast",
+       "url": "https://www.imdb.com/news/ni66163999/?ref_=nmnw_art_perm",
+       "source": "IMDb",
+       "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRkirw1hzLVQyd0LGo4BXbfOMs2BB17VAFzrNkf5KUvBoTxEoWcgEijdFMCtNY"
+      },
+      {
+       "title": "Billy Bob Thornton Officially Reunites With Ali Larter in New Look at Taylor Sheridan’s ‘Landman’ Season 3",
+       "url": "https://collider.com/taylor-sheridan-landman-season-3-new-look-release-date-early-2027/",
+       "source": "Collider",
+       "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS1cMt5teaIGjA9CIHsINFe_kbnVj7YVArYd8fFuQm-4JZa3JmQMXK7ffDOS4s"
+      }
+     ],
+     "metricText": "검색 100+",
+     "lastSeen": "2026-12-29T08:16:49Z",
+     "startedAt": "2026-12-29T07:30:00Z",
+     "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS1252s9Sbs5KHHMpvn7vRlJx16kmH2gJHje8hr8Q_i_7HJ1HvNfCcfHL1Q5zk",
+     "rank": 4,
+     "score": 70.0
+    },
+    {
+     "key": "elchapo",
+     "match": "elchapo",
+     "keyword": "el chapo",
+     "metric": 100,
+     "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=US&q=el%20chapo",
+     "firstSeen": "2026-12-29T08:16:49Z",
+     "appearances": 1,
+     "news": [
+      {
+       "title": "Kate del Castillo sigue con su defensa luego de ganar un fallo en el caso del Chapo Guzmán",
+       "url": "https://www.dallasnews.com/espanol/al-dia/espectaculos/article/kate-castillo-victima-chapo-guzman-22600299.php",
+       "source": "Dallas News",
+       "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSTr4u60eoCP7aLsQPwlisDB4dLDrYqniDAfxdcJHbb6kUl_v37KLvczlaRk3c"
+      },
+      {
+       "title": "Kate del Castillo gana amparo tras 10 años de litigio",
+       "url": "https://laexpresion.com.mx/2026/12/27/kate-del-castillo-gana-amparo/",
+       "source": "La Expresión - Periódico Digital",
+       "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTHk7UxQC2SiPPNXkp1S9_T8VXtLQT_vBzaXPGquFqVxhoCaaMoKxYB8R8XEnY"
+      },
+      {
+       "title": "Kate del Castillo obtiene amparo tras 10 años de conflicto legal",
+       "url": "https://laverdad.com.mx/2026/12/kate-del-castillo-obtiene-amparo-tras-10-anos-de-conflicto-legal/",
+       "source": "La Verdad de Tamaulipas",
+       "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSO2JQS9KNk6svxLqGGO1UEMeG3KR-VueFMtMcFrTG7do1dXbN5PhuA4il7f8Q"
+      }
+     ],
+     "metricText": "검색 100+",
+     "lastSeen": "2026-12-29T08:16:49Z",
+     "startedAt": "2026-12-29T07:20:00Z",
+     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSTr4u60eoCP7aLsQPwlisDB4dLDrYqniDAfxdcJHbb6kUl_v37KLvczlaRk3c",
+     "rank": 5,
+     "score": 60.0
+    },
+    {
+     "key": "markruffalo",
+     "match": "markruffalo",
+     "keyword": "mark ruffalo",
+     "metric": 100,
+     "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=US&q=mark%20ruffalo",
+     "firstSeen": "2026-12-29T08:16:49Z",
+     "appearances": 1,
+     "news": [
+      {
+       "title": "Novelist William Kennedy, who made Albany his muse, dies at 98",
+       "url": "https://www.npr.org/2026/12/23/511471769/william-kennedy-dead",
+       "source": "NPR",
+       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvM-fAynLuyoHL3lPotFjgYYTM9m1S3LndrSn3nnrKiR4QiQWUghafj4kGz2w"
+      },
+      {
+       "title": "William Kennedy Obituary (2026) - Averill Park, NY - Albany Times Union",
+       "url": "https://www.legacy.com/us/obituaries/timesunion-albany/name/william-kennedy-obituary?id=63289155",
+       "source": "Legacy | Obituary",
+       "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRSM4Jt0lBkjEExGQncFclhBM40NdJt9lJZegc1eN3H27mVHbFobqFanIi2V6o"
+      },
+      {
+       "title": "William Kennedy, Novelist Best Known for ‘Ironweed,’ Dies at 98",
+       "url": "https://www.nytimes.com/2026/12/22/books/william-kennedy-dead.html",
+       "source": "The New York Times",
+       "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTeZCsxU82OTj64sCkA-KaiwynUr5Lx5biEN0lzaEU-66YFIvcqki5wcEIoM1U"
+      }
+     ],
+     "metricText": "검색 100+",
+     "lastSeen": "2026-12-29T08:16:49Z",
+     "startedAt": "2026-12-29T07:40:00Z",
+     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvM-fAynLuyoHL3lPotFjgYYTM9m1S3LndrSn3nnrKiR4QiQWUghafj4kGz2w",
+     "rank": 6,
+     "score": 50.0
+    },
+    {
+     "key": "mlblockout",
+     "match": "mlblockout",
+     "keyword": "mlb lockout",
+     "metric": 100,
+     "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=US&q=mlb%20lockout",
+     "firstSeen": "2026-12-29T08:16:49Z",
+     "appearances": 1,
+     "news": [
+      {
+       "title": "Abdul El-Sayed 'sad' Tarik Skubal left Tigers, has MLB lockout idea",
+       "url": "https://www.freep.com/story/sports/mlb/tigers/2026/12/28/detroit-tigers-abdul-ey-sayed-tarik-skubal-mlb-lockout/93403144007/",
+       "source": "Detroit Free Press",
+       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJwmpb9sIVg0pSPvfG-14QGGhp_4qjEX1bTgQPhJ5C-Q93SRNvdqVoMwAdJWw"
+      },
+      {
+       "title": "Blake Snell Reveals True Feelings Over Tarik Skubal’s Departure",
+       "url": "https://sports.yahoo.com/mlb/articles/blake-snell-reveals-true-feelings-044527356.html",
+       "source": "Yahoo Sports",
+       "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRLO6YgW-CI8WRtx9jnOmeAGmrZW0HdCzSTX2fAJIiAo0xnxLvYfMUSta9gEoQ"
+      },
+      {
+       "title": "Blake Snell on Tarik Skubal’s $450 Million Mets Deal: ‘How Could I Be Upset?’",
+       "url": "https://dodgersbeat.com/blake-snell-tarik-skubal-mets-contract-reaction/",
+       "source": "DodgersBeat",
+       "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTB8Ix1fy3S50e-CWks0ozV_s5pTWnYkLVLa60Pm2zXAhFBxFWsc7gJoMotURk"
+      }
+     ],
+     "metricText": "검색 100+",
+     "lastSeen": "2026-12-29T08:16:49Z",
+     "startedAt": "2026-12-29T07:50:00Z",
+     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJwmpb9sIVg0pSPvfG-14QGGhp_4qjEX1bTgQPhJ5C-Q93SRNvdqVoMwAdJWw",
+     "rank": 7,
+     "score": 40.0
+    },
+    {
+     "key": "seahawksplayoffpictureafterlions",
+     "match": "seahawksplayoffpictureafterlions",
+     "keyword": "seahawks playoff picture after lions",
+     "metric": 100,
+     "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=US&q=seahawks%20playoff%20picture%20after%20lions",
+     "firstSeen": "2026-12-29T08:16:49Z",
+     "appearances": 1,
+     "news": [
+      {
+       "title": "A rooting guide for Seahawks fans as playoff picture comes into focus",
+       "url": "https://www.seattletimes.com/sports/seahawks/breaking-down-seahawks-nfc-playoff-picture-scenarios-before-week-17/",
+       "source": "The Seattle Times",
+       "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSGeDTUrV8Pm5zUtrf-d1EvYRgyOSR09-1VIFbq6DIrm-2G7jo5hzFEUWDNa0c"
+      },
+      {
+       "title": "Where are the Seahawks in the NFC playoff picture after Monday’s night’s big game?",
+       "url": "https://www.fieldgulls.com/seattle-seahawks-nfl-playoffs/183547/seahawks-playoff-picture-nfc-wild-card-race-week-16",
+       "source": "Field Gulls",
+       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1ZU5uTQ7sX8wyUtPwzj41R4kqPu85D7DDX69xGHt49y5tJ-f2mp6nMOmnXgU"
+      },
+      {
+       "title": "How MNF will impact Seahawks’ path to 5th seed for NFC playoffs",
+       "url": "https://sports.mynorthwest.com/nfl/seattle-seahawks/how-mnf-impacts-seattle-seahawks-path-nfc-playoffs-fifth-seed",
+       "source": "Seattle Sports",
+       "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQOgLSuI7bkl3-2xOqaOjMr3D3ztNNy1ai6ZCe_jL9qht33x8ORi2hk8_GLYvE"
+      }
+     ],
+     "metricText": "검색 100+",
+     "lastSeen": "2026-12-29T08:16:49Z",
+     "startedAt": "2026-12-29T08:00:00Z",
+     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSGeDTUrV8Pm5zUtrf-d1EvYRgyOSR09-1VIFbq6DIrm-2G7jo5hzFEUWDNa0c",
+     "rank": 8,
+     "score": 30.0
+    },
+    {
+     "key": "sofiavergara",
+     "match": "sofiavergara",
+     "keyword": "sofia vergara",
+     "metric": 100,
+     "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=US&q=sofia%20vergara",
+     "firstSeen": "2026-12-29T08:16:49Z",
+     "appearances": 1,
+     "news": [
+      {
+       "title": "Sofía Vergara’s Backless Floral Maxi Meets Zoey Deutch’s Black Minidress",
+       "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/sof-vergara-backless-floral-maxi-061725899.html",
+       "source": "Yahoo",
+       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpEqhgp7VJX--uVDKQkesG5wJ8fWRX_q1W37xsHJcXZNaIbRYdQIB9Ioh_eTI"
+      },
+      {
+       "title": "Sofia Vergara Is Ready To Party in Stringy Norma Kamali Backless Dress",
+       "url": "https://www.thefashionspot.com/fashion-news/998461-sofia-vergara-stringy-backless-dress-norma-kamali-party",
+       "source": "theFashionSpot",
+       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqebdF_bN9iPbjjaZhb7sBAUOcfhFS1o87h24VUA80r00MYbCGnsW8GbLEw7A"
+      },
+      {
+       "title": "Sofía Vergara’s One-Shoulder Party Look Comes With a Sweet Birthday Tribute",
+       "url": "https://www.momtastic.com/celebrities/829898-sofia-vergara-burgundy-one-shoulder-dress-mom-birthday/",
+       "source": "Momtastic",
+       "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR7vG7cE5pF1wXvsg_YZHb1LGxiAoiVcST5GEVdqGNxGT5hnJrlj7z9Wr4skbQ"
+      }
+     ],
+     "metricText": "검색 100+",
+     "lastSeen": "2026-12-29T08:16:49Z",
+     "startedAt": "2026-12-29T07:50:00Z",
+     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpEqhgp7VJX--uVDKQkesG5wJ8fWRX_q1W37xsHJcXZNaIbRYdQIB9Ioh_eTI",
+     "rank": 9,
+     "score": 20.0
+    },
+    {
+     "key": "tomfelton",
+     "match": "tomfelton",
+     "keyword": "tom felton",
+     "metric": 100,
+     "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=US&q=tom%20felton",
+     "firstSeen": "2026-12-29T08:16:49Z",
+     "appearances": 1,
+     "news": [
+      {
+       "title": "Draco Malfoy gets a stylish makeover in HBO's 'Harry Potter' series",
+       "url": "https://www.usatoday.com/story/entertainment/style/2026/12/28/lox-pratt-style-hbo-harry-potter-draco-malfoy/93395996007/",
+       "source": "USA Today",
+       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrtavQjJ2k4DEtpv3-Z6r6jzDmVeZVjBlKDG9i8RVMgM7isEXY6QpUkC_D5iI"
+      },
+      {
+       "title": "Tom Felton Told HBO’s New Draco Malfoy to Steal Props and Take Pictures",
+       "url": "https://parade.com/news/tom-felton-told-hbos-new-draco-malfoy-to-steal-props-and-take-pictures",
+       "source": "Parade Magazine",
+       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxbEQjyA02qOMpkiPd7T-aEbKIWn7C3gr-cDfXiUSioLyACYOWdytZJAGQCpY"
+      },
+      {
+       "title": "Harry Potter Fans Praise New Draco Malfoy Actor Lox Pratt for Capturing the Character's Trademark Arrogance",
+       "url": "https://www.ibtimes.co.uk/lox-pratt-draco-malfoy-fans-praise-performance-1841257",
+       "source": "International Business Times UK",
+       "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRv4ovCITTa-8pGpDyNr5vgfVus7HlqZjFUhc3c5B0KnfCQgCaoWAGfp7c3CdU"
+      }
+     ],
+     "metricText": "검색 100+",
+     "lastSeen": "2026-12-29T08:16:49Z",
+     "startedAt": "2026-12-29T07:20:00Z",
+     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrtavQjJ2k4DEtpv3-Z6r6jzDmVeZVjBlKDG9i8RVMgM7isEXY6QpUkC_D5iI",
+     "rank": 10,
+     "score": 10.0
+    }
+   ],
+   "polls": 1
+  },
+  {
+   "id": "wikipedia",
+   "status": "pending",
+   "message": "UTC 기준 하루가 끝난 뒤 집계돼요",
+   "updatedAt": null,
+   "items": []
+  }
+ ],
+ "start": "2026-12-29",
+ "end": "2026-12-29",
+ "days": [
+  "2026-12-29"
+ ],
+ "combined": [
+  {
+   "key": "blue",
+   "keyword": "blue",
+   "score": 50.0,
+   "days": 1,
+   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVCJeQfq_U3rZKo-51hFqzIJtiAFGBNfSAxfxs4w5mZwI0t-57NlTmWg_N2ko",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 1,
+     "score": 100.0,
+     "contribution": 50.0
+    }
+   ],
+   "rank": 1,
+   "prevRank": null
+  },
+  {
+   "key": "sfweather",
+   "keyword": "sf weather",
+   "score": 45.0,
+   "days": 1,
+   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSgTZhk-DuPRuA_uIfQl-oIfUwzA-4fawftRzkYiAUIPYFnB4-21NC_q4SjJ6A",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 2,
+     "score": 90.0,
+     "contribution": 45.0
+    }
+   ],
+   "rank": 2,
+   "prevRank": null
+  },
+  {
+   "key": "2026movies",
+   "keyword": "2026 movies",
+   "score": 40.0,
+   "days": 1,
+   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSiomSNjRrP9_N2lZ-_Ic0U1zKX1v0xlwiE7eQWZsoCzQw7GYOy3Mr4FE2Wj6M",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 3,
+     "score": 80.0,
+     "contribution": 40.0
+    }
+   ],
+   "rank": 3,
+   "prevRank": null
+  },
+  {
+   "key": "alilarter",
+   "keyword": "ali larter",
+   "score": 35.0,
+   "days": 1,
+   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS1252s9Sbs5KHHMpvn7vRlJx16kmH2gJHje8hr8Q_i_7HJ1HvNfCcfHL1Q5zk",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 4,
+     "score": 70.0,
+     "contribution": 35.0
+    }
+   ],
+   "rank": 4,
+   "prevRank": null
+  },
+  {
+   "key": "elchapo",
+   "keyword": "el chapo",
+   "score": 30.0,
+   "days": 1,
+   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSTr4u60eoCP7aLsQPwlisDB4dLDrYqniDAfxdcJHbb6kUl_v37KLvczlaRk3c",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 5,
+     "score": 60.0,
+     "contribution": 30.0
+    }
+   ],
+   "rank": 5,
+   "prevRank": null
+  },
+  {
+   "key": "markruffalo",
+   "keyword": "mark ruffalo",
+   "score": 25.0,
+   "days": 1,
+   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvM-fAynLuyoHL3lPotFjgYYTM9m1S3LndrSn3nnrKiR4QiQWUghafj4kGz2w",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 6,
+     "score": 50.0,
+     "contribution": 25.0
+    }
+   ],
+   "rank": 6,
+   "prevRank": null
+  },
+  {
+   "key": "mlblockout",
+   "keyword": "mlb lockout",
+   "score": 20.0,
+   "days": 1,
+   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJwmpb9sIVg0pSPvfG-14QGGhp_4qjEX1bTgQPhJ5C-Q93SRNvdqVoMwAdJWw",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 7,
+     "score": 40.0,
+     "contribution": 20.0
+    }
+   ],
+   "rank": 7,
+   "prevRank": null
+  },
+  {
+   "key": "seahawksplayoffpictureafterlions",
+   "keyword": "seahawks playoff picture after lions",
+   "score": 15.0,
+   "days": 1,
+   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSGeDTUrV8Pm5zUtrf-d1EvYRgyOSR09-1VIFbq6DIrm-2G7jo5hzFEUWDNa0c",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 8,
+     "score": 30.0,
+     "contribution": 15.0
+    }
+   ],
+   "rank": 8,
+   "prevRank": null
+  },
+  {
+   "key": "sofiavergara",
+   "keyword": "sofia vergara",
+   "score": 10.0,
+   "days": 1,
+   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpEqhgp7VJX--uVDKQkesG5wJ8fWRX_q1W37xsHJcXZNaIbRYdQIB9Ioh_eTI",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 9,
+     "score": 20.0,
+     "contribution": 10.0
+    }
+   ],
+   "rank": 9,
+   "prevRank": null
+  },
+  {
+   "key": "tomfelton",
+   "keyword": "tom felton",
+   "score": 5.0,
+   "days": 1,
+   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrtavQjJ2k4DEtpv3-Z6r6jzDmVeZVjBlKDG9i8RVMgM7isEXY6QpUkC_D5iI",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 10,
+     "score": 10.0,
+     "contribution": 5.0
+    }
+   ],
+   "rank": 10,
+   "prevRank": null
+  }
+ ],
+ "hasPrevious": true,
+ "isPartial": true,
+ "generatedAt": "2026-12-29T08:16:49Z"
+}
