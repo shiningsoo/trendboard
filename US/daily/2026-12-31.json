@@ -8,7 +8,7 @@
    "id": "google_trends",
    "status": "ok",
    "message": null,
-   "updatedAt": "2026-12-31T07:55:16Z",
+   "updatedAt": "2026-12-31T16:21:14Z",
    "items": [
     {
      "key": "hotel",
@@ -46,6 +46,76 @@
      "score": 100.0
     },
     {
+     "key": "collision",
+     "match": "collision",
+     "keyword": "collision",
+     "metric": 2000,
+     "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=US&q=collision",
+     "firstSeen": "2026-12-31T16:21:14Z",
+     "appearances": 1,
+     "news": [
+      {
+       "title": "Aviation bill stemming from 2025 midair crash over Potomac River signed into law",
+       "url": "https://www.espn.com/olympics/story/_/id/50929328/aviation-bill-stemming-25-potomac-crash-becomes-law",
+       "source": "ESPN",
+       "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRCotXDdXVwbVAIe5kKjxt-I13-8Lz8wF5Wzs08lvsAAcJmBKmC3Cxn59FnVNk"
+      },
+      {
+       "title": "Trump signs US aviation safety bill after fatal air collision",
+       "url": "https://www.reuters.com/legal/government/trump-signs-us-aviation-safety-bill-after-fatal-air-collision-2026-12-31/",
+       "source": "Reuters",
+       "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRHIX0gaG91P2dZF1BJ-HRGhmVKr-o_de8VDXz2T8WcJmHzu_BLFQBO2JQ4QRk"
+      },
+      {
+       "title": "Trump signs bipartisan ROTOR Act into law after deadly 2025 Reagan Airport crash",
+       "url": "https://www.fox5dc.com/news/trump-signs-rotor-act-into-law-dca-crash",
+       "source": "FOX 5 DC",
+       "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRGsYpaFAEf1eUjkS1DV1ZyoYa_ot-3Wm6rPwrOYro0gYs6fgP16rWyT5UQZ-0"
+      }
+     ],
+     "metricText": "검색 2,000+",
+     "lastSeen": "2026-12-31T16:21:14Z",
+     "startedAt": "2026-12-31T15:20:00Z",
+     "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRCotXDdXVwbVAIe5kKjxt-I13-8Lz8wF5Wzs08lvsAAcJmBKmC3Cxn59FnVNk",
+     "rank": 2,
+     "score": 95.0
+    },
+    {
+     "key": "covidnewstoday",
+     "match": "covidnewstoday",
+     "keyword": "covid news today",
+     "metric": 2000,
+     "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=US&q=covid%20news%20today",
+     "firstSeen": "2026-12-31T16:21:14Z",
+     "appearances": 1,
+     "news": [
+      {
+       "title": "Maps Show How COVID, Flu, RSV Outbreaks Compare as Perijove Wave Peaks",
+       "url": "https://www.newsweek.com/maps-covid-flu-rsv-perijove-wave-peak-12894587",
+       "source": "Newsweek",
+       "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQeY1C_A-tO_Z4OKvw9s0XfG8IgBYcrt8lNeMzpBhTBKsTQi-2wdYCsEqW-kWo"
+      },
+      {
+       "title": "Doctors warn of respiratory virus \"tripledemic\" as Georgia flu deaths reach 134 since mid-October",
+       "url": "https://www.cbsnews.com/atlanta/news/doctors-warn-of-respiratory-virus-tripledemic-as-georgia-flu-deaths-reach-134-since-mid-october/",
+       "source": "CBS News",
+       "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSXU4gUVEALW3WU59H0FmwMEeYJLWqPJTp2lSEj7lk4mOw6gUE3dP5hB6-3x4s"
+      },
+      {
+       "title": "Respiratory illnesses spike after the holidays: health officials",
+       "url": "https://www.fox21news.com/news/respiratory-illnesses-spike-after-the-holidays-health-officials/",
+       "source": "FOX21 News Colorado",
+       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRww6UNOeYFntJ7Ai-ljhe0nR6PfaHS6gaTHj5wl0RQrD_NXq-dNsk_FPaapYk"
+      }
+     ],
+     "metricText": "검색 2,000+",
+     "lastSeen": "2026-12-31T16:21:14Z",
+     "startedAt": "2026-12-31T15:10:00Z",
+     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQeY1C_A-tO_Z4OKvw9s0XfG8IgBYcrt8lNeMzpBhTBKsTQi-2wdYCsEqW-kWo",
+     "rank": 3,
+     "score": 90.0
+    },
+    {
      "key": "newyearseve2027",
      "match": "newyearseve2027",
      "keyword": "new year's eve 2027",
@@ -77,8 +147,113 @@
      "lastSeen": "2026-12-31T07:55:16Z",
      "startedAt": "2026-12-31T07:20:00Z",
      "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSNDz45y4AdtICWAE6uzA9kvYc02_n6xwzmkToKsnIBEdUc7bXrKDIlqZ8TPMk",
-     "rank": 2,
-     "score": 90.0
+     "rank": 4,
+     "score": 85.0
+    },
+    {
+     "key": "jayleno",
+     "match": "jayleno",
+     "keyword": "jay leno",
+     "metric": 1000,
+     "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=US&q=jay%20leno",
+     "firstSeen": "2026-12-31T16:21:14Z",
+     "appearances": 1,
+     "news": [
+      {
+       "title": "Jay Leno Drives the Ultra-Rare 1964 Studebaker Avanti R3, One of Only 9 Ever Made",
+       "url": "https://www.autoevolution.com/news/jay-leno-drives-the-ultra-rare-1964-studebaker-avanti-r3-one-of-only-9-ever-made-280555.html",
+       "source": "autoevolution",
+       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiHqLTKSQHklG48Vnup7JtDUCu1sKcqOMjuX3bao4vNjggrtAiFGoq702pgNM"
+      },
+      {
+       "title": "The Avanti Could Have Saved Studebaker, but It Ran Out of Time",
+       "url": "https://www.hagerty.com/media/entertainment/the-avanti-could-have-saved-studebaker-but-it-ran-out-of-time/",
+       "source": "Hagerty",
+       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnNfOBIy47kOtitKoK-bfIoBPzLhjL1uNt1hIvQUClneyuE0sJtXBieJ0CD60"
+      },
+      {
+       "title": "Jay Leno Drives a 1-of-9 Studebaker Whose Engine the Factory Wouldn’t Warranty",
+       "url": "https://www.motorbiscuit.com/jay-leno-drives-a-1-of-9-studebaker-whose-engine-the-factory-wouldnt-warranty/",
+       "source": "MotorBiscuit",
+       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShgpk7cCJTNIqsdhdAAHw9H21eX6a_rkLbTq_nu-Hk7Nxwg0D8Kau6NwYQgfc"
+      }
+     ],
+     "metricText": "검색 1,000+",
+     "lastSeen": "2026-12-31T16:21:14Z",
+     "startedAt": "2026-12-31T15:10:00Z",
+     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiHqLTKSQHklG48Vnup7JtDUCu1sKcqOMjuX3bao4vNjggrtAiFGoq702pgNM",
+     "rank": 5,
+     "score": 80.0
+    },
+    {
+     "key": "miniseries",
+     "match": "miniseries",
+     "keyword": "miniseries",
+     "metric": 1000,
+     "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=US&q=miniseries",
+     "firstSeen": "2026-12-31T16:21:14Z",
+     "appearances": 1,
+     "news": [
+      {
+       "title": "Netflix's 8-Part Thriller Miniseries Based On A Bestseller Is Impossible To Stop Watching",
+       "url": "https://www.yahoo.com/entertainment/tv/articles/netflixs-8-part-thriller-miniseries-114521594.html",
+       "source": "Yahoo",
+       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGmm-17NrJenMuFPnQry5_knE7vgv5Z3QdV1mITVAx8sjq8aveQWkX0fYb7jQ"
+      },
+      {
+       "title": "Pill a detective in JonBenet Ramsay miniseries on Netflix",
+       "url": "https://news.gulfbreezenews.com/articles/pill-a-detective-in-jonbenet-ramsay-miniseries-on-netflix/",
+       "source": "Gulf Breeze News",
+       "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSsHxvlUwXgRVDVKUz2UHcrU6j_j-O1Lp-8nAdqLAsQ8fShjdjJDu5higKzOos"
+      },
+      {
+       "title": "Stanley Kubrick Hailed This 38-Year-Old Miniseries As 'The Best TV Show of All Time'",
+       "url": "https://www.cbr.com/stanley-kubrick-praised-dekalog/",
+       "source": "Comic Book Resources",
+       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7Mz6v9w85MJAQbwcfbhltL7-FmO63Z3UISXVuI21dTNsvCnwItqzsDKvMtSs"
+      }
+     ],
+     "metricText": "검색 1,000+",
+     "lastSeen": "2026-12-31T16:21:14Z",
+     "startedAt": "2026-12-31T14:50:00Z",
+     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGmm-17NrJenMuFPnQry5_knE7vgv5Z3QdV1mITVAx8sjq8aveQWkX0fYb7jQ",
+     "rank": 6,
+     "score": 75.0
+    },
+    {
+     "key": "upcominggreencardchanges2027",
+     "match": "upcominggreencardchanges2027",
+     "keyword": "upcoming green card changes 2027",
+     "metric": 1000,
+     "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=US&q=upcoming%20green%20card%20changes%202027",
+     "firstSeen": "2026-12-31T16:21:14Z",
+     "appearances": 1,
+     "news": [
+      {
+       "title": "Green Card Update: Four Major Changes Coming in January",
+       "url": "https://www.newsweek.com/green-card-update-four-major-changes-january-12873658",
+       "source": "Newsweek",
+       "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRTJVL8G9vwjKSnH_4RMu-sJIXFa7mJ-maFXhrnFwQSH0eP_lAtLNBvoRzrVGc"
+      },
+      {
+       "title": "H-1B Alternative Pitched In Frisco Faces $137,500 Hike Friday",
+       "url": "https://dallasexpress.com/metroplex/h-1b-alternative-pitched-in-frisco-faces-137500-hike-friday/",
+       "source": "Dallas Express",
+       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjG51w3es4dlLegNZTO8wbQn6WLvIfSEZdUC5bSyETEpncCRiRUoP3tGJaIgM"
+      },
+      {
+       "title": "Updated federal naturalization application to require applicants to list social media usernames",
+       "url": "https://www.guampdn.com/news/updated-federal-naturalization-application-to-require-applicants-to-list-social-media-usernames/article_1f075b9a-d06a-4bb7-8d72-af2d0a6cb881.html",
+       "source": "guampdn.com",
+       "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSoIxhqlBX7qrx9ZHi97RvqmrzlqBgBhs-3snDR2M-_66_c2mnFx6LGmoLg5-o"
+      }
+     ],
+     "metricText": "검색 1,000+",
+     "lastSeen": "2026-12-31T16:21:14Z",
+     "startedAt": "2026-12-31T15:30:00Z",
+     "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRTJVL8G9vwjKSnH_4RMu-sJIXFa7mJ-maFXhrnFwQSH0eP_lAtLNBvoRzrVGc",
+     "rank": 7,
+     "score": 70.0
     },
     {
      "key": "surgeon",
@@ -112,8 +287,148 @@
      "lastSeen": "2026-12-31T07:55:16Z",
      "startedAt": "2026-12-31T07:40:00Z",
      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS-ApU0pyA-_HmDIdHktJNNsyeexKbSHRMl29Zl20Jcg0IlbcnhqHrh21PN5C0",
-     "rank": 3,
-     "score": 80.0
+     "rank": 8,
+     "score": 65.0
+    },
+    {
+     "key": "alkholoodclubalhazm",
+     "match": "alkholoodclubalhazm",
+     "keyword": "al-kholood club - al-hazm",
+     "metric": 500,
+     "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=US&q=al-kholood%20club%20-%20al-hazm",
+     "firstSeen": "2026-12-31T16:21:14Z",
+     "appearances": 1,
+     "news": [
+      {
+       "title": "Al Kholood vs Al Hazem Preview & Prediction",
+       "url": "https://www.thestatszone.com/al-kholood-vs-al-hazem-preview-prediction-256681",
+       "source": "The Stats Zone",
+       "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSpnJwi19q51tROw3UFJCm_Wx5BTxAGev01H8JVsiitI4rDBvYUnh6PAVkuJ4s"
+      },
+      {
+       "title": "Preview: Al Kholood vs Al Hazem - prediction, team news, lineups",
+       "url": "https://www.sportsmole.co.uk/football/al-hazm/preview/al-kholood-vs-al-hazem-prediction-team-news-lineups_612051.html",
+       "source": "Sports Mole",
+       "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTRWnkJz6vlQPYbXshi4Ta4iDC22tdrfH8rrnBHioU87M_oXHax5LfWIKGLmps"
+      },
+      {
+       "title": "Al Kholood v Al Hazm live: Saudi Pro League match stats",
+       "url": "https://jadwallive.com/en/news/23652",
+       "source": "jadwallive.com",
+       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpJ80AFFVYDOlunZ2KuUIA2s4l-A9Mczok-CYbYDvafvHA5qzFhXmlubiHCjs"
+      }
+     ],
+     "metricText": "검색 500+",
+     "lastSeen": "2026-12-31T16:21:14Z",
+     "startedAt": "2026-12-31T15:00:00Z",
+     "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSpnJwi19q51tROw3UFJCm_Wx5BTxAGev01H8JVsiitI4rDBvYUnh6PAVkuJ4s",
+     "rank": 9,
+     "score": 60.0
+    },
+    {
+     "key": "januarysocialsecuritypaymentschedule",
+     "match": "januarysocialsecuritypaymentschedule",
+     "keyword": "january social security payment schedule",
+     "metric": 500,
+     "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=US&q=january%20social%20security%20payment%20schedule",
+     "firstSeen": "2026-12-31T16:21:14Z",
+     "appearances": 1,
+     "news": [
+      {
+       "title": "January 2027 Social Security schedule: Early SSI dates",
+       "url": "https://www.democratandchronicle.com/story/news/2026/12/31/january-2027-social-security-ssi-payment-schedule-cola/93128505007/",
+       "source": "Democrat and Chronicle",
+       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRdL8dxJqsutY0-5123SkRAt-h1bL7rLUnFCvQ7BwzcX1MX8bwXwdW8dxJBs4"
+      },
+      {
+       "title": "What's changing for retirees in Medicare, Social Security, and more in 2027",
+       "url": "https://finance.yahoo.com/economy/article/whats-changing-for-retirees-in-medicare-social-security-and-more-in-2027-110000546.html",
+       "source": "Yahoo Finance",
+       "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQe48grsQWRyjlUDYfP8TOWStWfPrwpCknmFhVbGU_FQzTME-uG5X8XsrbpJKI"
+      },
+      {
+       "title": "Social Security payments are increasing this week. How much to expect",
+       "url": "https://www.freep.com/story/money/personal-finance/2026/12/30/supplemental-social-security-income-benefits-cost-of-living-adjustment/93421894007/",
+       "source": "Detroit Free Press",
+       "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSHXnAADEJ6ZLBlENNfpR1Q3YboGb6x55_IoUv0wrr8Yx7HZMfeglTq4vk7ng4"
+      }
+     ],
+     "metricText": "검색 500+",
+     "lastSeen": "2026-12-31T16:21:14Z",
+     "startedAt": "2026-12-31T16:00:00Z",
+     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRdL8dxJqsutY0-5123SkRAt-h1bL7rLUnFCvQ7BwzcX1MX8bwXwdW8dxJBs4",
+     "rank": 10,
+     "score": 55.0
+    },
+    {
+     "key": "jjgabriel",
+     "match": "jjgabriel",
+     "keyword": "jj gabriel",
+     "metric": 500,
+     "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=US&q=jj%20gabriel",
+     "firstSeen": "2026-12-31T16:21:14Z",
+     "appearances": 1,
+     "news": [
+      {
+       "title": "JJ Gabriel deal agreed by Real Madrid and Man United - sources",
+       "url": "https://www.espn.com/soccer/story/_/id/50929590/jj-gabriel-deal-man-united-real-madrid",
+       "source": "ESPN",
+       "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTVMwdLAeuWelcs7G8P_C3f4K-prFYdP8IWO7JIre_WuP8Ncy7skRaYv6kDw6s"
+      },
+      {
+       "title": "JJ Gabriel: Real Madrid ‘Finalize’ First January Transfer With Man Utd for Unexpected Fee",
+       "url": "https://www.si.com/soccer/jj-gabriel-real-madrid-transfer-man-utd-unexpected-fee",
+       "source": "Sports Illustrated",
+       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDcCiH1nGblW66hylBwuiF4_NJv6FM0mk8ERvFG5QiqxlCCEuufuOcgdhwJxw"
+      },
+      {
+       "title": "No early spotlight: Mourinho maps out a different path for Real Madrid's new signing",
+       "url": "https://www.goal.com/en/news/no-early-spotlight-mourinho-maps-out-a-different-path-for-real-madrid-s-new-signing/bltafed60b50c35ffe7",
+       "source": "Goal.com",
+       "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTTuSkKzPjEXjGQbmO_180jzftuwHeRR9NjuD9xWji_HxH7gAssssLuR1gQnnc"
+      }
+     ],
+     "metricText": "검색 500+",
+     "lastSeen": "2026-12-31T16:21:14Z",
+     "startedAt": "2026-12-31T15:40:00Z",
+     "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTVMwdLAeuWelcs7G8P_C3f4K-prFYdP8IWO7JIre_WuP8Ncy7skRaYv6kDw6s",
+     "rank": 11,
+     "score": 50.0
+    },
+    {
+     "key": "stock",
+     "match": "stock",
+     "keyword": "stock",
+     "metric": 500,
+     "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=US&q=stock",
+     "firstSeen": "2026-12-31T16:21:14Z",
+     "appearances": 1,
+     "news": [
+      {
+       "title": "S&P 500 slides for a fourth day as final session kicks off, cutting 2026's gain to less than 7%: Live updates",
+       "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
+       "source": "CNBC",
+       "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRxXvvVAl3XBMpXiSiBlILlqIm7SvCXhL6FUYGxo1FvNtTMtlkF8VEj-CdHPSc"
+      },
+      {
+       "title": "Markets dip, oil prices soar and Treasury yields rise to close out a turbulent 2026",
+       "url": "https://www.wane.com/news/business/ap-business/ap-tokyo-and-some-other-asian-markets-are-closed-for-a-holiday-while-those-that-are-open-trade-mixed/",
+       "source": "WANE 15",
+       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4SZI4Tc1WR994XYpJw3V7CSIgTsl6jV3APor_8TwxCHnoAHPSDnGBuHMflLQ"
+      },
+      {
+       "title": "Markets open lower, oil prices soar and Treasury yields rise to close out a turbulent 2026",
+       "url": "https://apnews.com/article/stock-markets-holiday-rates-inflation-jobs-98875c4d203d516faf7cc4cf894e86a2",
+       "source": "AP News",
+       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1Oh7Y3zNTdJMjouaBI7sGzxMFcdIjgVV2Sl0H1AzL2BxouAZcX4yHlnkRhik"
+      }
+     ],
+     "metricText": "검색 500+",
+     "lastSeen": "2026-12-31T16:21:14Z",
+     "startedAt": "2026-12-31T16:00:00Z",
+     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRxXvvVAl3XBMpXiSiBlILlqIm7SvCXhL6FUYGxo1FvNtTMtlkF8VEj-CdHPSc",
+     "rank": 12,
+     "score": 45.0
     },
     {
      "key": "bar",
@@ -147,8 +462,8 @@
      "lastSeen": "2026-12-31T07:55:16Z",
      "startedAt": "2026-12-31T07:30:00Z",
      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcREcC5eHD3dfg69frygqYIQKwslzP93wK_FRVm-ob3YTVhMui2nRYIqk2Dv7bo",
-     "rank": 4,
-     "score": 70.0
+     "rank": 13,
+     "score": 40.0
     },
     {
      "key": "laketahoesnowstorm",
@@ -182,8 +497,8 @@
      "lastSeen": "2026-12-31T07:55:16Z",
      "startedAt": "2026-12-31T07:30:00Z",
      "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSb1exkP52tLxMFocEN8euuNNsuajjnQwxMne-Bhnzab5DuYBlOVknLh1CHVzo",
-     "rank": 5,
-     "score": 60.0
+     "rank": 14,
+     "score": 35.0
     },
     {
      "key": "market",
@@ -217,8 +532,43 @@
      "lastSeen": "2026-12-31T07:55:16Z",
      "startedAt": "2026-12-31T07:20:00Z",
      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSHE1cIoblvOuR1rAFVFZ8H6_oBHFJeTWTbGRionzPxkS_9XtJ9r87CXWFHnoA",
-     "rank": 6,
-     "score": 50.0
+     "rank": 15,
+     "score": 30.0
+    },
+    {
+     "key": "appetizersfornewyearseve",
+     "match": "appetizersfornewyearseve",
+     "keyword": "appetizers for new years eve",
+     "metric": 200,
+     "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=US&q=appetizers%20for%20new%20years%20eve",
+     "firstSeen": "2026-12-31T16:21:14Z",
+     "appearances": 1,
+     "news": [
+      {
+       "title": "3 recipes for a casual New Year’s Eve party",
+       "url": "https://www.startribune.com/3-recipes-for-a-casual-new-years-eve-party/601946404",
+       "source": "Star Tribune",
+       "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSkON-KyBRp67q2dUPxDqR6xpfgNEzPSpuoqCNwT5u0LFSscaKg47-s9_APDO0"
+      },
+      {
+       "title": "New Years Eve Bites: Whipped Goat Cheese, Stuffed Olives, More",
+       "url": "https://www.today.com/video/how-to-make-goat-cheese-dip-stuffed-olives-parmesan-crackers-276087877973",
+       "source": "TODAY.com",
+       "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ0XReLFjKc4Y1Hl7ogMV18_uGLQzND0nffk5eAGNYAlF7drGUPkWzpXEvPbOg"
+      },
+      {
+       "title": "27 New Year’s Eve Appetizer Recipes to Snack on Between Now and Midnight",
+       "url": "https://www.foodandwine.com/new-years-eve-appetizer-recipes-12406095",
+       "source": "Food & Wine",
+       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJ2Qr37Hn3kXQOaBP82tjsDOl8cZetaFK7CWC-VVoke5NkFTvn5YOTe2XwTEI"
+      }
+     ],
+     "metricText": "검색 200+",
+     "lastSeen": "2026-12-31T16:21:14Z",
+     "startedAt": "2026-12-31T15:50:00Z",
+     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSkON-KyBRp67q2dUPxDqR6xpfgNEzPSpuoqCNwT5u0LFSscaKg47-s9_APDO0",
+     "rank": 16,
+     "score": 25.0
     },
     {
      "key": "alixearle",
@@ -252,8 +602,8 @@
      "lastSeen": "2026-12-31T07:55:16Z",
      "startedAt": "2026-12-31T07:30:00Z",
      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSGsmUbKVXtm8d3CSS0_txHzoMP19Zax_fn-DhEP3PsSKRSKvwQGFXMUo0G4vI",
-     "rank": 7,
-     "score": 40.0
+     "rank": 17,
+     "score": 20.0
     },
     {
      "key": "aquaman",
@@ -287,8 +637,8 @@
      "lastSeen": "2026-12-31T07:55:16Z",
      "startedAt": "2026-12-31T07:20:00Z",
      "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQnb_lMaI0t3GQgRmqOWVOA1WOAmuYMvgmEuIZkxpC6HJDEnSdT33E3SoGvsd8",
-     "rank": 8,
-     "score": 30.0
+     "rank": 18,
+     "score": 15.0
     },
     {
      "key": "ravensvsbengals",
@@ -322,8 +672,8 @@
      "lastSeen": "2026-12-31T07:55:16Z",
      "startedAt": "2026-12-31T07:20:00Z",
      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2GdL4oYu4XIXq_jFSfP5tKsLv8uoPHTaa2OmQDXhC4e7o9qegkTGeGnYEAAk",
-     "rank": 9,
-     "score": 20.0
+     "rank": 19,
+     "score": 10.0
     },
     {
      "key": "새해전야",
@@ -357,11 +707,11 @@
      "lastSeen": "2026-12-31T07:55:16Z",
      "startedAt": "2026-12-31T07:10:00Z",
      "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ3tMqZVRL_O0pKz-8Vxi1eN8Df_99xFYm0jE2R9B31czNYRk7cOtNNrAEV_6s",
-     "rank": 10,
-     "score": 10.0
+     "rank": 20,
+     "score": 5.0
     }
    ],
-   "polls": 1
+   "polls": 2
   },
   {
    "id": "wikipedia",
@@ -395,160 +745,330 @@
    "prevRank": null
   },
   {
-   "key": "newyearseve2027",
-   "keyword": "new year's eve 2027",
-   "score": 45.0,
+   "key": "collision",
+   "keyword": "collision",
+   "score": 47.5,
    "days": 1,
-   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSNDz45y4AdtICWAE6uzA9kvYc02_n6xwzmkToKsnIBEdUc7bXrKDIlqZ8TPMk",
+   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRCotXDdXVwbVAIe5kKjxt-I13-8Lz8wF5Wzs08lvsAAcJmBKmC3Cxn59FnVNk",
    "sources": [
     {
      "id": "google_trends",
      "rank": 2,
-     "score": 90.0,
-     "contribution": 45.0
+     "score": 95.0,
+     "contribution": 47.5
     }
    ],
    "rank": 2,
    "prevRank": null
   },
   {
-   "key": "surgeon",
-   "keyword": "surgeon",
-   "score": 40.0,
+   "key": "covidnewstoday",
+   "keyword": "covid news today",
+   "score": 45.0,
    "days": 1,
-   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS-ApU0pyA-_HmDIdHktJNNsyeexKbSHRMl29Zl20Jcg0IlbcnhqHrh21PN5C0",
+   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQeY1C_A-tO_Z4OKvw9s0XfG8IgBYcrt8lNeMzpBhTBKsTQi-2wdYCsEqW-kWo",
    "sources": [
     {
      "id": "google_trends",
      "rank": 3,
-     "score": 80.0,
-     "contribution": 40.0
+     "score": 90.0,
+     "contribution": 45.0
     }
    ],
    "rank": 3,
    "prevRank": null
   },
   {
-   "key": "bar",
-   "keyword": "bar",
-   "score": 35.0,
+   "key": "newyearseve2027",
+   "keyword": "new year's eve 2027",
+   "score": 42.5,
    "days": 1,
-   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcREcC5eHD3dfg69frygqYIQKwslzP93wK_FRVm-ob3YTVhMui2nRYIqk2Dv7bo",
+   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSNDz45y4AdtICWAE6uzA9kvYc02_n6xwzmkToKsnIBEdUc7bXrKDIlqZ8TPMk",
    "sources": [
     {
      "id": "google_trends",
      "rank": 4,
-     "score": 70.0,
-     "contribution": 35.0
+     "score": 85.0,
+     "contribution": 42.5
     }
    ],
    "rank": 4,
    "prevRank": null
   },
   {
-   "key": "laketahoesnowstorm",
-   "keyword": "lake tahoe snow storm",
-   "score": 30.0,
+   "key": "jayleno",
+   "keyword": "jay leno",
+   "score": 40.0,
    "days": 1,
-   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSb1exkP52tLxMFocEN8euuNNsuajjnQwxMne-Bhnzab5DuYBlOVknLh1CHVzo",
+   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiHqLTKSQHklG48Vnup7JtDUCu1sKcqOMjuX3bao4vNjggrtAiFGoq702pgNM",
    "sources": [
     {
      "id": "google_trends",
      "rank": 5,
-     "score": 60.0,
-     "contribution": 30.0
+     "score": 80.0,
+     "contribution": 40.0
     }
    ],
    "rank": 5,
    "prevRank": null
   },
   {
-   "key": "market",
-   "keyword": "market",
-   "score": 25.0,
+   "key": "miniseries",
+   "keyword": "miniseries",
+   "score": 37.5,
    "days": 1,
-   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSHE1cIoblvOuR1rAFVFZ8H6_oBHFJeTWTbGRionzPxkS_9XtJ9r87CXWFHnoA",
+   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGmm-17NrJenMuFPnQry5_knE7vgv5Z3QdV1mITVAx8sjq8aveQWkX0fYb7jQ",
    "sources": [
     {
      "id": "google_trends",
      "rank": 6,
-     "score": 50.0,
-     "contribution": 25.0
+     "score": 75.0,
+     "contribution": 37.5
     }
    ],
    "rank": 6,
    "prevRank": null
   },
   {
-   "key": "alixearle",
-   "keyword": "alix earle",
-   "score": 20.0,
+   "key": "upcominggreencardchanges2027",
+   "keyword": "upcoming green card changes 2027",
+   "score": 35.0,
    "days": 1,
-   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSGsmUbKVXtm8d3CSS0_txHzoMP19Zax_fn-DhEP3PsSKRSKvwQGFXMUo0G4vI",
+   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRTJVL8G9vwjKSnH_4RMu-sJIXFa7mJ-maFXhrnFwQSH0eP_lAtLNBvoRzrVGc",
    "sources": [
     {
      "id": "google_trends",
      "rank": 7,
-     "score": 40.0,
-     "contribution": 20.0
+     "score": 70.0,
+     "contribution": 35.0
     }
    ],
    "rank": 7,
    "prevRank": null
   },
   {
-   "key": "aquaman",
-   "keyword": "aquaman",
-   "score": 15.0,
+   "key": "surgeon",
+   "keyword": "surgeon",
+   "score": 32.5,
    "days": 1,
-   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQnb_lMaI0t3GQgRmqOWVOA1WOAmuYMvgmEuIZkxpC6HJDEnSdT33E3SoGvsd8",
+   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS-ApU0pyA-_HmDIdHktJNNsyeexKbSHRMl29Zl20Jcg0IlbcnhqHrh21PN5C0",
    "sources": [
     {
      "id": "google_trends",
      "rank": 8,
-     "score": 30.0,
-     "contribution": 15.0
+     "score": 65.0,
+     "contribution": 32.5
     }
    ],
    "rank": 8,
    "prevRank": null
   },
   {
-   "key": "ravensvsbengals",
-   "keyword": "ravens vs bengals",
-   "score": 10.0,
+   "key": "alkholoodclubalhazm",
+   "keyword": "al-kholood club - al-hazm",
+   "score": 30.0,
    "days": 1,
-   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2GdL4oYu4XIXq_jFSfP5tKsLv8uoPHTaa2OmQDXhC4e7o9qegkTGeGnYEAAk",
+   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSpnJwi19q51tROw3UFJCm_Wx5BTxAGev01H8JVsiitI4rDBvYUnh6PAVkuJ4s",
    "sources": [
     {
      "id": "google_trends",
      "rank": 9,
-     "score": 20.0,
-     "contribution": 10.0
+     "score": 60.0,
+     "contribution": 30.0
     }
    ],
    "rank": 9,
    "prevRank": null
   },
   {
+   "key": "januarysocialsecuritypaymentschedule",
+   "keyword": "january social security payment schedule",
+   "score": 27.5,
+   "days": 1,
+   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRdL8dxJqsutY0-5123SkRAt-h1bL7rLUnFCvQ7BwzcX1MX8bwXwdW8dxJBs4",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 10,
+     "score": 55.0,
+     "contribution": 27.5
+    }
+   ],
+   "rank": 10,
+   "prevRank": null
+  },
+  {
+   "key": "jjgabriel",
+   "keyword": "jj gabriel",
+   "score": 25.0,
+   "days": 1,
+   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTVMwdLAeuWelcs7G8P_C3f4K-prFYdP8IWO7JIre_WuP8Ncy7skRaYv6kDw6s",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 11,
+     "score": 50.0,
+     "contribution": 25.0
+    }
+   ],
+   "rank": 11,
+   "prevRank": null
+  },
+  {
+   "key": "stock",
+   "keyword": "stock",
+   "score": 22.5,
+   "days": 1,
+   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRxXvvVAl3XBMpXiSiBlILlqIm7SvCXhL6FUYGxo1FvNtTMtlkF8VEj-CdHPSc",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 12,
+     "score": 45.0,
+     "contribution": 22.5
+    }
+   ],
+   "rank": 12,
+   "prevRank": null
+  },
+  {
+   "key": "bar",
+   "keyword": "bar",
+   "score": 20.0,
+   "days": 1,
+   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcREcC5eHD3dfg69frygqYIQKwslzP93wK_FRVm-ob3YTVhMui2nRYIqk2Dv7bo",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 13,
+     "score": 40.0,
+     "contribution": 20.0
+    }
+   ],
+   "rank": 13,
+   "prevRank": null
+  },
+  {
+   "key": "laketahoesnowstorm",
+   "keyword": "lake tahoe snow storm",
+   "score": 17.5,
+   "days": 1,
+   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSb1exkP52tLxMFocEN8euuNNsuajjnQwxMne-Bhnzab5DuYBlOVknLh1CHVzo",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 14,
+     "score": 35.0,
+     "contribution": 17.5
+    }
+   ],
+   "rank": 14,
+   "prevRank": null
+  },
+  {
+   "key": "market",
+   "keyword": "market",
+   "score": 15.0,
+   "days": 1,
+   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSHE1cIoblvOuR1rAFVFZ8H6_oBHFJeTWTbGRionzPxkS_9XtJ9r87CXWFHnoA",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 15,
+     "score": 30.0,
+     "contribution": 15.0
+    }
+   ],
+   "rank": 15,
+   "prevRank": null
+  },
+  {
+   "key": "appetizersfornewyearseve",
+   "keyword": "appetizers for new years eve",
+   "score": 12.5,
+   "days": 1,
+   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSkON-KyBRp67q2dUPxDqR6xpfgNEzPSpuoqCNwT5u0LFSscaKg47-s9_APDO0",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 16,
+     "score": 25.0,
+     "contribution": 12.5
+    }
+   ],
+   "rank": 16,
+   "prevRank": null
+  },
+  {
+   "key": "alixearle",
+   "keyword": "alix earle",
+   "score": 10.0,
+   "days": 1,
+   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSGsmUbKVXtm8d3CSS0_txHzoMP19Zax_fn-DhEP3PsSKRSKvwQGFXMUo0G4vI",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 17,
+     "score": 20.0,
+     "contribution": 10.0
+    }
+   ],
+   "rank": 17,
+   "prevRank": null
+  },
+  {
+   "key": "aquaman",
+   "keyword": "aquaman",
+   "score": 7.5,
+   "days": 1,
+   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQnb_lMaI0t3GQgRmqOWVOA1WOAmuYMvgmEuIZkxpC6HJDEnSdT33E3SoGvsd8",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 18,
+     "score": 15.0,
+     "contribution": 7.5
+    }
+   ],
+   "rank": 18,
+   "prevRank": null
+  },
+  {
+   "key": "ravensvsbengals",
+   "keyword": "ravens vs bengals",
+   "score": 5.0,
+   "days": 1,
+   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2GdL4oYu4XIXq_jFSfP5tKsLv8uoPHTaa2OmQDXhC4e7o9qegkTGeGnYEAAk",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 19,
+     "score": 10.0,
+     "contribution": 5.0
+    }
+   ],
+   "rank": 19,
+   "prevRank": null
+  },
+  {
    "key": "새해전야",
    "keyword": "새해 전야",
-   "score": 5.0,
+   "score": 2.5,
    "days": 1,
    "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ3tMqZVRL_O0pKz-8Vxi1eN8Df_99xFYm0jE2R9B31czNYRk7cOtNNrAEV_6s",
    "sources": [
     {
      "id": "google_trends",
-     "rank": 10,
-     "score": 10.0,
-     "contribution": 5.0
+     "rank": 20,
+     "score": 5.0,
+     "contribution": 2.5
     }
    ],
-   "rank": 10,
+   "rank": 20,
    "prevRank": null
   }
  ],
  "hasPrevious": true,
  "isPartial": true,
- "generatedAt": "2026-12-31T07:55:16Z"
+ "generatedAt": "2026-12-31T16:21:14Z"
 }

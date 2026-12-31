@@ -1,0 +1,556 @@
+{
+ "schemaVersion": 1,
+ "region": "KR",
+ "period": "monthly",
+ "key": "2027-01",
+ "start": "2027-01-01",
+ "end": "2027-01-31",
+ "isPartial": true,
+ "generatedAt": "2026-12-31T16:21:14Z",
+ "days": [
+  "2027-01-01"
+ ],
+ "partialDays": [
+  "2027-01-01"
+ ],
+ "sources": [
+  {
+   "id": "google_trends",
+   "status": "ok",
+   "message": null,
+   "updatedAt": "2026-12-31T16:21:14Z",
+   "items": [
+    {
+     "key": "네이버",
+     "match": "네이버",
+     "keyword": "네이버",
+     "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=KR&q=%EB%84%A4%EC%9D%B4%EB%B2%84",
+     "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT8_5BZbxQf9Oq9TTbtPJooqKmUvv1VPDa97X_J5lBhVRlP5eLlrrYvhpg5Eyc",
+     "news": [
+      {
+       "title": "네이버 '버드' 소상공인 AI 비서로 변신…매장 관리 돕는다",
+       "url": "https://www.yna.co.kr/view/AKR20261231050700017",
+       "source": "연합뉴스",
+       "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT8_5BZbxQf9Oq9TTbtPJooqKmUvv1VPDa97X_J5lBhVRlP5eLlrrYvhpg5Eyc"
+      },
+      {
+       "title": "네이버 AI ‘버드’, 소상공인 매장 관리까지…쿠폰·매출 분석 지원",
+       "url": "https://biz.chosun.com/it-science/ict/2026/12/31/ZDAY5JVDRBFS7CI27SBWAKMHTE/",
+       "source": "Chosunbiz",
+       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrgMprVEHX1YKV7z5EhNuLLwRVrkztjiCjiJe-FBosDaazVCFreZSBPdSZJ-E"
+      },
+      {
+       "title": "네이버 버드, 대화만으로 매장관리…이음큐브는 KTX 예매 지원",
+       "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452066",
+       "source": "연합인포맥스",
+       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8AthYVM2lXO-F86XJ93_oAslVJsqWWg7aooI3cJO0-LJcuNdex-N_roGEXTI"
+      }
+     ],
+     "score": 100.0,
+     "bestRank": 1,
+     "days": 1,
+     "metric": 10000,
+     "metricText": "검색 누적 10,000+",
+     "rank": 1
+    },
+    {
+     "key": "유튜브",
+     "match": "유튜브",
+     "keyword": "유튜브",
+     "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=KR&q=%EC%9C%A0%ED%8A%9C%EB%B8%8C",
+     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAiDkEUNGc87O0Zjm95zsKQ_WvZ8703_G7zszpR3joWLIAkv4wiKPYAPzfjjQ",
+     "news": [
+      {
+       "title": "에일리·최시훈, 웨딩화보 내렸다…유튜브 이어 SNS도 ‘깔끔’",
+       "url": "https://www.sportsseoul.com/news/read/1659767",
+       "source": "스포츠서울",
+       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAiDkEUNGc87O0Zjm95zsKQ_WvZ8703_G7zszpR3joWLIAkv4wiKPYAPzfjjQ"
+      },
+      {
+       "title": "에일리·최시훈 파경에 현직 변호사 \"에일리 씨 경솔한 결혼 했다\" 주장",
+       "url": "https://www.fnnews.com/news/202612301525518780",
+       "source": "파이낸셜뉴스",
+       "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQg7-8TziPSEduNTwIkwad1rqvR82e-r558CCqXRu-4ggcg71yVRtf32LALDuQ"
+      },
+      {
+       "title": "에일리·최시훈, 이혼 1주일만에 '럽스타' 삭제..부부 유튜브 채널도 '세탁'[핫피플]",
+       "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/30/GE3TMYLGGRSTEZBVMVSGEMZZGM/",
+       "source": "Chosunbiz",
+       "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSAopp4oYHw8V_iNkl1mdle-Tlm7xl_ZaaWPQzawNp8lWJ0RXkU9NiSYXNQ9wY"
+      }
+     ],
+     "score": 90.0,
+     "bestRank": 2,
+     "days": 1,
+     "metric": 5000,
+     "metricText": "검색 누적 5,000+",
+     "rank": 2
+    },
+    {
+     "key": "황정음",
+     "match": "황정음",
+     "keyword": "황정음",
+     "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=KR&q=%ED%99%A9%EC%A0%95%EC%9D%8C",
+     "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSDa7C-GewEMxqeFN9-rnU_TTbpUU-d0haRoi4dSZwptWrxfwYiqr792JMzR0M",
+     "news": [
+      {
+       "title": "황정음, ‘리프팅 시술’ 부작용 여전…“옛날엔 웃으면 엄청 예뻤는데 아직 어색해”",
+       "url": "https://www.sedaily.com/article/20133108",
+       "source": "서울경제",
+       "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSDa7C-GewEMxqeFN9-rnU_TTbpUU-d0haRoi4dSZwptWrxfwYiqr792JMzR0M"
+      },
+      {
+       "title": "황정음, '예쁜 후배들' 속출에 위기감 \"내가 제일 예쁜줄..연기로 승부해야\"",
+       "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/30/HFSGEMZZGQ3WIY3GHA4TANJVMQ/",
+       "source": "Chosunbiz",
+       "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRUdiS7FYOJ8ZqN2N0WjzUkfVkhiK8zXNZ_01LcffONrVzLmgMUctoFBLm0Xdg"
+      },
+      {
+       "title": "황정음, 두 아들 키우다 빠진 살…그 두 아들과 네 끼 먹고 다시 찌웠다",
+       "url": "https://www.mk.co.kr/news/entertain/12246625",
+       "source": "매일경제",
+       "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR9GVYBmc3TKgShqdOnl8HOtjknlpHFMboJLQixPwPZnGJBGpSGTpjaCvXc8vY"
+      }
+     ],
+     "score": 80.0,
+     "bestRank": 3,
+     "days": 1,
+     "metric": 2000,
+     "metricText": "검색 누적 2,000+",
+     "rank": 3
+    },
+    {
+     "key": "디스패치",
+     "match": "디스패치",
+     "keyword": "디스패치",
+     "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=KR&q=%EB%94%94%EC%8A%A4%ED%8C%A8%EC%B9%98",
+     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSDtLnMdNpUBTX1xZVgATDlowFI086EaQvk5rSNpxHpIBYAgCbwBbLvCSrxkk",
+     "news": [
+      {
+       "title": "뷔·장원영, 새해 앞두고 불거진 열애설…SNS서 추측 확산",
+       "url": "https://www.mk.co.kr/news/entertain/12246832",
+       "source": "매일경제",
+       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSDtLnMdNpUBTX1xZVgATDlowFI086EaQvk5rSNpxHpIBYAgCbwBbLvCSrxkk"
+      },
+      {
+       "title": "2027년 1월 1일 디스패치 첫 열애설 주인공은? 역대 커플·보도 시간 보니",
+       "url": "https://www.ajunews.com/view/20261229151851100",
+       "source": "아주경제",
+       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSV5KjxYjYluJGupwhNE_ryfgACXBC92feWvPyq-dW9kpvtn_7sLs-I45vH78"
+      },
+      {
+       "title": "디스패치 2027년 신년 열애 보도, 공식 예고 없어",
+       "url": "https://www.jejutwn.com/news/article.html?no=466252",
+       "source": "제주교통복지신문",
+       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHTNWQvBJIm4KFLwdvyzFkmDJmNVuJv4xsIWKSbDQ8itvsCPX0mZPzy2nyPis"
+      }
+     ],
+     "score": 70.0,
+     "bestRank": 4,
+     "days": 1,
+     "metric": 500,
+     "metricText": "검색 누적 500+",
+     "rank": 4
+    },
+    {
+     "key": "신년인사",
+     "match": "신년인사",
+     "keyword": "신년인사",
+     "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=KR&q=%EC%8B%A0%EB%85%84%EC%9D%B8%EC%82%AC",
+     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSA3c9cOXk6_m-mZctYgyNR4CV7beBpOlOFIn4fgMURRQOTInRWPr1WvHdKwBU",
+     "news": [
+      {
+       "title": "국힘, 신년인사회 생략…장동혁 사퇴 요구 원로-중진 피하기?",
+       "url": "https://www.donga.com/news/Politics/article/all/20261231/135298638/1",
+       "source": "동아일보",
+       "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSA3c9cOXk6_m-mZctYgyNR4CV7beBpOlOFIn4fgMURRQOTInRWPr1WvHdKwBU"
+      },
+      {
+       "title": "국민의힘, 새해 현충원 참배…관례였던 신년회는 ‘생략’",
+       "url": "https://news.kbs.co.kr/news/view.do?ncd=8753589",
+       "source": "KBS 뉴스",
+       "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT38VdkJDFOqq4TkHb1njjjkjQ3YYuXrrWk_LfXKq4YTZz3jnjh-JtyNEXHJuo"
+      },
+      {
+       "title": "[신년사] 장동혁 \"무너진 법치 세우고 헌법·민주주의 수호할것\"",
+       "url": "https://www.yna.co.kr/view/AKR20261231132200001",
+       "source": "연합뉴스",
+       "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS3eGMG6y0Y9RTDdnQ7K7RCnlYRlgk8vrHNp81pkn3cMtDDgGarbag61J49hpk"
+      }
+     ],
+     "score": 60.0,
+     "bestRank": 5,
+     "days": 1,
+     "metric": 500,
+     "metricText": "검색 누적 500+",
+     "rank": 5
+    },
+    {
+     "key": "1월1일",
+     "match": "1월1일",
+     "keyword": "1월 1일",
+     "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=KR&q=1%EC%9B%94%201%EC%9D%BC",
+     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkWMAtwakspQG8PythbBa35ea0OFzGMUkyTwpp971nmNt8-Y3nAuxw3Yd2Ipg",
+     "news": [
+      {
+       "title": "[오늘의 운세] 1월 1일 띠별-별자리 운세",
+       "url": "https://www.namdonews.com/news/articleView.html?idxno=933500",
+       "source": "남도일보",
+       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkWMAtwakspQG8PythbBa35ea0OFzGMUkyTwpp971nmNt8-Y3nAuxw3Yd2Ipg"
+      },
+      {
+       "title": "[오늘의 운세] 1월 1일 금요일 (음력 11월 24일) 띠별 운세",
+       "url": "https://www.kyeonggi.com/article/20261224580109",
+       "source": "경기일보",
+       "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQHQdGStCVUwxykrEPBMT9Y0Dff4XSTojP13coeRXTTNZwxwTb2gwiPEI29w08"
+      },
+      {
+       "title": "[부산일보 오늘의 운세]2027년 1월 2일(음 11월 25일)",
+       "url": "https://www.busan.com/view/busan/view.php?code=2026123113313135957",
+       "source": "부산일보",
+       "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQrIGKNxklQpaN37jpzMiRi6HXtrJkmiO-hcPP3E8Cf2CrNXL9M1-8fZ96D-XE"
+      }
+     ],
+     "score": 50.0,
+     "bestRank": 6,
+     "days": 1,
+     "metric": 200,
+     "metricText": "검색 누적 200+",
+     "rank": 6
+    },
+    {
+     "key": "설날",
+     "match": "설날",
+     "keyword": "설날",
+     "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=KR&q=%EC%84%A4%EB%82%A0",
+     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRr7CnZUnpJvVnPwY-HIG5tEF2MDH30R3vPab-NVP_-ECQ-V5tLrK0sXR5C6nE",
+     "news": [
+      {
+       "title": "2027년 뗏 명절: 베트남 설날의 전통과 축하 장소",
+       "url": "https://www.sortiraparis.com/ko/sosig/gujeong/articles/287894-2027nyeon-ttes-chugje-beteunam-seolnal-ui-jeontong-gwa-jeulgil-gos",
+       "source": "Sortir à Paris",
+       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRr7CnZUnpJvVnPwY-HIG5tEF2MDH30R3vPab-NVP_-ECQ-V5tLrK0sXR5C6nE"
+      },
+      {
+       "title": "사자춤 북소리로 여는 새해…시애틀 아시아미술관, 1월 30일 무료 설 잔치",
+       "url": "http://www.seattlekdaily.com/news/articleView.html?idxno=24305",
+       "source": "시애틀코리안데일리",
+       "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ2jF2o5etk-0-QBNFrEPNdI7OEak3Pkpjupj0clSkbY8AsEqdN3OaBdqkewHI"
+      },
+      {
+       "title": "한적한 해안 지역에서 옛 테트(베트남 음력 설)의 맛을 다시 느껴보세요.",
+       "url": "https://www.vietnam.vn/ko/tim-lai-huong-vi-tet-xua-giua-mien-bien-biet-lap",
+       "source": "Vietnam.vn",
+       "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSA1BdrdF5xIYT8nsOlRo_idIiC82X6KVqQ2eV3ZUG6ewYfcZDhUEGPcHS48bA"
+      }
+     ],
+     "score": 40.0,
+     "bestRank": 7,
+     "days": 1,
+     "metric": 200,
+     "metricText": "검색 누적 200+",
+     "rank": 7
+    },
+    {
+     "key": "올해",
+     "match": "올해",
+     "keyword": "올해",
+     "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=KR&q=%EC%98%AC%ED%95%B4",
+     "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQCcxn2_61DD1V47voLWAln23UonE8ecfGQVAwHEjEHDJDBmLv1SXoiKQ39u0M",
+     "news": [
+      {
+       "title": "전남광주통합특별시 서구, ‘2026 올해의 MVP’에 이다영 주무관 선정",
+       "url": "https://www.kitvnews.co.kr/news/article.html?no=1712717",
+       "source": "한국미디어뉴스",
+       "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQCcxn2_61DD1V47voLWAln23UonE8ecfGQVAwHEjEHDJDBmLv1SXoiKQ39u0M"
+      },
+      {
+       "title": "전남광주 서구, 국비 54억원 확보한 적극행정…이다영 주무관 올해의 MVP",
+       "url": "https://www.m-i.kr/news/articleView.html?idxno=2037447",
+       "source": "매일일보",
+       "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT2CjyND10WUjrEKE1hnNle4EAs4GSaZhftvvScfEAlaDCS7VLNRRmqSU86gAo"
+      },
+      {
+       "title": "광주 서구, ‘2026 올해의 MVP 공무원’에 이다영 주무관 선정",
+       "url": "http://www.ibnews.or.kr/137892",
+       "source": "일등방송",
+       "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTCZP6s7BCjjyxz8aYojuwO7UbzbP7n4_crbytL4UyP_Prke92M9FFuWfaEGoY"
+      }
+     ],
+     "score": 30.0,
+     "bestRank": 8,
+     "days": 1,
+     "metric": 200,
+     "metricText": "검색 누적 200+",
+     "rank": 8
+    },
+    {
+     "key": "신년운세",
+     "match": "신년운세",
+     "keyword": "신년운세",
+     "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=KR&q=%EC%8B%A0%EB%85%84%EC%9A%B4%EC%84%B8",
+     "news": [],
+     "score": 20.0,
+     "bestRank": 9,
+     "days": 1,
+     "metric": 100,
+     "metricText": "검색 누적 100+",
+     "rank": 9
+    },
+    {
+     "key": "이도현",
+     "match": "이도현",
+     "keyword": "이도현",
+     "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=KR&q=%EC%9D%B4%EB%8F%84%ED%98%84",
+     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT1ceSPE327UsQ123FZL9fMrJSvmLm28jLMeESd7jwQDzCOqOwZZmNwyv17OnU",
+     "news": [
+      {
+       "title": "이병헌·이동욱·고윤정·이도현 초호화 라인업 완성…영화 '남벌' 크랭크인",
+       "url": "https://www.ytn.co.kr/_sn/0117_202612291048505961",
+       "source": "YTN",
+       "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT1ceSPE327UsQ123FZL9fMrJSvmLm28jLMeESd7jwQDzCOqOwZZmNwyv17OnU"
+      },
+      {
+       "title": "'기생충' 조여정 아들 이렇게 컸어?..정현준, '남벌' 고윤정 남동생 된다 [공식]",
+       "url": "https://www.chosun.com/entertainments/movie/2026/12/31/MY4WMMDCMNRGIMZRMVSTAZJQMQ/",
+       "source": "조선일보",
+       "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQudsjvs-DirILQfc3396Ty25uT_-EBTPYPIUsAN6gB3jHjbC4CmOtZevNKSsM"
+      },
+      {
+       "title": "고우진, 영화 ‘남벌’ 합류… 조승연과 형제 호흡",
+       "url": "https://sports.donga.com/ent/article/all/20261229/135287503/1",
+       "source": "스포츠동아",
+       "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQb4IbycTwVLcyPIKOkHtK7_-GkZ7_yRwy3joQjAWvtKK8urpnG_irOJPhQorc"
+      }
+     ],
+     "score": 10.0,
+     "bestRank": 10,
+     "days": 1,
+     "metric": 100,
+     "metricText": "검색 누적 100+",
+     "rank": 10
+    }
+   ]
+  },
+  {
+   "id": "wikipedia",
+   "status": "pending",
+   "message": "1일 중 0일 수집",
+   "updatedAt": null,
+   "items": []
+  }
+ ],
+ "combined": [
+  {
+   "key": "네이버",
+   "keyword": "네이버",
+   "score": 50.0,
+   "days": 1,
+   "bestRank": 1,
+   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT8_5BZbxQf9Oq9TTbtPJooqKmUvv1VPDa97X_J5lBhVRlP5eLlrrYvhpg5Eyc",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 1,
+     "score": 100.0,
+     "contribution": 50.0
+    }
+   ],
+   "series": [
+    50.0
+   ],
+   "rank": 1,
+   "prevRank": null
+  },
+  {
+   "key": "유튜브",
+   "keyword": "유튜브",
+   "score": 45.0,
+   "days": 1,
+   "bestRank": 2,
+   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAiDkEUNGc87O0Zjm95zsKQ_WvZ8703_G7zszpR3joWLIAkv4wiKPYAPzfjjQ",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 2,
+     "score": 90.0,
+     "contribution": 45.0
+    }
+   ],
+   "series": [
+    45.0
+   ],
+   "rank": 2,
+   "prevRank": null
+  },
+  {
+   "key": "황정음",
+   "keyword": "황정음",
+   "score": 40.0,
+   "days": 1,
+   "bestRank": 3,
+   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSDa7C-GewEMxqeFN9-rnU_TTbpUU-d0haRoi4dSZwptWrxfwYiqr792JMzR0M",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 3,
+     "score": 80.0,
+     "contribution": 40.0
+    }
+   ],
+   "series": [
+    40.0
+   ],
+   "rank": 3,
+   "prevRank": null
+  },
+  {
+   "key": "디스패치",
+   "keyword": "디스패치",
+   "score": 35.0,
+   "days": 1,
+   "bestRank": 4,
+   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSDtLnMdNpUBTX1xZVgATDlowFI086EaQvk5rSNpxHpIBYAgCbwBbLvCSrxkk",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 4,
+     "score": 70.0,
+     "contribution": 35.0
+    }
+   ],
+   "series": [
+    35.0
+   ],
+   "rank": 4,
+   "prevRank": null
+  },
+  {
+   "key": "신년인사",
+   "keyword": "신년인사",
+   "score": 30.0,
+   "days": 1,
+   "bestRank": 5,
+   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSA3c9cOXk6_m-mZctYgyNR4CV7beBpOlOFIn4fgMURRQOTInRWPr1WvHdKwBU",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 5,
+     "score": 60.0,
+     "contribution": 30.0
+    }
+   ],
+   "series": [
+    30.0
+   ],
+   "rank": 5,
+   "prevRank": null
+  },
+  {
+   "key": "1월1일",
+   "keyword": "1월 1일",
+   "score": 25.0,
+   "days": 1,
+   "bestRank": 6,
+   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkWMAtwakspQG8PythbBa35ea0OFzGMUkyTwpp971nmNt8-Y3nAuxw3Yd2Ipg",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 6,
+     "score": 50.0,
+     "contribution": 25.0
+    }
+   ],
+   "series": [
+    25.0
+   ],
+   "rank": 6,
+   "prevRank": null
+  },
+  {
+   "key": "설날",
+   "keyword": "설날",
+   "score": 20.0,
+   "days": 1,
+   "bestRank": 7,
+   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRr7CnZUnpJvVnPwY-HIG5tEF2MDH30R3vPab-NVP_-ECQ-V5tLrK0sXR5C6nE",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 7,
+     "score": 40.0,
+     "contribution": 20.0
+    }
+   ],
+   "series": [
+    20.0
+   ],
+   "rank": 7,
+   "prevRank": null
+  },
+  {
+   "key": "올해",
+   "keyword": "올해",
+   "score": 15.0,
+   "days": 1,
+   "bestRank": 8,
+   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQCcxn2_61DD1V47voLWAln23UonE8ecfGQVAwHEjEHDJDBmLv1SXoiKQ39u0M",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 8,
+     "score": 30.0,
+     "contribution": 15.0
+    }
+   ],
+   "series": [
+    15.0
+   ],
+   "rank": 8,
+   "prevRank": null
+  },
+  {
+   "key": "신년운세",
+   "keyword": "신년운세",
+   "score": 10.0,
+   "days": 1,
+   "bestRank": 9,
+   "image": null,
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 9,
+     "score": 20.0,
+     "contribution": 10.0
+    }
+   ],
+   "series": [
+    10.0
+   ],
+   "rank": 9,
+   "prevRank": null
+  },
+  {
+   "key": "이도현",
+   "keyword": "이도현",
+   "score": 5.0,
+   "days": 1,
+   "bestRank": 10,
+   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT1ceSPE327UsQ123FZL9fMrJSvmLm28jLMeESd7jwQDzCOqOwZZmNwyv17OnU",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 10,
+     "score": 10.0,
+     "contribution": 5.0
+    }
+   ],
+   "series": [
+    5.0
+   ],
+   "rank": 10,
+   "prevRank": null
+  }
+ ],
+ "hasPrevious": true
+}
