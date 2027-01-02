@@ -6,19 +6,20 @@
  "start": "2027-01-01",
  "end": "2027-01-31",
  "isPartial": true,
- "generatedAt": "2027-01-02T01:57:52Z",
+ "generatedAt": "2027-01-02T09:02:51Z",
  "days": [
-  "2027-01-01"
+  "2027-01-01",
+  "2027-01-02"
  ],
  "partialDays": [
-  "2027-01-01"
+  "2027-01-02"
  ],
  "sources": [
   {
    "id": "google_trends",
    "status": "ok",
    "message": null,
-   "updatedAt": "2027-01-02T01:57:52Z",
+   "updatedAt": "2027-01-02T09:02:51Z",
    "items": [
     {
      "key": "timessquare",
@@ -46,12 +47,45 @@
        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRCZGf-Rr0Ny_nfRKhA4OBWiHh7uGelKlGDp9huYNd6AWou4-SRyG4RSPMbIH4"
       }
      ],
-     "score": 100.0,
+     "score": 50.0,
      "bestRank": 1,
      "days": 1,
      "metric": 200000,
      "metricText": "검색 누적 200,000+",
      "rank": 1
+    },
+    {
+     "key": "tobacco",
+     "match": "tobacco",
+     "keyword": "tobacco",
+     "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=US&q=tobacco",
+     "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTsA08fVZIwEXzBc21E5L6gyD9NDHaqxcPvJyCriqOqLPGsWIuLnXxTGgFkTA4",
+     "news": [
+      {
+       "title": "Turning 18 in the UK this year? You’ll never be able to buy cigarettes",
+       "url": "https://www.cnn.com/2027/01/01/uk/uk-generational-smoking-ban-intl",
+       "source": "CNN",
+       "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTsA08fVZIwEXzBc21E5L6gyD9NDHaqxcPvJyCriqOqLPGsWIuLnXxTGgFkTA4"
+      },
+      {
+       "title": "Britain becomes first in Europe to enforce generational tobacco sales ban",
+       "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/britain-becomes-first-europe-enforce-generational-tobacco-sales-ban-2027-01-01/",
+       "source": "Reuters",
+       "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR0YRHMzEAL7mItKn4QJWnYNzg9jNzBY6J60ueVs_fTZO6rTUdTEOTiqbfHuto"
+      },
+      {
+       "title": "What to Know About the UK’s New Smoking Ban, And Who It Affects",
+       "url": "https://www.nytimes.com/2027/01/01/world/europe/uk-smoking-ban-tobacco.html",
+       "source": "The New York Times",
+       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwYLvGhp_uRLTzurpbvCIp3djMBJHvT-CneyQ2AK6Pi21TN8ovqkQ99x1XU9Y"
+      }
+     ],
+     "score": 50.0,
+     "bestRank": 1,
+     "days": 1,
+     "metric": 5000,
+     "metricText": "검색 누적 5,000+",
+     "rank": 2
     },
     {
      "key": "flood",
@@ -79,12 +113,12 @@
        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSqErRH4Hjes08-2GfTBFNcvrdvA7E5M8y6B-wLpT7_LHo4xm6dGx3QLauswoE"
       }
      ],
-     "score": 96.67,
+     "score": 48.34,
      "bestRank": 2,
      "days": 1,
      "metric": 20000,
      "metricText": "검색 누적 20,000+",
-     "rank": 2
+     "rank": 3
     },
     {
      "key": "nancymace",
@@ -112,12 +146,45 @@
        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQH92AiPVFLzwLNZZv5OCNdOKQsDT3lwhHlQHd6qC3tLTj3t8FG9yJM4llYgzI"
       }
      ],
-     "score": 93.33,
+     "score": 46.66,
      "bestRank": 3,
      "days": 1,
      "metric": 5000,
      "metricText": "검색 누적 5,000+",
-     "rank": 3
+     "rank": 4
+    },
+    {
+     "key": "insurance",
+     "match": "insurance",
+     "keyword": "insurance",
+     "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=US&q=insurance",
+     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJfiqLufS3H-U5-NFDzZCaQGqzheygROqGZiGO0c51qy7qbHRCKT8WcpvAeXE",
+     "news": [
+      {
+       "title": "Six new Florida laws officially take effect. Here’s the full list",
+       "url": "https://www.news4jax.com/news/florida/2027/01/01/six-new-florida-laws-officially-take-effect-heres-the-full-list/",
+       "source": "News4JAX",
+       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJfiqLufS3H-U5-NFDzZCaQGqzheygROqGZiGO0c51qy7qbHRCKT8WcpvAeXE"
+      },
+      {
+       "title": "Affects of Amendment 3 kick in for Manatee County homeowners",
+       "url": "https://baynews9.com/fl/tampa/news/2027/01/01/--what-amendment-3-means-for-manatee-county-homeowners",
+       "source": "Bay News 9",
+       "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRgS539s8lkhtRSpkfFJ-8GMBpEgbAqPi_sAQYjHhg_o4GuoobJuiv10Vh4BQc"
+      },
+      {
+       "title": "Florida’s ‘SAVE Act’ officially takes effect on Jan. 1. Here’s what will happen",
+       "url": "https://www.clickorlando.com/news/florida/2026/12/31/floridas-save-act-officially-takes-effect-on-jan-1-heres-what-will-happen/",
+       "source": "WKMG",
+       "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ0hVJzOtgYCdKQADiVQ1Juvxppp_vTedI0szUmhtBZ3n74RUvfL1Yer2RgMKs"
+      }
+     ],
+     "score": 45.0,
+     "bestRank": 2,
+     "days": 1,
+     "metric": 2000,
+     "metricText": "검색 누적 2,000+",
+     "rank": 5
     },
     {
      "key": "celticsvsjazz",
@@ -145,12 +212,12 @@
        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRA5D9y-RRY2-7-ggcgdhDjojM9nu0Kb34RpwE7vKf1uE8Ig_pCzb9KqoRWqWM"
       }
      ],
-     "score": 90.0,
+     "score": 45.0,
      "bestRank": 4,
      "days": 1,
      "metric": 5000,
      "metricText": "검색 누적 5,000+",
-     "rank": 4
+     "rank": 6
     },
     {
      "key": "flyersvssharks",
@@ -178,12 +245,12 @@
        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtMH1BxMYRoXFtf2405fLUZKSNq8_9HaBteLEBHwWqGbniETDbM1ULN7yhxc8"
       }
      ],
-     "score": 86.67,
+     "score": 43.34,
      "bestRank": 5,
      "days": 1,
      "metric": 2000,
      "metricText": "검색 누적 2,000+",
-     "rank": 5
+     "rank": 7
     },
     {
      "key": "collegegameday",
@@ -211,12 +278,45 @@
        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS_6WRw-hZAMXFbl9Z9ohak8ULhlOJP0CtczlCzRvYQnYDciLYxSkQE2X7RSdM"
       }
      ],
-     "score": 83.33,
+     "score": 41.66,
      "bestRank": 6,
      "days": 1,
      "metric": 1000,
      "metricText": "검색 누적 1,000+",
-     "rank": 6
+     "rank": 8
+    },
+    {
+     "key": "floydmayweatherfight",
+     "match": "floydmayweatherfight",
+     "keyword": "floyd mayweather fight",
+     "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=US&q=floyd%20mayweather%20fight",
+     "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTCnBXtw6NgDqV5kLkDt-281PMrj0zn_-yNEX2EJuoNTl-wz9Z4RuBdDGnqcFQ",
+     "news": [
+      {
+       "title": "Lawsuit filed in Thailand in attempt to block Mayweather fight",
+       "url": "https://www.espn.com/boxing/story/_/id/50925794/civil-lawsuit-filed-thailand-attempt-block-mayweather-fight",
+       "source": "ESPN",
+       "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTCnBXtw6NgDqV5kLkDt-281PMrj0zn_-yNEX2EJuoNTl-wz9Z4RuBdDGnqcFQ"
+      },
+      {
+       "title": "Floyd Mayweather vs. Matty Floyd Start Time and Ring Walks",
+       "url": "https://www.forbes.com/sites/brianmazique/2027/01/01/floyd-mayweather-fights-saturday-morning-but-when-should-you-tune-in/",
+       "source": "Forbes",
+       "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT2m7ZsteTcTbSkXHrxRKDlaK3jAqhdbAIrvvL3G82GiI4iQP-LuTw7itkHPBc"
+      },
+      {
+       "title": "Why Floyd Mayweather Jr. can't win with boxing exhibition Saturday",
+       "url": "https://www.usatoday.com/story/sports/boxing/2027/01/01/floyd-mayweather-matty-floyd-fight-boxing-legacy/93420393007/",
+       "source": "USA Today",
+       "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTSGMJx-e-4SU4jaqdILj3F6W07pztYtnaeYlGsIHbh09Fcpn-IbtgCzMCSaRg"
+      }
+     ],
+     "score": 40.0,
+     "bestRank": 3,
+     "days": 1,
+     "metric": 500,
+     "metricText": "검색 누적 500+",
+     "rank": 9
     },
     {
      "key": "millwallvswolves",
@@ -244,12 +344,12 @@
        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQmEiJ6zBgUpLlTiHc_HKYfs0DwvduZUWFdi_9in1KzRW1fnsW7BUNwBuqnISU"
       }
      ],
-     "score": 80.0,
+     "score": 40.0,
      "bestRank": 7,
      "days": 1,
      "metric": 1000,
      "metricText": "검색 누적 1,000+",
-     "rank": 7
+     "rank": 10
     },
     {
      "key": "devilsvsducks",
@@ -277,12 +377,12 @@
        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRPYQpJ4xNQiS3JpItPJsdDFTms3blc8xB0T6Y1ft_EQPUoTzOVV-MALdXVIn0"
       }
      ],
-     "score": 76.67,
+     "score": 38.34,
      "bestRank": 8,
      "days": 1,
      "metric": 1000,
      "metricText": "검색 누적 1,000+",
-     "rank": 8
+     "rank": 11
     },
     {
      "key": "katdennings",
@@ -310,12 +410,45 @@
        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNhjtZD1N15M9xBSwklDGT1ru7s-081MYFTCSBaxrbNG0ojwb3M95GUrTx3hY"
       }
      ],
-     "score": 73.33,
+     "score": 36.66,
      "bestRank": 9,
      "days": 1,
      "metric": 1000,
      "metricText": "검색 누적 1,000+",
-     "rank": 9
+     "rank": 12
+    },
+    {
+     "key": "cairnstaipans",
+     "match": "cairnstaipans",
+     "keyword": "cairns taipans",
+     "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=US&q=cairns%20taipans",
+     "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSRiqt06ylyB31ozkz4nxG80p6thPQWBhxwaCprxMpBS729t5HPzuDaLn-_j_U",
+     "news": [
+      {
+       "title": "Basketball coach faces lengthy ban after 'impending violence' threat",
+       "url": "https://www.bbc.com/sport/basketball/articles/cm7006wplwjyo",
+       "source": "BBC",
+       "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSRiqt06ylyB31ozkz4nxG80p6thPQWBhxwaCprxMpBS729t5HPzuDaLn-_j_U"
+      },
+      {
+       "title": "‘Completely and totally inappropriate’: Taipans NBL coach facing ban after foul-mouthed rant at official",
+       "url": "https://www.theguardian.com/sport/2027/jan/01/completely-and-totally-inappropriate-taipans-nbl-coach-facing-ban-after-foul-mouthed-rant-at-official",
+       "source": "The Guardian",
+       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLPFHMEv3gxqS5YrJKmrzFCsSEhJMYk5X7UyGJQp31ULn8ejikN2d0tEbEAEA"
+      },
+      {
+       "title": "Cairns Taipans stand down head coach Adam Forde after verbal assault on ref",
+       "url": "https://www.espn.com.au/nbl/story/_/id/50933920/cairns-taipans-stand-coach-adam-forde",
+       "source": "ESPN",
+       "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRuUD_0kNzLFNyWavzh7QP7X3daEvFtPozRKardVsFPAXmjed_XwsioSH5Qbf8"
+      }
+     ],
+     "score": 35.0,
+     "bestRank": 4,
+     "days": 1,
+     "metric": 200,
+     "metricText": "검색 누적 200+",
+     "rank": 13
     },
     {
      "key": "pickaxemountain",
@@ -343,12 +476,12 @@
        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRxxVPX-cBP4Rp7HCGaclnQ3fHXZYUd96jxlarDaCoSQqD56IRP-0FawGvs77M"
       }
      ],
-     "score": 70.0,
+     "score": 35.0,
      "bestRank": 10,
      "days": 1,
      "metric": 1000,
      "metricText": "검색 누적 1,000+",
-     "rank": 10
+     "rank": 14
     },
     {
      "key": "amandaserrano",
@@ -376,12 +509,12 @@
        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTgFCOMo6908OlX5k1-cnqbwwi6CZL0AcHP2kxzyuwP6K-pbMxbL6YvnYH7SSQ"
       }
      ],
-     "score": 66.67,
+     "score": 33.34,
      "bestRank": 11,
      "days": 1,
      "metric": 500,
      "metricText": "검색 누적 500+",
-     "rank": 11
+     "rank": 15
     },
     {
      "key": "collegeplayoffbracket",
@@ -409,12 +542,45 @@
        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRUSPNojoBiQgPrH6JIIm7UANY4UPWQaB-dtrJn-5Qa2DVffW6tEyhD439XzFY"
       }
      ],
-     "score": 63.33,
+     "score": 31.66,
      "bestRank": 12,
      "days": 1,
      "metric": 500,
      "metricText": "검색 누적 500+",
-     "rank": 12
+     "rank": 16
+    },
+    {
+     "key": "karbala",
+     "match": "karbala",
+     "keyword": "karbala",
+     "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=US&q=karbala",
+     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRFG4M1T-XZbz9P1Kbz8chaQX9xJZhEO39b_5UKLUacNfEkBSmLGf3hdon7hyU",
+     "news": [
+      {
+       "title": "At least 10 killed in strikes on Iraq's Popular Mobilisation Forces",
+       "url": "https://www.reuters.com/world/middle-east/people-have-been-killed-attacks-iraq-popular-mobilisation-forces-it-says-2027-01-02/",
+       "source": "Reuters",
+       "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRFG4M1T-XZbz9P1Kbz8chaQX9xJZhEO39b_5UKLUacNfEkBSmLGf3hdon7hyU"
+      },
+      {
+       "title": "Iraq Says Attacks Hit Baghdad, Three Other Provinces",
+       "url": "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/iraq-says-attacks-hit-baghdad-three-other-provinces-1OKNSs4UNmnt1s5ZiXUe",
+       "source": "WSJ",
+       "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRXSfUhrnrC5g8YAVk21ni_1pb3GjwpcYE5UfyQHrh2vGrVuFDvE2YMjb1-CSo"
+      },
+      {
+       "title": "Explosions rock Baghdad’s Green Zone after strikes on PMF headquarters",
+       "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-rock-baghdads-green-zone-after-strikes-on-pmf-headquarters",
+       "source": "Al Jazeera",
+       "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTNqd1SeP2Cz_Lq5g7tibC7BOEg0gfUcfQfO79PSHAcyiglGgkYrATeg4bin_U"
+      }
+     ],
+     "score": 30.0,
+     "bestRank": 5,
+     "days": 1,
+     "metric": 200,
+     "metricText": "검색 누적 200+",
+     "rank": 17
     },
     {
      "key": "deanbutler",
@@ -442,12 +608,12 @@
        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQAfDv7BZMtWPh0tROM-L_kmVIsiMXorpcB1VPuYmUVnBKku0HGOi12lO1zH4Q"
       }
      ],
-     "score": 60.0,
+     "score": 30.0,
      "bestRank": 13,
      "days": 1,
      "metric": 500,
      "metricText": "검색 누적 500+",
-     "rank": 13
+     "rank": 18
     },
     {
      "key": "dickvitale",
@@ -475,12 +641,12 @@
        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTYt9rflWwTqp2aCxpio9BOODUSkByLpNNyh8exr-4ZifSWmclCt4s-D-d4r0Y"
       }
      ],
-     "score": 56.67,
+     "score": 28.34,
      "bestRank": 14,
      "days": 1,
      "metric": 500,
      "metricText": "검색 누적 500+",
-     "rank": 14
+     "rank": 19
     },
     {
      "key": "kyngstonnviliamuasa",
@@ -508,12 +674,45 @@
        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ39jy-ROnyNjwQlQhsSyfUPU3sXojPxUU3INiK97SlrwXhw-_0uBAZjSaMOS8"
       }
      ],
-     "score": 53.33,
+     "score": 26.66,
      "bestRank": 15,
      "days": 1,
      "metric": 500,
      "metricText": "검색 누적 500+",
-     "rank": 15
+     "rank": 20
+    },
+    {
+     "key": "lildurk",
+     "match": "lildurk",
+     "keyword": "lil durk",
+     "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=US&q=lil%20durk",
+     "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQnxtEC0OwYC9UL_r84dNJkMEW31IP4nKNp8OqIv2p8bo8Ms9CP5-Q7p2iJnr8",
+     "news": [
+      {
+       "title": "Lil Durk Moves Closer to Potential Release as He Submits Bond Proposal",
+       "url": "https://www.xxlmag.com/lil-durk-jail-release-bond-package/",
+       "source": "XXL Mag",
+       "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQnxtEC0OwYC9UL_r84dNJkMEW31IP4nKNp8OqIv2p8bo8Ms9CP5-Q7p2iJnr8"
+      },
+      {
+       "title": "Lil Durk Now One Step Closer To Being Released On Bond",
+       "url": "https://www.hotnewhiphop.com/1019217-lil-durk-bond-update",
+       "source": "HotNewHipHop",
+       "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQuBILGgbwZt56RfMXZi0kZa597znuvoprcPZrFKCMSozsXOBF1wqTjUkMeuho"
+      },
+      {
+       "title": "Lil Durk Submits Bond Proposal in Latest Bid for Release From Jail",
+       "url": "https://www.dancehallmag.com/2027/01/01/news/lil-durk-submits-bond-proposal-in-latest-bid-for-release-from-jail.html",
+       "source": "DancehallMag",
+       "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSz4AJva5S_-UQbEjHnAJGLDcRLwfEqMoTzJu5eeHgfzgklQvhROmdylFOS7JM"
+      }
+     ],
+     "score": 25.0,
+     "bestRank": 6,
+     "days": 1,
+     "metric": 200,
+     "metricText": "검색 누적 200+",
+     "rank": 21
     },
     {
      "key": "sienabasketball",
@@ -541,12 +740,12 @@
        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3xEvnMnfm28kS7lqEb8ogXR5tyHo6o3n4jITSMwFnHOc2BOtiAG7Sn-P3Po8"
       }
      ],
-     "score": 50.0,
+     "score": 25.0,
      "bestRank": 16,
      "days": 1,
      "metric": 500,
      "metricText": "검색 누적 500+",
-     "rank": 16
+     "rank": 22
     },
     {
      "key": "thedebutmovie",
@@ -574,12 +773,12 @@
        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcAnejceAi-kS1LGw3TFZZgxC7AY5IAs7Yh22zjMzTgHa325IzHDuYhon9KRc"
       }
      ],
-     "score": 46.67,
+     "score": 23.34,
      "bestRank": 17,
      "days": 1,
      "metric": 500,
      "metricText": "검색 누적 500+",
-     "rank": 17
+     "rank": 23
     },
     {
      "key": "chrishansen",
@@ -607,12 +806,45 @@
        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQkpJ-zru0tqLHP2r_vymZqw0LnDyVbeKZqCpVZDUdYEIzGKQhagjfUtxwDB_Q"
       }
      ],
-     "score": 43.33,
+     "score": 21.66,
      "bestRank": 18,
      "days": 1,
      "metric": 500,
      "metricText": "검색 누적 500+",
-     "rank": 18
+     "rank": 24
+    },
+    {
+     "key": "gofundme",
+     "match": "gofundme",
+     "keyword": "gofundme",
+     "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=US&q=gofundme",
+     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRMnmP94-1t1FFh_ddWs2VXAQL6ZkyOmwjAcxXkdGHLUTP0stPPCtVBChXYNF0",
+     "news": [
+      {
+       "title": "A GoFundMe to go to Disney World, Venmo requests for wedding guests: We're in the GOTPit (get other people to pay for it) era",
+       "url": "https://www.yahoo.com/lifestyle/article/a-gofundme-to-go-to-disney-world-venmo-requests-for-wedding-guests-were-in-the-gotpit-get-other-people-to-pay-for-it-era-221506201.html",
+       "source": "Yahoo",
+       "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRMnmP94-1t1FFh_ddWs2VXAQL6ZkyOmwjAcxXkdGHLUTP0stPPCtVBChXYNF0"
+      },
+      {
+       "title": "Fund the next trip plea sparks outrage over $500k debt",
+       "url": "https://latination.com/fund-the-next-trip-happiest-place-on-earth-debt",
+       "source": "https://latination.com/",
+       "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRok-c_71F4_mrGof9IzulQSvKzdaOUve4ahS-QtB4_Qd-GDiXNzOQAAkvs9V4"
+      },
+      {
+       "title": "3-year-old killed in collision involving semi-truck near Lamont",
+       "url": "https://www.kget.com/news/local-news/3-year-old-killed-in-collision-involving-semi-truck-near-lamont/",
+       "source": "KGET.com",
+       "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSc6DYymx6LNvqbZreJA15YZr3eYSndI73COKTqREYqtQI8dfJI85Nis_Zhzrg"
+      }
+     ],
+     "score": 20.0,
+     "bestRank": 7,
+     "days": 1,
+     "metric": 100,
+     "metricText": "검색 누적 100+",
+     "rank": 25
     },
     {
      "key": "christiebrinkley",
@@ -640,12 +872,12 @@
        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSuZlbnYlTffjz9UNk3nQ0ZkLyg2mH8l5kpkTNBQYERphv8w07SmxawmUcl35c"
       }
      ],
-     "score": 40.0,
+     "score": 20.0,
      "bestRank": 19,
      "days": 1,
      "metric": 500,
      "metricText": "검색 누적 500+",
-     "rank": 19
+     "rank": 26
     },
     {
      "key": "joshhartnett",
@@ -667,12 +899,12 @@
        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSx_dgouhqCogS_v8xYB1A8EyCmplsu64WbnEznIMmz3K312Z0Vvht72GlQVF0"
       }
      ],
-     "score": 36.67,
+     "score": 18.34,
      "bestRank": 20,
      "days": 1,
      "metric": 500,
      "metricText": "검색 누적 500+",
-     "rank": 20
+     "rank": 27
     },
     {
      "key": "donaldtrumpcuban",
@@ -700,12 +932,45 @@
        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT_Nv9JBi0T8fgEz3Atv9nMqek_98inSkrXJ3UFXbybZk0gpZNRexpmZbAYRps"
       }
      ],
-     "score": 33.33,
+     "score": 16.66,
      "bestRank": 21,
      "days": 1,
      "metric": 200,
      "metricText": "검색 누적 200+",
-     "rank": 21
+     "rank": 28
+    },
+    {
+     "key": "mariatimofeeva",
+     "match": "mariatimofeeva",
+     "keyword": "maria timofeeva",
+     "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=US&q=maria%20timofeeva",
+     "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRW0I6E5CVJfdAb7moiDnUXS_rMiMAdwX1ILsCBoQH_mz90kS7DiNS239sa65U",
+     "news": [
+      {
+       "title": "January 5, 2027: Paula Badosa vs Elise Mertens Tennis Prediction Market",
+       "url": "https://robinhood.com/us/en/prediction-markets/tennis/events/1e9330c3-6d27-4501-8ece-8f99d3e2fcc2/",
+       "source": "Robinhood",
+       "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRW0I6E5CVJfdAb7moiDnUXS_rMiMAdwX1ILsCBoQH_mz90kS7DiNS239sa65U"
+      },
+      {
+       "title": "January 2, 2027: Alex De Minaur vs Thiago Agustin Tirante Prediction Market",
+       "url": "https://robinhood.com/us/en/prediction-markets/tennis/events/2e476716-5902-46f3-9a84-84fed6e12c5e/",
+       "source": "Robinhood",
+       "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRWB_svyOEWblmz5hP8zFljoTwXDLAesMdGbIK2sH_mOXv59HN__j6Gywvr3FU"
+      },
+      {
+       "title": "January 1, 2027: Benjamin Bonzi vs Aidan Mayo Prediction Market",
+       "url": "https://robinhood.com/us/en/prediction-markets/tennis/events/6e7af1cb-2ecc-4462-ae07-ddf40180b1e8/",
+       "source": "Robinhood",
+       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXiq_RMg29TtVqZW2keEH_M3PHwB2jTLJUG1p3ATHsLsj4Mos_lVc_v2gBGv0"
+      }
+     ],
+     "score": 15.0,
+     "bestRank": 8,
+     "days": 1,
+     "metric": 100,
+     "metricText": "검색 누적 100+",
+     "rank": 29
     },
     {
      "key": "jeremiahsmithnfldraftdeadline",
@@ -733,12 +998,12 @@
        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQjsoofQrIUrwkuFnud1qqmXJVoOEo04VWAMLLyiJz1zpQkML3MRg-a8xjc69U"
       }
      ],
-     "score": 30.0,
+     "score": 15.0,
      "bestRank": 22,
      "days": 1,
      "metric": 200,
      "metricText": "검색 누적 200+",
-     "rank": 22
+     "rank": 30
     },
     {
      "key": "michaeldouglas",
@@ -766,12 +1031,12 @@
        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRfQidVY5kwH0NkFbBjKsTeNsX8Pd2sM6JHPYi7k4SJ7NaBZ-0KbpsoNDMQfhY"
       }
      ],
-     "score": 26.67,
+     "score": 13.34,
      "bestRank": 23,
      "days": 1,
      "metric": 200,
      "metricText": "검색 누적 200+",
-     "rank": 23
+     "rank": 31
     },
     {
      "key": "heismantrophy",
@@ -799,12 +1064,45 @@
        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTiNd-43N3mEJ_kDEhT_B-QKLOGJTalXZeGzQkT-80Iu-WkZ9PPq7N556dMXlY"
       }
      ],
-     "score": 23.33,
+     "score": 11.66,
      "bestRank": 24,
      "days": 1,
      "metric": 200,
      "metricText": "검색 누적 200+",
-     "rank": 24
+     "rank": 32
+    },
+    {
+     "key": "marlon",
+     "match": "marlon",
+     "keyword": "marlon",
+     "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=US&q=marlon",
+     "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTDYQUwFmgsqczcr2zUyUbgXa5T2goCUe6Xdy-mSZYFewqfHs_WQJn2jkmh6VU",
+     "news": [
+      {
+       "title": "From Marlon Brando to Cliff Booth, Casa Vega Remains Hollywood’s Favorite Hideaway",
+       "url": "https://www.hollywoodreporter.com/lifestyle/lifestyle-news/casa-vega-marlon-brando-cliff-booth-70th-anniversary-1236787358/",
+       "source": "The Hollywood Reporter",
+       "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTDYQUwFmgsqczcr2zUyUbgXa5T2goCUe6Xdy-mSZYFewqfHs_WQJn2jkmh6VU"
+      },
+      {
+       "title": "From Marlon Brando to Cliff Booth, Casa Vega Remains Hollywood’s Favorite Hideaway",
+       "url": "https://www.imdb.com/news/ni66172034/?ref_=nm_nwr_1",
+       "source": "IMDb",
+       "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSaW7XqpkJ_cE3OkDQ5eibezjWEhon9DyVHWnJhX6xdKFD4s5H3S3kX-CM3ylA"
+      },
+      {
+       "title": "Marlon David Crossland Obituary | Vinyard Funeral Homes | Festus, MO",
+       "url": "https://tributearchive.com/obituaries/50875531/marlon-david-crossland",
+       "source": "Tribute Archive",
+       "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRj9FVzyzzQ3Yal9kOZE74mQvHy5EPHqT6l2QNtx7qdQXqYbBWqZ9WCMRYqVpI"
+      }
+     ],
+     "score": 10.0,
+     "bestRank": 9,
+     "days": 1,
+     "metric": 100,
+     "metricText": "검색 누적 100+",
+     "rank": 33
     },
     {
      "key": "drewmcintyre",
@@ -832,12 +1130,12 @@
        "image": null
       }
      ],
-     "score": 20.0,
+     "score": 10.0,
      "bestRank": 25,
      "days": 1,
      "metric": 200,
      "metricText": "검색 누적 200+",
-     "rank": 25
+     "rank": 34
     },
     {
      "key": "january22027astrologyforecast",
@@ -865,12 +1163,12 @@
        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQba_RVhZlbXNHSEa9RI_9Oq8EPXnlNyEQu_ebqzGJEwiAaZgPA66s0TJsy87I"
       }
      ],
-     "score": 16.67,
+     "score": 8.34,
      "bestRank": 26,
      "days": 1,
      "metric": 200,
      "metricText": "검색 누적 200+",
-     "rank": 26
+     "rank": 35
     },
     {
      "key": "melaniatrump",
@@ -898,12 +1196,33 @@
        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR-ypR9AwoFHPxyMlrYA0cfON7MWVyeXb19w6KJPLkbVGZ1sJFe_VUMAqonbP8"
       }
      ],
-     "score": 13.33,
+     "score": 6.67,
      "bestRank": 27,
      "days": 1,
      "metric": 100,
      "metricText": "검색 누적 100+",
-     "rank": 27
+     "rank": 36
+    },
+    {
+     "key": "paulgiamatti",
+     "match": "paulgiamatti",
+     "keyword": "paul giamatti",
+     "url": "https://trends.google.com/trends/explore?date=now%207-d&geo=US&q=paul%20giamatti",
+     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTpsH8NQh4UBU8EHiDDQnuDN_kY8_WyZcpdul0ZMzQOsxuL9j6H-QYW-Bk1Sn4",
+     "news": [
+      {
+       "title": "Paul Giamatti: Palm Springs Chairman’s Award on 7 January 2027 for The Debut",
+       "url": "https://www.mcgoo.com.au/paul-giamatti-palm-springs-chairmans-award-on-7-january-2027-for-the-debut/",
+       "source": "www.mcgoo.com.au",
+       "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTpsH8NQh4UBU8EHiDDQnuDN_kY8_WyZcpdul0ZMzQOsxuL9j6H-QYW-Bk1Sn4"
+      }
+     ],
+     "score": 5.0,
+     "bestRank": 10,
+     "days": 1,
+     "metric": 100,
+     "metricText": "검색 누적 100+",
+     "rank": 37
     },
     {
      "key": "naomijudd",
@@ -931,12 +1250,12 @@
        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQSJNJB6L-4UOx7LDcy2mT8-j-7Jtck_gEQepxiHFwyhi6tDhLVpy9x1fF4UpQ"
       }
      ],
-     "score": 10.0,
+     "score": 5.0,
      "bestRank": 28,
      "days": 1,
      "metric": 100,
      "metricText": "검색 누적 100+",
-     "rank": 28
+     "rank": 38
     },
     {
      "key": "newyearsevemoviesonnetflix",
@@ -964,12 +1283,12 @@
        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZ3dPsBTgOfPRKIbhDXEf4Q_Bfbm9Pg4msyCPm8jFzaJdaF-j3pvrLPRlLGbQ"
       }
      ],
-     "score": 6.67,
+     "score": 3.33,
      "bestRank": 29,
      "days": 1,
      "metric": 100,
      "metricText": "검색 누적 100+",
-     "rank": 29
+     "rank": 39
     },
     {
      "key": "uscubanews",
@@ -997,535 +1316,2050 @@
        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2Sb72zqbpdy2OoTZXZSRNIgQvN2PMgdnB2FGLpbQLZdkFZYj6DP3_WHbxrZo"
       }
      ],
-     "score": 3.33,
+     "score": 1.67,
      "bestRank": 30,
      "days": 1,
      "metric": 100,
      "metricText": "검색 누적 100+",
-     "rank": 30
+     "rank": 40
     }
    ]
   },
   {
    "id": "wikipedia",
-   "status": "pending",
-   "message": "1일 중 0일 수집",
-   "updatedAt": "2027-01-02T01:57:52Z",
-   "items": []
+   "status": "ok",
+   "message": "2일 중 1일 수집",
+   "updatedAt": "2027-01-02T09:02:51Z",
+   "items": [
+    {
+     "key": "newyearsday",
+     "match": "newyearsday",
+     "keyword": "New Year's Day",
+     "url": "https://en.wikipedia.org/wiki/New_Year%27s_Day",
+     "score": 100.0,
+     "bestRank": 1,
+     "days": 1,
+     "metric": 248016,
+     "metricText": "조회 누적 248,016회",
+     "rank": 1
+    },
+    {
+     "key": "marybell",
+     "match": "marybell",
+     "keyword": "Mary Bell",
+     "url": "https://en.wikipedia.org/wiki/Mary_Bell",
+     "score": 98.0,
+     "bestRank": 2,
+     "days": 1,
+     "metric": 239758,
+     "metricText": "조회 누적 239,758회",
+     "rank": 2
+    },
+    {
+     "key": "king~2026film",
+     "match": "king",
+     "keyword": "King",
+     "subtitle": "2026 film",
+     "url": "https://en.wikipedia.org/wiki/King_(2026_film)",
+     "score": 96.0,
+     "bestRank": 3,
+     "days": 1,
+     "metric": 196178,
+     "metricText": "조회 누적 196,178회",
+     "rank": 3
+    },
+    {
+     "key": "journey~band",
+     "match": "journey",
+     "keyword": "Journey",
+     "subtitle": "band",
+     "url": "https://en.wikipedia.org/wiki/Journey_(band)",
+     "score": 94.0,
+     "bestRank": 4,
+     "days": 1,
+     "metric": 147476,
+     "metricText": "조회 누적 147,476회",
+     "rank": 4
+    },
+    {
+     "key": "harrypotter~tvseries",
+     "match": "harrypotter",
+     "keyword": "Harry Potter",
+     "subtitle": "TV series",
+     "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
+     "score": 92.0,
+     "bestRank": 5,
+     "days": 1,
+     "metric": 145876,
+     "metricText": "조회 누적 145,876회",
+     "rank": 5
+    },
+    {
+     "key": "iranduvaanam",
+     "match": "iranduvaanam",
+     "keyword": "Irandu Vaanam",
+     "url": "https://en.wikipedia.org/wiki/Irandu_Vaanam",
+     "score": 90.0,
+     "bestRank": 6,
+     "days": 1,
+     "metric": 141203,
+     "metricText": "조회 누적 141,203회",
+     "rank": 6
+    },
+    {
+     "key": "steveperry",
+     "match": "steveperry",
+     "keyword": "Steve Perry",
+     "url": "https://en.wikipedia.org/wiki/Steve_Perry",
+     "score": 88.0,
+     "bestRank": 7,
+     "days": 1,
+     "metric": 140570,
+     "metricText": "조회 누적 140,570회",
+     "rank": 7
+    },
+    {
+     "key": "andycohen",
+     "match": "andycohen",
+     "keyword": "Andy Cohen",
+     "url": "https://en.wikipedia.org/wiki/Andy_Cohen",
+     "score": 86.0,
+     "bestRank": 8,
+     "days": 1,
+     "metric": 139180,
+     "metricText": "조회 누적 139,180회",
+     "rank": 8
+    },
+    {
+     "key": "bearbachmeier",
+     "match": "bearbachmeier",
+     "keyword": "Bear Bachmeier",
+     "url": "https://en.wikipedia.org/wiki/Bear_Bachmeier",
+     "score": 84.0,
+     "bestRank": 9,
+     "days": 1,
+     "metric": 128113,
+     "metricText": "조회 누적 128,113회",
+     "rank": 9
+    },
+    {
+     "key": "arnelpineda",
+     "match": "arnelpineda",
+     "keyword": "Arnel Pineda",
+     "url": "https://en.wikipedia.org/wiki/Arnel_Pineda",
+     "score": 82.0,
+     "bestRank": 10,
+     "days": 1,
+     "metric": 127587,
+     "metricText": "조회 누적 127,587회",
+     "rank": 10
+    },
+    {
+     "key": "andersoncooper",
+     "match": "andersoncooper",
+     "keyword": "Anderson Cooper",
+     "url": "https://en.wikipedia.org/wiki/Anderson_Cooper",
+     "score": 80.0,
+     "bestRank": 11,
+     "days": 1,
+     "metric": 125726,
+     "metricText": "조회 누적 125,726회",
+     "rank": 11
+    },
+    {
+     "key": "auldlangsyne",
+     "match": "auldlangsyne",
+     "keyword": "Auld Lang Syne",
+     "url": "https://en.wikipedia.org/wiki/Auld_Lang_Syne",
+     "score": 78.0,
+     "bestRank": 12,
+     "days": 1,
+     "metric": 113003,
+     "metricText": "조회 누적 113,003회",
+     "rank": 12
+    },
+    {
+     "key": "chakakhan",
+     "match": "chakakhan",
+     "keyword": "Chaka Khan",
+     "url": "https://en.wikipedia.org/wiki/Chaka_Khan",
+     "score": 76.0,
+     "bestRank": 13,
+     "days": 1,
+     "metric": 104769,
+     "metricText": "조회 누적 104,769회",
+     "rank": 13
+    },
+    {
+     "key": "2027pdcworlddartschampionship",
+     "match": "2027pdcworlddartschampionship",
+     "keyword": "2027 PDC World Darts Championship",
+     "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
+     "score": 74.0,
+     "bestRank": 14,
+     "days": 1,
+     "metric": 102474,
+     "metricText": "조회 누적 102,474회",
+     "rank": 14
+    },
+    {
+     "key": "raye",
+     "match": "raye",
+     "keyword": "Raye",
+     "url": "https://en.wikipedia.org/wiki/Raye",
+     "score": 72.0,
+     "bestRank": 15,
+     "days": 1,
+     "metric": 100449,
+     "metricText": "조회 누적 100,449회",
+     "rank": 15
+    },
+    {
+     "key": "nationalpaymentscorporationofindia",
+     "match": "nationalpaymentscorporationofindia",
+     "keyword": "National Payments Corporation of India",
+     "url": "https://en.wikipedia.org/wiki/National_Payments_Corporation_of_India",
+     "score": 70.0,
+     "bestRank": 16,
+     "days": 1,
+     "metric": 99529,
+     "metricText": "조회 누적 99,529회",
+     "rank": 16
+    },
+    {
+     "key": "deathsin2027",
+     "match": "deathsin2027",
+     "keyword": "Deaths in 2027",
+     "url": "https://en.wikipedia.org/wiki/Deaths_in_2027",
+     "score": 68.0,
+     "bestRank": 17,
+     "days": 1,
+     "metric": 99473,
+     "metricText": "조회 누적 99,473회",
+     "rank": 17
+    },
+    {
+     "key": "thefurthermisadventuresofcliffbooth",
+     "match": "thefurthermisadventuresofcliffbooth",
+     "keyword": "The Further Mis-Adventures of Cliff Booth",
+     "url": "https://en.wikipedia.org/wiki/The_Further_Mis-Adventures_of_Cliff_Booth",
+     "score": 66.0,
+     "bestRank": 18,
+     "days": 1,
+     "metric": 94202,
+     "metricText": "조회 누적 94,202회",
+     "rank": 18
+    },
+    {
+     "key": "sharleenspiteri",
+     "match": "sharleenspiteri",
+     "keyword": "Sharleen Spiteri",
+     "url": "https://en.wikipedia.org/wiki/Sharleen_Spiteri",
+     "score": 64.0,
+     "bestRank": 19,
+     "days": 1,
+     "metric": 94118,
+     "metricText": "조회 누적 94,118회",
+     "rank": 19
+    },
+    {
+     "key": "tugansokhiev",
+     "match": "tugansokhiev",
+     "keyword": "Tugan Sokhiev",
+     "url": "https://en.wikipedia.org/wiki/Tugan_Sokhiev",
+     "score": 62.0,
+     "bestRank": 20,
+     "days": 1,
+     "metric": 90323,
+     "metricText": "조회 누적 90,323회",
+     "rank": 20
+    },
+    {
+     "key": "paulheaton",
+     "match": "paulheaton",
+     "keyword": "Paul Heaton",
+     "url": "https://en.wikipedia.org/wiki/Paul_Heaton",
+     "score": 60.0,
+     "bestRank": 21,
+     "days": 1,
+     "metric": 82031,
+     "metricText": "조회 누적 82,031회",
+     "rank": 21
+    },
+    {
+     "key": "xxxstateoftheunion",
+     "match": "xxxstateoftheunion",
+     "keyword": "XXX: State of the Union",
+     "url": "https://en.wikipedia.org/wiki/XXX:_State_of_the_Union",
+     "score": 58.0,
+     "bestRank": 22,
+     "days": 1,
+     "metric": 78883,
+     "metricText": "조회 누적 78,883회",
+     "rank": 22
+    },
+    {
+     "key": "marcusfreeman",
+     "match": "marcusfreeman",
+     "keyword": "Marcus Freeman",
+     "url": "https://en.wikipedia.org/wiki/Marcus_Freeman",
+     "score": 56.0,
+     "bestRank": 23,
+     "days": 1,
+     "metric": 75399,
+     "metricText": "조회 누적 75,399회",
+     "rank": 23
+    },
+    {
+     "key": "jumanjiopenworld",
+     "match": "jumanjiopenworld",
+     "keyword": "Jumanji: Open World",
+     "url": "https://en.wikipedia.org/wiki/Jumanji:_Open_World",
+     "score": 54.0,
+     "bestRank": 24,
+     "days": 1,
+     "metric": 74833,
+     "metricText": "조회 누적 74,833회",
+     "rank": 24
+    },
+    {
+     "key": "ryanseacrest",
+     "match": "ryanseacrest",
+     "keyword": "Ryan Seacrest",
+     "url": "https://en.wikipedia.org/wiki/Ryan_Seacrest",
+     "score": 52.0,
+     "bestRank": 25,
+     "days": 1,
+     "metric": 74723,
+     "metricText": "조회 누적 74,723회",
+     "rank": 25
+    },
+    {
+     "key": "davidattenborough",
+     "match": "davidattenborough",
+     "keyword": "David Attenborough",
+     "url": "https://en.wikipedia.org/wiki/David_Attenborough",
+     "score": 50.0,
+     "bestRank": 26,
+     "days": 1,
+     "metric": 73183,
+     "metricText": "조회 누적 73,183회",
+     "rank": 26
+    },
+    {
+     "key": "2027",
+     "match": "2027",
+     "keyword": "2027",
+     "url": "https://en.wikipedia.org/wiki/2027",
+     "score": 48.0,
+     "bestRank": 27,
+     "days": 1,
+     "metric": 71524,
+     "metricText": "조회 누적 71,524회",
+     "rank": 27
+    },
+    {
+     "key": "jamiemiller~singer",
+     "match": "jamiemiller",
+     "keyword": "Jamie Miller",
+     "subtitle": "singer",
+     "url": "https://en.wikipedia.org/wiki/Jamie_Miller_(singer)",
+     "score": 46.0,
+     "bestRank": 28,
+     "days": 1,
+     "metric": 70746,
+     "metricText": "조회 누적 70,746회",
+     "rank": 28
+    },
+    {
+     "key": "aakasamlookatara",
+     "match": "aakasamlookatara",
+     "keyword": "Aakasamlo Oka Tara",
+     "url": "https://en.wikipedia.org/wiki/Aakasamlo_Oka_Tara",
+     "score": 44.0,
+     "bestRank": 29,
+     "days": 1,
+     "metric": 66720,
+     "metricText": "조회 누적 66,720회",
+     "rank": 29
+    },
+    {
+     "key": "mickhucknall",
+     "match": "mickhucknall",
+     "keyword": "Mick Hucknall",
+     "url": "https://en.wikipedia.org/wiki/Mick_Hucknall",
+     "score": 42.0,
+     "bestRank": 30,
+     "days": 1,
+     "metric": 65211,
+     "metricText": "조회 누적 65,211회",
+     "rank": 30
+    },
+    {
+     "key": "clinteastwood",
+     "match": "clinteastwood",
+     "keyword": "Clint Eastwood",
+     "url": "https://en.wikipedia.org/wiki/Clint_Eastwood",
+     "score": 40.0,
+     "bestRank": 31,
+     "days": 1,
+     "metric": 65084,
+     "metricText": "조회 누적 65,084회",
+     "rank": 31
+    },
+    {
+     "key": "jessieware",
+     "match": "jessieware",
+     "keyword": "Jessie Ware",
+     "url": "https://en.wikipedia.org/wiki/Jessie_Ware",
+     "score": 38.0,
+     "bestRank": 32,
+     "days": 1,
+     "metric": 62194,
+     "metricText": "조회 누적 62,194회",
+     "rank": 32
+    },
+    {
+     "key": "ashe~singer",
+     "match": "ashe",
+     "keyword": "Ashe",
+     "subtitle": "singer",
+     "url": "https://en.wikipedia.org/wiki/Ashe_(singer)",
+     "score": 36.0,
+     "bestRank": 33,
+     "days": 1,
+     "metric": 61623,
+     "metricText": "조회 누적 61,623회",
+     "rank": 33
+    },
+    {
+     "key": "laineywilson",
+     "match": "laineywilson",
+     "keyword": "Lainey Wilson",
+     "url": "https://en.wikipedia.org/wiki/Lainey_Wilson",
+     "score": 34.0,
+     "bestRank": 34,
+     "days": 1,
+     "metric": 61461,
+     "metricText": "조회 누적 61,461회",
+     "rank": 34
+    },
+    {
+     "key": "cjcarr",
+     "match": "cjcarr",
+     "keyword": "CJ Carr",
+     "url": "https://en.wikipedia.org/wiki/CJ_Carr",
+     "score": 32.0,
+     "bestRank": 35,
+     "days": 1,
+     "metric": 60966,
+     "metricText": "조회 누적 60,966회",
+     "rank": 35
+    },
+    {
+     "key": "arthursales~footballerborn2002",
+     "match": "arthursales",
+     "keyword": "Arthur Sales",
+     "subtitle": "footballer, born 2002",
+     "url": "https://en.wikipedia.org/wiki/Arthur_Sales_(footballer,_born_2002)",
+     "score": 30.0,
+     "bestRank": 36,
+     "days": 1,
+     "metric": 58912,
+     "metricText": "조회 누적 58,912회",
+     "rank": 36
+    },
+    {
+     "key": "doctorfoster~tvseries",
+     "match": "doctorfoster",
+     "keyword": "Doctor Foster",
+     "subtitle": "TV series",
+     "url": "https://en.wikipedia.org/wiki/Doctor_Foster_(TV_series)",
+     "score": 28.0,
+     "bestRank": 37,
+     "days": 1,
+     "metric": 58829,
+     "metricText": "조회 누적 58,829회",
+     "rank": 37
+    },
+    {
+     "key": "thehungergamessunriseonthereaping",
+     "match": "thehungergamessunriseonthereaping",
+     "keyword": "The Hunger Games: Sunrise on the Reaping",
+     "url": "https://en.wikipedia.org/wiki/The_Hunger_Games:_Sunrise_on_the_Reaping",
+     "score": 26.0,
+     "bestRank": 38,
+     "days": 1,
+     "metric": 58791,
+     "metricText": "조회 누적 58,791회",
+     "rank": 38
+    },
+    {
+     "key": "joolsholland",
+     "match": "joolsholland",
+     "keyword": "Jools Holland",
+     "url": "https://en.wikipedia.org/wiki/Jools_Holland",
+     "score": 24.0,
+     "bestRank": 39,
+     "days": 1,
+     "metric": 58253,
+     "metricText": "조회 누적 58,253회",
+     "rank": 39
+    },
+    {
+     "key": "marklester",
+     "match": "marklester",
+     "keyword": "Mark Lester",
+     "url": "https://en.wikipedia.org/wiki/Mark_Lester",
+     "score": 22.0,
+     "bestRank": 40,
+     "days": 1,
+     "metric": 57563,
+     "metricText": "조회 누적 57,563회",
+     "rank": 40
+    },
+    {
+     "key": "aliasrukmini",
+     "match": "aliasrukmini",
+     "keyword": "Alias Rukmini",
+     "url": "https://en.wikipedia.org/wiki/Alias_Rukmini",
+     "score": 20.0,
+     "bestRank": 41,
+     "days": 1,
+     "metric": 57139,
+     "metricText": "조회 누적 57,139회",
+     "rank": 41
+    },
+    {
+     "key": "steps~popgroup",
+     "match": "steps",
+     "keyword": "Steps",
+     "subtitle": "pop group",
+     "url": "https://en.wikipedia.org/wiki/Steps_(pop_group)",
+     "score": 18.0,
+     "bestRank": 42,
+     "days": 1,
+     "metric": 55426,
+     "metricText": "조회 누적 55,426회",
+     "rank": 42
+    },
+    {
+     "key": "thetwin~tvseries",
+     "match": "thetwin",
+     "keyword": "The Twin",
+     "subtitle": "TV series",
+     "url": "https://en.wikipedia.org/wiki/The_Twin_(TV_series)",
+     "score": 16.0,
+     "bestRank": 43,
+     "days": 1,
+     "metric": 54713,
+     "metricText": "조회 누적 54,713회",
+     "rank": 43
+    },
+    {
+     "key": "jjgabriel",
+     "match": "jjgabriel",
+     "keyword": "JJ Gabriel",
+     "url": "https://en.wikipedia.org/wiki/JJ_Gabriel",
+     "score": 14.0,
+     "bestRank": 44,
+     "days": 1,
+     "metric": 54693,
+     "metricText": "조회 누적 54,693회",
+     "rank": 44
+    },
+    {
+     "key": "blue~englishgroup",
+     "match": "blue",
+     "keyword": "Blue",
+     "subtitle": "English group",
+     "url": "https://en.wikipedia.org/wiki/Blue_(English_group)",
+     "score": 12.0,
+     "bestRank": 45,
+     "days": 1,
+     "metric": 54277,
+     "metricText": "조회 누적 54,277회",
+     "rank": 45
+    },
+    {
+     "key": "elizabethdebicki",
+     "match": "elizabethdebicki",
+     "keyword": "Elizabeth Debicki",
+     "url": "https://en.wikipedia.org/wiki/Elizabeth_Debicki",
+     "score": 10.0,
+     "bestRank": 46,
+     "days": 1,
+     "metric": 54171,
+     "metricText": "조회 누적 54,171회",
+     "rank": 46
+    },
+    {
+     "key": "earthwindfire",
+     "match": "earthwindfire",
+     "keyword": "Earth, Wind & Fire",
+     "url": "https://en.wikipedia.org/wiki/Earth,_Wind_%26_Fire",
+     "score": 8.0,
+     "bestRank": 47,
+     "days": 1,
+     "metric": 53923,
+     "metricText": "조회 누적 53,923회",
+     "rank": 47
+    },
+    {
+     "key": "dickclark",
+     "match": "dickclark",
+     "keyword": "Dick Clark",
+     "url": "https://en.wikipedia.org/wiki/Dick_Clark",
+     "score": 6.0,
+     "bestRank": 48,
+     "days": 1,
+     "metric": 52891,
+     "metricText": "조회 누적 52,891회",
+     "rank": 48
+    },
+    {
+     "key": "rickymartin",
+     "match": "rickymartin",
+     "keyword": "Ricky Martin",
+     "url": "https://en.wikipedia.org/wiki/Ricky_Martin",
+     "score": 4.0,
+     "bestRank": 49,
+     "days": 1,
+     "metric": 51365,
+     "metricText": "조회 누적 51,365회",
+     "rank": 49
+    },
+    {
+     "key": "mayanchapter1beyondtheshadows",
+     "match": "mayanchapter1beyondtheshadows",
+     "keyword": "Mayan: Chapter 1 – Beyond the Shadows",
+     "url": "https://en.wikipedia.org/wiki/Mayan:_Chapter_1_%E2%80%93_Beyond_the_Shadows",
+     "score": 2.0,
+     "bestRank": 50,
+     "days": 1,
+     "metric": 51172,
+     "metricText": "조회 누적 51,172회",
+     "rank": 50
+    }
+   ]
   }
  ],
  "combined": [
   {
-   "key": "timessquare",
-   "keyword": "times square",
+   "key": "newyearsday",
+   "keyword": "New Year's Day",
    "score": 50.0,
    "days": 1,
    "bestRank": 1,
-   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRYrahOo-TpnJ5223UiJ5wOI34mTZT_Z-a25dBXHze-YfGkMME8Be043NuZOnw",
+   "image": null,
    "sources": [
     {
-     "id": "google_trends",
+     "id": "wikipedia",
      "rank": 1,
      "score": 100.0,
      "contribution": 50.0
     }
    ],
    "series": [
-    50.0
+    50.0,
+    0.0
    ],
    "rank": 1,
    "prevRank": null
   },
   {
-   "key": "flood",
-   "keyword": "flood",
-   "score": 48.34,
+   "key": "marybell",
+   "keyword": "Mary Bell",
+   "score": 49.0,
    "days": 1,
-   "bestRank": 2,
-   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSBjCvhlsvDZhNkrSfYdcGlfibooxkGaMj7DKqwF7WH0edDsmbAMhfrCoaqIpY",
+   "bestRank": 3,
+   "image": null,
    "sources": [
     {
-     "id": "google_trends",
+     "id": "wikipedia",
      "rank": 2,
-     "score": 96.67,
-     "contribution": 48.34
+     "score": 98.0,
+     "contribution": 49.0
     }
    ],
    "series": [
-    48.34
+    49.0,
+    0.0
    ],
    "rank": 2,
    "prevRank": null
   },
   {
-   "key": "nancymace",
-   "keyword": "nancy mace",
-   "score": 46.66,
+   "key": "king",
+   "keyword": "King",
+   "score": 48.0,
    "days": 1,
-   "bestRank": 3,
-   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTcG0M3VTpqxZY8XBAoeWQ7PIomdIzMi6ZEpDoS2SZmhaPVug4IjBk7Oafzb-w",
+   "bestRank": 5,
+   "image": null,
    "sources": [
     {
-     "id": "google_trends",
+     "id": "wikipedia",
      "rank": 3,
-     "score": 93.33,
-     "contribution": 46.66
+     "score": 96.0,
+     "contribution": 48.0
     }
    ],
    "series": [
-    46.66
+    48.0,
+    0.0
    ],
    "rank": 3,
-   "prevRank": null
+   "prevRank": 7
   },
   {
-   "key": "celticsvsjazz",
-   "keyword": "celtics vs jazz",
-   "score": 45.0,
+   "key": "journey",
+   "keyword": "Journey",
+   "score": 47.0,
    "days": 1,
-   "bestRank": 4,
-   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWlnvH4cin1fVE5k6F_57bogKLEMl6r3NlBQoRiO1Wg_7-r-1VhpGTu0124_s",
+   "bestRank": 6,
+   "image": null,
    "sources": [
     {
-     "id": "google_trends",
+     "id": "wikipedia",
      "rank": 4,
-     "score": 90.0,
-     "contribution": 45.0
+     "score": 94.0,
+     "contribution": 47.0
     }
    ],
    "series": [
-    45.0
+    47.0,
+    0.0
    ],
    "rank": 4,
    "prevRank": null
   },
   {
-   "key": "flyersvssharks",
-   "keyword": "flyers vs sharks",
-   "score": 43.34,
+   "key": "harrypotter",
+   "keyword": "Harry Potter",
+   "score": 46.0,
    "days": 1,
-   "bestRank": 5,
-   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtlZWU9UlgU_M2ivJapjJvARReyO_D7wzWSo0bLumct7Vl-s5Bjr3YJ1pESlc",
+   "bestRank": 8,
+   "image": null,
    "sources": [
     {
-     "id": "google_trends",
+     "id": "wikipedia",
      "rank": 5,
-     "score": 86.67,
-     "contribution": 43.34
+     "score": 92.0,
+     "contribution": 46.0
     }
    ],
    "series": [
-    43.34
+    46.0,
+    0.0
    ],
    "rank": 5,
-   "prevRank": null
+   "prevRank": 16
   },
   {
-   "key": "collegegameday",
-   "keyword": "college gameday",
-   "score": 41.66,
+   "key": "iranduvaanam",
+   "keyword": "Irandu Vaanam",
+   "score": 45.0,
    "days": 1,
-   "bestRank": 6,
-   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQYukU2bW5f822P10ZCHRR-rIl28tPC3MOCqO2OrgbHGoP9vn164MHnvEVYxec",
+   "bestRank": 10,
+   "image": null,
    "sources": [
     {
-     "id": "google_trends",
+     "id": "wikipedia",
      "rank": 6,
-     "score": 83.33,
-     "contribution": 41.66
+     "score": 90.0,
+     "contribution": 45.0
     }
    ],
    "series": [
-    41.66
+    45.0,
+    0.0
    ],
    "rank": 6,
-   "prevRank": null
+   "prevRank": 28
   },
   {
-   "key": "millwallvswolves",
-   "keyword": "millwall vs wolves",
-   "score": 40.0,
+   "key": "steveperry",
+   "keyword": "Steve Perry",
+   "score": 44.0,
    "days": 1,
-   "bestRank": 7,
-   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRz3mHRe_KZ-EDB0KBelQFDA2YpMVfRCmD6CbhyN2MjR5Or6Y-8JNGlvAcWliQ",
+   "bestRank": 11,
+   "image": null,
    "sources": [
     {
-     "id": "google_trends",
+     "id": "wikipedia",
      "rank": 7,
-     "score": 80.0,
-     "contribution": 40.0
+     "score": 88.0,
+     "contribution": 44.0
     }
    ],
    "series": [
-    40.0
+    44.0,
+    0.0
    ],
    "rank": 7,
    "prevRank": null
   },
   {
-   "key": "devilsvsducks",
-   "keyword": "devils vs ducks",
-   "score": 38.34,
+   "key": "andycohen",
+   "keyword": "Andy Cohen",
+   "score": 43.0,
    "days": 1,
-   "bestRank": 8,
-   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtlZWU9UlgU_M2ivJapjJvARReyO_D7wzWSo0bLumct7Vl-s5Bjr3YJ1pESlc",
+   "bestRank": 13,
+   "image": null,
    "sources": [
     {
-     "id": "google_trends",
+     "id": "wikipedia",
      "rank": 8,
-     "score": 76.67,
-     "contribution": 38.34
+     "score": 86.0,
+     "contribution": 43.0
     }
    ],
    "series": [
-    38.34
+    43.0,
+    0.0
    ],
    "rank": 8,
    "prevRank": null
   },
   {
-   "key": "katdennings",
-   "keyword": "kat dennings",
-   "score": 36.66,
+   "key": "bearbachmeier",
+   "keyword": "Bear Bachmeier",
+   "score": 42.0,
    "days": 1,
-   "bestRank": 9,
-   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQn_NUj6GjGM6qYHhSkxsUqejIJZgWbtKIaWQAB1VTS3g8QvKJCJtrYMB5WGP4",
+   "bestRank": 14,
+   "image": null,
    "sources": [
     {
-     "id": "google_trends",
+     "id": "wikipedia",
      "rank": 9,
-     "score": 73.33,
-     "contribution": 36.66
+     "score": 84.0,
+     "contribution": 42.0
     }
    ],
    "series": [
-    36.66
+    42.0,
+    0.0
    ],
    "rank": 9,
    "prevRank": null
   },
   {
-   "key": "pickaxemountain",
-   "keyword": "pickaxe mountain",
-   "score": 35.0,
+   "key": "arnelpineda",
+   "keyword": "Arnel Pineda",
+   "score": 41.0,
    "days": 1,
-   "bestRank": 10,
-   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSQ1hudIly2JgCt67dTVReSWfOttL0JRmwc2bOZxHzWdT1ssTlpWZN8UZN8KEA",
+   "bestRank": 16,
+   "image": null,
    "sources": [
     {
-     "id": "google_trends",
+     "id": "wikipedia",
      "rank": 10,
-     "score": 70.0,
-     "contribution": 35.0
+     "score": 82.0,
+     "contribution": 41.0
     }
    ],
    "series": [
-    35.0
+    41.0,
+    0.0
    ],
    "rank": 10,
    "prevRank": null
   },
   {
-   "key": "amandaserrano",
-   "keyword": "amanda serrano",
-   "score": 33.34,
+   "key": "andersoncooper",
+   "keyword": "Anderson Cooper",
+   "score": 40.0,
    "days": 1,
-   "bestRank": 11,
-   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSfzxXs5dJMeLkpuLoopudZXKaB8_CVIOoXfW3zmUsJ5xYBvgriyWThmo0D_yw",
+   "bestRank": 17,
+   "image": null,
    "sources": [
     {
-     "id": "google_trends",
+     "id": "wikipedia",
      "rank": 11,
-     "score": 66.67,
-     "contribution": 33.34
+     "score": 80.0,
+     "contribution": 40.0
     }
    ],
    "series": [
-    33.34
+    40.0,
+    0.0
    ],
    "rank": 11,
    "prevRank": null
   },
   {
-   "key": "collegeplayoffbracket",
-   "keyword": "college playoff bracket",
-   "score": 31.66,
+   "key": "auldlangsyne",
+   "keyword": "Auld Lang Syne",
+   "score": 39.0,
    "days": 1,
-   "bestRank": 12,
-   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZRYLCnBsO1reYX-f_Y9j-OIydor0qH7Kp2TN1s2MsdRwuUyqTrcmdGUL3-cU",
+   "bestRank": 19,
+   "image": null,
    "sources": [
     {
-     "id": "google_trends",
+     "id": "wikipedia",
      "rank": 12,
-     "score": 63.33,
-     "contribution": 31.66
+     "score": 78.0,
+     "contribution": 39.0
     }
    ],
    "series": [
-    31.66
+    39.0,
+    0.0
    ],
    "rank": 12,
    "prevRank": null
   },
   {
-   "key": "deanbutler",
-   "keyword": "dean butler",
-   "score": 30.0,
+   "key": "chakakhan",
+   "keyword": "Chaka Khan",
+   "score": 38.0,
    "days": 1,
-   "bestRank": 13,
-   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQeKMXRvpcvyq9o7dd7x5_dBucu6nkwCHasl1JeT8Cyj4yHGPcy67lblvbt3DE",
+   "bestRank": 21,
+   "image": null,
    "sources": [
     {
-     "id": "google_trends",
+     "id": "wikipedia",
      "rank": 13,
-     "score": 60.0,
-     "contribution": 30.0
+     "score": 76.0,
+     "contribution": 38.0
     }
    ],
    "series": [
-    30.0
+    38.0,
+    0.0
    ],
    "rank": 13,
    "prevRank": null
   },
   {
-   "key": "dickvitale",
-   "keyword": "dick vitale",
-   "score": 28.34,
+   "key": "2027pdcworlddartschampionship",
+   "keyword": "2027 PDC World Darts Championship",
+   "score": 37.0,
    "days": 1,
-   "bestRank": 14,
-   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQOT1yRx3g2PgPGwKshgc8XkbuCSs50yqNVq_NaUglCIHM6oXUqVB_CuRlCmeo",
+   "bestRank": 22,
+   "image": null,
    "sources": [
     {
-     "id": "google_trends",
+     "id": "wikipedia",
      "rank": 14,
-     "score": 56.67,
-     "contribution": 28.34
+     "score": 74.0,
+     "contribution": 37.0
     }
    ],
    "series": [
-    28.34
+    37.0,
+    0.0
    ],
    "rank": 14,
-   "prevRank": null
+   "prevRank": 3
   },
   {
-   "key": "kyngstonnviliamuasa",
-   "keyword": "kyngstonn viliamu-asa",
-   "score": 26.66,
+   "key": "raye",
+   "keyword": "Raye",
+   "score": 36.0,
    "days": 1,
-   "bestRank": 15,
-   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQj6AqTRJpmlT-3uwHW8gGa3lsKMm0Xz32tEeQ8Uhe2OvhNCJONb00F3bXnY0k",
+   "bestRank": 24,
+   "image": null,
    "sources": [
     {
-     "id": "google_trends",
+     "id": "wikipedia",
      "rank": 15,
-     "score": 53.33,
-     "contribution": 26.66
+     "score": 72.0,
+     "contribution": 36.0
     }
    ],
    "series": [
-    26.66
+    36.0,
+    0.0
    ],
    "rank": 15,
    "prevRank": null
   },
   {
-   "key": "sienabasketball",
-   "keyword": "siena basketball",
-   "score": 25.0,
+   "key": "nationalpaymentscorporationofindia",
+   "keyword": "National Payments Corporation of India",
+   "score": 35.0,
    "days": 1,
-   "bestRank": 16,
-   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDAxZUgtwt719tpDLyAHb193arNVbVWd0DJnlsWMq5_ZYenMXIasrPpCj9wk0",
+   "bestRank": 25,
+   "image": null,
    "sources": [
     {
-     "id": "google_trends",
+     "id": "wikipedia",
      "rank": 16,
-     "score": 50.0,
-     "contribution": 25.0
+     "score": 70.0,
+     "contribution": 35.0
     }
    ],
    "series": [
-    25.0
+    35.0,
+    0.0
    ],
    "rank": 16,
-   "prevRank": null
+   "prevRank": 33
   },
   {
-   "key": "thedebutmovie",
-   "keyword": "the debut movie",
-   "score": 23.34,
+   "key": "deathsin2027",
+   "keyword": "Deaths in 2027",
+   "score": 34.0,
    "days": 1,
-   "bestRank": 17,
-   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT-ykffusCpZWxaX23UYPWxIO59gCKaIv-6EKlycPaH4Bm_Hfkfqz65Bnbp_cE",
+   "bestRank": 27,
+   "image": null,
    "sources": [
     {
-     "id": "google_trends",
+     "id": "wikipedia",
      "rank": 17,
-     "score": 46.67,
-     "contribution": 23.34
+     "score": 68.0,
+     "contribution": 34.0
     }
    ],
    "series": [
-    23.34
+    34.0,
+    0.0
    ],
    "rank": 17,
    "prevRank": null
   },
   {
-   "key": "chrishansen",
-   "keyword": "chris hansen",
-   "score": 21.66,
+   "key": "thefurthermisadventuresofcliffbooth",
+   "keyword": "The Further Mis-Adventures of Cliff Booth",
+   "score": 33.0,
    "days": 1,
-   "bestRank": 18,
-   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQkpJ-zru0tqLHP2r_vymZqw0LnDyVbeKZqCpVZDUdYEIzGKQhagjfUtxwDB_Q",
+   "bestRank": 29,
+   "image": null,
    "sources": [
     {
-     "id": "google_trends",
+     "id": "wikipedia",
      "rank": 18,
-     "score": 43.33,
-     "contribution": 21.66
+     "score": 66.0,
+     "contribution": 33.0
     }
    ],
    "series": [
-    21.66
+    33.0,
+    0.0
    ],
    "rank": 18,
-   "prevRank": null
+   "prevRank": 14
   },
   {
-   "key": "christiebrinkley",
-   "keyword": "christie brinkley",
-   "score": 20.0,
+   "key": "sharleenspiteri",
+   "keyword": "Sharleen Spiteri",
+   "score": 32.0,
    "days": 1,
-   "bestRank": 19,
-   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQK_HJa4BhyzN9Q_Vi5abFaE3PWXHtKXVoGUn-mv6ZOhxauqzY5-2b_ACVLLk4",
+   "bestRank": 30,
+   "image": null,
    "sources": [
     {
-     "id": "google_trends",
+     "id": "wikipedia",
      "rank": 19,
-     "score": 40.0,
-     "contribution": 20.0
+     "score": 64.0,
+     "contribution": 32.0
     }
    ],
    "series": [
-    20.0
+    32.0,
+    0.0
    ],
    "rank": 19,
    "prevRank": null
   },
   {
-   "key": "joshhartnett",
-   "keyword": "josh hartnett",
-   "score": 18.34,
+   "key": "tugansokhiev",
+   "keyword": "Tugan Sokhiev",
+   "score": 31.0,
    "days": 1,
-   "bestRank": 20,
-   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTq3zRD9hmGfhIxgIbSCDbW-vR7bguGFspQqn5uB785EBceqMu08K4xXox6fnU",
+   "bestRank": 32,
+   "image": null,
    "sources": [
     {
-     "id": "google_trends",
+     "id": "wikipedia",
      "rank": 20,
-     "score": 36.67,
-     "contribution": 18.34
+     "score": 62.0,
+     "contribution": 31.0
     }
    ],
    "series": [
-    18.34
+    31.0,
+    0.0
    ],
    "rank": 20,
    "prevRank": null
   },
   {
-   "key": "donaldtrumpcuban",
-   "keyword": "donald trump cuban",
-   "score": 16.66,
+   "key": "paulheaton",
+   "keyword": "Paul Heaton",
+   "score": 30.0,
    "days": 1,
-   "bestRank": 21,
-   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQX8LYMQfEUSLfbLgG5jKjIdkdxs4tS1B56akjLdTKrspZ5uEAtqGQopjDEf1c",
+   "bestRank": 34,
+   "image": null,
    "sources": [
     {
-     "id": "google_trends",
+     "id": "wikipedia",
      "rank": 21,
-     "score": 33.33,
-     "contribution": 16.66
+     "score": 60.0,
+     "contribution": 30.0
     }
    ],
    "series": [
-    16.66
+    30.0,
+    0.0
    ],
    "rank": 21,
    "prevRank": null
   },
   {
-   "key": "jeremiahsmithnfldraftdeadline",
-   "keyword": "jeremiah smith nfl draft deadline",
-   "score": 15.0,
+   "key": "xxxstateoftheunion",
+   "keyword": "XXX: State of the Union",
+   "score": 29.0,
    "days": 1,
-   "bestRank": 22,
-   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQQuzBQN838Pdz0G1PAdCTrg2RFR_s0BpuM5KoWDwZOdo8GsSKW09A67kBjYw",
+   "bestRank": 35,
+   "image": null,
    "sources": [
     {
-     "id": "google_trends",
+     "id": "wikipedia",
      "rank": 22,
-     "score": 30.0,
-     "contribution": 15.0
+     "score": 58.0,
+     "contribution": 29.0
     }
    ],
    "series": [
-    15.0
+    29.0,
+    0.0
    ],
    "rank": 22,
    "prevRank": null
   },
   {
-   "key": "michaeldouglas",
-   "keyword": "michael douglas",
-   "score": 13.34,
+   "key": "marcusfreeman",
+   "keyword": "Marcus Freeman",
+   "score": 28.0,
    "days": 1,
-   "bestRank": 23,
-   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTM2uxQYSQS6-dxvDo9hTxFF0wBakrfjLiIid79JvVDl2pFwS-O_fVnsb_8_Lc",
+   "bestRank": 37,
+   "image": null,
    "sources": [
     {
-     "id": "google_trends",
+     "id": "wikipedia",
      "rank": 23,
-     "score": 26.67,
-     "contribution": 13.34
+     "score": 56.0,
+     "contribution": 28.0
     }
    ],
    "series": [
-    13.34
+    28.0,
+    0.0
    ],
    "rank": 23,
    "prevRank": null
   },
   {
-   "key": "heismantrophy",
-   "keyword": "heisman trophy",
-   "score": 11.66,
+   "key": "jumanjiopenworld",
+   "keyword": "Jumanji: Open World",
+   "score": 27.0,
    "days": 1,
-   "bestRank": 24,
-   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRh1sG8t6aKw0x5yXXBmJl_25LMLnDRH_sM_9M2Yvk4WT-5nDXxeZpn2ByPHo0",
+   "bestRank": 38,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 24,
+     "score": 54.0,
+     "contribution": 27.0
+    }
+   ],
+   "series": [
+    27.0,
+    0.0
+   ],
+   "rank": 24,
+   "prevRank": 30
+  },
+  {
+   "key": "ryanseacrest",
+   "keyword": "Ryan Seacrest",
+   "score": 26.0,
+   "days": 1,
+   "bestRank": 40,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 25,
+     "score": 52.0,
+     "contribution": 26.0
+    }
+   ],
+   "series": [
+    26.0,
+    0.0
+   ],
+   "rank": 25,
+   "prevRank": null
+  },
+  {
+   "key": "tobacco",
+   "keyword": "tobacco",
+   "score": 25.0,
+   "days": 1,
+   "bestRank": 1,
+   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTsA08fVZIwEXzBc21E5L6gyD9NDHaqxcPvJyCriqOqLPGsWIuLnXxTGgFkTA4",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 2,
+     "score": 50.0,
+     "contribution": 25.0
+    }
+   ],
+   "series": [
+    0.0,
+    50.0
+   ],
+   "rank": 26,
+   "prevRank": null
+  },
+  {
+   "key": "timessquare",
+   "keyword": "times square",
+   "score": 25.0,
+   "days": 1,
+   "bestRank": 2,
+   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRYrahOo-TpnJ5223UiJ5wOI34mTZT_Z-a25dBXHze-YfGkMME8Be043NuZOnw",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 1,
+     "score": 50.0,
+     "contribution": 25.0
+    }
+   ],
+   "series": [
+    50.0,
+    0.0
+   ],
+   "rank": 27,
+   "prevRank": null
+  },
+  {
+   "key": "davidattenborough",
+   "keyword": "David Attenborough",
+   "score": 25.0,
+   "days": 1,
+   "bestRank": 41,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 26,
+     "score": 50.0,
+     "contribution": 25.0
+    }
+   ],
+   "series": [
+    25.0,
+    0.0
+   ],
+   "rank": 28,
+   "prevRank": null
+  },
+  {
+   "key": "flood",
+   "keyword": "flood",
+   "score": 24.17,
+   "days": 1,
+   "bestRank": 4,
+   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSBjCvhlsvDZhNkrSfYdcGlfibooxkGaMj7DKqwF7WH0edDsmbAMhfrCoaqIpY",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 3,
+     "score": 48.34,
+     "contribution": 24.17
+    }
+   ],
+   "series": [
+    48.34,
+    0.0
+   ],
+   "rank": 29,
+   "prevRank": null
+  },
+  {
+   "key": "2027",
+   "keyword": "2027",
+   "score": 24.0,
+   "days": 1,
+   "bestRank": 43,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 27,
+     "score": 48.0,
+     "contribution": 24.0
+    }
+   ],
+   "series": [
+    24.0,
+    0.0
+   ],
+   "rank": 30,
+   "prevRank": null
+  },
+  {
+   "key": "nancymace",
+   "keyword": "nancy mace",
+   "score": 23.33,
+   "days": 1,
+   "bestRank": 7,
+   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTcG0M3VTpqxZY8XBAoeWQ7PIomdIzMi6ZEpDoS2SZmhaPVug4IjBk7Oafzb-w",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 4,
+     "score": 46.66,
+     "contribution": 23.33
+    }
+   ],
+   "series": [
+    46.66,
+    0.0
+   ],
+   "rank": 31,
+   "prevRank": null
+  },
+  {
+   "key": "jamiemiller",
+   "keyword": "Jamie Miller",
+   "score": 23.0,
+   "days": 1,
+   "bestRank": 45,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 28,
+     "score": 46.0,
+     "contribution": 23.0
+    }
+   ],
+   "series": [
+    23.0,
+    0.0
+   ],
+   "rank": 32,
+   "prevRank": null
+  },
+  {
+   "key": "insurance",
+   "keyword": "insurance",
+   "score": 22.5,
+   "days": 1,
+   "bestRank": 2,
+   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJfiqLufS3H-U5-NFDzZCaQGqzheygROqGZiGO0c51qy7qbHRCKT8WcpvAeXE",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 5,
+     "score": 45.0,
+     "contribution": 22.5
+    }
+   ],
+   "series": [
+    0.0,
+    45.0
+   ],
+   "rank": 33,
+   "prevRank": null
+  },
+  {
+   "key": "celticsvsjazz",
+   "keyword": "celtics vs jazz",
+   "score": 22.5,
+   "days": 1,
+   "bestRank": 9,
+   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWlnvH4cin1fVE5k6F_57bogKLEMl6r3NlBQoRiO1Wg_7-r-1VhpGTu0124_s",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 6,
+     "score": 45.0,
+     "contribution": 22.5
+    }
+   ],
+   "series": [
+    45.0,
+    0.0
+   ],
+   "rank": 34,
+   "prevRank": null
+  },
+  {
+   "key": "aakasamlookatara",
+   "keyword": "Aakasamlo Oka Tara",
+   "score": 22.0,
+   "days": 1,
+   "bestRank": 46,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 29,
+     "score": 44.0,
+     "contribution": 22.0
+    }
+   ],
+   "series": [
+    22.0,
+    0.0
+   ],
+   "rank": 35,
+   "prevRank": 26
+  },
+  {
+   "key": "flyersvssharks",
+   "keyword": "flyers vs sharks",
+   "score": 21.67,
+   "days": 1,
+   "bestRank": 12,
+   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtlZWU9UlgU_M2ivJapjJvARReyO_D7wzWSo0bLumct7Vl-s5Bjr3YJ1pESlc",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 7,
+     "score": 43.34,
+     "contribution": 21.67
+    }
+   ],
+   "series": [
+    43.34,
+    0.0
+   ],
+   "rank": 36,
+   "prevRank": null
+  },
+  {
+   "key": "mickhucknall",
+   "keyword": "Mick Hucknall",
+   "score": 21.0,
+   "days": 1,
+   "bestRank": 48,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 30,
+     "score": 42.0,
+     "contribution": 21.0
+    }
+   ],
+   "series": [
+    21.0,
+    0.0
+   ],
+   "rank": 37,
+   "prevRank": null
+  },
+  {
+   "key": "collegegameday",
+   "keyword": "college gameday",
+   "score": 20.83,
+   "days": 1,
+   "bestRank": 15,
+   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQYukU2bW5f822P10ZCHRR-rIl28tPC3MOCqO2OrgbHGoP9vn164MHnvEVYxec",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 8,
+     "score": 41.66,
+     "contribution": 20.83
+    }
+   ],
+   "series": [
+    41.66,
+    0.0
+   ],
+   "rank": 38,
+   "prevRank": null
+  },
+  {
+   "key": "floydmayweatherfight",
+   "keyword": "floyd mayweather fight",
+   "score": 20.0,
+   "days": 1,
+   "bestRank": 3,
+   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTCnBXtw6NgDqV5kLkDt-281PMrj0zn_-yNEX2EJuoNTl-wz9Z4RuBdDGnqcFQ",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 9,
+     "score": 40.0,
+     "contribution": 20.0
+    }
+   ],
+   "series": [
+    0.0,
+    40.0
+   ],
+   "rank": 39,
+   "prevRank": null
+  },
+  {
+   "key": "millwallvswolves",
+   "keyword": "millwall vs wolves",
+   "score": 20.0,
+   "days": 1,
+   "bestRank": 18,
+   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRz3mHRe_KZ-EDB0KBelQFDA2YpMVfRCmD6CbhyN2MjR5Or6Y-8JNGlvAcWliQ",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 10,
+     "score": 40.0,
+     "contribution": 20.0
+    }
+   ],
+   "series": [
+    40.0,
+    0.0
+   ],
+   "rank": 40,
+   "prevRank": null
+  },
+  {
+   "key": "clinteastwood",
+   "keyword": "Clint Eastwood",
+   "score": 20.0,
+   "days": 1,
+   "bestRank": 50,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 31,
+     "score": 40.0,
+     "contribution": 20.0
+    }
+   ],
+   "series": [
+    20.0,
+    0.0
+   ],
+   "rank": 41,
+   "prevRank": 10
+  },
+  {
+   "key": "devilsvsducks",
+   "keyword": "devils vs ducks",
+   "score": 19.17,
+   "days": 1,
+   "bestRank": 20,
+   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtlZWU9UlgU_M2ivJapjJvARReyO_D7wzWSo0bLumct7Vl-s5Bjr3YJ1pESlc",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 11,
+     "score": 38.34,
+     "contribution": 19.17
+    }
+   ],
+   "series": [
+    38.34,
+    0.0
+   ],
+   "rank": 42,
+   "prevRank": null
+  },
+  {
+   "key": "jessieware",
+   "keyword": "Jessie Ware",
+   "score": 19.0,
+   "days": 1,
+   "bestRank": 51,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 32,
+     "score": 38.0,
+     "contribution": 19.0
+    }
+   ],
+   "series": [
+    19.0,
+    0.0
+   ],
+   "rank": 43,
+   "prevRank": null
+  },
+  {
+   "key": "katdennings",
+   "keyword": "kat dennings",
+   "score": 18.33,
+   "days": 1,
+   "bestRank": 23,
+   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQn_NUj6GjGM6qYHhSkxsUqejIJZgWbtKIaWQAB1VTS3g8QvKJCJtrYMB5WGP4",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 12,
+     "score": 36.66,
+     "contribution": 18.33
+    }
+   ],
+   "series": [
+    36.66,
+    0.0
+   ],
+   "rank": 44,
+   "prevRank": null
+  },
+  {
+   "key": "ashe",
+   "keyword": "Ashe",
+   "score": 18.0,
+   "days": 1,
+   "bestRank": 53,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 33,
+     "score": 36.0,
+     "contribution": 18.0
+    }
+   ],
+   "series": [
+    18.0,
+    0.0
+   ],
+   "rank": 45,
+   "prevRank": null
+  },
+  {
+   "key": "cairnstaipans",
+   "keyword": "cairns taipans",
+   "score": 17.5,
+   "days": 1,
+   "bestRank": 4,
+   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSRiqt06ylyB31ozkz4nxG80p6thPQWBhxwaCprxMpBS729t5HPzuDaLn-_j_U",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 13,
+     "score": 35.0,
+     "contribution": 17.5
+    }
+   ],
+   "series": [
+    0.0,
+    35.0
+   ],
+   "rank": 46,
+   "prevRank": null
+  },
+  {
+   "key": "pickaxemountain",
+   "keyword": "pickaxe mountain",
+   "score": 17.5,
+   "days": 1,
+   "bestRank": 26,
+   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSQ1hudIly2JgCt67dTVReSWfOttL0JRmwc2bOZxHzWdT1ssTlpWZN8UZN8KEA",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 14,
+     "score": 35.0,
+     "contribution": 17.5
+    }
+   ],
+   "series": [
+    35.0,
+    0.0
+   ],
+   "rank": 47,
+   "prevRank": null
+  },
+  {
+   "key": "laineywilson",
+   "keyword": "Lainey Wilson",
+   "score": 17.0,
+   "days": 1,
+   "bestRank": 54,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 34,
+     "score": 34.0,
+     "contribution": 17.0
+    }
+   ],
+   "series": [
+    17.0,
+    0.0
+   ],
+   "rank": 48,
+   "prevRank": null
+  },
+  {
+   "key": "amandaserrano",
+   "keyword": "amanda serrano",
+   "score": 16.67,
+   "days": 1,
+   "bestRank": 28,
+   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSfzxXs5dJMeLkpuLoopudZXKaB8_CVIOoXfW3zmUsJ5xYBvgriyWThmo0D_yw",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 15,
+     "score": 33.34,
+     "contribution": 16.67
+    }
+   ],
+   "series": [
+    33.34,
+    0.0
+   ],
+   "rank": 49,
+   "prevRank": null
+  },
+  {
+   "key": "cjcarr",
+   "keyword": "CJ Carr",
+   "score": 16.0,
+   "days": 1,
+   "bestRank": 56,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 35,
+     "score": 32.0,
+     "contribution": 16.0
+    }
+   ],
+   "series": [
+    16.0,
+    0.0
+   ],
+   "rank": 50,
+   "prevRank": null
+  },
+  {
+   "key": "collegeplayoffbracket",
+   "keyword": "college playoff bracket",
+   "score": 15.83,
+   "days": 1,
+   "bestRank": 31,
+   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZRYLCnBsO1reYX-f_Y9j-OIydor0qH7Kp2TN1s2MsdRwuUyqTrcmdGUL3-cU",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 16,
+     "score": 31.66,
+     "contribution": 15.83
+    }
+   ],
+   "series": [
+    31.66,
+    0.0
+   ],
+   "rank": 51,
+   "prevRank": null
+  },
+  {
+   "key": "karbala",
+   "keyword": "karbala",
+   "score": 15.0,
+   "days": 1,
+   "bestRank": 5,
+   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRFG4M1T-XZbz9P1Kbz8chaQX9xJZhEO39b_5UKLUacNfEkBSmLGf3hdon7hyU",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 17,
+     "score": 30.0,
+     "contribution": 15.0
+    }
+   ],
+   "series": [
+    0.0,
+    30.0
+   ],
+   "rank": 52,
+   "prevRank": null
+  },
+  {
+   "key": "deanbutler",
+   "keyword": "dean butler",
+   "score": 15.0,
+   "days": 1,
+   "bestRank": 33,
+   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQeKMXRvpcvyq9o7dd7x5_dBucu6nkwCHasl1JeT8Cyj4yHGPcy67lblvbt3DE",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 18,
+     "score": 30.0,
+     "contribution": 15.0
+    }
+   ],
+   "series": [
+    30.0,
+    0.0
+   ],
+   "rank": 53,
+   "prevRank": null
+  },
+  {
+   "key": "arthursales",
+   "keyword": "Arthur Sales",
+   "score": 15.0,
+   "days": 1,
+   "bestRank": 57,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 36,
+     "score": 30.0,
+     "contribution": 15.0
+    }
+   ],
+   "series": [
+    15.0,
+    0.0
+   ],
+   "rank": 54,
+   "prevRank": null
+  },
+  {
+   "key": "dickvitale",
+   "keyword": "dick vitale",
+   "score": 14.17,
+   "days": 1,
+   "bestRank": 36,
+   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQOT1yRx3g2PgPGwKshgc8XkbuCSs50yqNVq_NaUglCIHM6oXUqVB_CuRlCmeo",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 19,
+     "score": 28.34,
+     "contribution": 14.17
+    }
+   ],
+   "series": [
+    28.34,
+    0.0
+   ],
+   "rank": 55,
+   "prevRank": null
+  },
+  {
+   "key": "doctorfoster",
+   "keyword": "Doctor Foster",
+   "score": 14.0,
+   "days": 1,
+   "bestRank": 59,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 37,
+     "score": 28.0,
+     "contribution": 14.0
+    }
+   ],
+   "series": [
+    14.0,
+    0.0
+   ],
+   "rank": 56,
+   "prevRank": null
+  },
+  {
+   "key": "kyngstonnviliamuasa",
+   "keyword": "kyngstonn viliamu-asa",
+   "score": 13.33,
+   "days": 1,
+   "bestRank": 39,
+   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQj6AqTRJpmlT-3uwHW8gGa3lsKMm0Xz32tEeQ8Uhe2OvhNCJONb00F3bXnY0k",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 20,
+     "score": 26.66,
+     "contribution": 13.33
+    }
+   ],
+   "series": [
+    26.66,
+    0.0
+   ],
+   "rank": 57,
+   "prevRank": null
+  },
+  {
+   "key": "thehungergamessunriseonthereaping",
+   "keyword": "The Hunger Games: Sunrise on the Reaping",
+   "score": 13.0,
+   "days": 1,
+   "bestRank": 61,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 38,
+     "score": 26.0,
+     "contribution": 13.0
+    }
+   ],
+   "series": [
+    13.0,
+    0.0
+   ],
+   "rank": 58,
+   "prevRank": null
+  },
+  {
+   "key": "lildurk",
+   "keyword": "lil durk",
+   "score": 12.5,
+   "days": 1,
+   "bestRank": 6,
+   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQnxtEC0OwYC9UL_r84dNJkMEW31IP4nKNp8OqIv2p8bo8Ms9CP5-Q7p2iJnr8",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 21,
+     "score": 25.0,
+     "contribution": 12.5
+    }
+   ],
+   "series": [
+    0.0,
+    25.0
+   ],
+   "rank": 59,
+   "prevRank": null
+  },
+  {
+   "key": "sienabasketball",
+   "keyword": "siena basketball",
+   "score": 12.5,
+   "days": 1,
+   "bestRank": 42,
+   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDAxZUgtwt719tpDLyAHb193arNVbVWd0DJnlsWMq5_ZYenMXIasrPpCj9wk0",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 22,
+     "score": 25.0,
+     "contribution": 12.5
+    }
+   ],
+   "series": [
+    25.0,
+    0.0
+   ],
+   "rank": 60,
+   "prevRank": null
+  },
+  {
+   "key": "joolsholland",
+   "keyword": "Jools Holland",
+   "score": 12.0,
+   "days": 1,
+   "bestRank": 62,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 39,
+     "score": 24.0,
+     "contribution": 12.0
+    }
+   ],
+   "series": [
+    12.0,
+    0.0
+   ],
+   "rank": 61,
+   "prevRank": null
+  },
+  {
+   "key": "thedebutmovie",
+   "keyword": "the debut movie",
+   "score": 11.67,
+   "days": 1,
+   "bestRank": 44,
+   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT-ykffusCpZWxaX23UYPWxIO59gCKaIv-6EKlycPaH4Bm_Hfkfqz65Bnbp_cE",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 23,
+     "score": 23.34,
+     "contribution": 11.67
+    }
+   ],
+   "series": [
+    23.34,
+    0.0
+   ],
+   "rank": 62,
+   "prevRank": null
+  },
+  {
+   "key": "marklester",
+   "keyword": "Mark Lester",
+   "score": 11.0,
+   "days": 1,
+   "bestRank": 64,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 40,
+     "score": 22.0,
+     "contribution": 11.0
+    }
+   ],
+   "series": [
+    11.0,
+    0.0
+   ],
+   "rank": 63,
+   "prevRank": null
+  },
+  {
+   "key": "chrishansen",
+   "keyword": "chris hansen",
+   "score": 10.83,
+   "days": 1,
+   "bestRank": 47,
+   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQkpJ-zru0tqLHP2r_vymZqw0LnDyVbeKZqCpVZDUdYEIzGKQhagjfUtxwDB_Q",
    "sources": [
     {
      "id": "google_trends",
      "rank": 24,
-     "score": 23.33,
-     "contribution": 11.66
+     "score": 21.66,
+     "contribution": 10.83
     }
    ],
    "series": [
-    11.66
+    21.66,
+    0.0
    ],
-   "rank": 24,
+   "rank": 64,
    "prevRank": null
   },
   {
-   "key": "drewmcintyre",
-   "keyword": "drew mcintyre",
+   "key": "gofundme",
+   "keyword": "gofundme",
    "score": 10.0,
    "days": 1,
-   "bestRank": 25,
-   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQScq-OrfFJk-hwAmlF8VkAPyw3WsCwVWOtTxhYj-Z1UFLg84yxv7aES7zTPwE",
+   "bestRank": 7,
+   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRMnmP94-1t1FFh_ddWs2VXAQL6ZkyOmwjAcxXkdGHLUTP0stPPCtVBChXYNF0",
    "sources": [
     {
      "id": "google_trends",
@@ -1535,114 +3369,560 @@
     }
    ],
    "series": [
-    10.0
+    0.0,
+    20.0
    ],
-   "rank": 25,
+   "rank": 65,
    "prevRank": null
   },
   {
-   "key": "january22027astrologyforecast",
-   "keyword": "january 2 2027 astrology forecast",
-   "score": 8.34,
+   "key": "christiebrinkley",
+   "keyword": "christie brinkley",
+   "score": 10.0,
    "days": 1,
-   "bestRank": 26,
-   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ00Ikokzb3RRRZP8gZdn5qBhl1uDuHGIEAkDJUc3BkgNicyTAYh1BjB9TbeZA",
+   "bestRank": 49,
+   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQK_HJa4BhyzN9Q_Vi5abFaE3PWXHtKXVoGUn-mv6ZOhxauqzY5-2b_ACVLLk4",
    "sources": [
     {
      "id": "google_trends",
      "rank": 26,
-     "score": 16.67,
-     "contribution": 8.34
+     "score": 20.0,
+     "contribution": 10.0
     }
    ],
    "series": [
-    8.34
+    20.0,
+    0.0
    ],
-   "rank": 26,
+   "rank": 66,
    "prevRank": null
   },
   {
-   "key": "melaniatrump",
-   "keyword": "melania trump",
-   "score": 6.67,
+   "key": "aliasrukmini",
+   "keyword": "Alias Rukmini",
+   "score": 10.0,
    "days": 1,
-   "bestRank": 27,
-   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYrezcwnim-4cpSOGViGvRFT1CG8H1i8Eqgv-KmGjloW0QFaxFjQOPNURJ4uU",
+   "bestRank": 65,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 41,
+     "score": 20.0,
+     "contribution": 10.0
+    }
+   ],
+   "series": [
+    10.0,
+    0.0
+   ],
+   "rank": 67,
+   "prevRank": null
+  },
+  {
+   "key": "joshhartnett",
+   "keyword": "josh hartnett",
+   "score": 9.17,
+   "days": 1,
+   "bestRank": 52,
+   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTq3zRD9hmGfhIxgIbSCDbW-vR7bguGFspQqn5uB785EBceqMu08K4xXox6fnU",
    "sources": [
     {
      "id": "google_trends",
      "rank": 27,
-     "score": 13.33,
-     "contribution": 6.67
+     "score": 18.34,
+     "contribution": 9.17
     }
    ],
    "series": [
-    6.67
+    18.34,
+    0.0
    ],
-   "rank": 27,
+   "rank": 68,
    "prevRank": null
   },
   {
-   "key": "naomijudd",
-   "keyword": "naomi judd",
-   "score": 5.0,
+   "key": "steps",
+   "keyword": "Steps",
+   "score": 9.0,
    "days": 1,
-   "bestRank": 28,
-   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS4XDl70PfZz2JE6Lv9ZFMOaIINVJHElw7F4m5swfGjPnrd3kuANYCboFGe4Fs",
+   "bestRank": 67,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 42,
+     "score": 18.0,
+     "contribution": 9.0
+    }
+   ],
+   "series": [
+    9.0,
+    0.0
+   ],
+   "rank": 69,
+   "prevRank": null
+  },
+  {
+   "key": "donaldtrumpcuban",
+   "keyword": "donald trump cuban",
+   "score": 8.33,
+   "days": 1,
+   "bestRank": 55,
+   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQX8LYMQfEUSLfbLgG5jKjIdkdxs4tS1B56akjLdTKrspZ5uEAtqGQopjDEf1c",
    "sources": [
     {
      "id": "google_trends",
      "rank": 28,
+     "score": 16.66,
+     "contribution": 8.33
+    }
+   ],
+   "series": [
+    16.66,
+    0.0
+   ],
+   "rank": 70,
+   "prevRank": null
+  },
+  {
+   "key": "thetwin",
+   "keyword": "The Twin",
+   "score": 8.0,
+   "days": 1,
+   "bestRank": 69,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 43,
+     "score": 16.0,
+     "contribution": 8.0
+    }
+   ],
+   "series": [
+    8.0,
+    0.0
+   ],
+   "rank": 71,
+   "prevRank": null
+  },
+  {
+   "key": "mariatimofeeva",
+   "keyword": "maria timofeeva",
+   "score": 7.5,
+   "days": 1,
+   "bestRank": 8,
+   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRW0I6E5CVJfdAb7moiDnUXS_rMiMAdwX1ILsCBoQH_mz90kS7DiNS239sa65U",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 29,
+     "score": 15.0,
+     "contribution": 7.5
+    }
+   ],
+   "series": [
+    0.0,
+    15.0
+   ],
+   "rank": 72,
+   "prevRank": null
+  },
+  {
+   "key": "jeremiahsmithnfldraftdeadline",
+   "keyword": "jeremiah smith nfl draft deadline",
+   "score": 7.5,
+   "days": 1,
+   "bestRank": 58,
+   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQQuzBQN838Pdz0G1PAdCTrg2RFR_s0BpuM5KoWDwZOdo8GsSKW09A67kBjYw",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 30,
+     "score": 15.0,
+     "contribution": 7.5
+    }
+   ],
+   "series": [
+    15.0,
+    0.0
+   ],
+   "rank": 73,
+   "prevRank": null
+  },
+  {
+   "key": "jjgabriel",
+   "keyword": "JJ Gabriel",
+   "score": 7.0,
+   "days": 1,
+   "bestRank": 70,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 44,
+     "score": 14.0,
+     "contribution": 7.0
+    }
+   ],
+   "series": [
+    7.0,
+    0.0
+   ],
+   "rank": 74,
+   "prevRank": null
+  },
+  {
+   "key": "michaeldouglas",
+   "keyword": "michael douglas",
+   "score": 6.67,
+   "days": 1,
+   "bestRank": 60,
+   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTM2uxQYSQS6-dxvDo9hTxFF0wBakrfjLiIid79JvVDl2pFwS-O_fVnsb_8_Lc",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 31,
+     "score": 13.34,
+     "contribution": 6.67
+    }
+   ],
+   "series": [
+    13.34,
+    0.0
+   ],
+   "rank": 75,
+   "prevRank": null
+  },
+  {
+   "key": "blue",
+   "keyword": "Blue",
+   "score": 6.0,
+   "days": 1,
+   "bestRank": 72,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 45,
+     "score": 12.0,
+     "contribution": 6.0
+    }
+   ],
+   "series": [
+    6.0,
+    0.0
+   ],
+   "rank": 76,
+   "prevRank": null
+  },
+  {
+   "key": "heismantrophy",
+   "keyword": "heisman trophy",
+   "score": 5.83,
+   "days": 1,
+   "bestRank": 63,
+   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRh1sG8t6aKw0x5yXXBmJl_25LMLnDRH_sM_9M2Yvk4WT-5nDXxeZpn2ByPHo0",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 32,
+     "score": 11.66,
+     "contribution": 5.83
+    }
+   ],
+   "series": [
+    11.66,
+    0.0
+   ],
+   "rank": 77,
+   "prevRank": null
+  },
+  {
+   "key": "marlon",
+   "keyword": "marlon",
+   "score": 5.0,
+   "days": 1,
+   "bestRank": 9,
+   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTDYQUwFmgsqczcr2zUyUbgXa5T2goCUe6Xdy-mSZYFewqfHs_WQJn2jkmh6VU",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 33,
      "score": 10.0,
      "contribution": 5.0
     }
    ],
    "series": [
-    5.0
+    0.0,
+    10.0
    ],
-   "rank": 28,
+   "rank": 78,
    "prevRank": null
   },
   {
-   "key": "newyearsevemoviesonnetflix",
-   "keyword": "new years eve movies on netflix",
-   "score": 3.33,
+   "key": "drewmcintyre",
+   "keyword": "drew mcintyre",
+   "score": 5.0,
    "days": 1,
-   "bestRank": 29,
-   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXQhvRsaVk8um_ljkyRZi1PaIAlKtLoozW7Dhzwu520tpbFSSwMXvueUvRbME",
+   "bestRank": 66,
+   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQScq-OrfFJk-hwAmlF8VkAPyw3WsCwVWOtTxhYj-Z1UFLg84yxv7aES7zTPwE",
    "sources": [
     {
      "id": "google_trends",
-     "rank": 29,
+     "rank": 34,
+     "score": 10.0,
+     "contribution": 5.0
+    }
+   ],
+   "series": [
+    10.0,
+    0.0
+   ],
+   "rank": 79,
+   "prevRank": null
+  },
+  {
+   "key": "elizabethdebicki",
+   "keyword": "Elizabeth Debicki",
+   "score": 5.0,
+   "days": 1,
+   "bestRank": 73,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 46,
+     "score": 10.0,
+     "contribution": 5.0
+    }
+   ],
+   "series": [
+    5.0,
+    0.0
+   ],
+   "rank": 80,
+   "prevRank": 32
+  },
+  {
+   "key": "january22027astrologyforecast",
+   "keyword": "january 2 2027 astrology forecast",
+   "score": 4.17,
+   "days": 1,
+   "bestRank": 68,
+   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ00Ikokzb3RRRZP8gZdn5qBhl1uDuHGIEAkDJUc3BkgNicyTAYh1BjB9TbeZA",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 35,
+     "score": 8.34,
+     "contribution": 4.17
+    }
+   ],
+   "series": [
+    8.34,
+    0.0
+   ],
+   "rank": 81,
+   "prevRank": null
+  },
+  {
+   "key": "earthwindfire",
+   "keyword": "Earth, Wind & Fire",
+   "score": 4.0,
+   "days": 1,
+   "bestRank": 75,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 47,
+     "score": 8.0,
+     "contribution": 4.0
+    }
+   ],
+   "series": [
+    4.0,
+    0.0
+   ],
+   "rank": 82,
+   "prevRank": null
+  },
+  {
+   "key": "melaniatrump",
+   "keyword": "melania trump",
+   "score": 3.33,
+   "days": 1,
+   "bestRank": 71,
+   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYrezcwnim-4cpSOGViGvRFT1CG8H1i8Eqgv-KmGjloW0QFaxFjQOPNURJ4uU",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 36,
      "score": 6.67,
      "contribution": 3.33
     }
    ],
    "series": [
-    3.33
+    6.67,
+    0.0
    ],
-   "rank": 29,
+   "rank": 83,
    "prevRank": null
   },
   {
-   "key": "uscubanews",
-   "keyword": "u.s. cuba news",
-   "score": 1.67,
+   "key": "dickclark",
+   "keyword": "Dick Clark",
+   "score": 3.0,
    "days": 1,
-   "bestRank": 30,
-   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ0JwhglvstADd1JSdYSLL8vHZvq1V0g9Ecedgnol3ufrUivJQ1-ZwO5__xW5c",
+   "bestRank": 77,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 48,
+     "score": 6.0,
+     "contribution": 3.0
+    }
+   ],
+   "series": [
+    3.0,
+    0.0
+   ],
+   "rank": 84,
+   "prevRank": null
+  },
+  {
+   "key": "paulgiamatti",
+   "keyword": "paul giamatti",
+   "score": 2.5,
+   "days": 1,
+   "bestRank": 10,
+   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTpsH8NQh4UBU8EHiDDQnuDN_kY8_WyZcpdul0ZMzQOsxuL9j6H-QYW-Bk1Sn4",
    "sources": [
     {
      "id": "google_trends",
-     "rank": 30,
+     "rank": 37,
+     "score": 5.0,
+     "contribution": 2.5
+    }
+   ],
+   "series": [
+    0.0,
+    5.0
+   ],
+   "rank": 85,
+   "prevRank": null
+  },
+  {
+   "key": "naomijudd",
+   "keyword": "naomi judd",
+   "score": 2.5,
+   "days": 1,
+   "bestRank": 74,
+   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS4XDl70PfZz2JE6Lv9ZFMOaIINVJHElw7F4m5swfGjPnrd3kuANYCboFGe4Fs",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 38,
+     "score": 5.0,
+     "contribution": 2.5
+    }
+   ],
+   "series": [
+    5.0,
+    0.0
+   ],
+   "rank": 86,
+   "prevRank": null
+  },
+  {
+   "key": "rickymartin",
+   "keyword": "Ricky Martin",
+   "score": 2.0,
+   "days": 1,
+   "bestRank": 78,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 49,
+     "score": 4.0,
+     "contribution": 2.0
+    }
+   ],
+   "series": [
+    2.0,
+    0.0
+   ],
+   "rank": 87,
+   "prevRank": null
+  },
+  {
+   "key": "newyearsevemoviesonnetflix",
+   "keyword": "new years eve movies on netflix",
+   "score": 1.67,
+   "days": 1,
+   "bestRank": 76,
+   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXQhvRsaVk8um_ljkyRZi1PaIAlKtLoozW7Dhzwu520tpbFSSwMXvueUvRbME",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 39,
      "score": 3.33,
      "contribution": 1.67
     }
    ],
    "series": [
-    1.67
+    3.33,
+    0.0
    ],
-   "rank": 30,
+   "rank": 88,
+   "prevRank": null
+  },
+  {
+   "key": "mayanchapter1beyondtheshadows",
+   "keyword": "Mayan: Chapter 1 – Beyond the Shadows",
+   "score": 1.0,
+   "days": 1,
+   "bestRank": 80,
+   "image": null,
+   "sources": [
+    {
+     "id": "wikipedia",
+     "rank": 50,
+     "score": 2.0,
+     "contribution": 1.0
+    }
+   ],
+   "series": [
+    1.0,
+    0.0
+   ],
+   "rank": 89,
+   "prevRank": null
+  },
+  {
+   "key": "uscubanews",
+   "keyword": "u.s. cuba news",
+   "score": 0.83,
+   "days": 1,
+   "bestRank": 79,
+   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ0JwhglvstADd1JSdYSLL8vHZvq1V0g9Ecedgnol3ufrUivJQ1-ZwO5__xW5c",
+   "sources": [
+    {
+     "id": "google_trends",
+     "rank": 40,
+     "score": 1.67,
+     "contribution": 0.83
+    }
+   ],
+   "series": [
+    1.67,
+    0.0
+   ],
+   "rank": 90,
    "prevRank": null
   }
  ],
